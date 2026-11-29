@@ -1,0 +1,174 @@
+{
+ "salida": "videos/2026-11-29-0909-pagina-que-no-convierte.mp4",
+ "formato": "Reel vertical ~21 s: mito tachado (minimalismo audaz amarillo pleno) y un sitio web que se vuelve camino claro hasta el mensaje del cliente.",
+ "concepto": "Tu página se ve preciosa pero los visitantes entran, miran y se van porque no saben dónde escribirte; JDT la convierte en un camino claro hasta el contacto.",
+ "produccion": "Estilo principal minimalismo-audaz: pantalla AMARILLA plena con una frase en tinta marino, mito tachado por un trazo, cortes secos, una sola cosa enorme por escena y quietud en el momento clave, sin HUD ni partículas. Apoyo interfaz-en-movimiento en la escena de la solución: página genérica con cursor que hace clic y notificación de mensaje. Un solo destello en el giro.",
+ "fuente": "marca.md",
+ "url": "jdt:la-pagina-que-no-convierte",
+ "titulo": "Tu sitio se ve bien, pero no llega ni a un contacto al mes",
+ "tema": "Plan B de JDT: la página web que no convierte; desarrollo web, sin cifras",
+ "tendencias": {
+  "video": "minimalismo-audaz",
+  "apoyo": "interfaz-en-movimiento",
+  "gancho": "mito-vs-realidad",
+  "ritmo": "rapido",
+  "banner": "collage-recorte",
+  "pulso": "2026-11-29: búsquedas devolvieron solo títulos (metricool.com/es/tendencias-instagram; marketing4ecommerce.net/que-funciona-en-instagram-en-2026; advids.co/blog/ui-animation-motion-design-trends). Señal débil: texto legible sin sonido, color pleno y una palabra gigante, UI en acción, menos hashtags. Aplicación: mito tachado en amarillo pleno y página web que se usa.",
+  "fuentes": [
+   "https://metricool.com/es/tendencias-instagram/",
+   "https://advids.co/blog/ui-animation-motion-design-trends"
+  ]
+ },
+ "escenas": [
+  {
+   "tipo": "palabras",
+   "frases": [
+    "Se ve *preciosa*.",
+    "Nadie te escribe."
+   ],
+   "texto": "Se ve *preciosa*",
+   "voz": "Tu página se ve preciosa... y nadie te escribe. ¿Con verse bonita basta? ¡Mito!",
+   "duracion": 5.576
+  },
+  {
+   "tipo": "titular",
+   "texto": "Entran. Miran. *Se van.*",
+   "voz": "La gente entra, mira... y se va. No sabe dónde escribirte.",
+   "duracion": 3.819
+  },
+  {
+   "tipo": "titular",
+   "texto": "Páginas que *convierten*",
+   "voz": "En JDT TECHNOLOGICS hacemos desarrollo web: páginas que convierten visitantes en clientes.",
+   "duracion": 5.614
+  },
+  {
+   "tipo": "palabras",
+   "frases": [
+    "Un camino *claro*.",
+    "Un botón *claro*."
+   ],
+   "texto": "Un camino *claro*",
+   "voz": "Un camino claro, un botón claro. Y llega el mensaje.",
+   "duracion": 3.98
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Hablemos de tu proyecto.",
+   "subtexto": "@technologicsjdt",
+   "voz": "Hablemos de tu proyecto.",
+   "duracion": 3.4
+  }
+ ],
+ "audio": "videos/2026-11-29-0909-pagina-que-no-convierte.mp3",
+ "sincronia": "exacta",
+ "voz_motor": "local",
+ "tiempos": {
+  "inicios": [
+   0.0,
+   5.76,
+   9.56,
+   15.18,
+   19.17
+  ],
+  "retardo": 0.3,
+  "duracion": 24.0
+ },
+ "direccion": {
+  "hook": "Titular «Tu página se ve preciosa» legible desde el cuadro 0 con una página web bonita sobre amarillo pleno",
+  "payoff": "La página convertida en camino claro hasta el botón y llega un mensaje de cliente; JDT desarrollo web, CTA y @technologicsjdt",
+  "familias": [
+   "motion-graphics",
+   "mixed-media",
+   "vfx-tracking"
+  ],
+  "hipotesis": "Un mito tachado con sello y un contraste amarillo/azul marino con una interfaz que se usa debería dar un gancho legible sin sonido y un recorrido claro visitante→mensaje; contrastar con retencionMediaSeg y pasoInicioPct en metricas.json.",
+  "beats": [
+   {
+    "inicio": 0,
+    "fin": 2.2,
+    "funcion": "hook",
+    "familia": "motion-graphics",
+    "visual": "Titular «Tu página se ve preciosa» sobre amarillo pleno y una página web bonita que entra con empuje desde el cuadro 0"
+   },
+   {
+    "inicio": 2.2,
+    "fin": 4.0,
+    "funcion": "tension",
+    "familia": "motion-graphics",
+    "visual": "El titular cambia a «Nadie te escribe»; la página se achica y cae una bandeja «Sin mensajes»"
+   },
+   {
+    "inicio": 4.0,
+    "fin": 5.76,
+    "funcion": "tension",
+    "familia": "mixed-media",
+    "visual": "Corte seco: «Con verse bonita basta» se tacha con un trazo y un sello «MITO» cae torcido"
+   },
+   {
+    "inicio": 5.76,
+    "fin": 7.4,
+    "funcion": "contexto",
+    "familia": "motion-graphics",
+    "visual": "Azul marino: visitantes entran y miran una página oscura"
+   },
+   {
+    "inicio": 7.4,
+    "fin": 9.56,
+    "funcion": "tension",
+    "familia": "vfx-tracking",
+    "visual": "Los visitantes se van; zoom al enlace «contacto» diminuto señalado con un círculo y «¿Dónde escribirte?»"
+   },
+   {
+    "inicio": 9.56,
+    "fin": 11.8,
+    "funcion": "giro",
+    "familia": "motion-graphics",
+    "visual": "Destello y amarillo pleno: JDT TECHNOLOGICS gigante y «Desarrollo web»"
+   },
+   {
+    "inicio": 11.8,
+    "fin": 13.9,
+    "funcion": "demostracion",
+    "familia": "motion-graphics",
+    "visual": "Interfaz nueva «Tu negocio a un clic» con botón «Cuéntanos tu caso»; llegan visitantes"
+   },
+   {
+    "inicio": 13.9,
+    "fin": 15.18,
+    "funcion": "recompensa",
+    "familia": "vfx-tracking",
+    "visual": "El cursor hace clic en el botón, onda blanca y los visitantes se vuelven amarillos (clientes)"
+   },
+   {
+    "inicio": 15.18,
+    "fin": 18.1,
+    "funcion": "demostracion",
+    "familia": "vfx-tracking",
+    "visual": "Camino dorado que se dibuja hacia el botón y zoom con brillo al botón claro"
+   },
+   {
+    "inicio": 18.1,
+    "fin": 19.17,
+    "funcion": "payoff",
+    "familia": "mixed-media",
+    "visual": "La página se achica y cae la notificación «Mensaje nuevo»"
+   },
+   {
+    "inicio": 19.17,
+    "fin": 21.0,
+    "funcion": "cierre",
+    "familia": "motion-graphics",
+    "visual": "Logo JDT, JDT TECHNOLOGICS y «Hablemos de tu proyecto»"
+   },
+   {
+    "inicio": 21.0,
+    "fin": 24.0,
+    "funcion": "cierre",
+    "familia": "motion-graphics",
+    "visual": "Aparece @technologicsjdt y se mantiene el cierre limpio"
+   }
+  ]
+ },
+ "validacion": "corregido: ventana y notificación ya no tapan el titular «Y llega el mensaje», punto final en el CTA, interlineado de la caja «preciosa»; JSON igual a lo dibujado (opus; fable sin créditos)"
+}
