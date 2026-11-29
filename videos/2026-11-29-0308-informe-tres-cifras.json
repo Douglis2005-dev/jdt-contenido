@@ -1,0 +1,243 @@
+{
+ "salida": "videos/2026-11-29-0308-informe-tres-cifras.mp4",
+ "formato": "Reel vertical 1080x1920, ~21 s: gancho antes/después (tres informes que no coinciden → un solo informe automático), vidrio líquido con paneles 3D y bucle de anillos que conectan.",
+ "concepto": "Gerencia pidió UN informe y llegaron tres con cifras distintas: nadie sabe cuál es la buena. JDT automatiza el reporte: mismos datos, misma hora, una sola cifra.",
+ "produccion": "Estilo principal vidrio-liquido: paneles de vidrio con cámara 3D sobre manchas doradas, destello en el borde; apoyo bucle-hipnotico en la escena 4 (anillos que conectan sistemas y vuelven al inicio). Gancho antes-después: tres paneles chocan con signo ? y barrido al panel único. Fondos navy, azul, amarillo pleno en la solución, navy en el cierre. Un solo destello en el giro.",
+ "fuente": "marca.md",
+ "url": "jdt:gerencia-espera-el-informe",
+ "titulo": "Gerencia espera el informe y nadie sabe qué cifra es la correcta",
+ "tema": "Plan B de JDT: reportes que no coinciden; automatización de reportes (sin cifras)",
+ "tendencias": {
+  "video": "vidrio-liquido",
+  "apoyo": "bucle-hipnotico",
+  "gancho": "antes-despues",
+  "ritmo": "rapido",
+  "banner": "cromo-dorado",
+  "pulso": "2026-11-29: búsquedas devolvieron solo títulos (metricool.com/es/tendencias-instagram; advids.co UI animation 2026): UI/datos en acción, texto legible sin sonido, menos hashtags. Aplicación: paneles de vidrio con datos que se arman.",
+  "fuentes": [
+   "https://metricool.com/es/tendencias-instagram/",
+   "https://advids.co/blog/ui-animation-motion-design-trends"
+  ]
+ },
+ "escenas": [
+  {
+   "tipo": "libre",
+   "look": "azul",
+   "texto": "Un informe. *Tres cifras.*",
+   "voz": "Gerencia pidió UN informe. Llegaron tres... ¡con tres cifras distintas!",
+   "elementos": [
+    {
+     "el": "tarjeta",
+     "texto": "Excel de Ana",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "el": "tarjeta",
+     "texto": "Correo de Luis",
+     "x": 50,
+     "y": 62
+    },
+    {
+     "el": "tarjeta",
+     "texto": "El sistema",
+     "x": 50,
+     "y": 76
+    }
+   ],
+   "fx": [
+    "glitch"
+   ],
+   "camara": "empuja",
+   "transicion": "zoom",
+   "duracion": 4.554
+  },
+  {
+   "tipo": "libre",
+   "look": "amarillo",
+   "texto": "¿A cuál *le creemos*?",
+   "voz": "Uy, no. Cada quien copió y pegó a su manera. ¿A cuál le creemos?",
+   "elementos": [
+    {
+     "el": "tarjeta",
+     "texto": "Copiar y pegar",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "el": "tarjeta",
+     "texto": "Ctrl + C",
+     "x": 28,
+     "y": 70
+    },
+    {
+     "el": "tarjeta",
+     "texto": "Ctrl + V",
+     "x": 72,
+     "y": 70
+    }
+   ],
+   "fx": [
+    "grano"
+   ],
+   "camara": "empuja",
+   "transicion": "barrido",
+   "duracion": 4.611
+  },
+  {
+   "tipo": "libre",
+   "look": "azul",
+   "texto": "Se arma *solo*",
+   "voz": "Hasta que el informe se arma SOLO: mismos datos, misma hora.",
+   "elementos": [
+    {
+     "el": "tarjeta",
+     "texto": "Mismos datos",
+     "x": 50,
+     "y": 52
+    },
+    {
+     "el": "tarjeta",
+     "texto": "Misma hora",
+     "x": 50,
+     "y": 70
+    }
+   ],
+   "fx": [
+    "destello"
+   ],
+   "camara": "empuja",
+   "transicion": "barrido",
+   "duracion": 4.491
+  },
+  {
+   "tipo": "libre",
+   "look": "amarillo",
+   "texto": "Reportes *automáticos*",
+   "voz": "En JDT Technologics automatizamos tus reportes, sin copiar y pegar.",
+   "elementos": [
+    {
+     "el": "tarjeta",
+     "texto": "Ventas / Finanzas / Inventario",
+     "x": 50,
+     "y": 52
+    },
+    {
+     "el": "tarjeta",
+     "texto": "Ctrl+C Ctrl+V tachado",
+     "x": 50,
+     "y": 70
+    }
+   ],
+   "fx": [
+    "pulso"
+   ],
+   "camara": "empuja",
+   "transicion": "barrido",
+   "duracion": 4.648
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Hablemos de tu proyecto.",
+   "subtexto": "@technologicsjdt",
+   "voz": "Una sola cifra para todos. ¡Hablemos de tu proyecto!",
+   "duracion": 3.959
+  }
+ ],
+ "audio": "videos/2026-11-29-0308-informe-tres-cifras.mp3",
+ "sincronia": "exacta",
+ "voz_motor": "local",
+ "tiempos": {
+  "inicios": [
+   0.0,
+   4.74,
+   9.36,
+   13.85,
+   18.49
+  ],
+  "retardo": 0.3,
+  "duracion": 22.82
+ },
+ "direccion": {
+  "hook": "Titular «Un informe. Tres cifras.» con panel de vidrio y barras desde el cuadro 0; los otros dos paneles entran con ≠ entre ellos",
+  "payoff": "Una sola cifra para todos: JDT automatiza los reportes conectando sistemas, sin copiar y pegar; cierre con CTA y @technologicsjdt",
+  "familias": [
+   "motion-graphics",
+   "vfx-tracking"
+  ],
+  "hipotesis": "Un conflicto reconocible (tres informes que no coinciden) con paneles de vidrio que se arman en uno solo debería dar un gancho legible sin sonido y una recompensa clara. Contrastar con retencionMediaSeg y pasoInicioPct de metricas.json.",
+  "beats": [
+   {
+    "inicio": 0,
+    "fin": 2.0,
+    "funcion": "hook",
+    "familia": "motion-graphics",
+    "visual": "Titular «Un informe. Tres cifras.» y primer panel de vidrio con barras visibles desde el cuadro 0"
+   },
+   {
+    "inicio": 2.0,
+    "fin": 4.74,
+    "funcion": "tension",
+    "familia": "motion-graphics",
+    "visual": "Entran los paneles de correo y sistema con barras distintas y aparecen los signos ≠ entre ellos (desde 1,6 s)"
+   },
+   {
+    "inicio": 4.74,
+    "fin": 6.7,
+    "funcion": "tension",
+    "familia": "vfx-tracking",
+    "visual": "Cursor arrastra un bloque de una hoja a otra con Ctrl+C y Ctrl+V que se encienden"
+   },
+   {
+    "inicio": 6.7,
+    "fin": 9.36,
+    "funcion": "tension",
+    "familia": "motion-graphics",
+    "visual": "El gerente con ceja dudosa, fichas Excel/Correo/Sistema orbitan con signos ? y un reloj corre"
+   },
+   {
+    "inicio": 9.36,
+    "fin": 11.4,
+    "funcion": "giro",
+    "familia": "motion-graphics",
+    "visual": "Barrido: fichas vuelan al panel único «Informe de hoy» y las barras crecen"
+   },
+   {
+    "inicio": 11.4,
+    "fin": 13.85,
+    "funcion": "recompensa",
+    "familia": "vfx-tracking",
+    "visual": "Panel de vidrio gira con cámara 3D, check dorado y etiquetas «Mismos datos» y «Misma hora»"
+   },
+   {
+    "inicio": 13.85,
+    "fin": 16.1,
+    "funcion": "demostracion",
+    "familia": "motion-graphics",
+    "visual": "Destello a amarillo pleno: logo JDT y «Reportes automáticos»"
+   },
+   {
+    "inicio": 16.1,
+    "fin": 18.49,
+    "funcion": "demostracion",
+    "familia": "motion-graphics",
+    "visual": "Anillos giran y conectan Ventas, Finanzas e Inventario con el informe; Ctrl+C Ctrl+V tachado"
+   },
+   {
+    "inicio": 18.49,
+    "fin": 20.5,
+    "funcion": "payoff",
+    "familia": "motion-graphics",
+    "visual": "«Una sola cifra.» con el panel de vidrio, check y «Todos ven lo mismo»"
+   },
+   {
+    "inicio": 20.5,
+    "fin": 22.82,
+    "funcion": "cierre",
+    "familia": "motion-graphics",
+    "visual": "Logo JDT, «Hablemos de tu proyecto.» y @technologicsjdt"
+   }
+  ]
+ },
+ "validacion": "corregido: ≠ y tercer panel adelantados a 1,6-2,2 s, fichas orbitales alejadas de la cara, etiqueta del informe legible, JSON igual al HTML (nota interna del revisor 7,5 antes de corregir; halo lavanda de las manchas de jdt.js no se modifica: script protegido)"
+}
