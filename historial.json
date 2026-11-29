@@ -268,5 +268,10 @@
     "url": "jdt:gerencia-espera-el-informe",
     "titulo": "Gerencia espera el informe y nadie sabe qué cifra es la correcta",
     "fecha": "2026-11-29T08:19:10.246739+00:00"
+  },
+  {
+    "url": "jdt:inventario-en-una-libreta",
+    "titulo": "El inventario vive en una libreta o en la cabeza de una persona",
+    "fecha": "2026-11-29T11:15:40.489838+00:00"
   }
 ]

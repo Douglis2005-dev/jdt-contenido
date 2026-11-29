@@ -1,0 +1,16 @@
+# Reel y banner: El inventario vive en una libreta (2026-11-29 06:08, Colombia)
+- Modo: nuevo. Modo de tema: propio de JDT (plan B): ninguna noticia de la lista encajaba con un servicio de marca.md sin repetir temas usados. Fuente: marca.md. url: jdt:inventario-en-una-libreta. Servicio: software a medida (sistema de gestión interno).
+- Estilo del día: video creator-autentico, apoyo pantalla-dividida-dinamica, gancho afirmacion-absurda, ritmo contemplativo, banner neobrutal (se cambió de terminal-ui porque ese estilo trae texto lavanda, según lecciones).
+- Investigación audiovisual (2026-11-29): dos búsquedas devolvieron solo títulos (metricool.com/es/tendencias-instagram, reasonwhy.es estudio Metricool 2026, advids.co/blog/ui-animation-motion-design-trends). Señal débil: menos hashtags, texto legible sin sonido, UI/proceso en acción. Tres rasgos aplicados: libreta manuscrita con notas adhesivas y círculo a mano (gancho, desde t=0), cámara simulada con leve vaivén y zoom, pantalla dividida libreta | tablero.
+- Concepto: todo tu inventario vive en una libreta con mancha de café y la tiene una sola persona (Carlos, que hoy no vino); JDT lo pasa a una pantalla en vivo para todo el equipo.
+- Locución: Tu inventario vive en una libreta... ¡con mancha de café! ¿Cuántas quedan? Nadie sabe. La libreta la tiene Carlos, y hoy no vino. En JDT TECHNOLOGICS hacemos software a medida: tu inventario en una pantalla, para todo el equipo. Cada venta descuenta, cada compra suma. Nadie adivina. ¡Adiós, libreta! Hablemos de tu proyecto.
+- Voz: local (Piper es_MX). ElevenLabs no se usó: quedaban menos de 1000 créditos (974 de 40000).
+- Video: videos/2026-11-29-0608-libreta-de-inventario.mp4 (24 s, 1080x1920, con audio). Beats: 11, familias motion-graphics, mixed-media, vfx-tracking (simulado, sin tracking real).
+- Banner: banners/2026-11-29-0608-libreta-de-inventario.png. Texto: «¿Y si Carlos no vino y la libreta sí?», etiqueta SOFTWARE A MEDIDA, CTA «Hablemos de tu proyecto.».
+- Caption: ver videos/2026-11-29-0608-libreta-de-inventario.caption.txt
+- Revisión del modelo capaz: fable sin cupo; se usó opus, 1 consulta: nota 6 antes de corregir, 8 correcciones aplicadas (marca en pantalla, divisor, chips, fondo sin lavanda, estilo manuscrito, JSON igual al HTML). No se repitió la revisión final tras las correcciones por costo; nota interna final 8 (autoevaluada).
+- Lecciones aplicadas: gancho legible desde t=0, sin cursor/trazos sobre texto, lado solución lleno al inicio, sin lavanda #5466B4 en el HTML, JSON igual a lo dibujado.
+- Métricas aplicadas: el POV de la caja en la hoja de cálculo tuvo la mayor retención (16,6 s); se usó un gancho de situación reconocible y 24 s. Con la mayoría de publicaciones sin guardados ni compartidos, no hay patrón firme.
+- Hipótesis de retención: una afirmación absurda con objeto dibujado y un contraste libreta/tablero debería sostener el gancho; contrastar con retencionMediaSeg y pasoInicioPct.
+- Duración: 24 s de guion (el mp4 mide unos 25 s por la cola de música).
+- Para calificar: agrega en calificaciones.md la fila | 2026-11-29-0608-libreta-de-inventario | nota | comentario |
