@@ -1,0 +1,164 @@
+{
+ "salida": "videos/2026-11-29-1208-copiar-y-pegar-entre-sistemas.mp4",
+ "formato": "Reel vertical ~20 s: confesión en primera persona con personaje (persona cansada) que hace de mensajero entre dos sistemas; giro con línea conectada y dato que viaja solo.",
+ "concepto": "Mi mejor empleado copia y pega todo el día... y soy yo: el dueño es el mensajero entre dos sistemas hasta que JDT los conecta y el dato viaja solo.",
+ "produccion": "Estilo principal mascota-con-actitud: un personaje de cara expresiva (cansado, sorprendido, feliz) con burbujas cortas y escalas extremas, sobre azul marino sobrio; apoyo motion-modular en la escena de la solución (etiqueta de sección, tarjeta de dato y subtítulo modular). Un solo destello en el giro; amarillo pleno en el remate.",
+ "fuente": "marca.md",
+ "url": "jdt:integrar-sin-copiar-y-pegar",
+ "titulo": "Pasar datos de una herramienta a otra a mano cada día",
+ "tema": "Plan B de JDT: automatización de procesos, sin cifras",
+ "tendencias": {
+  "video": "mascota-con-actitud",
+  "apoyo": "motion-modular",
+  "gancho": "confesion",
+  "ritmo": "mixto",
+  "banner": "tipografia-gigante",
+  "pulso": "2026-11-29: dos búsquedas devolvieron solo títulos (metricool.com/es/tendencias-instagram; marketing4ecommerce.net/que-funciona-en-instagram-en-2026; advids.co/blog/motion-graphics-b2b-video). Señal débil: UI/proceso en acción, texto legible sin sonido, menos hashtags. Aplicación: personaje con actitud + datos que viajan entre dos sistemas.",
+  "fuentes": [
+   "https://metricool.com/es/tendencias-instagram/",
+   "https://advids.co/blog/motion-graphics-b2b-video"
+  ]
+ },
+ "escenas": [
+  {
+   "tipo": "palabras",
+   "frases": [
+    "Confieso:",
+    "mi mejor empleado",
+    "soy *yo*."
+   ],
+   "texto": "Mi mejor empleado soy *yo*",
+   "voz": "Confieso: mi mejor empleado copia y pega todo el día... ¡y soy yo!",
+   "duracion": 4.836
+  },
+  {
+   "tipo": "titular",
+   "texto": "Copiar. Pegar. *Repetir.*",
+   "voz": "Ventas aquí, contabilidad allá, y yo de mensajero. Copiar, pegar, repetir.",
+   "duracion": 5.922
+  },
+  {
+   "tipo": "titular",
+   "texto": "JDT conecta tus *sistemas*",
+   "voz": "En JDT TECHNOLOGICS automatizamos: conectamos tus sistemas.",
+   "duracion": 4.362
+  },
+  {
+   "tipo": "titular",
+   "texto": "El dato llega *solo*",
+   "voz": "Ahora el dato viaja solo... ¡y yo tomo tinto tranquilo!",
+   "duracion": 3.222
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Hablemos de tu proyecto.",
+   "subtexto": "@technologicsjdt",
+   "voz": "Hablemos de tu proyecto.",
+   "duracion": 3.4
+  }
+ ],
+ "validacion": "corregido: datos de la escena 2 sin cruzar la cabecera, destello atenuado y etiquetas modulares ANTES/AHORA añadidas (Opus, nota interna 8)",
+ "audio": "videos/2026-11-29-1208-copiar-y-pegar-entre-sistemas.mp3",
+ "sincronia": "exacta",
+ "voz_motor": "local",
+ "tiempos": {
+  "inicios": [
+   0.0,
+   5.03,
+   10.94,
+   15.31,
+   18.53
+  ],
+  "retardo": 0.3,
+  "duracion": 21.13
+ },
+ "direccion": {
+  "hook": "Confesión «Mi mejor empleado soy yo» en titular desde t=0 con un personaje cansado entre dos ventanas",
+  "payoff": "El dato viaja solo entre los dos sistemas, el personaje toma tinto tranquilo y JDT automatización con CTA y @technologicsjdt",
+  "familias": [
+   "motion-graphics",
+   "vfx-tracking",
+   "mixed-media"
+  ],
+  "hipotesis": "Una confesión con personaje y un dato que se ve viajar entre dos ventanas (conflicto y alivio visibles sin sonido) debería sostener el gancho; contrastar con retencionMediaSeg y pasoInicioPct en metricas.json.",
+  "beats": [
+   {
+    "inicio": 0,
+    "fin": 2.2,
+    "funcion": "hook",
+    "familia": "motion-graphics",
+    "visual": "Titular «Mi mejor empleado soy yo» legible desde el cuadro 0 con dos ventanas y un personaje cansado"
+   },
+   {
+    "inicio": 2.2,
+    "fin": 5.03,
+    "funcion": "tension",
+    "familia": "vfx-tracking",
+    "visual": "El personaje suda; un «Dato» viaja anclado de Ventas a Contabilidad y una burbuja dice «¿Otra vez?»"
+   },
+   {
+    "inicio": 5.03,
+    "fin": 7.4,
+    "funcion": "tension",
+    "familia": "motion-graphics",
+    "visual": "Corte a composición vertical: ventanas arriba y abajo, el dato cae entre ellas y el personaje se achica; «Yo, de mensajero»; etiqueta modular «ANTES»"
+   },
+   {
+    "inicio": 7.4,
+    "fin": 9.2,
+    "funcion": "contexto",
+    "familia": "vfx-tracking",
+    "visual": "Los datos se multiplican (3 y luego 5) cayendo en zigzag; titular «Copiar. Pegar. Repetir.»"
+   },
+   {
+    "inicio": 9.2,
+    "fin": 10.94,
+    "funcion": "tension",
+    "familia": "mixed-media",
+    "visual": "Chips «Copiar», «Pegar», «Repetir» y un sello «¡Error!» torcido"
+   },
+   {
+    "inicio": 10.94,
+    "fin": 12.6,
+    "funcion": "giro",
+    "familia": "motion-graphics",
+    "visual": "Destello único; etiqueta AUTOMATIZACIÓN, titular «JDT conecta tus sistemas» y JDT TECHNOLOGICS"
+   },
+   {
+    "inicio": 12.6,
+    "fin": 15.31,
+    "funcion": "demostracion",
+    "familia": "vfx-tracking",
+    "visual": "Línea dorada que se dibuja entre las ventanas y el dato viaja solo; subtítulo «Automatización de procesos»"
+   },
+   {
+    "inicio": 15.31,
+    "fin": 17.0,
+    "funcion": "recompensa",
+    "familia": "mixed-media",
+    "visual": "Personaje feliz con una taza; «El dato viaja solo» sobre las ventanas conectadas; etiqueta modular «AHORA»"
+   },
+   {
+    "inicio": 17.0,
+    "fin": 18.53,
+    "funcion": "respiro",
+    "familia": "motion-graphics",
+    "visual": "Escena quieta: burbuja «¡Un tinto!» mientras el dato sigue su ciclo"
+   },
+   {
+    "inicio": 18.53,
+    "fin": 20.0,
+    "funcion": "payoff",
+    "familia": "motion-graphics",
+    "visual": "Logo JDT, JDT TECHNOLOGICS y «Hablemos de tu proyecto»"
+   },
+   {
+    "inicio": 20.0,
+    "fin": 21.13,
+    "funcion": "cierre",
+    "familia": "motion-graphics",
+    "visual": "Aparece @technologicsjdt y se mantiene el cierre limpio"
+   }
+  ]
+ }
+}

@@ -1,0 +1,167 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="jdt.css"><script src="jdt.js"></script>
+<style>
+.abs{position:absolute}
+.tit{position:absolute;left:60px;right:60px;text-align:center;font-weight:900;letter-spacing:-.03em;line-height:1.04}
+.win{position:absolute;border-radius:28px;background:#131A3A;border:2px solid #2A3460;box-shadow:0 30px 70px rgba(0,0,0,.5);overflow:hidden}
+.win .bar{height:64px;background:#1B2450;display:flex;align-items:center;padding:0 22px;gap:10px;font-weight:800;font-size:30px;color:#94A3B8}
+.win .bar i{width:16px;height:16px;border-radius:50%;background:#94A3B8;opacity:.6;display:inline-block}
+.win .ln{height:22px;border-radius:11px;background:rgba(255,255,255,.14);margin:22px 26px 0}
+.chip{position:absolute;padding:12px 28px;border-radius:999px;font-weight:800;font-size:34px;white-space:nowrap}
+.dato{position:absolute;padding:14px 30px;border-radius:16px;background:#FACC15;color:#0A0E27;font-weight:900;font-size:36px;box-shadow:0 14px 30px rgba(0,0,0,.45);white-space:nowrap}
+.bub{position:absolute;padding:20px 34px;border-radius:30px;background:#FFFFFF;color:#0A0E27;font-weight:900;font-size:50px;white-space:nowrap}
+.sub{position:absolute;left:0;right:0;text-align:center;font-weight:800;font-size:44px;color:#FFFFFF}
+</style></head>
+<body>
+<div id="bg" class="capa"></div>
+<div id="e1" class="capa">
+  <div id="t1" class="tit" style="top:230px;font-size:92px"></div>
+  <div class="win" id="w1a" style="left:50px;top:700px;width:420px;height:300px"><div class="bar"><i></i><i></i>Ventas</div><div class="ln" style="width:300px"></div><div class="ln" style="width:240px"></div><div class="ln" style="width:330px"></div></div>
+  <div class="win" id="w1b" style="left:610px;top:700px;width:420px;height:300px"><div class="bar"><i></i><i></i>Contabilidad</div><div class="ln" style="width:320px"></div><div class="ln" style="width:260px"></div><div class="ln" style="width:300px"></div></div>
+  <div id="d1" class="dato">Dato</div>
+  <div id="p1" class="abs" style="left:300px;top:1130px;width:480px;height:560px"></div>
+  <div id="b1" class="bub" style="left:660px;top:1130px">¿Otra vez?</div>
+</div>
+<div id="e2" class="capa">
+  <div id="l2" class="chip" style="left:400px;top:130px;background:#94A3B8;color:#0A0E27;font-size:34px;letter-spacing:.14em">ANTES</div>
+  <div id="t2" class="tit" style="top:210px;font-size:104px"></div>
+  <div class="win" id="w2a" style="left:190px;top:520px;width:700px;height:260px"><div class="bar"><i></i><i></i>Ventas</div><div class="ln" style="width:420px"></div><div class="ln" style="width:300px"></div></div>
+  <div class="win" id="w2b" style="left:190px;top:1260px;width:700px;height:260px"><div class="bar"><i></i><i></i>Contabilidad</div><div class="ln" style="width:380px"></div><div class="ln" style="width:480px"></div></div>
+  <div id="ds"></div>
+  <div id="p2" class="abs" style="left:20px;top:810px;width:300px;height:420px"></div>
+  <div id="tg" class="abs" style="left:560px;top:880px"></div>
+  <div id="er" class="chip" style="left:560px;top:1120px;background:#FFFFFF;color:#0A0E27;font-size:48px">¡Error!</div>
+</div>
+<div id="e3" class="capa">
+  <div id="l3" class="chip" style="left:290px;top:290px;background:#FACC15;color:#0A0E27;font-size:34px;letter-spacing:.14em">AUTOMATIZACIÓN</div>
+  <div id="t3" class="tit" style="top:390px;font-size:100px"></div>
+  <div id="n3" class="tit" style="top:700px;font-size:50px;letter-spacing:.14em;color:#FACC15">JDT TECHNOLOGICS</div>
+  <div class="win" id="w3a" style="left:50px;top:960px;width:360px;height:260px"><div class="bar"><i></i><i></i>Ventas</div><div class="ln" style="width:240px"></div><div class="ln" style="width:200px"></div></div>
+  <div class="win" id="w3b" style="left:670px;top:960px;width:360px;height:260px"><div class="bar"><i></i><i></i>Contabilidad</div><div class="ln" style="width:250px"></div><div class="ln" style="width:210px"></div></div>
+  <canvas id="c3" class="abs" style="left:0;top:0"></canvas>
+  <div id="d3" class="dato">Dato</div>
+  <div id="s3" class="sub" style="top:1420px"></div>
+</div>
+<div id="e4" class="capa">
+  <div id="l4" class="chip" style="left:410px;top:130px;background:#FACC15;color:#0A0E27;font-size:34px;letter-spacing:.14em">AHORA</div>
+  <div id="t4" class="tit" style="top:230px;font-size:108px"></div>
+  <div class="win" id="w4a" style="left:50px;top:640px;width:360px;height:240px"><div class="bar"><i></i><i></i>Ventas</div><div class="ln" style="width:240px"></div></div>
+  <div class="win" id="w4b" style="left:670px;top:640px;width:360px;height:240px"><div class="bar"><i></i><i></i>Contabilidad</div><div class="ln" style="width:250px"></div></div>
+  <canvas id="c4" class="abs" style="left:0;top:0"></canvas>
+  <div id="d4" class="dato">Dato</div>
+  <div id="p4" class="abs" style="left:300px;top:1040px;width:480px;height:560px"></div>
+  <div id="b4" class="bub" style="left:620px;top:1060px">¡Un tinto!</div>
+</div>
+<div id="e5" class="capa">
+  <div id="logoW" class="abs" style="left:0;right:0;top:330px;text-align:center"><img id="logo" src="../recursos/logo.jpeg" style="width:330px;border-radius:70px"></div>
+  <div id="nom" class="tit" style="top:720px;font-size:58px;letter-spacing:.12em">JDT TECHNOLOGICS</div>
+  <div id="cta" class="tit" style="top:850px;font-size:122px">Hablemos<br>de tu <span class="oro">proyecto</span></div>
+  <div id="ig" class="abs" style="left:0;right:0;top:1320px;text-align:center"><span class="pildora">@technologicsjdt</span></div>
+</div>
+<div id="fl" class="capa" style="background:#fff;opacity:0;z-index:7"></div>
+<script>
+const {seg, E, clamp, lerp} = JDT; const $ = id => document.getElementById(id);
+const bg = JDT.lienzo(0), fg = JDT.lienzo(5);
+window.DURACION = 21.5;
+const IN = [0, 5.03, 10.94, 15.31, 18.53, 22];
+const dentro = (t, a, b) => t >= a && t < b;
+const pop = (t, a, d = .5) => seg(t, a, a + d, "outBack");
+const tr = (el, x, y, r = 0, s = 1) => el.style.transform = `translate(${x}px,${y}px) rotate(${r}deg) scale(${s})`;
+const place = (el, x, y, r = 0, s = 1) => { el.style.left = x + "px"; el.style.top = y + "px"; el.style.transform = `rotate(${r}deg) scale(${s})`; };
+const sway = (t, k = 1) => [Math.sin(t * .9) * 8 * k, Math.cos(t * .7) * 6 * k];
+// personaje: expr = "cansado" | "sudor" | "feliz"
+function persona(expr, t, brazos) {
+  const ojos = expr === "feliz" ? '<path d="M96 108q16-22 32 0M172 108q16-22 32 0" stroke="#0A0E27" stroke-width="9" fill="none" stroke-linecap="round"/>'
+    : expr === "cansado" ? '<path d="M92 112h38M170 112h38" stroke="#0A0E27" stroke-width="9" stroke-linecap="round"/>'
+    : '<circle cx="112" cy="108" r="12" fill="#0A0E27"/><circle cx="188" cy="108" r="12" fill="#0A0E27"/>';
+  const boca = expr === "feliz" ? '<path d="M104 150q46 52 92 0z" fill="#0A0E27"/>' : expr === "cansado" ? '<path d="M118 160q32-14 64 0" stroke="#0A0E27" stroke-width="9" fill="none" stroke-linecap="round"/>' : '<ellipse cx="150" cy="162" rx="22" ry="16" fill="#0A0E27"/>';
+  const ceja = expr === "feliz" ? "" : '<path d="M88 82l40 10M212 82l-40 10" stroke="#0A0E27" stroke-width="8" stroke-linecap="round"/>';
+  const gota = expr === "sudor" ? `<path d="M236 60q16 26 0 40q-16-14 0-40z" fill="#FFFFFF" opacity="${.5 + .5 * Math.abs(Math.sin(t * 5))}"/>` : "";
+  const a = Math.sin(t * 7) * 18 * brazos;
+  const taza = expr === "feliz" ? '<rect x="244" y="228" width="46" height="52" rx="8" fill="#FFFFFF"/><path d="M290 240q26 6 0 30" stroke="#FFFFFF" stroke-width="8" fill="none"/>' : "";
+  return `<svg viewBox="0 0 330 380" width="100%" height="100%"><rect x="60" y="205" width="180" height="175" rx="60" fill="#FACC15"/>
+  <path d="M70 250L${50 + a} 330M230 250L${250 - a} 330" stroke="#FACC15" stroke-width="30" stroke-linecap="round"/>
+  <circle cx="${50 + a}" cy="332" r="19" fill="#FFFFFF"/><circle cx="${250 - a}" cy="332" r="19" fill="#FFFFFF"/>${taza}
+  <circle cx="150" cy="115" r="86" fill="#FFFFFF"/>${ceja}${ojos}${boca}${gota}</svg>`;
+}
+function fondoJDT(ctx, t, k) {
+  const W = JDT.W, H = JDT.H; ctx.fillStyle = "#0A0E27"; ctx.fillRect(0, 0, W, H);
+  [[.2, .25, 700, "42,52,96", .55], [.85, .55, 800, "250,204,21", .09 * k], [.4, .95, 900, "42,52,96", .45]].forEach(([x, y, rr, c, a], i) => {
+    const cx = W * x + Math.sin(t * .35 + i * 2) * 90, cy = H * y + Math.cos(t * .28 + i) * 110;
+    const g = ctx.createRadialGradient(cx, cy, 0, cx, cy, rr); g.addColorStop(0, `rgba(${c},${a})`); g.addColorStop(1, `rgba(${c},0)`);
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); });
+  ctx.fillStyle = "rgba(255,255,255,.06)"; for (let x = 30; x < W; x += 60) for (let y = 30; y < H; y += 60) ctx.fillRect(x, y, 3, 3);
+}
+// camino del dato entre dos puntos con arco
+const viaja = (el, ax, ay, bx, by, k, alto = 120, ox = -60, oy = -30) => { const x = lerp(ax, bx, k), y = lerp(ay, by, k) - Math.sin(k * Math.PI) * alto; el.style.left = (x + ox) + "px"; el.style.top = (y + oy) + "px"; };
+const pingpong = (t, a, per) => { const u = ((t - a) / per) % 2; const k = u < 1 ? u : 2 - u; return JDT.E.inOutCubic ? JDT.E.inOutCubic(clamp(k)) : clamp(k); };
+function linea(cv, x1, y1, x2, y2, t, prog) {
+  cv.width = JDT.W; cv.height = JDT.H; const c = cv.getContext("2d"); c.clearRect(0, 0, cv.width, cv.height);
+  c.lineCap = "round"; c.strokeStyle = "rgba(250,204,21,.9)"; c.lineWidth = 10; c.shadowColor = "rgba(250,204,21,.7)"; c.shadowBlur = 24;
+  c.setLineDash([26, 22]); c.lineDashOffset = -t * 90; c.beginPath(); c.moveTo(x1, y1); c.lineTo(lerp(x1, x2, prog), lerp(y1, y2, prog)); c.stroke();
+}
+window.render = (t) => {
+  ["e1","e2","e3","e4","e5"].forEach((id, i) => $(id).style.display = dentro(t, IN[i] - (i ? .25 : 0), IN[i + 1]) ? "block" : "none");
+  fondoJDT(bg, t, t > 10.94 && t < 18.53 ? 1.7 : 1);
+  fg.clearRect(0, 0, JDT.W, JDT.H);
+  // ---------- ESCENA 1: confesión (gancho legible desde el cuadro 0)
+  if (dentro(t, 0, 5.28)) {
+    $("t1").innerHTML = 'Mi mejor empleado<br>soy <span class="clave">yo.</span>';
+    const k0 = seg(t, 0, .35, "outExpo"); $("t1").style.opacity = .2 + .8 * k0; tr($("t1"), 0, lerp(30, 0, k0), 0, 1);
+    const kw = seg(t, 0, .5, "outExpo"); tr($("w1a"), lerp(-60, 0, kw), 0); tr($("w1b"), lerp(60, 0, kw), 0);
+    $("w1a").style.opacity = $("w1b").style.opacity = .3 + .7 * kw;
+    const [sx, sy] = sway(t, 1.2); $("p1").innerHTML = persona(t < 2.2 ? "cansado" : "sudor", t, t < 2.2 ? 0 : .8); tr($("p1"), sx, sy, 0, 1 + .06 * seg(t, 0, 5, "inOutCubic"));
+    const k = t < 1.4 ? 0 : pingpong(t, 1.4, 1.1);
+    viaja($("d1"), 260, 880, 820, 880, k, 130, -60, -30); $("d1").style.opacity = clamp((t - 1.3) * 5) * (t < 1.3 ? 0 : 1);
+    if (t < 1.4) { $("d1").style.opacity = 1; $("d1").style.left = "200px"; $("d1").style.top = "850px"; }
+    const b = pop(t, 3.0, .45); $("b1").style.opacity = clamp(b * 2); tr($("b1"), 0, 0, -4, b);
+  }
+  // ---------- ESCENA 2: copiar, pegar, repetir (composición vertical, cambio de escala)
+  if (dentro(t, 4.78, 11.19)) {
+    $("t2").innerHTML = t < 7.4 ? 'Yo, de <span class="clave">mensajero.</span>' : 'Copiar. Pegar. <span class="clave">Repetir.</span>';
+    const ka = t < 7.4 ? seg(t, 5.1, 5.5, "outExpo") : seg(t, 7.4, 7.8, "outExpo"); $("t2").style.opacity = ka; tr($("t2"), 0, lerp(30, 0, ka), 0, 1);
+    const kl2 = seg(t, 5.1, 5.5, "outBack"); $("l2").style.opacity = clamp(kl2 * 2); tr($("l2"), 0, 0, 0, kl2);
+    const kw = seg(t, 5.0, 5.6, "outExpo"); $("w2a").style.opacity = $("w2b").style.opacity = kw; tr($("w2a"), 0, lerp(-80, 0, kw)); tr($("w2b"), 0, lerp(80, 0, kw));
+    $("p2").innerHTML = persona("sudor", t, 1); const [sx, sy] = sway(t, 1.5); tr($("p2"), sx, sy, -4, .8);
+    // datos que caen de A a B y se multiplican
+    let h = ""; const n = t < 7.4 ? 1 : t < 9.2 ? 3 : 5;
+    for (let i = 0; i < n; i++) { const per = 1.15 - i * .08; const u = ((t - 5.4 - i * .35) / per) % 1; if (t < 5.4 + i * .35) continue; const k = (u + 1) % 1;
+      const y = lerp(760, 1170, k), x = 380 + Math.sin(k * 6.28 + i) * 120 + (i - 2) * 20;
+      h += `<div class="dato" style="left:${x}px;top:${y}px;opacity:${Math.min(1, k * 6) * (1 - Math.max(0, (k - .8) * 5))};font-size:${34 - i * 2}px">Dato</div>`; }
+    $("ds").innerHTML = h;
+    const tags = [["Copiar", 8.9], ["Pegar", 9.5], ["Repetir", 10.1]]; let g = "";
+    tags.forEach(([w, a], i) => { const kk = pop(t, a, .4); g += `<div class="chip" style="position:relative;display:block;margin:0 0 18px ${i * 36}px;width:fit-content;background:${i == 2 ? "#FACC15" : "#FFFFFF"};color:#0A0E27;font-size:54px;opacity:${clamp(kk * 2)};transform:scale(${kk})">${w}</div>`; });
+    $("tg").innerHTML = g; $("tg").style.left = "600px"; $("tg").style.top = "900px"; $("tg").style.opacity = t >= 8.9 ? 1 : 0;
+    const e = pop(t, 10.2, .35); $("er").style.opacity = clamp(e * 2) * (1 - seg(t, 10.9, 11.1, "lineal")); tr($("er"), 0, 0, -7, e);
+    $("er").style.left = "620px"; $("er").style.top = "1110px";
+  }
+  // ---------- ESCENA 3: el giro, JDT conecta los sistemas
+  if (dentro(t, 10.69, 15.56)) {
+    const kl = seg(t, 11.0, 11.4, "outBack"); $("l3").style.opacity = clamp(kl * 2); tr($("l3"), 0, 0, 0, kl);
+    $("t3").innerHTML = 'JDT conecta<br>tus <span class="clave">sistemas</span>'; const kt = seg(t, 11.1, 11.7, "outExpo"); $("t3").style.opacity = kt; tr($("t3"), 0, lerp(40, 0, kt), 0, 1);
+    $("n3").style.opacity = seg(t, 11.6, 12.1, "lineal");
+    const kw = seg(t, 11.2, 11.9, "outExpo"); $("w3a").style.opacity = $("w3b").style.opacity = kw; tr($("w3a"), lerp(-80, 0, kw), 0); tr($("w3b"), lerp(80, 0, kw), 0);
+    const pr = seg(t, 12.2, 13.0, "inOutCubic"); linea($("c3"), 410, 1090, 670, 1090, t, pr);
+    const k = t < 12.9 ? 0 : (((t - 12.9) / 1.3) % 1); $("d3").style.opacity = pr > .95 ? 1 : 0; viaja($("d3"), 420, 1090, 600, 1090, k, 0, -20, -28);
+    $("s3").textContent = "Automatización de procesos"; $("s3").style.opacity = seg(t, 13.3, 13.9, "lineal");
+  }
+  // ---------- ESCENA 4: el dato viaja solo; respiro
+  if (dentro(t, 15.06, 18.78)) {
+    $("t4").innerHTML = 'El dato viaja <span class="clave">solo.</span>'; const kt = seg(t, 15.4, 15.9, "outExpo"); $("t4").style.opacity = kt; tr($("t4"), 0, lerp(30, 0, kt), 0, 1);
+    const kl4 = seg(t, 15.4, 15.8, "outBack"); $("l4").style.opacity = clamp(kl4 * 2); tr($("l4"), 0, 0, 0, kl4);
+    const kw = seg(t, 15.3, 15.8, "outExpo"); $("w4a").style.opacity = $("w4b").style.opacity = kw;
+    linea($("c4"), 410, 760, 670, 760, t, 1);
+    const k = ((t - 15.4) / 1.2) % 1; viaja($("d4"), 420, 760, 600, 760, k, 0, -20, -28); $("d4").style.opacity = 1;
+    $("p4").innerHTML = persona("feliz", t, 0); const [sx, sy] = sway(t, .8); tr($("p4"), sx, sy, 0, 1);
+    const b = pop(t, 16.9, .5); $("b4").style.opacity = clamp(b * 2); tr($("b4"), 0, 0, 4, b);
+  }
+  // ---------- ESCENA 5: cierre
+  if (dentro(t, 18.28, 22)) {
+    const kc = seg(t, 18.9, 19.6, "outExpo");
+    $("logoW").style.top = "330px"; $("logoW").style.opacity = seg(t, 18.6, 19.0, "lineal"); $("nom").style.opacity = seg(t, 18.9, 19.4, "lineal");
+    $("cta").style.opacity = kc; tr($("cta"), 0, lerp(50, 0, kc), 0, 1); $("ig").style.opacity = seg(t, 20.0, 20.5, "outQuart");
+  }
+  const fl = t > 10.94 && t < 11.2 ? 1 - (t - 10.94) / .26 : 0; JDT.flash($("fl"), fl * .4);
+  JDT.grano(fg, t, .03);
+};
+</script></body></html>
