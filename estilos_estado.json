@@ -255,6 +255,14 @@
       "gancho": "confesion",
       "ritmo": "mixto",
       "banner": "tipografia-gigante"
+    },
+    {
+      "fecha": "2026-11-29T15:09:49",
+      "video": "interfaz-en-movimiento",
+      "apoyo": "datos-que-se-arman",
+      "gancho": "tres-senales",
+      "ritmo": "rapido",
+      "banner": "neobrutal"
     }
   ]
 }
