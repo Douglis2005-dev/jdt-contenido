@@ -15,6 +15,9 @@ pero sin Claude:
 Uso:
     python3 oficina_render.py propuesta.json            -> imprime JSON con los archivos creados
     python3 oficina_render.py propuesta.json --sin-voz-elevenlabs
+    python3 oficina_render.py propuesta.json --validar  -> {"ok": true} o {"ok": false, "errores": [...]}
+        Revisa la propuesta con las MISMAS reglas de render_video.py, render_banner_html.py, sincronia.py
+        y caption.py (incluida la comparación con los 4 guiones anteriores), sin escribir nada en el repo.
 
 propuesta.json (lo manda el worker):
 {
@@ -209,12 +212,59 @@ def renderizar(p: dict, permitir_elevenlabs: bool = True) -> dict:
     }
 
 
+def revisar_propuesta(p: dict) -> list[str]:
+    """Todos los errores que impedirían renderizar la propuesta, sin crear archivos en el repositorio."""
+    sys.path.insert(0, str(CARPETA))
+    import caption
+    import render_banner_html
+    import render_video
+    import sincronia
+
+    errores: list[str] = []
+
+    def intentar(prefijo: str, funcion, *args) -> None:
+        try:
+            funcion(*args)
+        except SystemExit as err:
+            errores.append(f"{prefijo}: {err}")
+        except Exception as err:                      # noqa: BLE001 — se informa tal cual al modelo
+            errores.append(f"{prefijo}: {type(err).__name__}: {err}")
+
+    intentar("propuesta", validar, p)
+    guion = dict(p.get("guion") or {})
+    escenas = guion.get("escenas") or []
+    if escenas:
+        intentar("guion", render_video.validar, guion)
+        base = f"{datetime.now(BOGOTA):%Y-%m-%d-%H%M}-{slug_limpio(p.get('slug') or p.get('tema', {}).get('titulo', 'x'))}"
+        intentar("guion (variedad)", render_video.revisar_repeticion, guion, CARPETA / "videos" / f"{base}.json")
+        voz = " ".join(str(e.get("voz", "")) for e in escenas)
+        palabras = {sincronia.norm(w) for w in voz.split()}
+        marcas = sorted(m for m in sincronia.MARCAS if sincronia.norm(m) in palabras or ("." in m and m in voz.lower()))
+        if marcas:
+            errores.append(f"voz: nombra marcas de terceros ({', '.join(marcas)}); reescribe esas frases sin nombrarlas.")
+        largo = len(re.sub(r"\s+", " ", voz))
+        if not 220 <= largo <= 340:
+            errores.append(f"voz: la locución completa tiene {largo} caracteres; debe tener entre 220 y 340.")
+    banner = dict(p.get("banner") or {})
+    banner.setdefault("estilo", next(iter(render_banner_html.FUNCIONES)))
+    if banner:
+        intentar("banner", render_banner_html.validar, banner)
+    for nombre in ("caption", "caption_banner"):
+        for problema in caption.validar(str(p.get(nombre) or "")):
+            errores.append(f"{nombre}: {problema}")
+    return errores
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if not args:
         raise SystemExit(__doc__)
     propuesta = json.loads(Path(args[0]).read_text(encoding="utf-8"))
+    if "--validar" in sys.argv:
+        errores = revisar_propuesta(propuesta)
+        print(json.dumps({"ok": not errores, "errores": errores}, ensure_ascii=False))
+        return
     print(json.dumps(renderizar(propuesta, "--sin-voz-elevenlabs" not in sys.argv), ensure_ascii=False))
 
 
