@@ -260,6 +260,9 @@ def publicar_previa(p: dict, origen: Path) -> dict:
     return meta
 
 
+CIERRE_VALIDO = {"tipo": "cierre", "texto": "Hablemos de tu proyecto", "subtexto": "@technologicsjdt"}
+
+
 def revisar_propuesta(p: dict) -> list[str]:
     """Todos los errores que impedirían renderizar la propuesta, sin crear archivos en el repositorio."""
     sys.path.insert(0, str(CARPETA))
@@ -282,7 +285,18 @@ def revisar_propuesta(p: dict) -> list[str]:
     guion = dict(p.get("guion") or {})
     escenas = guion.get("escenas") or []
     if escenas:
-        intentar("guion", render_video.validar, guion)
+        # render_video.validar se detiene en el primer error. Para que el equipo corrija todo en una sola
+        # pasada, cada escena se valida por separado (con un cierre válido de compañía) y se renumera el mensaje.
+        if not 2 <= len(escenas) <= 8:
+            errores.append("guion: El guion debe tener entre 2 y 8 escenas.")
+        for i, escena in enumerate(escenas, 1):
+            sola = [escena, CIERRE_VALIDO] if escena.get("tipo") != "cierre" else [CIERRE_VALIDO, escena]
+            try:
+                render_video.validar({**guion, "escenas": sola})
+            except SystemExit as err:
+                errores.append("guion: " + re.sub(r"^Escena [12]\b", f"Escena {i}", str(err)))
+            except Exception as err:                  # noqa: BLE001 — se informa tal cual al modelo
+                errores.append(f"guion: Escena {i}: {type(err).__name__}: {err}")
         base = f"{datetime.now(BOGOTA):%Y-%m-%d-%H%M}-{slug_limpio(p.get('slug') or p.get('tema', {}).get('titulo', 'x'))}"
         intentar("guion (variedad)", render_video.revisar_repeticion, guion, CARPETA / "videos" / f"{base}.json")
         voz = " ".join(str(e.get("voz", "")) for e in escenas)

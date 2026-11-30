@@ -42,3 +42,22 @@ class ValidarPropuestaTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TodosLosErroresTest(unittest.TestCase):
+    """2026-11-30: la validación devolvía un error por vez y el equipo agotaba las reparaciones."""
+
+    def test_reporta_los_errores_de_todas_las_escenas(self):
+        guion = {"escenas": [
+            {"tipo": "palabras", "frases": ["Solo una"], "voz": "a"},
+            {"tipo": "libre", "texto": "Titular", "elementos": [{"el": "icono", "nombre": "robot", "x": 50, "y": 20}], "voz": "b"},
+            {"tipo": "dividida", "etiquetas": ["Antes", "Ahora", "Sobra"], "voz": "c"},
+            {"tipo": "palabras", "frases": ["Una", "Dos"], "fx": ["brillo"], "voz": "d"},
+            {"tipo": "cierre", "texto": "Hablemos de tu proyecto", "subtexto": "@technologicsjdt", "voz": "e"},
+        ]}
+        errores = [e for e in oficina_render.revisar_propuesta({"tema": {"titulo": "x"}, "guion": guion,
+                                                                 "banner": {"titulo": "Algo", "puntos": ["a", "b"]}})
+                   if e.startswith("guion: ")]
+        for n in (1, 2, 3, 4):
+            self.assertTrue(any(e.startswith(f"guion: Escena {n}") for e in errores), f"falta la escena {n}: {errores}")
+        self.assertFalse(any(e.startswith("guion: Escena 5") for e in errores), errores)
