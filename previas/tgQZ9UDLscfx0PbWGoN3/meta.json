@@ -1,0 +1,25 @@
+{
+  "base": "2026-11-30-1050-automatiza-reportes-gestion",
+  "video": "videos/2026-11-30-1050-automatiza-reportes-gestion.mp4",
+  "guion": "videos/2026-11-30-1050-automatiza-reportes-gestion.json",
+  "banner": "banners/2026-11-30-1050-automatiza-reportes-gestion.png",
+  "voz": {
+    "motor": "elevenlabs",
+    "voz": "Douglas pupi",
+    "voice_id": "Qvk5mDvl4UUK5PrXXheQ"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "bento",
+  "duracion_s": 20.16,
+  "archivos": [
+    "banners/2026-11-30-1050-automatiza-reportes-gestion.caption.txt",
+    "banners/2026-11-30-1050-automatiza-reportes-gestion.json",
+    "banners/2026-11-30-1050-automatiza-reportes-gestion.png",
+    "borradores/2026-11-30-1050-automatiza-reportes-gestion.md",
+    "videos/2026-11-30-1050-automatiza-reportes-gestion.caption.txt",
+    "videos/2026-11-30-1050-automatiza-reportes-gestion.json",
+    "videos/2026-11-30-1050-automatiza-reportes-gestion.mp3",
+    "videos/2026-11-30-1050-automatiza-reportes-gestion.mp4"
+  ],
+  "propuesta": "tgQZ9UDLscfx0PbWGoN3"
+}

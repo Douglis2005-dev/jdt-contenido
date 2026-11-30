@@ -1,0 +1,85 @@
+{
+  "concepto": "De Excel caótico a PDF listo en segundos",
+  "escenas": [
+    {
+      "frases": [
+        "Excel gigante",
+        "Lunes eterno",
+        "*¡Basta!*"
+      ],
+      "look": "azul",
+      "tipo": "palabras",
+      "voz": "¿Harto de pasar horas pegando datos en Excel cada lunes?",
+      "duracion": 3.92
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "engranaje",
+          "tam": 30,
+          "x": 30,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Analizamos tu flujo",
+          "x": 50,
+          "y": 55
+        },
+        {
+          "color": "dorado",
+          "el": "icono",
+          "nombre": "robot",
+          "tam": 30,
+          "x": 70,
+          "y": 40
+        }
+      ],
+      "look": "amarillo",
+      "tipo": "libre",
+      "voz": "En JDT detectamos cuellos y los convertimos en bots que hacen todo al instante.",
+      "duracion": 5.36
+    },
+    {
+      "etiqueta": "Sin que *nadie* se desvele",
+      "fx": [
+        "glitch"
+      ],
+      "look": "amarillo",
+      "tipo": "contador",
+      "unidad": "automatización",
+      "valor": "24/7",
+      "voz": "Bots extraen datos, generan PDF y lo envían sin que nadie lo note.",
+      "duracion": 5.04
+    },
+    {
+      "look": "azul",
+      "palabras": [
+        "AUTOMATIZA",
+        "PDF",
+        "YA"
+      ],
+      "tipo": "marquesina",
+      "voz": "Transformamos tu hoja en reporte listo en segundos.",
+      "duracion": 3.2
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 2.64
+    }
+  ],
+  "formato": "detalles",
+  "produccion": "look azul en 2 escenas, look amarillo en 2, glitch en una",
+  "salida": "videos/2026-11-30-1050-automatiza-reportes-gestion.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-11-30-1050-automatiza-reportes-gestion.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "elevenlabs"
+}
