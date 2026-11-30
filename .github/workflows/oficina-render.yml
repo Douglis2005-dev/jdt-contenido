@@ -1,0 +1,94 @@
+# Render de las propuestas que el dueño aprueba en la Oficina de agentes (/admin de la web JDT).
+# El worker "jdt" de Cloudflare dispara este flujo con un repository_dispatch al aprobar; aquí se
+# genera la voz, el video y el banner con los mismos scripts del agente, se suben a main y se avisa
+# a la oficina para que marque la propuesta como publicada (o con error).
+#
+# Secretos del repositorio (Settings → Secrets and variables → Actions):
+#   OFICINA_SECRETO      el mismo valor que el secreto OFICINA_SECRETO del worker (obligatorio)
+#   ELEVENLABS_API_KEY   opcional; sin él se usa la voz local de respaldo
+# Variable opcional: OFICINA_URL (por defecto https://jdt.technologicsjdt.workers.dev)
+name: Oficina · render de propuesta aprobada
+
+on:
+  repository_dispatch:
+    types: [oficina-aprobada]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: oficina-render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      PROPUESTA: ${{ toJson(github.event.client_payload.propuesta) }}
+      PROPUESTA_ID: ${{ github.event.client_payload.propuesta.id }}
+      OFICINA_URL: ${{ vars.OFICINA_URL || 'https://jdt.technologicsjdt.workers.dev' }}
+      OFICINA_SECRETO: ${{ secrets.OFICINA_SECRETO }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      TZ: America/Bogota
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Dependencias
+        run: |
+          python -m pip install --quiet pillow numpy scipy imageio-ffmpeg playwright piper-tts
+          test -x /usr/bin/google-chrome && echo "Chrome listo"
+
+      - name: Render
+        id: render
+        run: |
+          python - <<'PY'
+          import json, os
+          open("/tmp/propuesta.json", "w", encoding="utf-8").write(os.environ["PROPUESTA"])
+          PY
+          set +e
+          python oficina_render.py /tmp/propuesta.json > /tmp/resultado.json 2> /tmp/error.txt
+          echo "codigo=$?" >> "$GITHUB_OUTPUT"
+          cat /tmp/resultado.json; tail -40 /tmp/error.txt
+
+      - name: Subir a main
+        if: steps.render.outputs.codigo == '0'
+        run: |
+          git config user.name "Oficina de agentes JDT"
+          git config user.email "oficina@jdttechnologics.com"
+          git add videos banners borradores historial.json mezcla_estado.json estilos_estado.json voz_estado.json
+          git commit -m "oficina: $(python -c "import json;print(json.load(open('/tmp/resultado.json'))['base'])") (propuesta ${PROPUESTA_ID})"
+          for intento in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && break
+            sleep 5
+          done
+          git rev-parse HEAD > /tmp/commit.txt
+
+      - name: Avisar a la oficina
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, os, pathlib, urllib.request
+          ok = os.environ.get("CODIGO") == "0" and pathlib.Path("/tmp/commit.txt").exists()
+          cuerpo = {"id": os.environ["PROPUESTA_ID"], "ok": ok,
+                    "ejecucion": f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{os.environ['GITHUB_RUN_ID']}"}
+          if ok:
+              cuerpo["resultado"] = json.load(open("/tmp/resultado.json"))
+              cuerpo["commit"] = pathlib.Path("/tmp/commit.txt").read_text().strip()
+          else:
+              err = pathlib.Path("/tmp/error.txt")
+              cuerpo["error"] = (err.read_text(errors="replace")[-1500:] if err.exists() else "falló antes del render")
+          pet = urllib.request.Request(os.environ["OFICINA_URL"].rstrip("/") + "/api/oficina/render-listo",
+                                       data=json.dumps(cuerpo).encode(), method="POST",
+                                       headers={"Content-Type": "application/json", "X-Oficina-Secreto": os.environ["OFICINA_SECRETO"]})
+          print(urllib.request.urlopen(pet, timeout=30).read().decode())
+          PY
+        env:
+          CODIGO: ${{ steps.render.outputs.codigo }}

@@ -1,0 +1,222 @@
+"""Render de una propuesta APROBADA en la Oficina de agentes (admin de la web JDT).
+
+La oficina (worker "jdt" en Cloudflare) arma con varios modelos de IA el guion del Reel, el banner y
+sus captions, y el dueño los aprueba en /admin. Al aprobar, GitHub Actions corre este script
+(.github/workflows/oficina-render.yml), que hace lo mismo que los pasos 5 a 10 de INSTRUCCIONES.md
+pero sin Claude:
+
+  1. Guarda el guion en videos/AAAA-MM-DD-HHMM-slug.json y el banner en banners/...json.
+  2. Voz en off: ElevenLabs (si hay ELEVENLABS_API_KEY y créditos) con la voz de turno de
+     recolector.py; si algo falla, la voz local de respaldo (voz_local.py). Nunca sale sin voz.
+  3. Video con el motor Pillow (render_video.py) y banner con render_banner_html.py
+     (si Chrome falla, render_banner.py).
+  4. Captions, borrador, historial (recolector.py --marcar) y mezcla (mezcla.py --marcar).
+
+Uso:
+    python3 oficina_render.py propuesta.json            -> imprime JSON con los archivos creados
+    python3 oficina_render.py propuesta.json --sin-voz-elevenlabs
+
+propuesta.json (lo manda el worker):
+{
+  "id": "Firestore id", "slug": "inventario-en-libreta", "tipo": "util",
+  "tema": {"titulo": "...", "url": "jdt:inventario-en-una-libreta" | "https://...", "servicio": "..."},
+  "guion": {"formato": "...", "concepto": "...", "produccion": "...", "escenas": [...]},
+  "caption": "...",
+  "banner": {"titulo": "...", "subtitulo": "...", "puntos": [...], "cta": "...", "icono": "...", "etiqueta": "..."},
+  "banner_tema": {"titulo": "...", "url": "jdt:..."},
+  "caption_banner": "...",
+  "nota": 8, "agentes": {"guion": "Sofi · gemini-3.8-flash", ...}
+}
+"""
+from __future__ import annotations
+
+import base64
+import json
+import os
+import re
+import subprocess
+import sys
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+CARPETA = Path(__file__).resolve().parent
+BOGOTA = timezone(timedelta(hours=-5))
+PY = sys.executable
+
+
+def correr(*args: str, permitir_error: bool = False) -> subprocess.CompletedProcess:
+    r = subprocess.run([PY, *args], cwd=CARPETA, capture_output=True, text=True, errors="replace")
+    if r.returncode != 0 and not permitir_error:
+        raise RuntimeError(f"{' '.join(args[:2])} falló:\n{(r.stdout + r.stderr)[-1500:]}")
+    return r
+
+
+def slug_limpio(texto: str) -> str:
+    import unicodedata
+    t = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:48] or "contenido"
+
+
+def validar(p: dict) -> None:
+    escenas = (p.get("guion") or {}).get("escenas") or []
+    if not 3 <= len(escenas) <= 7:
+        raise SystemExit(f"El guion trae {len(escenas)} escenas; se esperan de 4 a 6.")
+    if escenas[-1].get("tipo") != "cierre":
+        raise SystemExit("La última escena debe ser de tipo \"cierre\".")
+    sin_voz = [i for i, e in enumerate(escenas, 1) if not str(e.get("voz", "")).strip()]
+    if sin_voz:
+        raise SystemExit(f"Escenas sin \"voz\": {sin_voz}")
+    if not (p.get("banner") or {}).get("titulo"):
+        raise SystemExit("La propuesta no trae banner.")
+
+
+# ---------- Voz ----------
+def voz_elevenlabs(guion: dict, ruta_json: Path) -> dict | None:
+    """Locución con ElevenLabs y duración exacta de cada escena según los tiempos de cada letra."""
+    clave = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+    if not clave:
+        return None
+    sys.path.insert(0, str(CARPETA))
+    import recolector
+    voz = recolector.voz_de_turno()
+    escenas = guion["escenas"]
+    textos = [str(e["voz"]).strip() for e in escenas]
+    texto = " ".join(textos)
+    cuerpo = json.dumps({
+        "text": texto,
+        "model_id": os.environ.get("ELEVENLABS_MODEL", "eleven_v4"),
+        "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.35},
+    }).encode()
+    peticion = urllib.request.Request(
+        f"https://api.elevenlabs.io/v1/text-to-speech/{voz['voice_id']}/with-timestamps?output_format=mp3_44100_128",
+        data=cuerpo, headers={"xi-api-key": clave, "Content-Type": "application/json"}, method="POST")
+    with urllib.request.urlopen(peticion, timeout=120) as r:
+        datos = json.loads(r.read())
+    audio = base64.b64decode(datos["audio_base64"])
+    if len(audio) < 20_000:
+        raise RuntimeError("audio de ElevenLabs demasiado corto")
+    inicios_letra = datos["alignment"]["character_start_times_seconds"]
+    finales_letra = datos["alignment"]["character_end_times_seconds"]
+    # Inicio de cada escena = tiempo de su primera letra (los textos van unidos con un espacio).
+    pos, inicios = 0, []
+    for t in textos:
+        inicios.append(inicios_letra[min(pos, len(inicios_letra) - 1)])
+        pos += len(t) + 1
+    fin = finales_letra[-1]
+    duraciones = [round(inicios[i + 1] - inicios[i], 3) for i in range(len(inicios) - 1)]
+    duraciones.append(round(fin - inicios[-1] + 1.2, 3))   # cola para el cierre
+    duraciones[0] = round(duraciones[0] + inicios[0], 3)
+    mp3 = ruta_json.with_suffix(".mp3")
+    mp3.write_bytes(audio)
+    for e, d in zip(escenas, duraciones):
+        e["duracion"] = max(1.2, d)
+    guion.update({"audio": mp3.relative_to(CARPETA).as_posix(), "sincronia": "exacta", "voz_motor": "elevenlabs"})
+    return {"motor": "elevenlabs", "voz": voz["nombre"]}
+
+
+def poner_voz(guion: dict, ruta_json: Path, permitir_elevenlabs: bool) -> dict:
+    if permitir_elevenlabs:
+        try:
+            r = voz_elevenlabs(guion, ruta_json)
+            if r:
+                ruta_json.write_text(json.dumps(guion, ensure_ascii=False, indent=2), encoding="utf-8")
+                return r
+        except Exception as err:                       # sin créditos, red o respuesta rara -> voz local
+            print(f"AVISO: ElevenLabs no disponible ({err}); uso la voz local.", file=sys.stderr)
+    ruta_json.write_text(json.dumps(guion, ensure_ascii=False, indent=2), encoding="utf-8")
+    correr("voz_local.py", str(ruta_json.relative_to(CARPETA)))
+    return {"motor": "local", "voz": "voz local de respaldo"}
+
+
+# ---------- Principal ----------
+def renderizar(p: dict, permitir_elevenlabs: bool = True) -> dict:
+    validar(p)
+    ahora = datetime.now(BOGOTA)
+    base = f"{ahora:%Y-%m-%d-%H%M}-{slug_limpio(p.get('slug') or p['tema']['titulo'])}"
+    (CARPETA / "videos").mkdir(exist_ok=True)
+    (CARPETA / "banners").mkdir(exist_ok=True)
+    (CARPETA / "borradores").mkdir(exist_ok=True)
+
+    # 1) Guion
+    guion = dict(p["guion"])
+    guion["salida"] = f"videos/{base}.mp4"
+    guion["origen"] = "oficina de agentes"
+    guion["validacion"] = f"oficina: nota {p.get('nota', '?')} del revisor + aprobado por el dueño"
+    ruta_guion = CARPETA / "videos" / f"{base}.json"
+
+    # 2) Voz
+    voz = poner_voz(guion, ruta_guion, permitir_elevenlabs)
+
+    # 3) Video
+    r = correr("render_video.py", str(ruta_guion.relative_to(CARPETA)))
+    salida_video = json.loads(r.stdout.strip().splitlines()[-1]) if r.stdout.strip() else {}
+
+    # 4) Banner (estilo de moda que toque hoy)
+    banner = dict(p["banner"])
+    banner["salida"] = f"banners/{base}.png"
+    if not banner.get("estilo"):
+        try:
+            elegido = json.loads(correr("estilos.py", "--elegir").stdout)
+            banner["estilo"] = elegido.get("banner", {}).get("id") or elegido.get("banner")
+        except Exception:
+            pass
+    ruta_banner = CARPETA / "banners" / f"{base}.json"
+    ruta_banner.write_text(json.dumps(banner, ensure_ascii=False, indent=2), encoding="utf-8")
+    motor_banner = "html"
+    if correr("render_banner_html.py", str(ruta_banner.relative_to(CARPETA)), permitir_error=True).returncode != 0:
+        banner.pop("estilo", None)
+        ruta_banner.write_text(json.dumps(banner, ensure_ascii=False, indent=2), encoding="utf-8")
+        correr("render_banner.py", str(ruta_banner.relative_to(CARPETA)))
+        motor_banner = "clasico"
+
+    # 5) Captions, borrador, historial y mezcla
+    (CARPETA / "videos" / f"{base}.caption.txt").write_text(p.get("caption", "").strip() + "\n", encoding="utf-8")
+    (CARPETA / "banners" / f"{base}.caption.txt").write_text(p.get("caption_banner", "").strip() + "\n", encoding="utf-8")
+    tema, tema_banner = p["tema"], p.get("banner_tema") or {}
+    correr("recolector.py", "--marcar", tema.get("url") or f"jdt:{base}", tema["titulo"], permitir_error=True)
+    if tema_banner.get("url"):
+        correr("recolector.py", "--marcar", tema_banner["url"], tema_banner.get("titulo", banner["titulo"]), permitir_error=True)
+    if p.get("tipo"):
+        correr("mezcla.py", "--marcar", base, p["tipo"], permitir_error=True)
+    agentes = "\n".join(f"- {k}: {v}" for k, v in (p.get("agentes") or {}).items())
+    (CARPETA / "borradores" / f"{base}.md").write_text(f"""# {tema['titulo']}
+
+- Origen: oficina de agentes (propuesta {p.get('id', '?')}), aprobada por el dueño en /admin.
+- Tipo de pieza: {p.get('tipo', '?')} · Nota del revisor: {p.get('nota', '?')}/10
+- Fuente: {tema.get('url', '')} · Servicio: {tema.get('servicio', '')}
+- Voz: {voz['motor']} ({voz['voz']}) · Banner: motor {motor_banner}, estilo {banner.get('estilo', 'por defecto')}
+- Banner sobre: {tema_banner.get('titulo', banner['titulo'])}
+
+## Quién hizo qué
+{agentes or '- (sin detalle)'}
+
+## Concepto
+{guion.get('concepto', '')}
+
+## Caption del Reel
+{p.get('caption', '')}
+
+## Caption del banner
+{p.get('caption_banner', '')}
+""", encoding="utf-8")
+
+    return {
+        "base": base,
+        "video": guion["salida"], "guion": f"videos/{base}.json", "banner": banner["salida"],
+        "voz": voz, "motor_banner": motor_banner,
+        "duracion_s": salida_video.get("duracion_s"),
+    }
+
+
+def main() -> None:
+    sys.stdout.reconfigure(encoding="utf-8")
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if not args:
+        raise SystemExit(__doc__)
+    propuesta = json.loads(Path(args[0]).read_text(encoding="utf-8"))
+    print(json.dumps(renderizar(propuesta, "--sin-voz-elevenlabs" not in sys.argv), ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()
