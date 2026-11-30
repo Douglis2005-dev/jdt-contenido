@@ -15,6 +15,8 @@ pero sin Claude:
 Uso:
     python3 oficina_render.py propuesta.json            -> imprime JSON con los archivos creados
     python3 oficina_render.py propuesta.json --sin-voz-elevenlabs
+    python3 oficina_render.py propuesta.json --previa DIR    -> renderiza sin registrar nada y deja los archivos en DIR
+    python3 oficina_render.py propuesta.json --publicar DIR  -> pasa al repo los archivos de DIR (aprobados) y registra
     python3 oficina_render.py propuesta.json --validar  -> {"ok": true} o {"ok": false, "errores": [...]}
         Revisa la propuesta con las MISMAS reglas de render_video.py, render_banner_html.py, sincronia.py
         y caption.py (incluida la comparación con los 4 guiones anteriores), sin escribir nada en el repo.
@@ -37,6 +39,7 @@ import base64
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import urllib.request
@@ -115,7 +118,7 @@ def voz_elevenlabs(guion: dict, ruta_json: Path) -> dict | None:
     for e, d in zip(escenas, duraciones):
         e["duracion"] = max(1.2, d)
     guion.update({"audio": mp3.relative_to(CARPETA).as_posix(), "sincronia": "exacta", "voz_motor": "elevenlabs"})
-    return {"motor": "elevenlabs", "voz": voz["nombre"]}
+    return {"motor": "elevenlabs", "voz": voz["nombre"], "voice_id": voz["voice_id"]}
 
 
 def poner_voz(guion: dict, ruta_json: Path, permitir_elevenlabs: bool) -> dict:
@@ -133,7 +136,7 @@ def poner_voz(guion: dict, ruta_json: Path, permitir_elevenlabs: bool) -> dict:
 
 
 # ---------- Principal ----------
-def renderizar(p: dict, permitir_elevenlabs: bool = True) -> dict:
+def renderizar(p: dict, permitir_elevenlabs: bool = True, registrar_estado: bool = True) -> dict:
     validar(p)
     ahora = datetime.now(BOGOTA)
     base = f"{ahora:%Y-%m-%d-%H%M}-{slug_limpio(p.get('slug') or p['tema']['titulo'])}"
@@ -173,15 +176,10 @@ def renderizar(p: dict, permitir_elevenlabs: bool = True) -> dict:
         correr("render_banner.py", str(ruta_banner.relative_to(CARPETA)))
         motor_banner = "clasico"
 
-    # 5) Captions, borrador, historial y mezcla
+    # 5) Captions y borrador (historial, mezcla y rotaciones se registran al publicar)
     (CARPETA / "videos" / f"{base}.caption.txt").write_text(p.get("caption", "").strip() + "\n", encoding="utf-8")
     (CARPETA / "banners" / f"{base}.caption.txt").write_text(p.get("caption_banner", "").strip() + "\n", encoding="utf-8")
     tema, tema_banner = p["tema"], p.get("banner_tema") or {}
-    correr("recolector.py", "--marcar", tema.get("url") or f"jdt:{base}", tema["titulo"], permitir_error=True)
-    if tema_banner.get("url"):
-        correr("recolector.py", "--marcar", tema_banner["url"], tema_banner.get("titulo", banner["titulo"]), permitir_error=True)
-    if p.get("tipo"):
-        correr("mezcla.py", "--marcar", base, p["tipo"], permitir_error=True)
     agentes = "\n".join(f"- {k}: {v}" for k, v in (p.get("agentes") or {}).items())
     (CARPETA / "borradores" / f"{base}.md").write_text(f"""# {tema['titulo']}
 
@@ -204,12 +202,62 @@ def renderizar(p: dict, permitir_elevenlabs: bool = True) -> dict:
 {p.get('caption_banner', '')}
 """, encoding="utf-8")
 
-    return {
+    resultado = {
         "base": base,
         "video": guion["salida"], "guion": f"videos/{base}.json", "banner": banner["salida"],
-        "voz": voz, "motor_banner": motor_banner,
+        "voz": voz, "motor_banner": motor_banner, "estilo_banner": banner.get("estilo"),
         "duracion_s": salida_video.get("duracion_s"),
     }
+    if registrar_estado:
+        registrar(p, resultado)
+    return resultado
+
+
+def registrar(p: dict, r: dict) -> None:
+    """Deja constancia en el repo de lo publicado: historial de temas, mezcla, estilo del banner y voz usada."""
+    tema, tema_banner = p["tema"], p.get("banner_tema") or {}
+    correr("recolector.py", "--marcar", tema.get("url") or f"jdt:{r['base']}", tema["titulo"], permitir_error=True)
+    if tema_banner.get("url"):
+        correr("recolector.py", "--marcar", tema_banner["url"], tema_banner.get("titulo", p["banner"]["titulo"]), permitir_error=True)
+    if p.get("tipo"):
+        correr("mezcla.py", "--marcar", r["base"], p["tipo"], permitir_error=True)
+    if r.get("estilo_banner"):
+        correr("estilos.py", "--elegir", f"banner={r['estilo_banner']}", permitir_error=True)
+    voz = r.get("voz") or {}
+    if voz.get("voice_id"):                      # la rotación de voces avanza solo con lo publicado
+        (CARPETA / "voz_estado.json").write_text(json.dumps(
+            {"nombre": voz.get("voz"), "voice_id": voz["voice_id"], "asignada": datetime.now().isoformat(timespec="seconds")},
+            ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def archivos_de(base: str) -> list[Path]:
+    return sorted(f for carpeta in ("videos", "banners", "borradores", "html") for f in (CARPETA / carpeta).glob(f"{base}*") if f.is_file())
+
+
+def guardar_previa(p: dict, destino: Path, permitir_elevenlabs: bool) -> dict:
+    """Renderiza sin registrar nada y deja los archivos en destino/ (videos/, banners/, borradores/) con meta.json."""
+    r = renderizar(p, permitir_elevenlabs, registrar_estado=False)
+    destino.mkdir(parents=True, exist_ok=True)
+    copiados = []
+    for f in archivos_de(r["base"]):
+        rel = f.relative_to(CARPETA)
+        (destino / rel.parent).mkdir(parents=True, exist_ok=True)
+        shutil.copy2(f, destino / rel)
+        copiados.append(rel.as_posix())
+    r["archivos"] = copiados
+    (destino / "meta.json").write_text(json.dumps({**r, "propuesta": p.get("id")}, ensure_ascii=False, indent=2), encoding="utf-8")
+    return r
+
+
+def publicar_previa(p: dict, origen: Path) -> dict:
+    """Pasa al repo los archivos ya revisados de la vista previa (sin volver a renderizar) y registra el estado."""
+    meta = json.loads((origen / "meta.json").read_text(encoding="utf-8"))
+    for rel in meta["archivos"]:
+        destino = CARPETA / rel
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(origen / rel, destino)
+    registrar(p, meta)
+    return meta
 
 
 def revisar_propuesta(p: dict) -> list[str]:
@@ -264,6 +312,13 @@ def main() -> None:
     if "--validar" in sys.argv:
         errores = revisar_propuesta(propuesta)
         print(json.dumps({"ok": not errores, "errores": errores}, ensure_ascii=False))
+        return
+    if "--previa" in sys.argv:
+        r = guardar_previa(propuesta, Path(args[1]), "--sin-voz-elevenlabs" not in sys.argv)
+        print(json.dumps(r, ensure_ascii=False))
+        return
+    if "--publicar" in sys.argv:
+        print(json.dumps(publicar_previa(propuesta, Path(args[1])), ensure_ascii=False))
         return
     print(json.dumps(renderizar(propuesta, "--sin-voz-elevenlabs" not in sys.argv), ensure_ascii=False))
 

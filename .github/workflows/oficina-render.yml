@@ -1,17 +1,20 @@
 # Oficina de agentes (/admin de la web JDT). El worker "jdt" de Cloudflare dispara este flujo:
 #   - oficina-validar: revisa una propuesta recién hecha con las reglas reales de los scripts
 #     (oficina_render.py --validar) y le devuelve los errores a la oficina para que los corrija.
-#   - oficina-aprobada: el dueño la aprobó; genera voz, video y banner, los sube a main y avisa.
+#   - oficina-previa: ya validada; genera voz, video y banner como VISTA PREVIA en la rama
+#     oficina-previas (carpeta previas/<id>/), sin tocar main, para que el dueño la vea antes de aprobar.
+#   - oficina-aprobada: el dueño la aprobó; pasa a main esos mismos archivos (sin volver a renderizar)
+#     y registra historial, mezcla, estilo y voz.
 #
 # Secretos del repositorio (Settings → Secrets and variables → Actions):
 #   OFICINA_SECRETO      el mismo valor que el secreto OFICINA_SECRETO del worker (obligatorio)
 #   ELEVENLABS_API_KEY   opcional; sin él se usa la voz local de respaldo
 # Variable opcional: OFICINA_URL (por defecto https://jdt.technologicsjdt.workers.dev)
-name: Oficina · validar y renderizar propuestas
+name: Oficina · validar, previsualizar y publicar
 
 on:
   repository_dispatch:
-    types: [oficina-validar, oficina-aprobada]
+    types: [oficina-validar, oficina-previa, oficina-aprobada]
 
 permissions:
   contents: write
@@ -20,16 +23,19 @@ concurrency:
   group: oficina-${{ github.event.action }}
   cancel-in-progress: false
 
+env:
+  PROPUESTA: ${{ toJson(github.event.client_payload.propuesta) }}
+  PROPUESTA_ID: ${{ github.event.client_payload.propuesta.id }}
+  OFICINA_URL: ${{ vars.OFICINA_URL || 'https://jdt.technologicsjdt.workers.dev' }}
+  OFICINA_SECRETO: ${{ secrets.OFICINA_SECRETO }}
+  EJECUCION: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+  TZ: America/Bogota
+
 jobs:
   validar:
     if: github.event.action == 'oficina-validar'
     runs-on: ubuntu-latest
     timeout-minutes: 8
-    env:
-      PROPUESTA: ${{ toJson(github.event.client_payload.propuesta) }}
-      PROPUESTA_ID: ${{ github.event.client_payload.propuesta.id }}
-      OFICINA_URL: ${{ vars.OFICINA_URL || 'https://jdt.technologicsjdt.workers.dev' }}
-      OFICINA_SECRETO: ${{ secrets.OFICINA_SECRETO }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -43,7 +49,7 @@ jobs:
       - name: Validar y avisar a la oficina
         run: |
           python - <<'PY'
-          import json, os, subprocess, sys, urllib.error, urllib.request
+          import json, os, subprocess, sys
           open("/tmp/propuesta.json", "w", encoding="utf-8").write(os.environ["PROPUESTA"])
           r = subprocess.run([sys.executable, "oficina_render.py", "/tmp/propuesta.json", "--validar"], capture_output=True, text=True)
           try:
@@ -51,91 +57,137 @@ jobs:
           except Exception:
               res = {"ok": False, "errores": ["validador: " + (r.stderr or r.stdout)[-800:]]}
           print(res)
-          cuerpo = {"id": os.environ["PROPUESTA_ID"], **res}
-          pet = urllib.request.Request(os.environ["OFICINA_URL"].rstrip("/") + "/api/oficina/validado",
-                                       data=json.dumps(cuerpo).encode(), method="POST",
-                                       headers={"Content-Type": "application/json", "User-Agent": "jdt-oficina-github/1.0", "X-Oficina-Secreto": os.environ["OFICINA_SECRETO"]})
-          try:
-              print(urllib.request.urlopen(pet, timeout=120).read().decode())
-          except urllib.error.HTTPError as err:
-              print(f"La oficina respondió {err.code}: {err.read().decode(errors='replace')[:800]}")
-              raise
+          json.dump({"id": os.environ["PROPUESTA_ID"], "ejecucion": os.environ["EJECUCION"], **res}, open("/tmp/aviso.json", "w"))
           PY
+          python oficina/avisar.py /api/oficina/validado /tmp/aviso.json
 
-  render:
-    if: github.event.action == 'oficina-aprobada'
+  previa:
+    if: github.event.action == 'oficina-previa'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
-      PROPUESTA: ${{ toJson(github.event.client_payload.propuesta) }}
-      PROPUESTA_ID: ${{ github.event.client_payload.propuesta.id }}
-      OFICINA_URL: ${{ vars.OFICINA_URL || 'https://jdt.technologicsjdt.workers.dev' }}
-      OFICINA_SECRETO: ${{ secrets.OFICINA_SECRETO }}
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-      TZ: America/Bogota
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
           cache-dependency-path: oficina/requirements.txt
-
       - name: Dependencias
-        run: |
-          python -m pip install --quiet -r oficina/requirements.txt
-          test -x /usr/bin/google-chrome && echo "Chrome listo"
-
-      - name: Render
+        run: python -m pip install --quiet -r oficina/requirements.txt
+      - name: Render de la vista previa
         id: render
         run: |
-          python - <<'PY'
-          import json, os
-          open("/tmp/propuesta.json", "w", encoding="utf-8").write(os.environ["PROPUESTA"])
-          PY
+          python -c "import os; open('/tmp/propuesta.json','w',encoding='utf-8').write(os.environ['PROPUESTA'])"
           set +e
-          python oficina_render.py /tmp/propuesta.json > /tmp/resultado.json 2> /tmp/error.txt
+          python oficina_render.py /tmp/propuesta.json --previa "/tmp/previa/${PROPUESTA_ID}" > /tmp/resultado.json 2> /tmp/error.txt
           echo "codigo=$?" >> "$GITHUB_OUTPUT"
           cat /tmp/resultado.json; tail -40 /tmp/error.txt
-
-      - name: Subir a main
+      - name: Subir a la rama oficina-previas
         if: steps.render.outputs.codigo == '0'
         run: |
           git config user.name "Oficina de agentes JDT"
           git config user.email "oficina@jdttechnologics.com"
-          git add videos banners borradores historial.json mezcla_estado.json estilos_estado.json voz_estado.json
-          git commit -m "oficina: $(python -c "import json;print(json.load(open('/tmp/resultado.json'))['base'])") (propuesta ${PROPUESTA_ID})"
+          if git ls-remote --exit-code --heads origin oficina-previas >/dev/null; then
+            git fetch --depth=1 origin oficina-previas
+            git worktree add /tmp/rama FETCH_HEAD
+            git -C /tmp/rama checkout -B oficina-previas
+          else
+            git worktree add --detach /tmp/rama
+            git -C /tmp/rama checkout --orphan oficina-previas
+            git -C /tmp/rama rm -rfq .
+            printf '# Vistas previas de la Oficina de agentes\n\nArchivos generados para revisar en /admin antes de aprobar. Se borran solos a los 14 días.\n' > /tmp/rama/README.md
+          fi
+          mkdir -p /tmp/rama/previas
+          rm -rf "/tmp/rama/previas/${PROPUESTA_ID}"
+          cp -r "/tmp/previa/${PROPUESTA_ID}" "/tmp/rama/previas/${PROPUESTA_ID}"
+          # Limpieza: vistas previas de más de 14 días (la fecha va al inicio del nombre en meta.json)
+          python - <<'PY'
+          import datetime, json, pathlib, shutil
+          limite = (datetime.date.today() - datetime.timedelta(days=14)).isoformat()
+          for d in pathlib.Path("/tmp/rama/previas").iterdir():
+              try:
+                  if json.loads((d / "meta.json").read_text())["base"][:10] < limite:
+                      shutil.rmtree(d)
+              except Exception:
+                  pass
+          PY
+          cd /tmp/rama
+          git add -A
+          git commit -qm "previa ${PROPUESTA_ID}"
           for intento in 1 2 3; do
-            git pull --rebase origin main && git push origin HEAD:main && break
-            sleep 5
+            git push origin oficina-previas && break
+            git pull --rebase origin oficina-previas; sleep 5
           done
           git rev-parse HEAD > /tmp/commit.txt
-
       - name: Avisar a la oficina
         if: always()
+        env:
+          CODIGO: ${{ steps.render.outputs.codigo }}
         run: |
           python - <<'PY'
-          import json, os, pathlib, urllib.error, urllib.request
+          import json, os, pathlib
           ok = os.environ.get("CODIGO") == "0" and pathlib.Path("/tmp/commit.txt").exists()
-          cuerpo = {"id": os.environ["PROPUESTA_ID"], "ok": ok,
-                    "ejecucion": f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{os.environ['GITHUB_RUN_ID']}"}
+          cuerpo = {"id": os.environ["PROPUESTA_ID"], "ok": ok, "ejecucion": os.environ["EJECUCION"]}
           if ok:
               cuerpo["resultado"] = json.load(open("/tmp/resultado.json"))
               cuerpo["commit"] = pathlib.Path("/tmp/commit.txt").read_text().strip()
           else:
               err = pathlib.Path("/tmp/error.txt")
-              cuerpo["error"] = (err.read_text(errors="replace")[-1500:] if err.exists() else "falló antes del render")
-          pet = urllib.request.Request(os.environ["OFICINA_URL"].rstrip("/") + "/api/oficina/render-listo",
-                                       data=json.dumps(cuerpo).encode(), method="POST",
-                                       headers={"Content-Type": "application/json", "User-Agent": "jdt-oficina-github/1.0", "X-Oficina-Secreto": os.environ["OFICINA_SECRETO"]})
-          try:
-              print(urllib.request.urlopen(pet, timeout=120).read().decode())
-          except urllib.error.HTTPError as err:
-              print(f"La oficina respondió {err.code}: {err.read().decode(errors='replace')[:800]}")
-              raise
+              cuerpo["error"] = err.read_text(errors="replace")[-1500:] if err.exists() and err.read_text().strip() else "falló antes del render (revisa la ejecución)"
+          json.dump(cuerpo, open("/tmp/aviso.json", "w"))
           PY
-        env:
-          CODIGO: ${{ steps.render.outputs.codigo }}
+          python oficina/avisar.py /api/oficina/previa-lista /tmp/aviso.json
+
+  publicar:
+    if: github.event.action == 'oficina-aprobada'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pasar la vista previa aprobada a main
+        id: publicar
+        run: |
+          set +e
+          python -c "import os; open('/tmp/propuesta.json','w',encoding='utf-8').write(os.environ['PROPUESTA'])"
+          git fetch --depth=1 origin oficina-previas
+          mkdir -p /tmp/previa
+          git archive FETCH_HEAD "previas/${PROPUESTA_ID}" | tar -x -C /tmp/previa
+          python oficina_render.py /tmp/propuesta.json --publicar "/tmp/previa/previas/${PROPUESTA_ID}" > /tmp/resultado.json 2> /tmp/error.txt
+          codigo=$?
+          echo "codigo=$codigo" >> "$GITHUB_OUTPUT"
+          cat /tmp/resultado.json; tail -20 /tmp/error.txt
+          if [ "$codigo" = "0" ]; then
+            git config user.name "Oficina de agentes JDT"
+            git config user.email "oficina@jdttechnologics.com"
+            git add videos banners borradores historial.json mezcla_estado.json estilos_estado.json voz_estado.json
+            git commit -qm "oficina: $(python -c "import json;print(json.load(open('/tmp/resultado.json'))['base'])") (propuesta ${PROPUESTA_ID})"
+            for intento in 1 2 3; do
+              git pull --rebase origin main && git push origin HEAD:main && git rev-parse HEAD > /tmp/commit.txt && break
+              sleep 5
+            done
+          fi
+      - name: Avisar a la oficina
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, os, pathlib
+          ok = pathlib.Path("/tmp/commit.txt").exists()
+          cuerpo = {"id": os.environ["PROPUESTA_ID"], "ok": ok, "ejecucion": os.environ["EJECUCION"]}
+          if ok:
+              cuerpo["resultado"] = json.load(open("/tmp/resultado.json"))
+              cuerpo["commit"] = pathlib.Path("/tmp/commit.txt").read_text().strip()
+          else:
+              err = pathlib.Path("/tmp/error.txt")
+              cuerpo["error"] = err.read_text(errors="replace")[-1500:] if err.exists() and err.read_text().strip() else "no se pudo subir a main (revisa la ejecución)"
+          json.dump(cuerpo, open("/tmp/aviso.json", "w"))
+          PY
+          python oficina/avisar.py /api/oficina/render-listo /tmp/aviso.json
