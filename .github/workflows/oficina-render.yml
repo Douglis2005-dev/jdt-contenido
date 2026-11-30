@@ -43,7 +43,7 @@ jobs:
       - name: Validar y avisar a la oficina
         run: |
           python - <<'PY'
-          import json, os, subprocess, sys, urllib.request
+          import json, os, subprocess, sys, urllib.error, urllib.request
           open("/tmp/propuesta.json", "w", encoding="utf-8").write(os.environ["PROPUESTA"])
           r = subprocess.run([sys.executable, "oficina_render.py", "/tmp/propuesta.json", "--validar"], capture_output=True, text=True)
           try:
@@ -54,8 +54,12 @@ jobs:
           cuerpo = {"id": os.environ["PROPUESTA_ID"], **res}
           pet = urllib.request.Request(os.environ["OFICINA_URL"].rstrip("/") + "/api/oficina/validado",
                                        data=json.dumps(cuerpo).encode(), method="POST",
-                                       headers={"Content-Type": "application/json", "X-Oficina-Secreto": os.environ["OFICINA_SECRETO"]})
-          print(urllib.request.urlopen(pet, timeout=120).read().decode())
+                                       headers={"Content-Type": "application/json", "User-Agent": "jdt-oficina-github/1.0", "X-Oficina-Secreto": os.environ["OFICINA_SECRETO"]})
+          try:
+              print(urllib.request.urlopen(pet, timeout=120).read().decode())
+          except urllib.error.HTTPError as err:
+              print(f"La oficina respondió {err.code}: {err.read().decode(errors='replace')[:800]}")
+              raise
           PY
 
   render:
@@ -114,7 +118,7 @@ jobs:
         if: always()
         run: |
           python - <<'PY'
-          import json, os, pathlib, urllib.request
+          import json, os, pathlib, urllib.error, urllib.request
           ok = os.environ.get("CODIGO") == "0" and pathlib.Path("/tmp/commit.txt").exists()
           cuerpo = {"id": os.environ["PROPUESTA_ID"], "ok": ok,
                     "ejecucion": f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{os.environ['GITHUB_RUN_ID']}"}
@@ -126,8 +130,12 @@ jobs:
               cuerpo["error"] = (err.read_text(errors="replace")[-1500:] if err.exists() else "falló antes del render")
           pet = urllib.request.Request(os.environ["OFICINA_URL"].rstrip("/") + "/api/oficina/render-listo",
                                        data=json.dumps(cuerpo).encode(), method="POST",
-                                       headers={"Content-Type": "application/json", "X-Oficina-Secreto": os.environ["OFICINA_SECRETO"]})
-          print(urllib.request.urlopen(pet, timeout=30).read().decode())
+                                       headers={"Content-Type": "application/json", "User-Agent": "jdt-oficina-github/1.0", "X-Oficina-Secreto": os.environ["OFICINA_SECRETO"]})
+          try:
+              print(urllib.request.urlopen(pet, timeout=120).read().decode())
+          except urllib.error.HTTPError as err:
+              print(f"La oficina respondió {err.code}: {err.read().decode(errors='replace')[:800]}")
+              raise
           PY
         env:
           CODIGO: ${{ steps.render.outputs.codigo }}
