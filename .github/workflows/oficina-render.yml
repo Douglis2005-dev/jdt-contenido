@@ -38,7 +38,8 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - run: python -m pip install --quiet pillow numpy scipy imageio-ffmpeg
+          cache-dependency-path: oficina/requirements.txt
+      - run: python -m pip install --quiet pillow numpy scipy imageio-ffmpeg   # validar no necesita Chrome ni voz
       - name: Validar y avisar a la oficina
         run: |
           python - <<'PY'
@@ -77,10 +78,11 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
+          cache-dependency-path: oficina/requirements.txt
 
       - name: Dependencias
         run: |
-          python -m pip install --quiet pillow numpy scipy imageio-ffmpeg playwright piper-tts
+          python -m pip install --quiet -r oficina/requirements.txt
           test -x /usr/bin/google-chrome && echo "Chrome listo"
 
       - name: Render
