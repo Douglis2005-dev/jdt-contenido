@@ -344,6 +344,18 @@ def moneda(p):
     p.circ(50, 50, 44); p.circ(50, 50, 35, borra=True); p.circ(50, 50, 30); p.txt(50, 51, "$", 44, borra=True)
 
 
+def factura(p):
+    # Hoja con esquina doblada
+    p.poly([(20, 6), (60, 6), (80, 26), (80, 94), (20, 94)])
+    p.ln([(60, 8), (60, 26), (78, 26)], 3.5, borra=True)
+    # Renglones
+    p.rr(31, 42, 69, 49, 3, borra=True)
+    p.rr(31, 57, 69, 64, 3, borra=True)
+    p.rr(31, 72, 56, 79, 3, borra=True)
+    # Signo de pesos
+    p.txt(50, 51, "$", 36, borra=True)
+
+
 def tarjeta(p):
     p.rr(5, 20, 95, 80, 11); p.rr(5, 35, 95, 47, 0, borra=True); p.rr(15, 59, 45, 67, 3, borra=True)
 
@@ -376,7 +388,7 @@ ICONOS = {
     "caja": caja, "camion": camion, "pin": pin, "casa": casa, "correo": correo, "campana": campana,
     "megafono": megafono, "robot": robot, "chispa": chispa, "bombilla": bombilla, "datos": datos, "red": red,
     "enlace": enlace, "codigo": codigo, "pantalla": pantalla, "tabla": tabla, "lupa": lupa, "ojo": ojo,
-    "objetivo": objetivo, "moneda": moneda, "tarjeta": tarjeta, "corazon": corazon, "estrella": estrella,
+    "objetivo": objetivo, "moneda": moneda, "factura": factura, "tarjeta": tarjeta, "corazon": corazon, "estrella": estrella,
     "cohete": cohete, "wifi": wifi,
 }
 NOMBRES = sorted(ICONOS)
