@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-01-0310-automatizacion-ia-documentos",
+  "video": "videos/2026-12-01-0310-automatizacion-ia-documentos.mp4",
+  "guion": "videos/2026-12-01-0310-automatizacion-ia-documentos.json",
+  "banner": "banners/2026-12-01-0310-automatizacion-ia-documentos.png",
+  "voz": {
+    "motor": "elevenlabs",
+    "voz": "Juan",
+    "voice_id": "rX5fO2VkGJYiYGyfqt8r"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 22.72,
+  "archivos": [
+    "banners/2026-12-01-0310-automatizacion-ia-documentos.caption.txt",
+    "banners/2026-12-01-0310-automatizacion-ia-documentos.json",
+    "banners/2026-12-01-0310-automatizacion-ia-documentos.png",
+    "borradores/2026-12-01-0310-automatizacion-ia-documentos.md",
+    "videos/2026-12-01-0310-automatizacion-ia-documentos.caption.txt",
+    "videos/2026-12-01-0310-automatizacion-ia-documentos.json",
+    "videos/2026-12-01-0310-automatizacion-ia-documentos.mp3",
+    "videos/2026-12-01-0310-automatizacion-ia-documentos.mp4"
+  ],
+  "propuesta": "zELflAcYVCd5rqyi4wdl"
+}
