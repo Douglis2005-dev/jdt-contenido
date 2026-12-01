@@ -73,3 +73,8 @@ class IconoBannerTest(unittest.TestCase):
     def test_icono_valido_no_molesta(self):
         errores = oficina_render.revisar_propuesta({"tema": {"titulo": "x"}, "banner": {"titulo": "Algo", "puntos": ["a", "b"], "icono": "documento"}})
         self.assertFalse(any("icono" in e for e in errores), errores)
+
+    def test_icono_factura_valido(self):
+        """El icono 'factura' pedido por Juan debe ser válido para el banner."""
+        errores = oficina_render.revisar_propuesta({"tema": {"titulo": "x"}, "banner": {"titulo": "Algo", "puntos": ["a", "b"], "icono": "factura"}})
+        self.assertFalse(any("icono" in e for e in errores), errores)
