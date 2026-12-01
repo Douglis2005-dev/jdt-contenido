@@ -308,5 +308,15 @@
     "url": "jdt:web-que-no-aparece",
     "titulo": "Tu página web existe, pero nadie la encuentra en Google",
     "fecha": "2026-11-30T16:08:59.085637+00:00"
+  },
+  {
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+    "titulo": "Tu IA puede ayudarte, pero no debería decidir sola",
+    "fecha": "2026-12-01T02:27:27.943931+00:00"
+  },
+  {
+    "url": "jdt:clientes-que-piden-estado",
+    "titulo": "Clientes que escriben todos los días para preguntar cómo va su caso",
+    "fecha": "2026-12-01T02:27:28.003185+00:00"
   }
 ]
