@@ -1,0 +1,24 @@
+{
+  "base": "2026-12-01-0911-ia-abusada-sin-revision",
+  "video": "videos/2026-12-01-0911-ia-abusada-sin-revision.mp4",
+  "guion": "videos/2026-12-01-0911-ia-abusada-sin-revision.json",
+  "banner": "banners/2026-12-01-0911-ia-abusada-sin-revision.png",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 24.07,
+  "archivos": [
+    "banners/2026-12-01-0911-ia-abusada-sin-revision.caption.txt",
+    "banners/2026-12-01-0911-ia-abusada-sin-revision.json",
+    "banners/2026-12-01-0911-ia-abusada-sin-revision.png",
+    "borradores/2026-12-01-0911-ia-abusada-sin-revision.md",
+    "videos/2026-12-01-0911-ia-abusada-sin-revision.caption.txt",
+    "videos/2026-12-01-0911-ia-abusada-sin-revision.json",
+    "videos/2026-12-01-0911-ia-abusada-sin-revision.mp3",
+    "videos/2026-12-01-0911-ia-abusada-sin-revision.mp4"
+  ],
+  "propuesta": "Kn7cQsxdmeJV3C1WrZwA"
+}

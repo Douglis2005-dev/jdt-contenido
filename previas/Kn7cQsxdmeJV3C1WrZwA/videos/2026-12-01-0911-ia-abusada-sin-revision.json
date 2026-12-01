@@ -1,0 +1,103 @@
+{
+  "concepto": "IA sin control genera abusos, la revisión humana lo evita",
+  "escenas": [
+    {
+      "frases": [
+        "¡Alerta!",
+        "IA sin filtro",
+        "¡Peligro!"
+      ],
+      "tipo": "palabras",
+      "transicion": "desliza-izq",
+      "voz": "¡Alerta! La IA responde sin filtro y genera fraudes.",
+      "duracion": 5.067
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "robot",
+          "tam": 30,
+          "x": 30,
+          "y": 40
+        },
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "alerta",
+          "tam": 30,
+          "x": 70,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Revisa antes de enviar",
+          "x": 50,
+          "y": 80
+        }
+      ],
+      "look": "amarillo",
+      "tipo": "libre",
+      "voz": "Define reglas, revisa y supervisa.",
+      "duracion": 2.807
+    },
+    {
+      "detalles": [
+        "Robot envía",
+        "Sin control"
+      ],
+      "etiquetas": [
+        "Respuesta sin validar",
+        "Costo inesperado"
+      ],
+      "fx": [
+        "glitch"
+      ],
+      "iconos": [
+        "alerta",
+        "moneda"
+      ],
+      "tipo": "notificaciones",
+      "voz": "Alerta: respuestas sin validar cuestan. No confíes.",
+      "duracion": 3.651
+    },
+    {
+      "etiqueta": "Sin que *nadie* se desvele",
+      "look": "azul",
+      "tipo": "contador",
+      "unidad": "revisión",
+      "valor": "24/7",
+      "voz": "Revisión 24/7 evita gastos y protege a tus clientes.",
+      "duracion": 4.666
+    },
+    {
+      "frases": [
+        "Revisa",
+        "Valida",
+        "Aprueba"
+      ],
+      "tipo": "palabras",
+      "transicion": "zoom",
+      "voz": "Siempre revisa antes de lanzar, así evitas sorpresas.",
+      "duracion": 3.904
+    },
+    {
+      "camara": "acerca",
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Contáctanos y automatiza con IA segura.",
+      "duracion": 3.974
+    }
+  ],
+  "formato": "reel",
+  "produccion": "look amarillo y azul, fx glitch, transicion zoom, camara acerca",
+  "salida": "videos/2026-12-01-0911-ia-abusada-sin-revision.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-01-0911-ia-abusada-sin-revision.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
