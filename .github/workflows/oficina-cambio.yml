@@ -1,0 +1,219 @@
+# Oficina de agentes · cambios de código del agente desarrollador (lo dispara el worker "jdt" de Cloudflare).
+#   - oficina-cambio-probar: parte de Claude-testing (trayendo main), aplica los cambios propuestos, corre las
+#     pruebas y, si pasan, sube la rama oficina/cambio-<id>. No toca ninguna rama de trabajo.
+#   - oficina-cambio-aplicar (modo "aplicar"): el dueño lo aprobó en /admin. Lo une en Claude-testing, vuelve a
+#     probar y actualiza Claude-testing, main y SandBox. ChatGPT-testing NUNCA se toca. Modo "borrar": borra la rama.
+#
+# Seguridad: el código que escribe el modelo solo corre en trabajos SIN secretos y con permiso de solo lectura.
+# Los trabajos que suben ramas o avisan a la oficina corren en otra máquina y nunca ejecutan ese código:
+# reciben el parche (solo archivos permitidos) o ya está probado y aprobado.
+# Secretos: OFICINA_SECRETO (el mismo del worker). Variable opcional: OFICINA_URL.
+name: Oficina · cambios de código
+
+on:
+  repository_dispatch:
+    types: [oficina-cambio-probar, oficina-cambio-aplicar]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: oficina-cambio
+  cancel-in-progress: false
+
+env:
+  CAMBIO: ${{ toJson(github.event.client_payload.cambio) }}
+  CAMBIO_ID: ${{ github.event.client_payload.cambio.id }}
+  RAMA: oficina/cambio-${{ github.event.client_payload.cambio.id }}
+  OFICINA_URL: ${{ vars.OFICINA_URL || 'https://jdt.technologicsjdt.workers.dev' }}
+  EJECUCION: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+  TZ: America/Bogota
+
+jobs:
+  # 1) Aplica y prueba. Sin secretos, solo lectura: aquí corre el código nuevo.
+  probar:
+    if: github.event.action == 'oficina-cambio-probar'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: Claude-testing
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --quiet pillow numpy scipy imageio-ffmpeg pytest
+      - name: Traer main, aplicar el cambio y probar
+        run: |
+          set +e
+          mkdir -p /tmp/out
+          git config user.name "Oficina de agentes JDT"
+          git config user.email "oficina@jdttechnologics.com"
+          python -c "import os; open('/tmp/cambio.json','w',encoding='utf-8').write(os.environ['CAMBIO'])"
+          if ! git merge --no-edit origin/main > /tmp/out/salida.txt 2>&1; then
+            echo "Claude-testing no se puede actualizar con main (conflicto)." >> /tmp/out/salida.txt; exit 0
+          fi
+          if ! python oficina/aplicar_cambio.py /tmp/cambio.json /tmp/archivos.txt >> /tmp/out/salida.txt 2>&1; then exit 0; fi
+          git add -N -- $(cat /tmp/archivos.txt)
+          git diff --binary -- $(cat /tmp/archivos.txt) > /tmp/out/cambio.patch
+          py=$(grep '\.py$' /tmp/archivos.txt)
+          { python -m py_compile $py && python -m pytest -q tests; } > /tmp/out/pruebas.txt 2>&1
+          codigo=$?
+          tail -60 /tmp/out/pruebas.txt
+          [ $codigo = 0 ] && touch /tmp/out/ok
+          exit 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cambio
+          path: /tmp/out
+          retention-days: 3
+
+  # 2) Sube la rama con el parche (sin ejecutar nada del cambio) y avisa a la oficina.
+  subir-rama:
+    needs: probar
+    if: always() && github.event.action == 'oficina-cambio-probar'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: Claude-testing
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: cambio
+          path: /tmp/out
+        continue-on-error: true
+      - name: Subir la rama del cambio
+        id: subir
+        run: |
+          set +e
+          [ -f /tmp/out/ok ] || exit 0
+          git config user.name "Oficina de agentes JDT"
+          git config user.email "oficina@jdttechnologics.com"
+          git merge --no-edit origin/main || exit 0
+          base=$(git rev-parse HEAD)
+          # El parche solo puede tocar los archivos permitidos (misma lista que aplicar_cambio.py)
+          git apply --numstat /tmp/out/cambio.patch | cut -f3 > /tmp/rutas.txt
+          python - <<'PY' || exit 0
+          import sys
+          sys.path.insert(0, "oficina")
+          from aplicar_cambio import permitido
+          rutas = [r.strip() for r in open("/tmp/rutas.txt") if r.strip()]
+          malas = [r for r in rutas if not permitido(r)]
+          if not rutas or malas:
+              print("Parche con archivos no permitidos:", malas); sys.exit(1)
+          PY
+          git apply /tmp/out/cambio.patch || exit 0
+          git add -- $(cat /tmp/rutas.txt)
+          git commit -qm "oficina: cambio ${CAMBIO_ID} propuesto por el desarrollador"
+          git diff "$base" HEAD > /tmp/out/diff.txt
+          git push --force origin "HEAD:refs/heads/${RAMA}" && echo "ok=1" >> "$GITHUB_OUTPUT"
+      - name: Avisar a la oficina
+        if: always()
+        env:
+          OFICINA_SECRETO: ${{ secrets.OFICINA_SECRETO }}
+          OK: ${{ steps.subir.outputs.ok }}
+        run: |
+          python - <<'PY'
+          import json, os, pathlib
+          leer = lambda p: pathlib.Path(p).read_text(errors="replace") if pathlib.Path(p).exists() else ""
+          ok = os.environ.get("OK") == "1"
+          salida = (leer("/tmp/out/salida.txt") + "\n" + leer("/tmp/out/pruebas.txt")).strip() or "El flujo falló antes de probar (revisa la ejecución)."
+          json.dump({"id": os.environ["CAMBIO_ID"], "ok": ok, "salida": salida[-6000:], "diff": leer("/tmp/out/diff.txt")[:30000],
+                     "rama": os.environ["RAMA"] if ok else "", "ejecucion": os.environ["EJECUCION"]}, open("/tmp/aviso.json", "w"))
+          PY
+          python oficina/avisar.py /api/oficina/cambio-probado /tmp/aviso.json
+
+  # 3) Aprobado: vuelve a probar la unión con main en una máquina sin secretos.
+  verificar:
+    if: github.event.action == 'oficina-cambio-aplicar' && github.event.client_payload.cambio.modo == 'aplicar'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: Claude-testing
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --quiet pillow numpy scipy imageio-ffmpeg pytest
+      - name: Unir y probar
+        run: |
+          git config user.name "Oficina de agentes JDT"
+          git config user.email "oficina@jdttechnologics.com"
+          git merge --no-edit origin/main
+          git merge --no-edit "origin/${RAMA}"
+          python -m pytest -q tests
+
+  # 4) Sube a Claude-testing, main y SandBox (nunca ChatGPT-testing) y avisa. No ejecuta el código del cambio.
+  aplicar:
+    needs: verificar
+    if: always() && github.event.action == 'oficina-cambio-aplicar' && github.event.client_payload.cambio.modo == 'aplicar'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: Claude-testing
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Subir a las ramas
+        if: needs.verificar.result == 'success'
+        run: |
+          set -e
+          git config user.name "Oficina de agentes JDT"
+          git config user.email "oficina@jdttechnologics.com"
+          git merge --no-edit origin/main
+          git merge --no-edit "origin/${RAMA}"
+          git push origin HEAD:Claude-testing
+          git checkout -q -B main origin/main
+          git merge --no-edit Claude-testing
+          git push origin HEAD:main
+          git rev-parse HEAD > /tmp/commit.txt
+          git checkout -q -B SandBox origin/SandBox
+          git merge --no-edit main
+          git push origin HEAD:SandBox
+          git push origin --delete "$RAMA" || true
+      - name: Avisar a la oficina
+        if: always()
+        env:
+          OFICINA_SECRETO: ${{ secrets.OFICINA_SECRETO }}
+          VERIFICAR: ${{ needs.verificar.result }}
+        run: |
+          python - <<'PY'
+          import json, os, pathlib
+          ok = pathlib.Path("/tmp/commit.txt").exists()
+          cuerpo = {"id": os.environ["CAMBIO_ID"], "ok": ok, "ejecucion": os.environ["EJECUCION"]}
+          if ok:
+              cuerpo["commit"] = pathlib.Path("/tmp/commit.txt").read_text().strip()
+          else:
+              cuerpo["error"] = ("Las pruebas fallaron al unir el cambio con main de hoy." if os.environ.get("VERIFICAR") != "success"
+                                 else "No se pudo subir a las ramas (revisa la ejecución).")
+          json.dump(cuerpo, open("/tmp/aviso.json", "w"))
+          PY
+          python oficina/avisar.py /api/oficina/cambio-aplicado /tmp/aviso.json
+
+  # Rechazado: solo se borra la rama.
+  borrar:
+    if: github.event.action == 'oficina-cambio-aplicar' && github.event.client_payload.cambio.modo == 'borrar'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: git push origin --delete "$RAMA" || true
