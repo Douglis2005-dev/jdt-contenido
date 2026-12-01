@@ -1,0 +1,24 @@
+{
+  "base": "2026-12-01-1207-cuidado-apps-meta-pauta",
+  "video": "videos/2026-12-01-1207-cuidado-apps-meta-pauta.mp4",
+  "guion": "videos/2026-12-01-1207-cuidado-apps-meta-pauta.json",
+  "banner": "banners/2026-12-01-1207-cuidado-apps-meta-pauta.png",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 25.9,
+  "archivos": [
+    "banners/2026-12-01-1207-cuidado-apps-meta-pauta.caption.txt",
+    "banners/2026-12-01-1207-cuidado-apps-meta-pauta.json",
+    "banners/2026-12-01-1207-cuidado-apps-meta-pauta.png",
+    "borradores/2026-12-01-1207-cuidado-apps-meta-pauta.md",
+    "videos/2026-12-01-1207-cuidado-apps-meta-pauta.caption.txt",
+    "videos/2026-12-01-1207-cuidado-apps-meta-pauta.json",
+    "videos/2026-12-01-1207-cuidado-apps-meta-pauta.mp3",
+    "videos/2026-12-01-1207-cuidado-apps-meta-pauta.mp4"
+  ],
+  "propuesta": "g3hFog96zWyzULARDbuq"
+}
