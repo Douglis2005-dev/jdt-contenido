@@ -18,7 +18,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 ARCHIVOS = {
     "render_video.py", "render_banner_html.py", "render_banner.py", "estilos.py", "iconos.py", "caption.py",
-    "sincronia.py", "oficina_render.py", "calidad.py", "mezcla.py", "musica.py",
+    "sincronia.py", "oficina_render.py", "voz_local.py", "calidad.py", "mezcla.py", "musica.py",
 }
 PRUEBA = re.compile(r"^tests/test_[a-z0-9_]+\.py$")
 
