@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-01-0612-reglas-ia-con-revision-humana",
+  "video": "videos/2026-12-01-0612-reglas-ia-con-revision-humana.mp4",
+  "guion": "videos/2026-12-01-0612-reglas-ia-con-revision-humana.json",
+  "banner": "banners/2026-12-01-0612-reglas-ia-con-revision-humana.png",
+  "voz": {
+    "motor": "elevenlabs",
+    "voz": "Juan",
+    "voice_id": "rX5fO2VkGJYiYGyfqt8r"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "editorial",
+  "duracion_s": 22.56,
+  "archivos": [
+    "banners/2026-12-01-0612-reglas-ia-con-revision-humana.caption.txt",
+    "banners/2026-12-01-0612-reglas-ia-con-revision-humana.json",
+    "banners/2026-12-01-0612-reglas-ia-con-revision-humana.png",
+    "borradores/2026-12-01-0612-reglas-ia-con-revision-humana.md",
+    "videos/2026-12-01-0612-reglas-ia-con-revision-humana.caption.txt",
+    "videos/2026-12-01-0612-reglas-ia-con-revision-humana.json",
+    "videos/2026-12-01-0612-reglas-ia-con-revision-humana.mp3",
+    "videos/2026-12-01-0612-reglas-ia-con-revision-humana.mp4"
+  ],
+  "propuesta": "IvZThyl5O9kDm5tvfi9G"
+}

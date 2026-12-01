@@ -1,0 +1,116 @@
+{
+  "concepto": "3 reglas para IA con control humano",
+  "escenas": [
+    {
+      "lineas": [
+        "> alerta",
+        "pedido erróneo"
+      ],
+      "look": "amarillo",
+      "tipo": "terminal",
+      "titulo": "ia@empresa",
+      "voz": "¡Alerta! IA envió datos sin revisión, riesgo real.",
+      "duracion": 4.24
+    },
+    {
+      "frases": [
+        "Limita.",
+        "Revisa.",
+        "Registra."
+      ],
+      "look": "azul",
+      "tipo": "palabras",
+      "voz": "Limita, revisa, registra: control total.",
+      "duracion": 3.44
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "candado",
+          "tam": 30,
+          "x": 20,
+          "y": 30
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "1. Limita decisiones",
+          "x": 50,
+          "y": 30
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "check",
+          "tam": 30,
+          "x": 20,
+          "y": 50
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "2. Revisa al toque",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "documento",
+          "tam": 30,
+          "x": 20,
+          "y": 70
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "3. Registra cambios",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "look": "amarillo",
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Tres reglas clave: límites claros, revisión al instante y bitácora de cambios.",
+      "duracion": 5.173
+    },
+    {
+      "etiqueta": "Sin que *nadie* pierda control",
+      "look": "amarillo",
+      "tipo": "contador",
+      "unidad": "monitor",
+      "valor": "24/7",
+      "voz": "Vigilancia 24/7, sin que nadie pierda control.",
+      "duracion": 3.587
+    },
+    {
+      "look": "amarillo",
+      "palabras": [
+        "LÍMITES",
+        "REVISIÓN",
+        "BITÁCORA"
+      ],
+      "tipo": "marquesina",
+      "voz": "Límites, revisión, bitácora: IA bajo control.",
+      "duracion": 3.72
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 2.4
+    }
+  ],
+  "formato": "lista",
+  "produccion": "look amarillo",
+  "salida": "videos/2026-12-01-0612-reglas-ia-con-revision-humana.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-01-0612-reglas-ia-con-revision-humana.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "elevenlabs"
+}
