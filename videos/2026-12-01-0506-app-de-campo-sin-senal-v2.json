@@ -1,0 +1,166 @@
+{
+ "salida": "videos/2026-12-01-0506-app-de-campo-sin-senal-v2.mp4",
+ "formato": "Reel vertical ~22 s tipo útil: POV de un técnico en un sótano sin señal; subtítulos cinéticos gigantes palabra por palabra y checklist de 3 preguntas antes de pagar una app de campo.",
+ "concepto": "POV: eres el técnico en un sótano, sin una barra de señal, y tu app dice «Error». Tres preguntas que salvan la visita antes de pagar una app de campo: ¿funciona sin señal?, ¿sincroniza sola?, ¿la oficina lo ve todo? La app a medida de JDT es el atajo.",
+ "produccion": "Tipografía cinética como protagonista (palabras de 150 a 200 px que entran al ritmo de la voz, palabra clave amarilla) sobre un teléfono en pantalla real; fondo azul marino sobrio; un solo glitch en el «Error» del gancho; apoyo motion modular (etiqueta de sección + tarjeta de dato) en las tres preguntas; un destello único al revelar JDT; el logo entra con fundido suave y desenfoque que se aclara.",
+ "fuente": "marca.md",
+ "url": "jdt:app-de-campo-sin-internet",
+ "titulo": "Tu equipo en campo necesita trabajar donde no hay señal",
+ "tema": "Plan B de JDT: apps móviles para equipos en campo, tipo útil, sin cifras (mejora v2)",
+ "tendencias": {
+  "video": "tipografia-cinetica",
+  "apoyo": "motion-modular",
+  "gancho": "pov",
+  "ritmo": "rapido",
+  "banner": "terminal-ui",
+  "pulso": "2026-12-01: dos búsquedas solo devolvieron títulos (metricool.com/es/tendencias-instagram; marketing4ecommerce.net/que-funciona-en-instagram-en-2026; influencers-time.com kinetic typography; 90seconds.com 2026-b2b-video-marketing-trends). Señal débil: subtítulos cinéticos grandes para ver sin sonido, UI en acción, menos hashtags. Aplicación: subtítulos gigantes palabra a palabra sobre un móvil.",
+  "fuentes": [
+   "https://metricool.com/es/tendencias-instagram/",
+   "https://www.influencers-time.com/kinetic-typography-boost-video-retention-on-tiktok-and-reels/"
+  ]
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "texto": "POV: sótano. *Sin señal.*",
+   "voz": "POV: estás en un sótano, sin señal, y tu app dice... ERROR.",
+   "duracion": 4.464
+  },
+  {
+   "tipo": "titular",
+   "texto": "Una app que se cae *no sirve*",
+   "voz": "Una app de campo que se cae donde trabajas no sirve. Pregunta tres cosas.",
+   "duracion": 4.929
+  },
+  {
+   "tipo": "titular",
+   "texto": "1. ¿Sin *señal*? 2. ¿*Sola*? 3. ¿*Todo visible*?",
+   "voz": "UNO: ¿funciona sin internet? DOS: ¿sincroniza sola? TRES: ¿la oficina lo ve todo?",
+   "duracion": 5.875
+  },
+  {
+   "tipo": "titular",
+   "texto": "JDT: apps móviles *a tu medida*",
+   "voz": "¿La quieres a tu medida? En JDT TECHNOLOGICS hacemos apps móviles. ¡Guárdalo!",
+   "duracion": 5.174
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Hablemos de tu proyecto.",
+   "subtexto": "@technologicsjdt",
+   "voz": "Hablemos de tu proyecto.",
+   "duracion": 3.4
+  }
+ ],
+ "audio": "videos/2026-12-01-0506-app-de-campo-sin-senal-v2.mp3",
+ "sincronia": "exacta",
+ "voz_motor": "local",
+ "tiempos": {
+  "inicios": [
+   0.0,
+   4.65,
+   9.58,
+   15.46,
+   20.63
+  ],
+  "retardo": 0.3,
+  "duracion": 23.2
+ },
+ "direccion": {
+  "hook": "«POV: ESTÁS EN UN SÓTANO» gigante en el cuadro 0 sobre un teléfono sin señal (barras casi vacías, «SIN SEÑAL»)",
+  "payoff": "Tres preguntas resueltas en pantalla (sin internet, sincroniza sola, la oficina lo ve) y JDT TECHNOLOGICS como la app móvil a medida, guárdalo y CTA",
+  "familias": [
+   "motion-graphics",
+   "vfx-tracking",
+   "mixed-media"
+  ],
+  "hipotesis": "Subtítulos cinéticos gigantes y un teléfono en pantalla que demuestra cada pregunta deberían sostener la lectura sin sonido y aumentar guardados y % visto frente al zine v1; contrastar con retencionMediaSeg y guardados.",
+  "beats": [
+   {
+    "inicio": 0,
+    "fin": 2.5,
+    "funcion": "hook",
+    "familia": "motion-graphics",
+    "visual": "«POV: ESTÁS EN UN SÓTANO» gigante desde el cuadro 0; el teléfono ya muestra «SIN SEÑAL» con las barras casi vacías"
+   },
+   {
+    "inicio": 2.5,
+    "fin": 3.5,
+    "funcion": "tension",
+    "familia": "motion-graphics",
+    "visual": "«SIN SEÑAL» gigante; el teléfono muestra «SIN SEÑAL»"
+   },
+   {
+    "inicio": 3.5,
+    "fin": 4.65,
+    "funcion": "tension",
+    "familia": "vfx-tracking",
+    "visual": "Tarjeta amarilla «ERROR · SIN CONEXIÓN» con un solo glitch y vibración del teléfono"
+   },
+   {
+    "inicio": 4.65,
+    "fin": 7.2,
+    "funcion": "contexto",
+    "familia": "motion-graphics",
+    "visual": "El teléfono se cae e inclina mientras «UNA APP DE CAMPO QUE SE CAE» golpea palabra a palabra"
+   },
+   {
+    "inicio": 7.2,
+    "fin": 9.58,
+    "funcion": "giro",
+    "familia": "motion-graphics",
+    "visual": "«NO SIRVE» subrayado en amarillo y entran las 3 píldoras del checklist"
+   },
+   {
+    "inicio": 9.58,
+    "fin": 11.7,
+    "funcion": "demostracion",
+    "familia": "vfx-tracking",
+    "visual": "Pregunta 1: el formulario se llena sin señal y marca «✓ GUARDADO en el celular»"
+   },
+   {
+    "inicio": 11.7,
+    "fin": 13.3,
+    "funcion": "recompensa",
+    "familia": "vfx-tracking",
+    "visual": "Pregunta 2: vuelven las barras, anillo de sincronización y «✓ SINCRONIZADO»"
+   },
+   {
+    "inicio": 13.3,
+    "fin": 15.46,
+    "funcion": "recompensa",
+    "familia": "vfx-tracking",
+    "visual": "Pregunta 3: el teléfono se desliza y el panel de la oficina recibe 3 visitas con check"
+   },
+   {
+    "inicio": 15.46,
+    "fin": 17.0,
+    "funcion": "contexto",
+    "familia": "motion-graphics",
+    "visual": "«¿LA QUIERES A TU MEDIDA?» en tipografía cinética"
+   },
+   {
+    "inicio": 17.0,
+    "fin": 19.3,
+    "funcion": "payoff",
+    "familia": "motion-graphics",
+    "visual": "Un solo destello y placa «JDT TECHNOLOGICS · Apps móviles a tu medida» con 3 checks: SIN SEÑAL · SINCRONIZA SOLA · TODO VISIBLE"
+   },
+   {
+    "inicio": 19.3,
+    "fin": 20.63,
+    "funcion": "payoff",
+    "familia": "mixed-media",
+    "visual": "Marcador amarillo y «¡Guárdalo!» «para tu próxima cotización»"
+   },
+   {
+    "inicio": 20.63,
+    "fin": 23.2,
+    "funcion": "cierre",
+    "familia": "motion-graphics",
+    "visual": "Logo JDT con fundido y desenfoque que se aclara; «Hablemos de tu proyecto.» y @technologicsjdt"
+   }
+  ]
+ },
+ "validacion": "corregido: gancho legible desde t=0 (POV + sótano + teléfono sin señal), chip 3 igual a la píldora y escalonado, letra de chips a 32 px (Opus, nota interna 9)"
+}

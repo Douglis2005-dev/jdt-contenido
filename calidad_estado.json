@@ -31,13 +31,19 @@
     "2026-11-29-0909-pagina-que-no-convierte": 8.0,
     "2026-11-29-1208-copiar-y-pegar-entre-sistemas": 8.0,
     "2026-11-29-1510-web-con-fecha-de-vencimiento": 8.0,
-    "2026-11-30-0506-app-de-campo-sin-senal": 8.0
+    "2026-11-30-0506-app-de-campo-sin-senal": 8.0,
+    "2026-12-01-0506-app-de-campo-sin-senal-v2": 9.0
   },
   "revisados": {
     "2026-11-25-0606-cotizar-a-mano": {
       "nueva_version": "2026-11-26-0307-cotizar-a-mano-v2",
       "fecha": "2026-11-26",
       "cambio": "Se rehizo el Reel (nunca se renderizó) y el banner con estilos distintos; concepto de vidrio que se empaña y cotizador a medida; burbuja del cliente y fila TOTAL."
+    },
+    "2026-11-30-0506-app-de-campo-sin-senal": {
+      "nueva_version": "2026-12-01-0506-app-de-campo-sin-senal-v2",
+      "fecha": "2026-12-01",
+      "cambio": "Concepto POV nuevo, subtítulos cinéticos de 120-200 px, logo con fundido y desenfoque; estilo tipografía cinética en lugar de zine"
     }
   }
 }

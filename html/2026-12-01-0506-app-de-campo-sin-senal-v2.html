@@ -1,0 +1,199 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="jdt.css"><script src="jdt.js"></script>
+<style>
+  .abs { position:absolute; }
+  #sub { position:absolute; left:40px; right:40px; top:1130px; height:420px; text-align:center; font-weight:900; letter-spacing:-0.03em; line-height:1.0; z-index:5; display:flex; align-items:center; justify-content:center; }
+  #ph { position:absolute; left:330px; top:230px; width:420px; height:800px; border-radius:60px; background:#0D1230; border:5px solid #2A3460; box-shadow:0 40px 100px rgba(0,0,0,.55); overflow:hidden; z-index:3; transform-origin:50% 50%; }
+  #ph .notch { position:absolute; left:150px; top:14px; width:120px; height:26px; border-radius:14px; background:#0A0E27; }
+  #ph .bars i { position:absolute; bottom:0; width:12px; border-radius:3px; }
+  #pcont { position:absolute; left:0; right:0; top:90px; bottom:0; }
+  .card { position:absolute; left:28px; width:364px; height:84px; border-radius:20px; background:#131A3A; border:2px solid #2A3460; }
+  .card b { position:absolute; left:22px; top:14px; font-size:26px; font-weight:800; color:#FFFFFF; }
+  .card s { position:absolute; left:22px; top:50px; font-size:18px; text-decoration:none; color:#94A3B8; font-family:"DejaVu Sans Mono",monospace; letter-spacing:.08em; }
+  .card em { position:absolute; right:20px; top:20px; width:44px; height:44px; border-radius:50%; border:3px solid #94A3B8; font-style:normal; text-align:center; line-height:38px; font-size:28px; font-weight:900; color:#0A0E27; }
+  .pill { position:absolute; top:130px; height:76px; border-radius:38px; border:3px solid #2A3460; background:#131A3A; color:#94A3B8; font-family:"DejaVu Sans Mono",monospace; font-size:25px; font-weight:700; letter-spacing:.06em; line-height:70px; text-align:center; z-index:4; }
+  #mon { position:absolute; left:545px; top:330px; width:490px; height:560px; border-radius:30px; background:#131A3A; border:4px solid #2A3460; z-index:3; box-shadow:0 40px 100px rgba(0,0,0,.5); overflow:hidden; }
+  .vsec { position:absolute; left:0; right:0; text-align:center; }
+</style></head>
+<body>
+<div id="e0" class="capa" style="z-index:0"></div>
+
+<div id="pills"></div>
+<div id="piso" class="abs mono" style="left:0;right:0;top:140px;text-align:center;font-size:34px;color:#FACC15;z-index:4">PISO −1 · SÓTANO</div>
+
+<div id="ph"><div class="notch"></div>
+  <div class="abs mono" style="left:34px;top:14px;font-size:20px;letter-spacing:.05em;color:#FFFFFF">9:41</div>
+  <div class="bars abs" style="right:36px;top:18px;width:70px;height:34px"><i style="left:0;height:10px"></i><i style="left:19px;height:18px"></i><i style="left:38px;height:26px"></i><i style="left:57px;height:34px"></i></div>
+  <div id="pcont"></div>
+</div>
+<div id="mon">
+  <div class="abs mono" style="left:30px;top:24px;font-size:22px;color:#FACC15">OFICINA · PANEL</div>
+  <div id="mrows"></div>
+</div>
+
+<div id="sub"></div>
+<div id="strike" class="abs" style="left:230px;top:1330px;width:620px;height:14px;background:#FACC15;border-radius:7px;z-index:6;transform-origin:0 50%;transform:scaleX(0)"></div>
+
+<div id="plate" class="abs" style="left:0;right:0;top:600px;z-index:4;opacity:0">
+  <div id="pl1" class="vsec titulo" style="top:0;font-size:104px;letter-spacing:.02em">JDT<br>TECHNOLOGICS</div>
+  <div id="pl2" class="vsec titulo clave" style="top:300px;font-size:76px">Apps móviles a tu medida</div>
+  <div id="chips" class="vsec" style="top:480px"></div>
+</div>
+<div id="guarda" class="abs" style="left:0;right:0;top:650px;z-index:5;opacity:0;text-align:center">
+  <div id="bm" style="display:inline-block;width:150px;height:210px;background:#FACC15;clip-path:polygon(0 0,100% 0,100% 100%,50% 76%,0 100%);margin-bottom:30px"></div>
+  <div id="gt" class="titulo" style="font-size:150px">¡<span class="clave">Guárdalo</span>!</div>
+  <div class="vsec mono" style="position:relative;margin-top:26px;font-size:34px;color:#94A3B8">PARA TU PRÓXIMA COTIZACIÓN</div>
+</div>
+<div id="cierre" class="capa" style="z-index:6;opacity:0;background:#0A0E27">
+  <img id="logo" src="../recursos/logo.jpeg" style="position:absolute;left:340px;top:420px;width:400px;border-radius:84px">
+  <div id="c1" class="vsec titulo" style="top:930px;font-size:112px">Hablemos<br>de tu <span class="oro">proyecto</span></div>
+  <div id="c2" class="vsec" style="top:1330px"><span class="pildora">@technologicsjdt</span></div>
+</div>
+<div id="fl" class="capa" style="background:#fff;opacity:0;z-index:9"></div>
+
+<script>
+const {seg, E, clamp, lerp} = JDT; const $ = id => document.getElementById(id);
+window.DURACION = 23.2;
+const bg = JDT.lienzo(0);
+const FOND = (t) => {
+  bg.fillStyle = "#0A0E27"; bg.fillRect(0, 0, JDT.W, JDT.H);
+  [[.15, .2, 800, "42,52,96", .55], [.9, .6, 900, "250,204,21", .07], [.4, 1, 900, "42,52,96", .5]].forEach(([x, y, r, c, a], i) => {
+    const cx = JDT.W * x + Math.sin(t * .25 + i * 2) * 60, cy = JDT.H * y + Math.cos(t * .2 + i) * 70, g = bg.createRadialGradient(cx, cy, 0, cx, cy, r);
+    g.addColorStop(0, `rgba(${c},${a})`); g.addColorStop(1, `rgba(${c},0)`); bg.fillStyle = g; bg.fillRect(0, 0, JDT.W, JDT.H);
+  });
+  bg.fillStyle = "rgba(255,255,255,.05)";
+  for (let x = 30; x < JDT.W; x += 60) for (let y = 30; y < JDT.H; y += 60) bg.fillRect(x, y, 3, 3);
+};
+document.getElementById("e0").remove();
+
+/* ---- pildoras de checklist (modulo de seccion) ---- */
+const PIL = [["1 · SIN INTERNET", 40, 310], ["2 · SINCRONIZA", 365, 300], ["3 · TODO VISIBLE", 690, 350]];
+$("pills").innerHTML = PIL.map(([tx, l, w], i) => `<div class="pill" id="pl${i}" style="left:${l}px;width:${w}px;opacity:0">${tx}</div>`).join("");
+
+/* ---- subtitulos cineticos: [inicio, fin, html, tamano] ---- */
+const CH = [
+  [0, 2.5, "POV: ESTÁS EN UN<br>*SÓTANO*", 140], [2.5, 3.5, "SIN<br>*SEÑAL*", 190], [3.5, 4.65, "¡*ERROR*!", 200],
+  [4.65, 6.0, "UNA APP<br>DE *CAMPO*", 150], [6.0, 7.2, "QUE SE<br>*CAE*", 190], [7.2, 8.2, "NO<br>*SIRVE*", 190], [8.2, 9.58, "*3*<br>PREGUNTAS", 160],
+  [9.58, 11.7, "*1* ¿SIN<br>INTERNET?", 160], [11.7, 13.3, "*2* ¿SINCRONIZA<br>SOLA?", 130], [13.3, 15.46, "*3* ¿LA OFICINA<br>LO VE TODO?", 120],
+  [15.46, 17.0, "¿LA QUIERES<br>*A TU MEDIDA*?", 124]
+];
+const html = s => s.replace(/\*([^*]+)\*/g, '<span class="clave">$1</span>');
+let chAct = -1;
+function subs(t) {
+  const i = CH.findIndex(([a, b]) => t >= a && t < b), el = $("sub");
+  if (i < 0) { el.style.opacity = 0; chAct = -1; return; }
+  const [a, b, tx, fs] = CH[i];
+  if (i !== chAct) { el.innerHTML = "<div>" + html(tx) + "</div>"; el.style.fontSize = fs + "px"; chAct = i; }
+  const k = i === 0 ? 1 : seg(t, a, a + .28, "outBack"), sal = 1 - seg(t, b - .1, b, "lineal");
+  el.style.opacity = clamp(k * 1.6) * sal; el.style.transform = `translateY(${lerp(50, 0, k)}px) scale(${lerp(.82, 1, k)})`;
+}
+
+/* ---- contenido del telefono por modo ---- */
+let modo = "";
+function setModo(m) {
+  if (m === modo) return; modo = m; const c = $("pcont");
+  if (m === "lista") c.innerHTML = '<div class="abs titulo" style="left:30px;top:6px;font-size:36px">Visitas de hoy</div>' +
+    [["Cliente A", "ORDEN 0412"], ["Cliente B", "ORDEN 0413"], ["Cliente C", "ORDEN 0414"]].map(([a, b], i) => `<div class="card" style="top:${80 + i * 104}px"><b>${a}</b><s>${b}</s><em></em></div>`).join("") +
+    '<div class="abs mono" id="wifi" style="left:0;right:0;top:470px;text-align:center;font-size:24px;color:#94A3B8">CARGANDO…</div>';
+  if (m === "error") c.innerHTML = '<div id="err" class="abs" style="left:24px;right:24px;top:90px;height:420px;border-radius:30px;background:#FACC15;color:#0A0E27;text-align:center">' +
+    '<div class="titulo" style="font-size:44px;margin-top:62px;letter-spacing:.02em">⚠ ERROR</div><div class="titulo" style="font-size:62px;margin-top:30px;line-height:1.1">SIN<br>CONEXIÓN</div></div>' +
+    '<div class="abs mono" style="left:0;right:0;top:560px;text-align:center;font-size:22px;color:#94A3B8">NO SE PUDO GUARDAR</div>';
+  if (m === "guardado") c.innerHTML = '<div class="abs titulo" style="left:30px;top:6px;font-size:34px">Orden 0412</div>' +
+    ["Cliente", "Trabajo hecho", "Firma"].map((x, i) => `<div class="abs mono" style="left:30px;top:${86 + i * 112}px;font-size:19px">${x}</div><div class="abs" style="left:30px;top:${116 + i * 112}px;width:360px;height:52px;border-radius:14px;background:#131A3A;border:2px solid #2A3460"><div id="f${i}" class="abs" style="left:14px;top:14px;height:20px;border-radius:6px;background:#94A3B8;width:0"></div></div>`).join("") +
+    '<div id="ok1" class="abs" style="left:30px;top:440px;width:360px;height:100px;border-radius:24px;background:#FACC15;color:#0A0E27;text-align:center;opacity:0"><div class="titulo" style="font-size:34px;margin-top:14px">✓ GUARDADO</div><div class="mono" style="font-size:17px;color:#0A0E27;letter-spacing:.08em;margin-top:4px">EN EL CELULAR</div></div>' +
+    '<div class="abs mono" id="off" style="left:30px;top:570px;font-size:21px;color:#94A3B8">⌀ SIN SEÑAL · SIGUE FUNCIONANDO</div>';
+  if (m === "sync") c.innerHTML = '<div class="abs titulo" style="left:30px;top:6px;font-size:34px">Sincronizando</div>' +
+    '<div id="nube" class="abs" style="left:110px;top:120px;width:200px;height:200px;border-radius:50%;border:12px solid #2A3460;border-top-color:#FACC15"></div>' +
+    '<div id="pct" class="abs titulo" style="left:0;right:0;top:170px;text-align:center;font-size:76px"></div>' +
+    '<div id="ok2" class="abs" style="left:30px;top:400px;width:360px;height:100px;border-radius:24px;background:#FACC15;color:#0A0E27;text-align:center;opacity:0"><div class="titulo" style="font-size:34px;margin-top:14px">✓ SINCRONIZADO</div><div class="mono" style="font-size:17px;color:#0A0E27;letter-spacing:.08em;margin-top:4px">SOLO, SIN TOCAR NADA</div></div>';
+  if (m === "mini") c.innerHTML = '<div class="abs titulo" style="left:30px;top:6px;font-size:34px">Enviado ✓</div>' + [0, 1, 2].map(i => `<div class="card" style="top:${80 + i * 104}px"><b>Visita ${i + 1}</b><s>ENVIADA</s><em style="background:#FACC15;border-color:#FACC15">✓</em></div>`).join("");
+}
+function bars(n) { document.querySelectorAll(".bars i").forEach((el, i) => el.style.background = i < n ? "#FFFFFF" : "#2A3460"); }
+function pill(i, act, vis) { const e = $("pl" + i); e.style.opacity = vis; e.style.background = act ? "#FACC15" : "#131A3A"; e.style.color = act ? "#0A0E27" : "#94A3B8"; e.style.borderColor = act ? "#FACC15" : "#2A3460"; }
+
+/* ---- monitor de oficina ---- */
+$("mrows").innerHTML = [0, 1, 2].map(i => `<div class="abs" style="left:30px;top:${100 + i * 140}px;width:430px;height:110px;border-radius:22px;background:#0D1230;border:2px solid #2A3460" id="mr${i}"><div class="titulo" style="position:absolute;left:24px;top:20px;font-size:32px">Visita ${i + 1}</div><div class="mono" style="position:absolute;left:24px;top:68px;font-size:17px;letter-spacing:.08em">RECIBIDA EN VIVO</div><div id="mc${i}" class="abs" style="right:24px;top:28px;width:54px;height:54px;border-radius:50%;background:#FACC15;color:#0A0E27;text-align:center;line-height:54px;font-size:34px;font-weight:900;opacity:0">✓</div></div>`).join("");
+const dentro = (t, a, b) => t >= a && t < b;
+
+window.render = (t) => {
+  FOND(t); subs(t);
+  /* ---- estados de visibilidad ---- */
+  const verPh = t < 8.2 || dentro(t, 9.58, 15.46);
+  $("ph").style.display = verPh ? "block" : "none";
+  $("piso").style.opacity = 1 - seg(t, 4.3, 4.65, "lineal");
+  $("piso").style.display = t < 4.65 ? "block" : "none";
+  $("mon").style.display = dentro(t, 13.3, 15.46) ? "block" : "none";
+
+  /* ---- S1: telefono, senal que cae, error con UN glitch ---- */
+  if (t < 4.65) {
+    if (t < 3.0) setModo("lista"); else setModo("error");
+    const caida = t < .3 ? 1 : 0; bars(clamp(caida, 0, 4));
+    const w = $("wifi"); if (w) { w.textContent = t < 0.3 ? "SIN SEÑAL" : "SIN SEÑAL"; w.style.color = "#FACC15"; }
+    document.querySelectorAll("#pcont .card em").forEach((e, i) => { e.style.background = "transparent"; });
+    let ox = 0, oy = 0, rz = 0;
+    if (t > 3.0) { const k = seg(t, 3.0, 3.35, "outBack"); $("err").style.transform = `scale(${lerp(.7, 1, k)})`; $("err").style.opacity = clamp(k * 2); }
+    if (dentro(t, 3.5, 3.9)) JDT.glitch($("err"), 1 - (t - 3.5) / .4, Math.floor(t * 30)); else if (t > 3.9) { $("err").style.clipPath = ""; $("err").style.filter = "none"; }
+    if (t > 3.5 && t < 4.0) ox = Math.sin(t * 90) * 8 * (1 - (t - 3.5) / .5);
+    if (t > 4.0) rz = 6 * seg(t, 4.0, 4.65, "inOutCubic");
+    $("ph").style.transform = `translate(${ox}px,${t > 4 ? 80 * seg(t, 4, 4.65, "inOutCubic") : 0}px) rotate(${rz}deg) scale(${t < .4 ? lerp(1.08, 1, seg(t, 0, .4)) : 1})`;
+  }
+  /* ---- S2: el telefono se cae, "NO SIRVE" tachado, aparecen las 3 preguntas ---- */
+  if (dentro(t, 4.65, 9.58)) {
+    setModo("error"); bars(0);
+    const k = seg(t, 4.65, 6.4, "inOutCubic");
+    $("ph").style.transform = `translate(${lerp(0, 120, k)}px,${lerp(80, 520, k)}px) rotate(${lerp(6, 24, k)}deg) scale(${lerp(1, .8, k)})`;
+    $("ph").style.opacity = 1 - seg(t, 6.6, 7.6, "lineal");
+    $("err").style.clipPath = ""; $("err").style.transform = "none";
+  } else $("ph").style.opacity = 1;
+  $("strike").style.transform = `scaleX(${dentro(t, 7.2, 8.2) ? seg(t, 7.3, 7.7, "outExpo") : 0})`;
+  $("strike").style.top = "1545px"; $("strike").style.left = "250px"; $("strike").style.width = "580px";
+  $("strike").style.opacity = dentro(t, 7.2, 8.2) ? 1 - seg(t, 8.0, 8.2, "lineal") : 0;
+
+  /* ---- pildoras ---- */
+  const pv = i => { const a = 8.2 + i * .25; return t < a ? 0 : t < 15.3 ? seg(t, a, a + .4, "outBack") : 1 - seg(t, 15.3, 15.6, "lineal"); };
+  const act = [dentro(t, 9.58, 11.7), dentro(t, 11.7, 13.3), dentro(t, 13.3, 15.5)];
+  const hecho = [t >= 11.7, t >= 13.3, t >= 15.5];
+  PIL.forEach((_, i) => { $("pl" + i).style.display = (t < 8.2 || t > 15.7) ? "none" : "block"; pill(i, act[i], clamp(pv(i), 0, 1)); $("pl" + i).style.transform = `translateY(${lerp(-30, 0, clamp(pv(i)))}px)`; if (hecho[i] && !act[i]) { $("pl" + i).style.background = "#131A3A"; $("pl" + i).style.color = "#FACC15"; $("pl" + i).style.borderColor = "#FACC15"; } });
+
+  /* ---- S3a: sin internet, guarda en el celular ---- */
+  if (dentro(t, 9.58, 11.7)) {
+    setModo("guardado"); bars(0);
+    $("ph").style.transform = `translate(${lerp(40, 0, seg(t, 9.58, 10.1))}px,${lerp(80, 40, seg(t, 9.58, 10.1))}px) scale(${lerp(.95, 1, seg(t, 9.58, 10.1))})`;
+    [0, 1, 2].forEach(i => { $("f" + i).style.width = 300 * seg(t, 9.9 + i * .5, 10.35 + i * .5, "outQuart") + "px"; });
+    $("ok1").style.opacity = seg(t, 11.2, 11.4, "lineal"); $("ok1").style.transform = `scale(${lerp(.9, 1, seg(t, 11.2, 11.5, "outBack"))})`;
+  }
+  /* ---- S3b: vuelve la senal, sincroniza sola ---- */
+  if (dentro(t, 11.7, 13.3)) {
+    setModo("sync"); const n = Math.min(4, 1 + Math.floor((t - 11.7) / .22)); bars(n);
+    $("ph").style.transform = "translate(0px,40px)";
+    const p = seg(t, 11.85, 12.9, "inOutCubic"); $("nube").style.transform = `rotate(${(t - 11.7) * 540}deg)`; $("nube").style.opacity = 1 - seg(t, 12.9, 13.1, "lineal");
+    $("pct").textContent = p < 1 ? Math.round(p * 100) + "%" : "✓"; $("pct").style.color = p < 1 ? "#FFFFFF" : "#FACC15";
+    $("ok2").style.opacity = seg(t, 12.95, 13.15, "lineal"); $("ok2").style.transform = `scale(${lerp(.9, 1, seg(t, 12.95, 13.3, "outBack"))})`;
+  }
+  /* ---- S3c: la oficina lo ve todo ---- */
+  if (dentro(t, 13.3, 15.46)) {
+    setModo("mini"); bars(4);
+    const k = seg(t, 13.3, 13.9, "inOutCubic"); $("ph").style.transform = `translate(${lerp(0, -300, k)}px,${lerp(40, 90, k)}px) scale(${lerp(1, .74, k)})`;
+    $("mon").style.transform = `translateX(${lerp(520, 0, seg(t, 13.35, 14.0, "outExpo"))}px)`;
+    [0, 1, 2].forEach(i => { const q = seg(t, 13.8 + i * .45, 14.1 + i * .45, "outBack"); $("mc" + i).style.opacity = clamp(q * 2); $("mc" + i).style.transform = `scale(${q})`; });
+  }
+  /* ---- S4: a tu medida -> placa JDT -> guardalo ---- */
+  const placa = seg(t, 17.0, 17.5, "outExpo") * (1 - seg(t, 19.1, 19.3, "lineal"));
+  $("plate").style.opacity = placa;
+  if (t >= 17.0 && t < 19.4) {
+    $("pl1").style.transform = `translateY(${lerp(60, 0, seg(t, 17.0, 17.6))}px)`; JDT.revelar($("pl1"), seg(t, 17.0, 17.6, "outExpo"));
+    $("pl2").style.opacity = seg(t, 17.6, 18.0, "lineal");
+    $("chips").innerHTML = ["SIN SEÑAL", "SINCRONIZA SOLA", "TODO VISIBLE"].map((x, i) => `<span class="mono" style="display:inline-block;margin:8px 6px;padding:12px 20px;border-radius:30px;border:3px solid #FACC15;color:#FACC15;font-size:32px;opacity:${seg(t, 18.0 + i * .15, 18.25 + i * .15, "lineal")}">✓ ${x}</span>`).join("");
+  }
+  const gu = seg(t, 19.3, 19.7, "outBack") * (1 - seg(t, 20.45, 20.63, "lineal"));
+  $("guarda").style.opacity = clamp(gu * 2); $("guarda").style.transform = `scale(${lerp(.8, 1, clamp(gu))})`;
+  /* ---- S5: cierre con logo suave ---- */
+  const c0 = 20.63, ck = seg(t, c0, c0 + .9, "outQuart");
+  $("cierre").style.opacity = ck;
+  $("logo").style.filter = `blur(${lerp(14, 0, ck)}px)`; $("logo").style.transform = `scale(${lerp(.9, 1, ck)})`;
+  $("c1").style.opacity = seg(t, c0 + .5, c0 + 1.1, "lineal"); $("c1").style.transform = `translateY(${lerp(40, 0, seg(t, c0 + .5, c0 + 1.2))}px)`;
+  $("c2").style.opacity = seg(t, c0 + 1.0, c0 + 1.5, "lineal");
+  /* ---- un solo destello: al revelar JDT ---- */
+  JDT.flash($("fl"), t > 17.0 && t < 17.25 ? .75 * (1 - (t - 17.0) / .25) : 0);
+};
+</script></body></html>
