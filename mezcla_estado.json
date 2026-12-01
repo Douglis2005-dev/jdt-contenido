@@ -28,5 +28,10 @@
     "id": "2026-12-01-1508-portal-clientes-seguimiento-pedidos",
     "tipo": "venta",
     "fecha": "2026-12-01T20:58:10.823860+00:00"
+  },
+  {
+    "id": "2026-12-01-1810-ia-revision-humana",
+    "tipo": "util",
+    "fecha": "2026-12-01T23:17:56.526700+00:00"
   }
 ]
