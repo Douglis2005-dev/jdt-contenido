@@ -61,6 +61,11 @@ def letras(s):
     return max(1, len(re.sub(r"[^\wáéíóúñü]", "", s, flags=re.I)))
 
 
+def limpiar_acentos_voz(texto):
+    # Normaliza la 'i' acentuada erronea u otros detalles segun pedido local
+    return texto.replace("í a ", "ia ").replace("í-a", "ia")
+
+
 def norm(w):
     return re.sub(r"[^\wáéíóúñü]", "", w.lower())
 
