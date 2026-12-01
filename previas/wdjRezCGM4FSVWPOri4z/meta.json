@@ -1,25 +1,24 @@
 {
-  "base": "2026-11-30-2115-ia-revision-humana",
-  "video": "videos/2026-11-30-2115-ia-revision-humana.mp4",
-  "guion": "videos/2026-11-30-2115-ia-revision-humana.json",
-  "banner": "banners/2026-11-30-2115-ia-revision-humana.png",
+  "base": "2026-12-01-1440-ia-revision-humana",
+  "video": "videos/2026-12-01-1440-ia-revision-humana.mp4",
+  "guion": "videos/2026-12-01-1440-ia-revision-humana.json",
+  "banner": "banners/2026-12-01-1440-ia-revision-humana.png",
   "voz": {
-    "motor": "elevenlabs",
-    "voz": "Teno pupi",
-    "voice_id": "uxgGF2sgmrmx7FWDZmtU"
+    "motor": "local",
+    "voz": "voz local de respaldo"
   },
   "motor_banner": "html",
-  "estilo_banner": "editorial",
-  "duracion_s": 24.24,
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 24.26,
   "archivos": [
-    "banners/2026-11-30-2115-ia-revision-humana.caption.txt",
-    "banners/2026-11-30-2115-ia-revision-humana.json",
-    "banners/2026-11-30-2115-ia-revision-humana.png",
-    "borradores/2026-11-30-2115-ia-revision-humana.md",
-    "videos/2026-11-30-2115-ia-revision-humana.caption.txt",
-    "videos/2026-11-30-2115-ia-revision-humana.json",
-    "videos/2026-11-30-2115-ia-revision-humana.mp3",
-    "videos/2026-11-30-2115-ia-revision-humana.mp4"
+    "banners/2026-12-01-1440-ia-revision-humana.caption.txt",
+    "banners/2026-12-01-1440-ia-revision-humana.json",
+    "banners/2026-12-01-1440-ia-revision-humana.png",
+    "borradores/2026-12-01-1440-ia-revision-humana.md",
+    "videos/2026-12-01-1440-ia-revision-humana.caption.txt",
+    "videos/2026-12-01-1440-ia-revision-humana.json",
+    "videos/2026-12-01-1440-ia-revision-humana.mp3",
+    "videos/2026-12-01-1440-ia-revision-humana.mp4"
   ],
   "propuesta": "wdjRezCGM4FSVWPOri4z"
 }

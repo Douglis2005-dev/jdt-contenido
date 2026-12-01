@@ -1,0 +1,120 @@
+{
+  "concepto": "IA bajo control humano, sin errores",
+  "escenas": [
+    {
+      "texto": "IA bajo control humano",
+      "tipo": "titular",
+      "voz": "¿Temes que la IA mande cotizaciones malas?",
+      "duracion": 3.817
+    },
+    {
+      "frases": [
+        "Revisa cada dato.",
+        "Sin perder tiempo.",
+        "*Control total.*"
+      ],
+      "look": "azul",
+      "tipo": "palabras",
+      "transicion": "desliza-izq",
+      "voz": "Yo reviso cada dato, sin que pierdas tiempo.",
+      "duracion": 3.079
+    },
+    {
+      "etiqueta": "Sin que *nadie* se desvele",
+      "fx": [
+        "glitch"
+      ],
+      "look": "amarillo",
+      "tipo": "contador",
+      "unidad": "revisión",
+      "valor": "24/7",
+      "voz": "Revisión 24/7, sin que *nadie* se desvele.",
+      "duracion": 4.105
+    },
+    {
+      "camara": "paneo-der",
+      "detalles": [
+        "Cliente X",
+        "Verificado"
+      ],
+      "etiquetas": [
+        "Cotización lista",
+        "Error detectado"
+      ],
+      "iconos": [
+        "correo",
+        "alerta"
+      ],
+      "tipo": "notificaciones",
+      "voz": "Alertas en tiempo real, nada se escapa.",
+      "duracion": 3.053
+    },
+    {
+      "frases": [
+        "Velocidad + control.",
+        "*Todo en uno.*",
+        "¡Listo!"
+      ],
+      "look": "azul",
+      "tipo": "palabras",
+      "transicion": "zoom",
+      "voz": "Velocidad + control en una sola solución.",
+      "duracion": 3.264
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "codigo",
+          "tam": 30,
+          "x": 25,
+          "y": 35
+        },
+        {
+          "color": "blanco",
+          "el": "icono",
+          "nombre": "persona-pensando",
+          "tam": 30,
+          "x": 75,
+          "y": 35
+        },
+        {
+          "alto": 30,
+          "ancho": 30,
+          "el": "forma",
+          "forma": "circulo",
+          "x": 50,
+          "y": 55
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Tú mandas",
+          "x": 50,
+          "y": 80
+        }
+      ],
+      "look": "azul",
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Control visual, la IA sigue tus órdenes.",
+      "duracion": 3.539
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Contáctanos y transforma tu negocio hoy.",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "narrativa",
+  "produccion": "cinta inteligente con revisión en tiempo real",
+  "salida": "videos/2026-12-01-1440-ia-revision-humana.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-01-1440-ia-revision-humana.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
