@@ -61,3 +61,15 @@ class TodosLosErroresTest(unittest.TestCase):
         for n in (1, 2, 3, 4):
             self.assertTrue(any(e.startswith(f"guion: Escena {n}") for e in errores), f"falta la escena {n}: {errores}")
         self.assertFalse(any(e.startswith("guion: Escena 5") for e in errores), errores)
+
+
+class IconoBannerTest(unittest.TestCase):
+    """2026-11-30: Juan pidió el icono 'factura' y la vista previa se cayó tres veces al dibujar el banner."""
+
+    def test_icono_inexistente_es_error_del_banner(self):
+        errores = oficina_render.revisar_propuesta({"tema": {"titulo": "x"}, "banner": {"titulo": "Algo", "puntos": ["a", "b"], "icono": "factura"}})
+        self.assertTrue(any(e.startswith("banner: el icono 'factura' no existe") for e in errores), errores)
+
+    def test_icono_valido_no_molesta(self):
+        errores = oficina_render.revisar_propuesta({"tema": {"titulo": "x"}, "banner": {"titulo": "Algo", "puntos": ["a", "b"], "icono": "documento"}})
+        self.assertFalse(any("icono" in e for e in errores), errores)

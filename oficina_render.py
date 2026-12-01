@@ -161,6 +161,10 @@ def renderizar(p: dict, permitir_elevenlabs: bool = True, registrar_estado: bool
     # 4) Banner (estilo de moda que toque hoy)
     banner = dict(p["banner"])
     banner["salida"] = f"banners/{base}.png"
+    import iconos
+    if banner.get("icono") and banner["icono"] not in iconos.ICONOS:   # por si llega sin validar: mejor sin icono que sin banner
+        print(f"AVISO: icono '{banner['icono']}' no existe; el banner sale sin icono.", file=sys.stderr)
+        banner.pop("icono")
     if not banner.get("estilo"):
         try:
             elegido = json.loads(correr("estilos.py", "--elegir").stdout)
@@ -311,6 +315,10 @@ def revisar_propuesta(p: dict) -> list[str]:
     banner.setdefault("estilo", next(iter(render_banner_html.FUNCIONES)))
     if banner:
         intentar("banner", render_banner_html.validar, banner)
+        # El icono se revisaba recién al dibujar: un nombre inventado («factura») tumbaba la vista previa.
+        import iconos
+        if banner.get("icono") and banner["icono"] not in iconos.ICONOS:
+            errores.append(f"banner: el icono '{banner['icono']}' no existe; usa uno de: {', '.join(iconos.NOMBRES)}.")
     for nombre in ("caption", "caption_banner"):
         for problema in caption.validar(str(p.get(nombre) or "")):
             errores.append(f"{nombre}: {problema}")
