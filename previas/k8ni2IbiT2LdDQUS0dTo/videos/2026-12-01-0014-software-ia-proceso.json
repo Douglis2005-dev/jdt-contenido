@@ -1,0 +1,118 @@
+{
+  "concepto": "Software a medida que simplifica sin complicaciones",
+  "escenas": [
+    {
+      "frases": [
+        "¡Alto!",
+        "Procesos manuales"
+      ],
+      "look": "amarillo",
+      "tipo": "palabras",
+      "voz": "¡Alto! Tu equipo pierde tiempo con procesos manuales.",
+      "duracion": 3.44
+    },
+    {
+      "detalles": [
+        "Buzón",
+        "Cliente X"
+      ],
+      "etiquetas": [
+        "Correo nuevo",
+        "Llamada pendiente"
+      ],
+      "iconos": [
+        "correo",
+        "telefono"
+      ],
+      "tipo": "notificaciones",
+      "voz": "Correos, Excel y llamadas roban la productividad.",
+      "duracion": 3.68
+    },
+    {
+      "etiqueta": "Sin que *nadie* se desvele",
+      "look": "azul",
+      "tipo": "contador",
+      "unidad": "soporte",
+      "valor": "24/7",
+      "voz": "Nuestro contador 24/7 te avisa sin que nadie se desvele.",
+      "duracion": 4.0
+    },
+    {
+      "etiquetas": [
+        "Lo de antes",
+        "Lo *nuevo*"
+      ],
+      "fx": [
+        "glitch"
+      ],
+      "iconos": [
+        "papeles",
+        "robot"
+      ],
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "transicion": "desliza-izq",
+      "voz": "Antes era caos, ahora todo fluye con nuestro portal integrado.",
+      "duracion": 4.16
+    },
+    {
+      "camara": "paneo",
+      "elementos": [
+        {
+          "color": "blanco",
+          "el": "icono",
+          "nombre": "nube",
+          "tam": 30,
+          "x": 20,
+          "y": 40
+        },
+        {
+          "color": "dorado",
+          "el": "icono",
+          "nombre": "codigo",
+          "tam": 28,
+          "x": 55,
+          "y": 55
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "grafica",
+          "tam": 22,
+          "x": 50,
+          "y": 70
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "*JDT TECHNOLOGICS* convierte ideas en código",
+          "x": 50,
+          "y": 80
+        }
+      ],
+      "look": "azul",
+      "texto": "JDT TECHNOLOGICS - Soluciones a medida",
+      "tipo": "libre",
+      "voz": "JDT TECHNOLOGICS convierte ideas en código que escala y crece.",
+      "duracion": 4.2
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 2.36
+    }
+  ],
+  "formato": "narrativo",
+  "produccion": "look amarillo en intro, look azul en contador, glitch en demo, transiciones dinámicas",
+  "salida": "videos/2026-12-01-0014-software-ia-proceso.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-01-0014-software-ia-proceso.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "elevenlabs"
+}

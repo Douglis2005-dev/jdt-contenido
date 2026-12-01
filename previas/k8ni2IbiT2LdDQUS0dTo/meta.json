@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-01-0014-software-ia-proceso",
+  "video": "videos/2026-12-01-0014-software-ia-proceso.mp4",
+  "guion": "videos/2026-12-01-0014-software-ia-proceso.json",
+  "banner": "banners/2026-12-01-0014-software-ia-proceso.png",
+  "voz": {
+    "motor": "elevenlabs",
+    "voz": "Juan",
+    "voice_id": "rX5fO2VkGJYiYGyfqt8r"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 21.84,
+  "archivos": [
+    "banners/2026-12-01-0014-software-ia-proceso.caption.txt",
+    "banners/2026-12-01-0014-software-ia-proceso.json",
+    "banners/2026-12-01-0014-software-ia-proceso.png",
+    "borradores/2026-12-01-0014-software-ia-proceso.md",
+    "videos/2026-12-01-0014-software-ia-proceso.caption.txt",
+    "videos/2026-12-01-0014-software-ia-proceso.json",
+    "videos/2026-12-01-0014-software-ia-proceso.mp3",
+    "videos/2026-12-01-0014-software-ia-proceso.mp4"
+  ],
+  "propuesta": "k8ni2IbiT2LdDQUS0dTo"
+}
