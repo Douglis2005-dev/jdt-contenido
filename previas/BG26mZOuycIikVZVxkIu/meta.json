@@ -1,0 +1,24 @@
+{
+  "base": "2026-12-01-1508-portal-clientes-seguimiento-pedidos",
+  "video": "videos/2026-12-01-1508-portal-clientes-seguimiento-pedidos.mp4",
+  "guion": "videos/2026-12-01-1508-portal-clientes-seguimiento-pedidos.json",
+  "banner": "banners/2026-12-01-1508-portal-clientes-seguimiento-pedidos.png",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "cromo-dorado",
+  "duracion_s": 22.95,
+  "archivos": [
+    "banners/2026-12-01-1508-portal-clientes-seguimiento-pedidos.caption.txt",
+    "banners/2026-12-01-1508-portal-clientes-seguimiento-pedidos.json",
+    "banners/2026-12-01-1508-portal-clientes-seguimiento-pedidos.png",
+    "borradores/2026-12-01-1508-portal-clientes-seguimiento-pedidos.md",
+    "videos/2026-12-01-1508-portal-clientes-seguimiento-pedidos.caption.txt",
+    "videos/2026-12-01-1508-portal-clientes-seguimiento-pedidos.json",
+    "videos/2026-12-01-1508-portal-clientes-seguimiento-pedidos.mp3",
+    "videos/2026-12-01-1508-portal-clientes-seguimiento-pedidos.mp4"
+  ],
+  "propuesta": "BG26mZOuycIikVZVxkIu"
+}
