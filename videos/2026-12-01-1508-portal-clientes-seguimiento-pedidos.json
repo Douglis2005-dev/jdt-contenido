@@ -1,0 +1,69 @@
+{
+  "concepto": "Reduce horas en llamadas con portal de seguimiento",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "texto": "¡12 llamadas perdidas!",
+      "tipo": "titular",
+      "voz": "¿Otra vez sin saber dónde está tu pedido? El cliente te persigue.",
+      "duracion": 4.167
+    },
+    {
+      "etiqueta": "Sin que *nadie* se desvele",
+      "look": "amarillo",
+      "tipo": "contador",
+      "unidad": "atención",
+      "valor": "24/7",
+      "voz": "Nuestro portal muestra el envío al instante, sin que contestes.",
+      "duracion": 3.915
+    },
+    {
+      "detalles": [
+        "Mesa 4",
+        "Transferencia"
+      ],
+      "etiquetas": [
+        "Pedido nuevo",
+        "Pago recibido"
+      ],
+      "iconos": [
+        "campana",
+        "moneda"
+      ],
+      "look": "amarillo",
+      "tipo": "notificaciones",
+      "voz": "Notificaciones automáticas: el cliente ya sabe dónde está y cuándo llega.",
+      "duracion": 5.17
+    },
+    {
+      "fx": [
+        "glitch"
+      ],
+      "lineas": [
+        "> abrir portal",
+        "portal abierto"
+      ],
+      "look": "amarillo",
+      "tipo": "terminal",
+      "titulo": "seguimiento.com",
+      "voz": "Con un clic abre el seguimiento y olvida las llamadas.",
+      "duracion": 3.598
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "transicion": "zoom",
+      "voz": "Da el salto, implementa tu portal y recupera horas. Hablemos de tu proyecto.",
+      "duracion": 6.1
+    }
+  ],
+  "formato": "venta directa",
+  "produccion": "look amarillo en escenas 2-5, fx:glitch en escena 4, transicion:zoom en cierre, camara:acerca en escena 1",
+  "salida": "videos/2026-12-01-1508-portal-clientes-seguimiento-pedidos.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-01-1508-portal-clientes-seguimiento-pedidos.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

@@ -338,5 +338,15 @@
     "url": "jdt:equipo-en-campo-sin-app",
     "titulo": "Tu equipo en campo reporta por WhatsApp y fotos sueltas",
     "fecha": "2026-12-01T19:23:57.631778+00:00"
+  },
+  {
+    "url": "jdt:portal-de-clientes",
+    "titulo": "Clientes que llaman diez veces para saber cómo va su pedido",
+    "fecha": "2026-12-01T20:58:10.733150+00:00"
+  },
+  {
+    "url": "jdt:sistemas-que-no-se-hablan",
+    "titulo": "Contabilidad, ERP y CRM que no se hablan: copiar y pegar todo el día",
+    "fecha": "2026-12-01T20:58:10.791371+00:00"
   }
 ]
