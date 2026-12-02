@@ -368,5 +368,15 @@
     "url": "jdt:hojas-de-calculo-dispersas",
     "titulo": "Tu negocio vive en diez hojas de cálculo que nadie cuadra",
     "fecha": "2026-12-02T10:15:29.558281+00:00"
+  },
+  {
+    "url": "jdt:reservas-por-chat",
+    "titulo": "Citas y reservas que se pierden entre mensajes de chat",
+    "fecha": "2026-12-02T19:55:55.287973+00:00"
+  },
+  {
+    "url": "jdt:pagas-funciones-que-no-usas",
+    "titulo": "Pagas licencias llenas de funciones que nunca usas",
+    "fecha": "2026-12-02T19:55:55.356877+00:00"
   }
 ]
