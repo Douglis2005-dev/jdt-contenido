@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-02-1814-mvp-movil-validar",
+  "video": "videos/2026-12-02-1814-mvp-movil-validar.mp4",
+  "guion": "videos/2026-12-02-1814-mvp-movil-validar.json",
+  "banner": "banners/2026-12-02-1814-mvp-movil-validar.png",
+  "audio": "videos/2026-12-02-1814-mvp-movil-validar.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "cromo-dorado",
+  "duracion_s": 22.49,
+  "archivos": [
+    "banners/2026-12-02-1814-mvp-movil-validar.caption.txt",
+    "banners/2026-12-02-1814-mvp-movil-validar.json",
+    "banners/2026-12-02-1814-mvp-movil-validar.png",
+    "borradores/2026-12-02-1814-mvp-movil-validar.md",
+    "videos/2026-12-02-1814-mvp-movil-validar.caption.txt",
+    "videos/2026-12-02-1814-mvp-movil-validar.json",
+    "videos/2026-12-02-1814-mvp-movil-validar.mp3",
+    "videos/2026-12-02-1814-mvp-movil-validar.mp4"
+  ],
+  "propuesta": "ugUUZpTeWvnJ4ZqdsEMn"
+}

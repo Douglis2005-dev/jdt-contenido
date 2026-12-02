@@ -1,0 +1,64 @@
+{
+  "concepto": "Prototipo móvil para validar tu idea sin gastar de más",
+  "escenas": [
+    {
+      "texto": "¿Presupuesto volando y la app nunca sale? ¡No más sorpresas!",
+      "tipo": "titular",
+      "voz": "¿Presupuesto volando y la app nunca sale? ¡No más sorpresas!",
+      "duracion": 4.137
+    },
+    {
+      "frases": [
+        "Define problema.",
+        "Busca *solución*.",
+        "Diseña *esqueleto*."
+      ],
+      "tipo": "palabras",
+      "voz": "Define el problema. Busca solución. Diseña esqueleto.",
+      "transicion": "barrido",
+      "duracion": 4.186
+    },
+    {
+      "etiqueta": "Sin que *nadie* se desvele",
+      "look": "azul",
+      "tipo": "contador",
+      "unidad": "soporte",
+      "valor": "24/7",
+      "voz": "Soporte 24/7, sin que nadie se desvele. Todo bajo control.",
+      "duracion": 5.423
+    },
+    {
+      "etiquetas": [
+        "Antes",
+        "Con prototipo"
+      ],
+      "iconos": [
+        "papeles",
+        "robot"
+      ],
+      "rotulos": [
+        "GASTO",
+        "VALIDA"
+      ],
+      "tipo": "dividida",
+      "voz": "Antes gastas mucho, con prototipo validas rápido y ahorras tiempo.",
+      "duracion": 5.097
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "transicion": "desliza-izq",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look:amarillo",
+  "salida": "videos/2026-12-02-1814-mvp-movil-validar.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6.5 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-02-1814-mvp-movil-validar.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
