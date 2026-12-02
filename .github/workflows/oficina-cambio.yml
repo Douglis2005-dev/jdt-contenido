@@ -48,7 +48,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install --quiet pillow numpy scipy imageio-ffmpeg pytest
+      - run: python -m pip install --quiet pillow numpy scipy imageio-ffmpeg pytest piper-tts   # piper: la prueba de voz_local usa la versión real
       - name: Traer main, aplicar el cambio y probar
         run: |
           set +e
@@ -198,6 +198,8 @@ jobs:
     if: github.event.action == 'oficina-cambio-aplicar' && github.event.client_payload.cambio.modo == 'aplicar'
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    outputs:
+      motivo: ${{ steps.unir.outputs.motivo }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -207,14 +209,20 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install --quiet pillow numpy scipy imageio-ffmpeg pytest
+      - run: python -m pip install --quiet pillow numpy scipy imageio-ffmpeg pytest piper-tts   # piper: la prueba de voz_local usa la versión real
       - name: Unir y probar
+        id: unir
         run: |
           git config user.name "Oficina de agentes JDT"
           git config user.email "oficina@jdttechnologics.com"
           git merge --no-edit origin/main
-          git merge --no-edit "origin/${RAMA}"
-          python -m pytest -q tests
+          # Conflicto = otro cambio ya tocó las mismas líneas en main. La oficina se lo devuelve al desarrollador
+          # para que lo rehaga sobre el main de hoy (antes quedaba en error y nadie lo retomaba).
+          if ! git merge --no-edit "origin/${RAMA}"; then
+            echo "motivo=conflicto: $(git diff --name-only --diff-filter=U | tr '\n' ' ')" >> "$GITHUB_OUTPUT"
+            exit 1
+          fi
+          python -m pytest -q tests || { echo "motivo=pruebas" >> "$GITHUB_OUTPUT"; exit 1; }
 
   # 4) Sube a Claude-testing, main y SandBox (nunca ChatGPT-testing) y avisa. No ejecuta el código del cambio.
   aplicar:
@@ -254,6 +262,7 @@ jobs:
         env:
           OFICINA_SECRETO: ${{ secrets.OFICINA_SECRETO }}
           VERIFICAR: ${{ needs.verificar.result }}
+          MOTIVO: ${{ needs.verificar.outputs.motivo }}
         run: |
           python - <<'PY'
           import json, os, pathlib
@@ -262,7 +271,10 @@ jobs:
           if ok:
               cuerpo["commit"] = pathlib.Path("/tmp/commit.txt").read_text().strip()
           else:
-              cuerpo["error"] = ("Las pruebas fallaron al unir el cambio con main de hoy." if os.environ.get("VERIFICAR") != "success"
+              motivo = os.environ.get("MOTIVO", "")
+              cuerpo["motivo"] = motivo.split(":")[0]
+              cuerpo["error"] = (f"Conflicto con main: otro cambio ya tocó {motivo.split(':', 1)[1].strip() or 'los mismos archivos'}." if motivo.startswith("conflicto")
+                                 else "Las pruebas fallaron al unir el cambio con main de hoy." if os.environ.get("VERIFICAR") != "success"
                                  else "No se pudo subir a las ramas (revisa la ejecución).")
           json.dump(cuerpo, open("/tmp/aviso.json", "w"))
           PY

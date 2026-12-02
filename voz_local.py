@@ -77,6 +77,31 @@ def cargar_motor():
     return PiperVoice.load(str(MODELO)), SynthesisConfig
 
 
+# Nombres que ha usado Piper para el mismo ajuste según la versión (1.2 usaba noise_w; 1.3+ usa noise_w_scale).
+ALIAS_CONFIG = {"noise_w_scale": ("noise_w_scale", "noise_w", "noise_scale_w")}
+
+
+def configuracion(Config, velocidad: float):
+    """SynthesisConfig con solo los parámetros que acepta la versión instalada de Piper.
+
+    Antes se pasaban nombres que la versión nueva ya no acepta (noise_w, noise_scale_w,
+    sentence_silence) y la voz local se caía con TypeError: así fallaron las vistas
+    previas del 2 de diciembre. Lo que la versión no conoce se omite en vez de romper.
+    """
+    import inspect
+    deseado = {"length_scale": 1.1 / max(0.8, min(1.3, velocidad)), "noise_scale": 0.7, "noise_w_scale": 0.7}
+    try:
+        acepta = set(inspect.signature(Config).parameters)
+    except (TypeError, ValueError):
+        acepta = set(deseado)
+    kwargs = {}
+    for clave, valor in deseado.items():
+        nombre = next((n for n in ALIAS_CONFIG.get(clave, (clave,)) if n in acepta), None)
+        if nombre:
+            kwargs[nombre] = valor
+    return Config(**kwargs)
+
+
 def decir(voz, config, texto: str) -> tuple[array, int]:
     """Devuelve (muestras de 16 bits, frecuencia) de una frase, sin silencios largos en las puntas."""
     buf = io.BytesIO()
@@ -115,7 +140,7 @@ def main() -> None:
 
     voz, Config = cargar_motor()
     # Ajuste de longitud y modulación para suavizar el ritmo del motor Piper
-    config = Config(length_scale=1.1 / velocidad, noise_scale=0.7, noise_scale_w=0.7, sentence_silence=0.25)
+    config = configuracion(Config, velocidad)
     hz, pista, duraciones = 22050, array("h"), []
     for i, e in enumerate(escenas):
         muestras, hz = decir(voz, config, normalizar(str(e["voz"])))
