@@ -1,0 +1,131 @@
+{
+  "concepto": "IA sin control gasta dinero, JDT la frena",
+  "escenas": [
+    {
+      "detalles": [
+        "Facturación",
+        "Desbordado"
+      ],
+      "etiquetas": [
+        "Gasto inesperado",
+        "Alerta IA"
+      ],
+      "fx": [
+        "pulso"
+      ],
+      "iconos": [
+        "campana",
+        "alerta"
+      ],
+      "look": "azul",
+      "tipo": "notificaciones",
+      "voz": "¿Tu IA está gastando sin que lo veas?",
+      "duracion": 2.669
+    },
+    {
+      "frases": [
+        "Dinero se va",
+        "Sin filtro",
+        "*Pánico*"
+      ],
+      "tipo": "palabras",
+      "transicion": "glitch",
+      "voz": "La IA suelta cash como manguera sin control.",
+      "duracion": 3.046
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "robot",
+          "tam": 32,
+          "x": 30,
+          "y": 40
+        },
+        {
+          "color": "blanco",
+          "el": "icono",
+          "nombre": "alerta",
+          "tam": 30,
+          "x": 55,
+          "y": 45
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "*se escapa*",
+          "x": 60,
+          "y": 70
+        },
+        {
+          "color": "dorado",
+          "el": "icono",
+          "nombre": "check",
+          "tam": 28,
+          "x": 80,
+          "y": 80
+        }
+      ],
+      "look": "amarillo",
+      "tipo": "libre",
+      "voz": "Sin control, la IA escapa dinero como una fuga.",
+      "duracion": 3.524
+    },
+    {
+      "etiqueta": "Sin que *nadie* se desvele",
+      "look": "azul",
+      "tipo": "contador",
+      "unidad": "alerta",
+      "valor": "24/7",
+      "voz": "Sin supervisión, el gasto se dispara y la cuenta no para.",
+      "duracion": 3.733
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "persona-feliz",
+          "tam": 30,
+          "x": 20,
+          "y": 30
+        },
+        {
+          "color": "dorado",
+          "el": "icono",
+          "nombre": "check",
+          "tam": 28,
+          "x": 50,
+          "y": 50
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Pausa la fuga",
+          "x": 55,
+          "y": 55
+        }
+      ],
+      "tipo": "libre",
+      "transicion": "zoom",
+      "voz": "Con JDT, un operador pausa la fuga y revisa cada proceso.",
+      "duracion": 5.066
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "problema → consecuencia → solución",
+  "produccion": "look amarillo en escena 3, look azul en escena 4, glitch en escena 2, transicion zoom en escena 5",
+  "salida": "videos/2026-12-01-2154-ia-revision-humana.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-01-2154-ia-revision-humana.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
