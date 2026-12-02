@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-02-0013-ia-con-revision-humana",
+  "video": "videos/2026-12-02-0013-ia-con-revision-humana.mp4",
+  "guion": "videos/2026-12-02-0013-ia-con-revision-humana.json",
+  "banner": "banners/2026-12-02-0013-ia-con-revision-humana.png",
+  "audio": "videos/2026-12-02-0013-ia-con-revision-humana.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 24.98,
+  "archivos": [
+    "banners/2026-12-02-0013-ia-con-revision-humana.caption.txt",
+    "banners/2026-12-02-0013-ia-con-revision-humana.json",
+    "banners/2026-12-02-0013-ia-con-revision-humana.png",
+    "borradores/2026-12-02-0013-ia-con-revision-humana.md",
+    "videos/2026-12-02-0013-ia-con-revision-humana.caption.txt",
+    "videos/2026-12-02-0013-ia-con-revision-humana.json",
+    "videos/2026-12-02-0013-ia-con-revision-humana.mp3",
+    "videos/2026-12-02-0013-ia-con-revision-humana.mp4"
+  ],
+  "propuesta": "cambio-NQWpGl0tXT2Hs6SE0j5R"
+}

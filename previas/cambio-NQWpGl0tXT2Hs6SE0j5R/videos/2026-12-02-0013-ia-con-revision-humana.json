@@ -1,0 +1,94 @@
+{
+  "concepto": "La IA sin control inflige costos; JDT la protege con autenticación y alertas",
+  "escenas": [
+    {
+      "frases": [
+        "¡Alerta!",
+        "Presupuesto al rojo",
+        "*Facturación* al límite"
+      ],
+      "look": "amarillo",
+      "tipo": "palabras",
+      "voz": "¡Alerta! Tu presupuesto se dispara sin control.",
+      "duracion": 3.263
+    },
+    {
+      "frases": [
+        "Sin *login*",
+        "Facturación *desborda*",
+        "¡Pánico!"
+      ],
+      "tipo": "palabras",
+      "voz": "Sin login, la facturación se desborda y afecta tu negocio.",
+      "duracion": 3.837
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "bombilla",
+          "tam": 30,
+          "x": 45,
+          "y": 35
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Endpoint sin *auth*",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "alto": 15,
+          "ancho": 30,
+          "el": "forma",
+          "forma": "rect",
+          "x": 50,
+          "y": 45
+        }
+      ],
+      "fx": [
+        "glitch"
+      ],
+      "tipo": "libre",
+      "voz": "Endpoint abierto consume recursos y eleva la factura.",
+      "duracion": 3.425
+    },
+    {
+      "etiqueta": "Límites y *monitor* activos",
+      "look": "amarillo",
+      "tipo": "contador",
+      "unidad": "alertas",
+      "valor": "24/7",
+      "voz": "Monitoreo 24/7 con límites y alertas en tiempo real, nada se escapa.",
+      "duracion": 6.142
+    },
+    {
+      "lineas": [
+        "> abrir pedido",
+        "pedido abierto"
+      ],
+      "look": "azul",
+      "tipo": "terminal",
+      "titulo": "ventas@jdt",
+      "voz": "Abre tu pedido en segundos, sin complicaciones, y controla el gasto.",
+      "duracion": 4.617
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "narrativo",
+  "produccion": "look amarillo en palabras y contador, glitch en libre, zoom en terminal",
+  "salida": "videos/2026-12-02-0013-ia-con-revision-humana.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-02-0013-ia-con-revision-humana.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
