@@ -113,7 +113,7 @@ def main() -> None:
 
     voz, Config = cargar_motor()
     # Ajuste de longitud y modulación para suavizar el ritmo del motor Piper
-    config = Config(length_scale=1 / max(0.8, min(1.3, velocidad)), noise_scale=0.667, noise_w=0.8)
+    config = Config(length_scale=1 / max(0.8, min(1.3, velocidad)), noise_scale=0.667)
     hz, pista, duraciones = 22050, array("h"), []
     for i, e in enumerate(escenas):
         muestras, hz = decir(voz, config, normalizar(str(e["voz"])))
