@@ -1,6 +1,9 @@
 # Oficina de agentes · cambios de código del agente desarrollador (lo dispara el worker "jdt" de Cloudflare).
 #   - oficina-cambio-probar: parte de Claude-testing (trayendo main), aplica los cambios propuestos, corre las
 #     pruebas y, si pasan, sube la rama oficina/cambio-<id>. No toca ninguna rama de trabajo.
+#     Si el cambio toca voz, Reel o banner, el worker manda además una propuesta de "muestra": con el código
+#     nuevo se renderiza (voz local, sin ElevenLabs porque aquí no hay secretos) y los archivos quedan en
+#     oficina-previas/previas/cambio-<id>/ para verlos en /admin antes de aprobar.
 #   - oficina-cambio-aplicar (modo "aplicar"): el dueño lo aprobó en /admin. Lo une en Claude-testing, vuelve a
 #     probar y actualiza Claude-testing, main y SandBox. ChatGPT-testing NUNCA se toca. Modo "borrar": borra la rama.
 #
@@ -24,6 +27,7 @@ concurrency:
 env:
   CAMBIO: ${{ toJson(github.event.client_payload.cambio) }}
   CAMBIO_ID: ${{ github.event.client_payload.cambio.id }}
+  MUESTRA: ${{ toJson(github.event.client_payload.muestra) }}
   RAMA: oficina/cambio-${{ github.event.client_payload.cambio.id }}
   OFICINA_URL: ${{ vars.OFICINA_URL || 'https://jdt.technologicsjdt.workers.dev' }}
   EJECUCION: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
@@ -34,7 +38,7 @@ jobs:
   probar:
     if: github.event.action == 'oficina-cambio-probar'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
         with:
@@ -63,6 +67,18 @@ jobs:
           codigo=$?
           tail -60 /tmp/out/pruebas.txt
           [ $codigo = 0 ] && touch /tmp/out/ok
+          exit 0
+      - name: Muestra con el código nuevo (voz, Reel y banner)
+        if: env.MUESTRA != 'null' && env.MUESTRA != ''
+        timeout-minutes: 20
+        run: |
+          set +e
+          [ -f /tmp/out/ok ] || exit 0
+          python -m pip install --quiet -r oficina/requirements.txt > /tmp/out/muestra_error.txt 2>&1
+          python -c "import os; open('/tmp/muestra.json','w',encoding='utf-8').write(os.environ['MUESTRA'])"
+          python oficina_render.py /tmp/muestra.json --previa /tmp/out/muestra --sin-voz-elevenlabs > /tmp/out/muestra.json 2> /tmp/out/muestra_error.txt
+          if [ $? = 0 ] && [ -f /tmp/out/muestra/meta.json ]; then rm -f /tmp/out/muestra_error.txt; else rm -rf /tmp/out/muestra; fi
+          tail -20 /tmp/out/muestra_error.txt 2>/dev/null
           exit 0
       - uses: actions/upload-artifact@v4
         with:
@@ -116,6 +132,41 @@ jobs:
           git commit -qm "oficina: cambio ${CAMBIO_ID} propuesto por el desarrollador"
           git diff "$base" HEAD > /tmp/out/diff.txt
           git push --force origin "HEAD:refs/heads/${RAMA}" && echo "ok=1" >> "$GITHUB_OUTPUT"
+      - name: Subir la muestra a oficina-previas
+        id: muestra
+        if: steps.subir.outputs.ok == '1'
+        run: |
+          set +e
+          [ -f /tmp/out/muestra/meta.json ] || exit 0
+          # Solo archivos de medios y textos generados (nunca código) y de tamaño razonable
+          python - <<'PY' || { echo "La muestra traía archivos no permitidos." > /tmp/out/muestra_error.txt; exit 0; }
+          import pathlib, sys
+          raiz = pathlib.Path("/tmp/out/muestra")
+          ok_ext = {".mp4", ".png", ".jpg", ".mp3", ".wav", ".json", ".txt", ".md", ".html", ".srt", ".vtt"}
+          for f in raiz.rglob("*"):
+              if f.is_symlink(): sys.exit(1)
+              if f.is_file():
+                  rel = f.relative_to(raiz)
+                  if f.suffix.lower() not in ok_ext or f.stat().st_size > 60_000_000: sys.exit(1)
+                  if rel.parts[0] not in {"videos", "banners", "borradores", "html", "meta.json"}: sys.exit(1)
+          PY
+          if git ls-remote --exit-code --heads origin oficina-previas >/dev/null; then
+            git fetch --depth=1 origin oficina-previas
+            git worktree add /tmp/rama FETCH_HEAD && git -C /tmp/rama checkout -B oficina-previas
+          else
+            echo "No existe la rama oficina-previas." > /tmp/out/muestra_error.txt; exit 0
+          fi
+          destino="/tmp/rama/previas/cambio-${CAMBIO_ID}"
+          rm -rf "$destino"; mkdir -p "$destino"
+          cp -r /tmp/out/muestra/. "$destino/"
+          cd /tmp/rama
+          git add -A previas
+          git commit -qm "muestra del cambio ${CAMBIO_ID}"
+          for intento in 1 2 3; do
+            git push origin oficina-previas && git rev-parse HEAD > /tmp/out/muestra_commit.txt && break
+            git pull --rebase origin oficina-previas; sleep 5
+          done
+          [ -f /tmp/out/muestra_commit.txt ] || echo "No se pudo subir la muestra a oficina-previas." > /tmp/out/muestra_error.txt
       - name: Avisar a la oficina
         if: always()
         env:
@@ -127,8 +178,18 @@ jobs:
           leer = lambda p: pathlib.Path(p).read_text(errors="replace") if pathlib.Path(p).exists() else ""
           ok = os.environ.get("OK") == "1"
           salida = (leer("/tmp/out/salida.txt") + "\n" + leer("/tmp/out/pruebas.txt")).strip() or "El flujo falló antes de probar (revisa la ejecución)."
-          json.dump({"id": os.environ["CAMBIO_ID"], "ok": ok, "salida": salida[-6000:], "diff": leer("/tmp/out/diff.txt")[:30000],
-                     "rama": os.environ["RAMA"] if ok else "", "ejecucion": os.environ["EJECUCION"]}, open("/tmp/aviso.json", "w"))
+          cuerpo = {"id": os.environ["CAMBIO_ID"], "ok": ok, "salida": salida[-6000:], "diff": leer("/tmp/out/diff.txt")[:30000],
+                    "rama": os.environ["RAMA"] if ok else "", "ejecucion": os.environ["EJECUCION"]}
+          if ok and os.environ.get("MUESTRA") not in ("", "null"):
+              commit = leer("/tmp/out/muestra_commit.txt").strip()
+              if commit:
+                  try:
+                      cuerpo["muestra"] = {"resultado": json.loads(leer("/tmp/out/muestra/meta.json")), "commit": commit}
+                  except Exception:
+                      cuerpo["muestraError"] = "La muestra se generó pero no se pudo leer su resumen."
+              else:
+                  cuerpo["muestraError"] = (leer("/tmp/out/muestra_error.txt").strip() or "No se generó la muestra (revisa la ejecución).")[-1500:]
+          json.dump(cuerpo, open("/tmp/aviso.json", "w"))
           PY
           python oficina/avisar.py /api/oficina/cambio-probado /tmp/aviso.json
 
