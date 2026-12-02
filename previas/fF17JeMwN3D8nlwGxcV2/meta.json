@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-02-1454-citas-reservas-eficientes",
+  "video": "videos/2026-12-02-1454-citas-reservas-eficientes.mp4",
+  "guion": "videos/2026-12-02-1454-citas-reservas-eficientes.json",
+  "banner": "banners/2026-12-02-1454-citas-reservas-eficientes.png",
+  "audio": "videos/2026-12-02-1454-citas-reservas-eficientes.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "cromo-dorado",
+  "duracion_s": 22.97,
+  "archivos": [
+    "banners/2026-12-02-1454-citas-reservas-eficientes.caption.txt",
+    "banners/2026-12-02-1454-citas-reservas-eficientes.json",
+    "banners/2026-12-02-1454-citas-reservas-eficientes.png",
+    "borradores/2026-12-02-1454-citas-reservas-eficientes.md",
+    "videos/2026-12-02-1454-citas-reservas-eficientes.caption.txt",
+    "videos/2026-12-02-1454-citas-reservas-eficientes.json",
+    "videos/2026-12-02-1454-citas-reservas-eficientes.mp3",
+    "videos/2026-12-02-1454-citas-reservas-eficientes.mp4"
+  ],
+  "propuesta": "fF17JeMwN3D8nlwGxcV2"
+}
