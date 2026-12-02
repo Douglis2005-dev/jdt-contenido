@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-02-1513-inventario-automatizado",
+  "video": "videos/2026-12-02-1513-inventario-automatizado.mp4",
+  "guion": "videos/2026-12-02-1513-inventario-automatizado.json",
+  "banner": "banners/2026-12-02-1513-inventario-automatizado.png",
+  "audio": "videos/2026-12-02-1513-inventario-automatizado.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "tipografia-gigante",
+  "duracion_s": 24.71,
+  "archivos": [
+    "banners/2026-12-02-1513-inventario-automatizado.caption.txt",
+    "banners/2026-12-02-1513-inventario-automatizado.json",
+    "banners/2026-12-02-1513-inventario-automatizado.png",
+    "borradores/2026-12-02-1513-inventario-automatizado.md",
+    "videos/2026-12-02-1513-inventario-automatizado.caption.txt",
+    "videos/2026-12-02-1513-inventario-automatizado.json",
+    "videos/2026-12-02-1513-inventario-automatizado.mp3",
+    "videos/2026-12-02-1513-inventario-automatizado.mp4"
+  ],
+  "propuesta": "D00GTDlIEVWBXOh3pJkj"
+}

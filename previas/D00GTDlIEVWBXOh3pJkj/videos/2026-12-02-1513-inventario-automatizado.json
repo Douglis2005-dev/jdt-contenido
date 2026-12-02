@@ -1,0 +1,93 @@
+{
+  "concepto": "Transforma la libreta en datos digitales",
+  "escenas": [
+    {
+      "frases": [
+        "¡Se te acabó el espacio!",
+        "Libreta desbordada"
+      ],
+      "tipo": "palabras",
+      "voz": "¡Se acabó el espacio! Tu libreta no aguanta más.",
+      "duracion": 3.604
+    },
+    {
+      "frases": [
+        "¿Sigues anotando?",
+        "Todo en papel"
+      ],
+      "tipo": "palabras",
+      "voz": "¿Sigues anotando? Pierdes registro y tiempo.",
+      "transicion": "barrido",
+      "duracion": 3.563
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "papeles",
+          "tam": 30,
+          "x": 30,
+          "y": 40
+        },
+        {
+          "color": "blanco",
+          "el": "texto",
+          "tam": "l",
+          "texto": "Paso 1: Anotas a mano, se pierde y no hay respaldo.",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "look": "amarillo",
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Paso 1: Anotas a mano, se pierde y no hay respaldo.",
+      "duracion": 4.55
+    },
+    {
+      "etiqueta": "Sin que *nadie* se desvele",
+      "tipo": "contador",
+      "transicion": "desliza-izq",
+      "unidad": "soporte",
+      "valor": "24/7",
+      "voz": "Paso 2: Con Excel los datos se duplican y fallan.",
+      "duracion": 3.48
+    },
+    {
+      "etiquetas": [
+        "Antes",
+        "Ahora *digital*"
+      ],
+      "fx": [
+        "glitch"
+      ],
+      "iconos": [
+        "papeles",
+        "robot"
+      ],
+      "rotulos": [
+        "MANUAL",
+        "AUTOMÁTICO"
+      ],
+      "tipo": "dividida",
+      "voz": "Paso 3: Con JDT tu inventario digital, sin errores, siempre disponible.",
+      "duracion": 5.818
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "narrativa",
+  "produccion": "look amarillo en escena 3, glitch en escena 5",
+  "salida": "videos/2026-12-02-1513-inventario-automatizado.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-02-1513-inventario-automatizado.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
