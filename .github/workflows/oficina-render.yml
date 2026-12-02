@@ -1,7 +1,8 @@
 # Oficina de agentes (/admin de la web JDT). El worker "jdt" de Cloudflare dispara este flujo:
 #   - oficina-validar: revisa una propuesta recién hecha con las reglas reales de los scripts
 #     (oficina_render.py --validar) y le devuelve los errores a la oficina para que los corrija.
-#   - oficina-previa: ya validada; genera voz, video y banner como VISTA PREVIA en la rama
+#   - oficina-previa: ya validada (o una MUESTRA que pidió el dueño en el chat del desarrollador, con
+#     "sin_elevenlabs" si quiere la voz local); genera voz, video y banner como VISTA PREVIA en la rama
 #     oficina-previas (carpeta previas/<id>/), sin tocar main, para que el dueño la vea antes de aprobar.
 #   - oficina-aprobada: el dueño la aprobó; pasa a main esos mismos archivos (sin volver a renderizar)
 #     y registra historial, mezcla, estilo y voz.
@@ -83,7 +84,9 @@ jobs:
         run: |
           python -c "import os; open('/tmp/propuesta.json','w',encoding='utf-8').write(os.environ['PROPUESTA'])"
           set +e
-          python oficina_render.py /tmp/propuesta.json --previa "/tmp/previa/${PROPUESTA_ID}" > /tmp/resultado.json 2> /tmp/error.txt
+          # Las muestras que pide el dueño pueden ir sin ElevenLabs (voz local) para no gastar créditos
+          extra=$(python -c "import json,os; print('--sin-voz-elevenlabs' if json.loads(os.environ['PROPUESTA']).get('sin_elevenlabs') else '')")
+          python oficina_render.py /tmp/propuesta.json --previa "/tmp/previa/${PROPUESTA_ID}" $extra > /tmp/resultado.json 2> /tmp/error.txt
           echo "codigo=$?" >> "$GITHUB_OUTPUT"
           cat /tmp/resultado.json; tail -40 /tmp/error.txt
       - name: Subir a la rama oficina-previas

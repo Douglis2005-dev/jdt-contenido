@@ -209,6 +209,7 @@ def renderizar(p: dict, permitir_elevenlabs: bool = True, registrar_estado: bool
     resultado = {
         "base": base,
         "video": guion["salida"], "guion": f"videos/{base}.json", "banner": banner["salida"],
+        "audio": json.loads(ruta_guion.read_text(encoding="utf-8")).get("audio"),
         "voz": voz, "motor_banner": motor_banner, "estilo_banner": banner.get("estilo"),
         "duracion_s": salida_video.get("duracion_s"),
     }
