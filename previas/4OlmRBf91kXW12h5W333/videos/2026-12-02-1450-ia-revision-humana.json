@@ -1,0 +1,89 @@
+{
+  "concepto": "IA sin control vs revisión humana",
+  "escenas": [
+    {
+      "texto": "¡La IA se vuelve loca!",
+      "tipo": "titular",
+      "voz": "¡La IA se vuelve loca!",
+      "duracion": 2.6
+    },
+    {
+      "frases": [
+        "Error fatal IA.",
+        "Datos sin filtro.",
+        "¡Pánico total!"
+      ],
+      "tipo": "palabras",
+      "voz": "Error fatal IA. Datos sin filtro. ¡Pánico total!",
+      "transicion": "barrido",
+      "duracion": 4.673
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "robot",
+          "tam": 30,
+          "x": 30,
+          "y": 40
+        },
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "persona-pensando",
+          "tam": 30,
+          "x": 70,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "IA sin control, caos total, datos desbordados",
+          "x": 50,
+          "y": 80
+        }
+      ],
+      "look": "azul",
+      "texto": "",
+      "tipo": "libre",
+      "voz": "IA sin control, caos total, datos desbordados",
+      "duracion": 4.286
+    },
+    {
+      "frases": [
+        "Revisión humana.",
+        "Ajuste preciso.",
+        "Resultado seguro."
+      ],
+      "tipo": "palabras",
+      "voz": "Revisión humana. Ajuste preciso. Resultado seguro.",
+      "transicion": "desliza-izq",
+      "duracion": 3.884
+    },
+    {
+      "etiqueta": "Sin que *nadie* se pierda",
+      "look": "amarillo",
+      "tipo": "contador",
+      "unidad": "control",
+      "valor": "24/7",
+      "voz": "Control 24/7, sin que nadie se pierda.",
+      "duracion": 3.948
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "reel",
+  "produccion": "look amarillo en escena contador",
+  "salida": "videos/2026-12-02-1450-ia-revision-humana.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-02-1450-ia-revision-humana.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
