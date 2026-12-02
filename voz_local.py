@@ -101,8 +101,10 @@ def main() -> None:
     if not args:
         raise SystemExit(__doc__)
     velocidad = float(sys.argv[sys.argv.index("--velocidad") + 1]) if "--velocidad" in sys.argv else 1.1
+    salida_arg = sys.argv[sys.argv.index("--salida") + 1] if "--salida" in sys.argv else None
     args = [a for a in args if not re.fullmatch(r"[\d.]+", a)]
     ruta = Path(args[0]).resolve()
+    salida_path = Path(salida_arg).resolve() if salida_arg else None
     guion = json.loads(ruta.read_text(encoding="utf-8"))
     escenas = guion.get("escenas") or []
     faltan = [i for i, e in enumerate(escenas, 1) if not str(e.get("voz", "")).strip()]
@@ -128,8 +130,8 @@ def main() -> None:
     if pico < 800:
         raise SystemExit("La voz local salio en silencio; revisa el modelo de recursos/voz.")
 
-    salida = ruta.with_suffix(".mp3")
-    wav = ruta.with_suffix(".voz.wav")
+    salida = salida_path if salida_path else ruta.with_suffix(".mp3")
+    wav = salida.with_suffix(".voz.wav")
     with wave.open(str(wav), "wb") as w:
         w.setnchannels(1)
         w.setsampwidth(2)
