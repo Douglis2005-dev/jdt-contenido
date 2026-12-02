@@ -137,8 +137,9 @@ def main() -> None:
         w.writeframes(pista.tobytes())
     try:
         import imageio_ffmpeg
+        # Ajustado a 48 kHz y bitrate optimizado para mitigar artefactos robóticos de TTS
         r = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(wav),
-                            "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "44100", "-codec:a", "libmp3lame", "-b:a", "160k", str(salida)],
+                            "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000", "-codec:a", "libmp3lame", "-b:a", "192k", str(salida)],
                            capture_output=True, text=True, errors="replace")
         if r.returncode != 0 or not salida.exists():
             raise RuntimeError(r.stderr[-400:])
