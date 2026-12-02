@@ -358,5 +358,15 @@
     "url": "jdt:aprobaciones-por-correo",
     "titulo": "Aprobaciones que se quedan atascadas en una cadena de correos",
     "fecha": "2026-12-01T23:17:56.489272+00:00"
+  },
+  {
+    "url": "jdt:software-generico-se-queda-corto",
+    "titulo": "Cuando el software genérico te obliga a cambiar tu proceso",
+    "fecha": "2026-12-02T10:15:29.502753+00:00"
+  },
+  {
+    "url": "jdt:hojas-de-calculo-dispersas",
+    "titulo": "Tu negocio vive en diez hojas de cálculo que nadie cuadra",
+    "fecha": "2026-12-02T10:15:29.558281+00:00"
   }
 ]

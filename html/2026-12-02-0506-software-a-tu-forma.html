@@ -1,0 +1,220 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="jdt.css"><script src="jdt.js"></script>
+<style>
+  #gl { position:absolute; inset:0; z-index:2; }
+  #stage { position:absolute; inset:0; transform-origin:50% 56%; }
+  #cv { position:absolute; left:0; top:0; }
+  #tit { position:absolute; left:60px; right:60px; top:170px; height:300px; display:flex; align-items:center; justify-content:center; text-align:center; font-size:84px; z-index:5; }
+  #tag { position:absolute; left:0; right:0; top:478px; text-align:center; z-index:5; font-size:30px; color:#FACC15; opacity:0; }
+  .lab { position:absolute; left:0; top:0; padding:8px 22px; border-radius:999px; background:#131A3A; border:3px solid #FACC15; color:#FFFFFF;
+         font-family:"DejaVu Sans Mono",monospace; font-weight:700; font-size:30px; letter-spacing:.08em; white-space:nowrap; opacity:0; }
+  .rl { position:absolute; width:340px; text-align:center; top:1600px; font-size:26px; opacity:0; z-index:5; }
+  #cierre { position:absolute; inset:0; z-index:6; opacity:0; }
+</style></head>
+<body>
+<div id="gl"><div id="stage"><canvas id="cv" width="1080" height="1920"></canvas></div></div>
+<div id="tit" class="titulo"></div>
+<div id="tag" class="mono">JDT TECHNOLOGICS · SOFTWARE A MEDIDA</div>
+<div class="rl mono" style="left:30px">ANALIZAMOS</div>
+<div class="rl mono" style="left:370px">DESARROLLAMOS</div>
+<div class="rl mono" style="left:710px">ENTREGAMOS</div>
+<div id="cierre">
+  <img id="logo" src="../recursos/logo.jpeg" style="position:absolute;left:340px;top:400px;width:400px;border-radius:72px">
+  <div id="c1" class="titulo" style="position:absolute;left:0;right:0;top:900px;text-align:center;font-size:112px">Hablemos<br>de tu <span class="clave">proyecto</span></div>
+  <div id="c2" class="mono" style="position:absolute;left:0;right:0;top:1190px;text-align:center;color:#94A3B8">SOFTWARE A MEDIDA · JDT TECHNOLOGICS</div>
+  <div id="c3" style="position:absolute;left:0;right:0;top:1290px;text-align:center"><span class="pildora">@technologicsjdt</span></div>
+</div>
+<div id="fl" class="capa" style="background:#fff;opacity:0;z-index:7"></div>
+<script>
+const {seg, E, clamp, lerp} = JDT; const $ = id => document.getElementById(id);
+window.DURACION = 21.87;
+const bg = JDT.lienzo(0), fg = JDT.lienzo(4), ob = $("cv").getContext("2d");
+const stage = $("stage");
+const INI = [0, 3.94, 7.96, 11.97, 15.17, 18.08];
+const TIT = [
+  '¿Tu negocio se adapta al <span class="clave">software</span>?',
+  'Recortas tu <span class="clave">proceso</span> para que quepa',
+  'Primero, <span class="clave">Analizamos</span> cómo trabajas',
+  '<span class="clave">Desarrollamos</span> software a medida',
+  '<span class="clave">Entregamos</span> un sistema a tu forma'];
+const NOM = ["APROBAR", "REGLAS", "REPORTE"];
+const OFF = [[0, -232], [305, 5], [-70, 235]];
+const HC = [540, 1010];
+
+/* ---- fondo propio (manchas 42,52,96: sin lavanda) ---- */
+function fondo2(c, t) {
+  const W = JDT.W, H = JDT.H;
+  c.fillStyle = "#0A0E27"; c.fillRect(0, 0, W, H);
+  [[.2, .25, 700, "42,52,96", .55], [.85, .6, 800, "250,204,21", .07], [.4, .95, 900, "42,52,96", .5]].forEach(([x, y, r, col, a], i) => {
+    const cx = W * x + Math.sin(t * .3 + i * 2) * 70, cy = H * y + Math.cos(t * .25 + i) * 90;
+    const g = c.createRadialGradient(cx, cy, 0, cx, cy, r); g.addColorStop(0, `rgba(${col},${a})`); g.addColorStop(1, `rgba(${col},0)`);
+    c.fillStyle = g; c.fillRect(0, 0, W, H);
+  });
+  c.fillStyle = "rgba(255,255,255,.05)";
+  for (let x = 30; x < W; x += 60) for (let y = 30; y < H; y += 60) c.fillRect(x, y, 3, 3);
+  for (let i = 0; i < 26; i++) {
+    const x = (JDT.rnd(i) * W + Math.sin(t * .5 + i) * 20) % W, y = ((JDT.rnd(i + 99) * H - t * (12 + JDT.rnd(i + 5) * 30)) % H + H) % H;
+    c.fillStyle = i % 4 ? "rgba(255,255,255,.25)" : "rgba(250,204,21,.45)"; c.beginPath(); c.arc(x, y, 2 + JDT.rnd(i + 7) * 2.5, 0, 7); c.fill();
+  }
+}
+
+/* ---- la forma del proceso: cuadrado con tres lengüetas (k = largo de cada una, 0..1) ---- */
+function poly(k0, k1, k2) {
+  const a = [[-130, -130]];
+  if (k0 > .02) a.push([-50, -130], [-50, -130 - 60 * k0], [50, -130 - 60 * k0], [50, -130]);
+  a.push([130, -130]);
+  if (k1 > .02) a.push([130, -45], [130 + 65 * k1, -45], [130 + 65 * k1, 55], [130, 55]);
+  a.push([130, 130]);
+  if (k2 > .02) a.push([-25, 130], [-25, 130 + 60 * k2], [-110, 130 + 60 * k2], [-110, 130]);
+  a.push([-130, 130]);
+  return a;
+}
+const tr = (p, cx, cy, s, rot) => { const c = Math.cos(rot * Math.PI / 180), n = Math.sin(rot * Math.PI / 180); return p.map(([x, y]) => [cx + s * (x * c - y * n), cy + s * (x * n + y * c)]); };
+const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+function pathR(c, p, r) {
+  const n = p.length; c.beginPath();
+  for (let i = 0; i < n; i++) {
+    const p0 = p[(i - 1 + n) % n], p1 = p[i], p2 = p[(i + 1) % n];
+    if (i === 0) c.moveTo((p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2);
+    c.arcTo(p1[0], p1[1], (p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2, Math.max(1, Math.min(r, dist(p0, p1) / 2, dist(p1, p2) / 2)));
+  }
+  c.closePath();
+}
+const perim = p => p.reduce((s, q, i) => s + dist(q, p[(i + 1) % p.length]), 0);
+const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+const mix = (a, b, k) => { const x = hex(a), y = hex(b); return `rgb(${x.map((v, i) => Math.round(lerp(v, y[i], k))).join(",")})`; };
+
+function panel(c, sheen) {
+  c.save(); c.shadowColor = "rgba(0,0,0,.55)"; c.shadowBlur = 80; c.shadowOffsetY = 40;
+  const g = c.createLinearGradient(150, 600, 930, 1360); g.addColorStop(0, "rgba(255,255,255,.16)"); g.addColorStop(1, "rgba(255,255,255,.04)");
+  c.fillStyle = g; c.beginPath(); c.roundRect(150, 600, 780, 760, 48); c.fill(); c.restore();
+  c.strokeStyle = "rgba(255,255,255,.24)"; c.lineWidth = 3; c.beginPath(); c.roundRect(150, 600, 780, 760, 48); c.stroke();
+  if (sheen > 0 && sheen < 1) {
+    const per = 2 * (780 + 760); c.save(); c.shadowColor = "#FACC15"; c.shadowBlur = 24; c.strokeStyle = "#FACC15"; c.lineWidth = 6; c.lineCap = "round";
+    c.setLineDash([300, per]); c.lineDashOffset = -sheen * per; c.beginPath(); c.roundRect(150, 600, 780, 760, 48); c.stroke(); c.restore();
+  }
+}
+function hole(c, ks, glow) {
+  const p = tr(poly(...ks), HC[0], HC[1], 1, 0);
+  c.save(); pathR(c, p, 26); c.fillStyle = "rgba(5,8,26,.92)"; c.fill();
+  c.lineWidth = 12; c.strokeStyle = "rgba(0,0,0,.55)"; c.stroke();
+  c.shadowColor = "#FACC15"; c.shadowBlur = 36 * glow; c.lineWidth = 4; c.strokeStyle = `rgba(250,204,21,${.28 + .6 * glow})`; c.stroke(); c.restore();
+}
+function blueprint(c, p01) {
+  const p = tr(poly(1, 1, 1), HC[0], HC[1], 1, 0), per = perim(p);
+  c.save(); pathR(c, p, 4); c.lineWidth = 6; c.lineCap = "round"; c.strokeStyle = "#FACC15"; c.shadowColor = "#FACC15"; c.shadowBlur = 20;
+  c.setLineDash([p01 * per, per * 3]); c.stroke(); c.restore();
+}
+function piece(c, x, y, s, rot, ks, g, al) {
+  if (al <= 0) return;
+  const p = tr(poly(...ks), x, y, s, rot);
+  c.save(); c.globalAlpha = al; pathR(c, p, 26 * s);
+  const gr = c.createLinearGradient(x - 130 * s, y - 190 * s, x + 130 * s, y + 190 * s);
+  gr.addColorStop(0, mix("#FACC15", "#B6C2D4", g)); gr.addColorStop(1, mix("#EAB308", "#7C8BA3", g));
+  c.shadowColor = `rgba(250,204,21,${.45 * (1 - g)})`; c.shadowBlur = 40; c.fillStyle = gr; c.fill();
+  c.shadowBlur = 0; c.lineWidth = 6; c.strokeStyle = "rgba(255,255,255,.65)"; c.stroke();
+  c.clip(); const hl = c.createLinearGradient(x, y - 190 * s, x, y + 20 * s); hl.addColorStop(0, "rgba(255,255,255,.28)"); hl.addColorStop(1, "rgba(255,255,255,0)");
+  c.fillStyle = hl; c.fillRect(x - 220 * s, y - 200 * s, 440 * s, 230 * s); c.restore();
+}
+
+/* ---- etiquetas (tres grupos: pieza que se recorta, lengüetas del plano, pieza que encaja) ---- */
+const LAB = [[], [], []];
+for (let g = 0; g < 3; g++) for (let i = 0; i < 3; i++) { const d = document.createElement("div"); d.className = "lab"; d.textContent = NOM[i]; stage.appendChild(d); LAB[g].push(d); }
+function setLab(el, x, y, al, rot = 0, gris = 0) {
+  el.style.opacity = clamp(al); el.style.transform = `translate(${Math.round(x)}px,${Math.round(y)}px) translate(-50%,-50%) rotate(${rot}deg)`;
+  el.style.borderColor = mix("#FACC15", "#7C8BA3", gris); el.style.color = mix("#FFFFFF", "#94A3B8", gris);
+}
+const at = (x, y, s, rot, i) => { const [ox, oy] = OFF[i], c = Math.cos(rot * Math.PI / 180), n = Math.sin(rot * Math.PI / 180); return [x + s * (ox * c - oy * n), y + s * (ox * n + oy * c)]; };
+
+/* ---- anillos de los tres pasos ---- */
+function ring(c, cx, cy, k, num, al) {
+  c.save(); c.globalAlpha = al; c.lineWidth = 12; c.lineCap = "round";
+  c.strokeStyle = "rgba(148,163,184,.28)"; c.beginPath(); c.arc(cx, cy, 62, 0, 7); c.stroke();
+  if (k > 0) { c.strokeStyle = "#FACC15"; c.shadowColor = "#FACC15"; c.shadowBlur = 16; c.beginPath(); c.arc(cx, cy, 62, -Math.PI / 2, -Math.PI / 2 + k * Math.PI * 2); c.stroke(); }
+  c.shadowBlur = 0; c.textAlign = "center"; c.textBaseline = "middle";
+  if (k >= 1) { c.fillStyle = "#FACC15"; c.beginPath(); c.arc(cx, cy, 50, 0, 7); c.fill(); c.strokeStyle = "#0A0E27"; c.lineWidth = 11; c.lineJoin = "round"; c.beginPath(); c.moveTo(cx - 20, cy + 2); c.lineTo(cx - 5, cy + 18); c.lineTo(cx + 22, cy - 16); c.stroke(); }
+  else { c.fillStyle = "#FFFFFF"; c.font = "900 58px Montserrat, sans-serif"; c.fillText(String(num), cx, cy + 3); }
+  c.restore();
+}
+
+let titIdx = -1;
+window.render = (t) => {
+  const D = window.DURACION;
+  fondo2(bg, t);
+  /* escena y titular */
+  const esc = Math.max(0, INI.findLastIndex(a => t >= a - 1e-6));
+  if (esc !== titIdx) { titIdx = esc; $("tit").innerHTML = esc < 5 ? "<div>" + TIT[esc] + "</div>" : ""; }
+  const ts = INI[esc];
+  const tk = esc === 0 ? 1 : seg(t, ts, ts + .3, "outQuart");
+  $("tit").style.opacity = esc >= 5 ? 0 : tk; $("tit").style.transform = `translateY(${esc === 0 ? 0 : lerp(26, 0, tk)}px)`;
+  $("tag").style.opacity = t > 12.1 && t < 17.9 ? seg(t, 12.1, 12.5, "lineal") * (1 - seg(t, 17.6, 17.9, "lineal")) : 0;
+
+  /* cámara 3D suave del escenario */
+  JDT.camara(stage, { rx: 4, ry: lerp(-7, 7, t / D) + Math.sin(t * .5) * 1.5, s: 1 });
+  stage.style.opacity = 1 - .85 * seg(t, 18.0, 18.7, "inOutCubic");
+  stage.style.filter = t > 18.0 ? `blur(${6 * seg(t, 18.0, 18.7)}px)` : "none";
+  /* un solo glitch: el golpe de la pieza recortada */
+  const gk = t >= 5.0 && t < 5.35 ? 1 - (t - 5.0) / .35 : 0;
+  if (gk > .02) JDT.glitch($("gl"), gk * .35, Math.floor(t * 30)); else { $("gl").style.filter = "none"; $("gl").style.transform = ""; $("gl").style.clipPath = ""; }
+
+  /* escenario */
+  ob.clearRect(0, 0, 1080, 1920);
+  const sheen = t < 1.9 ? seg(t, .1, 1.9, "inOutCubic") : (t > 16.4 && t < 17.6 ? seg(t, 16.4, 17.6, "inOutCubic") : 0);
+  panel(ob, sheen);
+  const hk = [seg(t, 12.3, 13.2, "outBack"), seg(t, 12.8, 13.7, "outBack"), seg(t, 13.3, 14.2, "outBack")];
+  hole(ob, hk, t > 16.4 ? seg(t, 16.4, 16.9, "outExpo") * .8 : (t > 14.0 ? seg(t, 14.0, 14.8, "outQuart") * .6 : 0));
+  if (t > 8.2 && t < 12.7) { ob.save(); ob.globalAlpha = 1 - seg(t, 12.0, 12.7, "lineal"); blueprint(ob, seg(t, 8.2, 11.2, "inOutCubic")); ob.restore(); }
+
+  /* pieza 1: intenta entrar, se recorta y se descarta */
+  if (t < 7.7) {
+    const y = 760 + 140 * seg(t, 2.0, 3.4, "inOutCubic") + 30 * seg(t, 3.4, 3.55, "inOutCubic") - 15 * seg(t, 3.6, 3.94, "outExpo") + 95 * seg(t, 3.94, 5.0, "inOutCubic")
+            - 120 * seg(t, 6.7, 7.6, "inOutCubic") + Math.sin(t * 2.2) * 10 * (1 - seg(t, 2.0, 3.4, "lineal"));
+    const sw = 1 - seg(t, 2.0, 3.4, "lineal");
+    const shake = t > 3.45 && t < 3.75 ? Math.sin(t * 70) * 2.4 : 0;
+    const rot = Math.sin(t * 1.6) * 3 * sw + shake;
+    const sq = t > 5.0 && t < 5.3 ? 1 - .05 * Math.sin(Math.PI * (t - 5.0) / .3) : 1;
+    const ks = [0, 1, 2].map(i => 1 - seg(t, 5.0 + .05 * i, 5.3 + .05 * i, "outQuart"));
+    const g = seg(t, 5.1, 6.2, "inOutCubic"), al = 1 - seg(t, 6.7, 7.6, "lineal");
+    piece(ob, 540, y, sq, rot, ks, g, al);
+    for (let i = 0; i < 3; i++) {
+      if (t < 5.0) { const [lx, ly] = at(540, y, 1, rot, i); setLab(LAB[0][i], lx, ly, 1); }
+      else {
+        const dt = t - 5.0, x0 = [540, 845, 470][i], y0 = [778, 1015, 1245][i], vx = [-120, 330, -260][i], vy = [-420, -250, -120][i], rr = [-60, 90, -120][i];
+        setLab(LAB[0][i], x0 + vx * dt, y0 + vy * dt + 1100 * dt * dt, 1 - seg(t, 6.8, 7.6, "lineal"), rr * dt, seg(t, 5.1, 5.5, "lineal"));
+      }
+    }
+  } else LAB[0].forEach(el => el.style.opacity = 0);
+
+  /* etiquetas del plano (Analizamos) */
+  [8.9, 9.7, 10.4].forEach((a, i) => {
+    const [lx, ly] = at(HC[0], HC[1], 1, 0, i);
+    setLab(LAB[1][i], lx, ly, seg(t, a, a + .25, "lineal") * (1 - seg(t, 15.0, 15.4, "lineal")));
+  });
+
+  /* pieza 2: la misma pieza, ahora sí encaja */
+  if (t > 15.1) {
+    const u = seg(t, 15.7, 16.4, "inOutCubic"), y = lerp(760, HC[1], u), al = seg(t, 15.2, 15.5, "lineal");
+    const s = 1 + .035 * (seg(t, 16.4, 16.55, "outExpo") - seg(t, 16.55, 17.0, "outExpo"));
+    piece(ob, 540, y, s, 0, [1, 1, 1], 0, al);
+    for (let i = 0; i < 3; i++) { const [lx, ly] = at(540, y, 1, 0, i); setLab(LAB[2][i], lx, ly, al * (1 - seg(t, 16.6, 17.0, "lineal"))); }
+  } else LAB[2].forEach(el => el.style.opacity = 0);
+
+  /* anillos de los tres pasos */
+  fg.clearRect(0, 0, JDT.W, JDT.H);
+  const ra = seg(t, 7.9, 8.3, "lineal") * (1 - seg(t, 18.0, 18.4, "lineal"));
+  const rk = [seg(t, 8.3, 11.6, "inOutCubic"), seg(t, 12.2, 14.8, "inOutCubic"), seg(t, 15.8, 17.5, "inOutCubic")];
+  [200, 540, 880].forEach((x, i) => ring(fg, x, 1500, rk[i], i + 1, ra));
+  document.querySelectorAll(".rl").forEach(el => el.style.opacity = ra);
+  JDT.grano(fg, t, .04);
+
+  /* destello único al encajar */
+  JDT.flash($("fl"), t >= 16.4 && t < 16.7 ? .6 * (1 - (t - 16.4) / .3) : 0);
+
+  /* cierre */
+  const ck = seg(t, 18.1, 18.9, "outQuart");
+  $("cierre").style.opacity = ck > 0 ? 1 : 0;
+  $("logo").style.opacity = seg(t, 18.1, 18.7, "lineal"); JDT.desenfoque($("logo"), 14 * (1 - seg(t, 18.1, 19.0, "outQuart")));
+  $("c1").style.opacity = seg(t, 18.6, 19.1, "lineal"); $("c1").style.transform = `translateY(${lerp(50, 0, seg(t, 18.6, 19.4, "outExpo"))}px)`;
+  $("c2").style.opacity = seg(t, 19.2, 19.6, "lineal"); $("c3").style.opacity = seg(t, 19.6, 20.0, "lineal");
+};
+</script></body></html>
