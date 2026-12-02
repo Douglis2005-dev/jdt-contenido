@@ -64,6 +64,67 @@ def slug_limpio(texto: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:48] or "contenido"
 
 
+def normalizar(p: dict) -> dict:
+    """Arregla solo lo mecánico del guion antes de validar y renderizar (pedido del dueño, 2026-12-02).
+
+    Los modelos repetían errores de forma que no cambian el contenido y cada uno costaba una vuelta
+    de GitHub con la guionista: 'fx' como texto en vez de lista, un 'look' donde no vale, una
+    transición o cámara con otro nombre, o un video con menos de 4 escenas «nuevas». Aquí se
+    corrigen solos y de forma predecible; lo que sí es del contenido (largo de la voz, frases
+    largas, iconos) se sigue informando al equipo.
+    """
+    import copy
+    sys.path.insert(0, str(CARPETA))
+    import render_video as rv
+    p = copy.deepcopy(p)
+    escenas = (p.get("guion") or {}).get("escenas") or []
+    for e in escenas:
+        if not isinstance(e, dict):
+            continue
+        tipo = e.get("tipo")
+        fx = e.get("fx")
+        if fx is not None:
+            lista = [fx] if isinstance(fx, str) else (fx if isinstance(fx, list) else [])
+            lista = [x for x in (str(v).strip().lower() for v in lista) if x in rv.FX_TODOS]
+            if lista:
+                e["fx"] = lista[:2]
+            else:
+                e.pop("fx", None)
+        look = e.get("look")
+        if look is not None:
+            look = str(look).strip().lower()
+            if look not in rv.LOOKS or (look != "oscuro" and tipo not in rv.LOOK_EN):
+                e.pop("look", None)
+            else:
+                e["look"] = look
+        for campo, validos in (("transicion", rv.TRANSICIONES), ("camara", rv.CAMARAS)):
+            v = e.get(campo)
+            if v is not None and str(v).strip().lower() not in validos:
+                e.pop(campo, None)
+            elif v is not None:
+                e[campo] = str(v).strip().lower()
+    # Variedad mínima: si faltan escenas «nuevas», se les pone una transición (no cambia texto ni voz).
+    nuevas = lambda e: (e.get("tipo") in rv.TIPOS_NUEVOS or e.get("look", "oscuro") != "oscuro" or e.get("fx")
+                        or e.get("transicion") or e.get("camara"))
+    faltan = 4 - sum(1 for e in escenas if isinstance(e, dict) and nuevas(e))
+    rotacion = ["barrido", "desliza-izq", "zoom", "desliza-arriba", "persiana", "circulo"]
+    k = 0
+    for e in escenas[1:]:
+        if faltan <= 0:
+            break
+        if isinstance(e, dict) and not nuevas(e):
+            e["transicion"] = rotacion[k % len(rotacion)]
+            k += 1
+            faltan -= 1
+    # Al menos un fondo de color: la primera escena que lo admita pasa a amarillo.
+    if escenas and all(isinstance(e, dict) and e.get("look", "oscuro") == "oscuro" for e in escenas):
+        for e in escenas:
+            if e.get("tipo") in rv.LOOK_EN:
+                e["look"] = "amarillo"
+                break
+    return p
+
+
 def validar(p: dict) -> None:
     escenas = (p.get("guion") or {}).get("escenas") or []
     if not 3 <= len(escenas) <= 7:
@@ -137,6 +198,7 @@ def poner_voz(guion: dict, ruta_json: Path, permitir_elevenlabs: bool) -> dict:
 
 # ---------- Principal ----------
 def renderizar(p: dict, permitir_elevenlabs: bool = True, registrar_estado: bool = True) -> dict:
+    p = normalizar(p)
     validar(p)
     ahora = datetime.now(BOGOTA)
     base = f"{ahora:%Y-%m-%d-%H%M}-{slug_limpio(p.get('slug') or p['tema']['titulo'])}"
@@ -277,6 +339,7 @@ def revisar_propuesta(p: dict) -> list[str]:
     import sincronia
 
     errores: list[str] = []
+    p = normalizar(p)
 
     def intentar(prefijo: str, funcion, *args) -> None:
         try:
@@ -311,7 +374,13 @@ def revisar_propuesta(p: dict) -> list[str]:
             errores.append(f"voz: nombra marcas de terceros ({', '.join(marcas)}); reescribe esas frases sin nombrarlas.")
         largo = len(re.sub(r"\s+", " ", voz))
         if not 220 <= largo <= 340:
-            errores.append(f"voz: la locución completa tiene {largo} caracteres; debe tener entre 220 y 340.")
+            # Con el conteo por escena la guionista sabe exactamente dónde recortar (antes adivinaba y se pasaba otra vez).
+            por_escena = ", ".join(f"{i}: {len(str(e.get('voz', '')))}" for i, e in enumerate(escenas, 1))
+            meta = "quita" if largo > 340 else "agrega"
+            cuanto = largo - 300 if largo > 340 else 260 - largo
+            errores.append(f"voz: la locución completa tiene {largo} caracteres; debe tener entre 220 y 340. "
+                           f"{meta.capitalize()} unos {cuanto} caracteres para quedar cerca de {300 if largo > 340 else 260} "
+                           f"(caracteres por escena: {por_escena}).")
     banner = dict(p.get("banner") or {})
     banner.setdefault("estilo", next(iter(render_banner_html.FUNCIONES)))
     if banner:

@@ -52,7 +52,7 @@ class TodosLosErroresTest(unittest.TestCase):
             {"tipo": "palabras", "frases": ["Solo una"], "voz": "a"},
             {"tipo": "libre", "texto": "Titular", "elementos": [{"el": "icono", "nombre": "robot", "x": 50, "y": 20}], "voz": "b"},
             {"tipo": "dividida", "etiquetas": ["Antes", "Ahora", "Sobra"], "voz": "c"},
-            {"tipo": "palabras", "frases": ["Una", "Dos"], "fx": ["brillo"], "voz": "d"},
+            {"tipo": "palabras", "frases": ["Una", "Esta frase es demasiado larga para la escena"], "voz": "d"},   # fx inválido ya lo arregla normalizar()
             {"tipo": "cierre", "texto": "Hablemos de tu proyecto", "subtexto": "@technologicsjdt", "voz": "e"},
         ]}
         errores = [e for e in oficina_render.revisar_propuesta({"tema": {"titulo": "x"}, "guion": guion,
