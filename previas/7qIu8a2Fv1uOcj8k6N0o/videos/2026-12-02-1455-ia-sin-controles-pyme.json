@@ -1,0 +1,123 @@
+{
+  "concepto": "IA sin control genera gastos inesperados, JDT lo soluciona con revisión humana",
+  "escenas": [
+    {
+      "detalles": [
+        "Cuenta PyME",
+        "Sin control"
+      ],
+      "etiquetas": [
+        "Error de IA",
+        "Cargo inesperado"
+      ],
+      "fx": [
+        "glitch"
+      ],
+      "iconos": [
+        "alerta",
+        "moneda"
+      ],
+      "tipo": "notificaciones",
+      "voz": "¡Alerta! Tu IA cobró de más a tu pyme.",
+      "duracion": 3.809
+    },
+    {
+      "frases": [
+        "Sin control, el gasto sube.",
+        "La seguridad falla.",
+        "*Riesgo* real."
+      ],
+      "tipo": "palabras",
+      "transicion": "zoom",
+      "voz": "Sin control, el gasto sube. La seguridad falla. *Riesgo* real.",
+      "duracion": 4.805
+    },
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "engranaje",
+          "tam": 30,
+          "x": 30,
+          "y": 20
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Analizamos tu flujo",
+          "x": 50,
+          "y": 35
+        },
+        {
+          "color": "blanco",
+          "el": "icono",
+          "nombre": "usuario",
+          "tam": 25,
+          "x": 70,
+          "y": 20
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Desarrollamos con revisión humana",
+          "x": 50,
+          "y": 55
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "caja",
+          "tam": 30,
+          "x": 30,
+          "y": 70
+        },
+        {
+          "el": "texto",
+          "tam": "s",
+          "texto": "Entregamos automatización segura",
+          "x": 50,
+          "y": 85
+        }
+      ],
+      "look": "amarillo",
+      "tipo": "libre",
+      "voz": "Analizamos tu flujo, revisamos con humanos y entregamos automatización segura.",
+      "duracion": 5.766
+    },
+    {
+      "etiqueta": "Sin sorpresas *ni* sobresaltos",
+      "look": "azul",
+      "tipo": "contador",
+      "unidad": "control",
+      "valor": "24/7",
+      "voz": "Control total 24/7, sin sorpresas ni sobresaltos.",
+      "duracion": 4.663
+    },
+    {
+      "frases": [
+        "Evita errores",
+        "Ahorra tiempo",
+        "Protege datos"
+      ],
+      "tipo": "palabras",
+      "voz": "Evita errores, ahorra tiempo, protege datos.",
+      "duracion": 3.088
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "narrativa",
+  "produccion": "look amarillo en escena libre",
+  "salida": "videos/2026-12-02-1455-ia-sin-controles-pyme.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-02-1455-ia-sin-controles-pyme.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
