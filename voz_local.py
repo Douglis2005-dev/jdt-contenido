@@ -27,7 +27,7 @@ from pathlib import Path
 
 CARPETA = Path(__file__).resolve().parent
 MODELO = CARPETA / "recursos" / "voz" / "es_MX-claude-high.onnx"
-PAUSA, ENTRADA, COLA = 0.24, 0.30, 0.9      # silencio entre escenas, al inicio y al final (s)
+PAUSA, ENTRADA, COLA = 0.18, 0.25, 0.7      # silencio optimizado entre escenas, inicio y final para mayor fluidez
 MIN_ESCENA, MIN_CIERRE = 2.6, 3.4           # una escena no dura menos que esto
 
 # Como se LEE lo que en pantalla se escribe distinto (siglas, marca, anglicismos).
@@ -112,7 +112,8 @@ def main() -> None:
         raise SystemExit(f"Las escenas {faltan} no tienen \"voz\". Cada escena debe traer la frase que dice la locucion.")
 
     voz, Config = cargar_motor()
-    config = Config(length_scale=1 / max(0.7, min(1.4, velocidad)))
+    # Ajuste de longitud y modulación para suavizar el ritmo del motor Piper
+    config = Config(length_scale=1 / max(0.8, min(1.3, velocidad)), noise_scale=0.667, noise_w=0.8)
     hz, pista, duraciones = 22050, array("h"), []
     for i, e in enumerate(escenas):
         muestras, hz = decir(voz, config, normalizar(str(e["voz"])))

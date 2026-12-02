@@ -1649,7 +1649,8 @@ def repartir(guion: dict, audio: Path | None) -> list[float]:
     escenas = guion["escenas"]
     durs = [float(e.get("duracion") or 3) for e in escenas]
     if audio and guion.get("sincronia") == "exacta" and all(e.get("duracion") for e in escenas):
-        return durs        # voz_local.py ya midio cuanto dura la frase de cada escena
+        # Añadimos un pequeño margen por escena para evitar cortes bruscos en la locución local
+        return [max(2.6, d + 0.05) for d in durs]
     if audio:
         total = duracion_audio(audio) + 1.0
         pesos = [len(e["voz"]) for e in escenas] if all(e.get("voz") for e in escenas) else durs

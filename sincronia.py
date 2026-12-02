@@ -39,7 +39,8 @@ def arg(n, d=None):
 
 def tramos_de_voz(audio):
     ff = imageio_ffmpeg.get_ffmpeg_exe()
-    r = subprocess.run([ff, "-hide_banner", "-i", audio, "-af", "silencedetect=noise=-35dB:d=0.18", "-f", "null", "-"],
+    # Ajustamos el umbral y duración de silencio para capturar mejor las pausas naturales
+    r = subprocess.run([ff, "-hide_banner", "-i", audio, "-af", "silencedetect=noise=-38dB:d=0.12", "-f", "null", "-"],
                        capture_output=True, text=True, errors="replace").stderr
     m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", r)
     total = int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3])
