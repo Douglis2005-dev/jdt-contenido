@@ -100,12 +100,14 @@ def main() -> None:
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if not args:
         raise SystemExit(__doc__)
-    velocidad = float(sys.argv[sys.argv.index("--velocidad") + 1]) if "--velocidad" in sys.argv else 1.1
+    velocidad = float(sys.argv[sys.argv.index("--velocidad") + 1]) if "--velocidad" in sys.argv else 1.08
     salida_arg = sys.argv[sys.argv.index("--salida") + 1] if "--salida" in sys.argv else None
     args = [a for a in args if not re.fullmatch(r"[\d.]+", a)]
     ruta = Path(args[0]).resolve()
     salida_path = Path(salida_arg).resolve() if salida_arg else None
     guion = json.loads(ruta.read_text(encoding="utf-8"))
+    # Permitir override de velocidad desde el JSON del guion
+    velocidad = guion.get("velocidad", velocidad)
     escenas = guion.get("escenas") or []
     faltan = [i for i, e in enumerate(escenas, 1) if not str(e.get("voz", "")).strip()]
     if faltan:
@@ -113,7 +115,7 @@ def main() -> None:
 
     voz, Config = cargar_motor()
     # Ajuste de longitud y modulación para suavizar el ritmo del motor Piper
-    config = Config(length_scale=1 / max(0.8, min(1.3, velocidad)), noise_scale=0.667)
+    config = Config(length_scale=1.1 / velocidad, noise_scale=0.7, noise_scale_w=0.7, sentence_silence=0.25)
     hz, pista, duraciones = 22050, array("h"), []
     for i, e in enumerate(escenas):
         muestras, hz = decir(voz, config, normalizar(str(e["voz"])))
