@@ -1,0 +1,85 @@
+{
+  "concepto": "De mensajes perdidos a agenda perfecta con una app",
+  "escenas": [
+    {
+      "frases": [
+        "¡Basta de caos!",
+        "Chat sin respuesta",
+        "Citas desaparecidas",
+        "¡Recupera el control!"
+      ],
+      "tipo": "palabras",
+      "transicion": "fundido",
+      "voz": "¡Basta de caos! Chats y citas desaparecen. Recupera el control.",
+      "duracion": 4.467
+    },
+    {
+      "frases": [
+        "Todo en un solo lugar",
+        "Sin pérdidas",
+        "Control total"
+      ],
+      "look": "azul",
+      "tipo": "palabras",
+      "voz": "Una app guarda todo en un solo lugar, sin pérdidas.",
+      "duracion": 3.474
+    },
+    {
+      "detalles": [
+        "Cliente nuevo",
+        "Confirmado"
+      ],
+      "etiquetas": [
+        "Reserva confirmada",
+        "Sin errores"
+      ],
+      "fx": [
+        "glitch"
+      ],
+      "iconos": [
+        "campana",
+        "check"
+      ],
+      "look": "amarillo",
+      "tipo": "notificaciones",
+      "voz": "Notificación instantánea: reserva confirmada, sin errores.",
+      "duracion": 4.416
+    },
+    {
+      "lineas": [
+        "> abrir pedido",
+        "pedido abierto"
+      ],
+      "look": "azul",
+      "tipo": "terminal",
+      "titulo": "ventas@negocio",
+      "voz": "Abre pedidos en segundos y controla ventas.",
+      "duracion": 2.862
+    },
+    {
+      "frases": [
+        "Clientes felices",
+        "Confirmación al instante"
+      ],
+      "look": "azul",
+      "tipo": "palabras",
+      "voz": "Clientes felices con confirmaciones al instante.",
+      "duracion": 2.969
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "narrativa 3 actos",
+  "produccion": "look amarillo en notificaciones, look azul en palabras, fx glitch en notificaciones, transicion fundido entre escenas",
+  "salida": "videos/2026-12-02-0614-citas-reservas-eficientes.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-02-0614-citas-reservas-eficientes.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
