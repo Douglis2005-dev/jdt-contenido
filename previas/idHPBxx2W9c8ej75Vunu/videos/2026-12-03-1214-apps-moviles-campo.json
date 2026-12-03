@@ -1,0 +1,95 @@
+{
+  "concepto": "Apps móviles que funcionan sin señal para equipos en campo",
+  "escenas": [
+    {
+      "camara": "latido",
+      "frases": [
+        "Sin señal.",
+        "Cero ventas.",
+        "Informes *perdidos*."
+      ],
+      "look": "amarillo",
+      "tipo": "palabras",
+      "transicion": "fundido",
+      "voz": "Tus técnicos pierden ventas cuando fallan las redes en la vía.",
+      "duracion": 4.077
+    },
+    {
+      "etiquetas": [
+        "Sin red",
+        "Modo offline",
+        "Datos seguros"
+      ],
+      "fx": [
+        "pulso"
+      ],
+      "texto": "Sincronizando...",
+      "tipo": "telefono",
+      "transicion": "desliza-izq",
+      "voz": "La app guarda todo localmente y sincroniza al reconectar.",
+      "duracion": 4.103
+    },
+    {
+      "camara": "acerca",
+      "lineas": [
+        "> modo offline activo",
+        "datos guardados"
+      ],
+      "look": "amarillo",
+      "tipo": "terminal",
+      "titulo": "sistema@campo",
+      "transicion": "barrido",
+      "voz": "El sistema procesa cada registro en segundo plano sin errores.",
+      "duracion": 3.958
+    },
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "entra": "sube",
+          "mueve": "flota",
+          "nombre": "camion",
+          "t": 0,
+          "tam": 32,
+          "x": 50,
+          "y": 45
+        },
+        {
+          "color": "blanco",
+          "el": "texto",
+          "entra": "pop",
+          "t": 0.5,
+          "tam": "l",
+          "texto": "Sin *conexion*",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "fx": [
+        "grano"
+      ],
+      "look": "azul",
+      "texto": "Trabajo continuo en campo",
+      "tipo": "libre",
+      "transicion": "fundido",
+      "voz": "Equipos de campo activos y cero reportes en papel.",
+      "duracion": 3.473
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "Narrativa directa",
+  "produccion": "Look amarillo cálido, tipo utilitario de campo",
+  "salida": "videos/2026-12-03-1214-apps-moviles-campo.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-03-1214-apps-moviles-campo.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

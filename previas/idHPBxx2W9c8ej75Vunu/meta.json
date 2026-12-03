@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-03-1214-apps-moviles-campo",
+  "video": "videos/2026-12-03-1214-apps-moviles-campo.mp4",
+  "guion": "videos/2026-12-03-1214-apps-moviles-campo.json",
+  "banner": "banners/2026-12-03-1214-apps-moviles-campo.png",
+  "audio": "videos/2026-12-03-1214-apps-moviles-campo.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "neobrutal",
+  "duracion_s": 19.26,
+  "archivos": [
+    "banners/2026-12-03-1214-apps-moviles-campo.caption.txt",
+    "banners/2026-12-03-1214-apps-moviles-campo.json",
+    "banners/2026-12-03-1214-apps-moviles-campo.png",
+    "borradores/2026-12-03-1214-apps-moviles-campo.md",
+    "videos/2026-12-03-1214-apps-moviles-campo.caption.txt",
+    "videos/2026-12-03-1214-apps-moviles-campo.json",
+    "videos/2026-12-03-1214-apps-moviles-campo.mp3",
+    "videos/2026-12-03-1214-apps-moviles-campo.mp4"
+  ],
+  "propuesta": "idHPBxx2W9c8ej75Vunu"
+}
