@@ -67,6 +67,7 @@ PRONUNCIA = [
 def normalizar(texto: str) -> str:
     for patron, cambio in PRONUNCIA:
         texto = re.sub(patron, cambio, texto, flags=re.IGNORECASE)
+    texto = texto.replace('/', ' ')
     return puntuar(re.sub(r"\s+", " ", texto).strip())
 
 
