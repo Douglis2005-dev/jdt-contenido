@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-03-0315-copiar-pegar-automatiza",
+  "video": "videos/2026-12-03-0315-copiar-pegar-automatiza.mp4",
+  "guion": "videos/2026-12-03-0315-copiar-pegar-automatiza.json",
+  "banner": "banners/2026-12-03-0315-copiar-pegar-automatiza.png",
+  "audio": "videos/2026-12-03-0315-copiar-pegar-automatiza.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 24.93,
+  "archivos": [
+    "banners/2026-12-03-0315-copiar-pegar-automatiza.caption.txt",
+    "banners/2026-12-03-0315-copiar-pegar-automatiza.json",
+    "banners/2026-12-03-0315-copiar-pegar-automatiza.png",
+    "borradores/2026-12-03-0315-copiar-pegar-automatiza.md",
+    "videos/2026-12-03-0315-copiar-pegar-automatiza.caption.txt",
+    "videos/2026-12-03-0315-copiar-pegar-automatiza.json",
+    "videos/2026-12-03-0315-copiar-pegar-automatiza.mp3",
+    "videos/2026-12-03-0315-copiar-pegar-automatiza.mp4"
+  ],
+  "propuesta": "vkAjzvLxHhJfVsTwXl62"
+}

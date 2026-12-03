@@ -1,0 +1,104 @@
+{
+  "concepto": "Si todavía copias y pegas datos, tu operación está perdiendo tiempo",
+  "escenas": [
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "alerta",
+          "tam": 30,
+          "x": 50,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "*Copia‑pega* mata la confianza",
+          "x": 50,
+          "y": 75
+        }
+      ],
+      "texto": "Alerta: Doble facturación",
+      "tipo": "libre",
+      "voz": "¡Alto! Cada copia‑pega roba horas y confianza, el cliente ya pagó dos veces.",
+      "duracion": 5.82
+    },
+    {
+      "detalles": [
+        "Reunión 1",
+        "Conciliación 2",
+        "Solicitud 3"
+      ],
+      "etiquetas": [
+        "Números distintos",
+        "Horas extra",
+        "Gerencia sin datos"
+      ],
+      "iconos": [
+        "campana",
+        "reloj",
+        "pregunta"
+      ],
+      "look": "amarillo",
+      "tipo": "notificaciones",
+      "voz": "Alarmas: números distintos, horas extra y gerencia sin datos.",
+      "duracion": 4.387
+    },
+    {
+      "etiqueta": "Sin que *nadie* se desvele",
+      "tipo": "contador",
+      "transicion": "desliza-izq",
+      "unidad": "atención",
+      "valor": "24/7",
+      "voz": "El caos ocurre 24/7, pero con automatización desaparece en minutos.",
+      "duracion": 5.551
+    },
+    {
+      "elementos": [
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "1. Mapear origen‑destino",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "2. Validar casos",
+          "x": 50,
+          "y": 70
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "3. Activar y medir",
+          "x": 50,
+          "y": 80
+        }
+      ],
+      "texto": "Pasos para automatizar",
+      "tipo": "libre",
+      "voz": "Tres pasos: mapear origen‑destino, validar casos y activar una semana.",
+      "transicion": "barrido",
+      "duracion": 5.389
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Recupera tiempo. Hablemos de tu proyecto.",
+      "transicion": "desliza-izq",
+      "duracion": 3.533
+    }
+  ],
+  "formato": "narrativa",
+  "produccion": "look amarillo en escena 2",
+  "salida": "videos/2026-12-03-0315-copiar-pegar-automatiza.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-03-0315-copiar-pegar-automatiza.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
