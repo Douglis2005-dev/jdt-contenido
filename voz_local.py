@@ -28,6 +28,16 @@ from pathlib import Path
 CARPETA = Path(__file__).resolve().parent
 MODELO = CARPETA / "recursos" / "voz" / "es_MX-claude-high.onnx"
 PAUSA, ENTRADA, COLA = 0.18, 0.25, 0.7      # silencio optimizado entre escenas, inicio y final para mayor fluidez
+# Una pregunta o una exclamación respiran un poco más que un punto: el ritmo parejo es lo que más suena a robot.
+PAUSA_EXTRA = {"?": 0.14, "!": 0.10, "…": 0.16}
+# Cadena de audio para quitar lo «seco» del TTS: corta graves sucios, baja lo opaco (≈250 Hz), da presencia
+# a la voz (≈3.5 kHz), comprime suave y le pone una sala muy corta (sin eco audible) antes de normalizar.
+FILTROS_VOZ = ("highpass=f=70,"
+               "equalizer=f=250:t=q:w=1.1:g=-2.5,"
+               "equalizer=f=3500:t=q:w=1.3:g=2.5,"
+               "acompressor=threshold=-20dB:ratio=2.2:attack=8:release=120:makeup=1.5,"
+               "aecho=0.85:0.5:23|41:0.07|0.04,"
+               "loudnorm=I=-16:TP=-1.5:LRA=9")
 MIN_ESCENA, MIN_CIERRE = 2.6, 3.4           # una escena no dura menos que esto
 
 # Como se LEE lo que en pantalla se escribe distinto (siglas, marca, anglicismos).
@@ -57,7 +67,35 @@ PRONUNCIA = [
 def normalizar(texto: str) -> str:
     for patron, cambio in PRONUNCIA:
         texto = re.sub(patron, cambio, texto, flags=re.IGNORECASE)
-    return re.sub(r"\s+", " ", texto).strip()
+    return puntuar(re.sub(r"\s+", " ", texto).strip())
+
+
+def puntuar(texto: str) -> str:
+    """Toda frase termina en signo: sin él, Piper la corta en seco y sin la caída de tono de un final."""
+    if not texto:
+        return texto
+    if texto[-1] not in ".!?…":
+        texto += "."
+    if texto.endswith("?") and "¿" not in texto:
+        texto = "¿" + texto
+    if texto.endswith("!") and "¡" not in texto:
+        texto = "¡" + texto
+    return texto
+
+
+def pausa_tras(texto: str) -> float:
+    return PAUSA + PAUSA_EXTRA.get(texto.strip()[-1:] if texto.strip() else "", 0.0)
+
+
+def inferencia_modelo() -> dict:
+    """Los valores con que se entrenó la voz (en su .onnx.json): son los que menos suenan a robot."""
+    base = {"noise_scale": 0.667, "length_scale": 1.0, "noise_w": 0.8}
+    try:
+        datos = json.loads(MODELO.with_suffix(".onnx.json").read_text(encoding="utf-8")).get("inference") or {}
+        base.update({k: float(v) for k, v in datos.items() if k in base})
+    except (OSError, ValueError):
+        pass
+    return base
 
 
 def cargar_motor():
@@ -89,7 +127,11 @@ def configuracion(Config, velocidad: float):
     previas del 2 de diciembre. Lo que la versión no conoce se omite en vez de romper.
     """
     import inspect
-    deseado = {"length_scale": 1.1 / max(0.8, min(1.3, velocidad)), "noise_scale": 0.7, "noise_w_scale": 0.7}
+    modelo = inferencia_modelo()
+    # noise_scale y noise_w del modelo (antes 0.7 / 0.7: noise_w bajo aplana la duración de las sílabas y la
+    # voz queda «de robot»); la velocidad se aplica sobre el length_scale del modelo.
+    deseado = {"length_scale": modelo["length_scale"] * 1.1 / max(0.8, min(1.3, velocidad)),
+               "noise_scale": modelo["noise_scale"], "noise_w_scale": modelo["noise_w"]}
     try:
         acepta = set(inspect.signature(Config).parameters)
     except (TypeError, ValueError):
@@ -143,10 +185,11 @@ def main() -> None:
     config = configuracion(Config, velocidad)
     hz, pista, duraciones = 22050, array("h"), []
     for i, e in enumerate(escenas):
-        muestras, hz = decir(voz, config, normalizar(str(e["voz"])))
+        frase = normalizar(str(e["voz"]))
+        muestras, hz = decir(voz, config, frase)
         ultima = i == len(escenas) - 1
         antes = int(hz * ENTRADA) if i == 0 else 0
-        despues = int(hz * (COLA if ultima else PAUSA))
+        despues = int(hz * (COLA if ultima else pausa_tras(frase)))
         minimo = int(hz * (MIN_CIERRE if ultima else MIN_ESCENA))
         total = max(minimo, antes + len(muestras) + despues)
         pista.extend(array("h", bytes(2 * antes)))
@@ -169,7 +212,7 @@ def main() -> None:
         import imageio_ffmpeg
         # Ajustado a 48 kHz y bitrate optimizado para mitigar artefactos robóticos de TTS
         r = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(wav),
-                            "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000", "-codec:a", "libmp3lame", "-b:a", "192k", str(salida)],
+                            "-af", FILTROS_VOZ, "-ar", "48000", "-codec:a", "libmp3lame", "-b:a", "192k", str(salida)],
                            capture_output=True, text=True, errors="replace")
         if r.returncode != 0 or not salida.exists():
             raise RuntimeError(r.stderr[-400:])
