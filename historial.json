@@ -433,5 +433,15 @@
     "url": "jdt:cuando-el-cliente-pide-cambios",
     "titulo": "Cada cambio pequeño se vuelve una semana de espera",
     "fecha": "2026-12-03T11:18:20.201081+00:00"
+  },
+  {
+    "url": "jdt:integrar-sin-copiar-y-pegar",
+    "titulo": "Automatiza la transferencia de datos y olvida el copiar‑pegar diario",
+    "fecha": "2026-12-03T14:32:54.426992+00:00"
+  },
+  {
+    "url": "jdt:datos-que-no-son-tuyos",
+    "titulo": "Tu información vive en la nube de otro y no puedes exportarla fácil",
+    "fecha": "2026-12-03T14:32:54.493324+00:00"
   }
 ]
