@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-02-2111-ia-no-arregla-procesos",
+  "video": "videos/2026-12-02-2111-ia-no-arregla-procesos.mp4",
+  "guion": "videos/2026-12-02-2111-ia-no-arregla-procesos.json",
+  "banner": "banners/2026-12-02-2111-ia-no-arregla-procesos.png",
+  "audio": "videos/2026-12-02-2111-ia-no-arregla-procesos.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "editorial",
+  "duracion_s": 26.84,
+  "archivos": [
+    "banners/2026-12-02-2111-ia-no-arregla-procesos.caption.txt",
+    "banners/2026-12-02-2111-ia-no-arregla-procesos.json",
+    "banners/2026-12-02-2111-ia-no-arregla-procesos.png",
+    "borradores/2026-12-02-2111-ia-no-arregla-procesos.md",
+    "videos/2026-12-02-2111-ia-no-arregla-procesos.caption.txt",
+    "videos/2026-12-02-2111-ia-no-arregla-procesos.json",
+    "videos/2026-12-02-2111-ia-no-arregla-procesos.mp3",
+    "videos/2026-12-02-2111-ia-no-arregla-procesos.mp4"
+  ],
+  "propuesta": "oqlix85tKi1krhuU4SY9"
+}

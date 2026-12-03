@@ -1,0 +1,99 @@
+{
+  "concepto": "Checklist para auditar procesos antes de aplicar IA",
+  "escenas": [
+    {
+      "frases": [
+        "IA activa",
+        "Caos total",
+        "*Revisa.*"
+      ],
+      "tipo": "palabras",
+      "voz": "¿Crees que la IA arregla tu caos?",
+      "duracion": 2.891
+    },
+    {
+      "elementos": [
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "1. Mapear cada tarea",
+          "x": 50,
+          "y": 20
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "2. Medir tiempos reales",
+          "x": 50,
+          "y": 35
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "3. Simplificar el flujo",
+          "x": 50,
+          "y": 50
+        }
+      ],
+      "look": "amarillo",
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Mapea tareas, mide tiempos y simplifica el flujo.",
+      "duracion": 4.071
+    },
+    {
+      "etiqueta": "Señales de *alerta*",
+      "look": "azul",
+      "tipo": "contador",
+      "unidad": "alerta",
+      "valor": "24/7",
+      "voz": "Alerta: tareas repetidas, datos en silos, aprobaciones sin fin.",
+      "duracion": 5.112
+    },
+    {
+      "frases": [
+        "*Ahorra* tiempo",
+        "*Reduce* errores",
+        "*Mejora* procesos"
+      ],
+      "fx": [
+        "glitch"
+      ],
+      "tipo": "palabras",
+      "voz": "Optimiza sin complicaciones, la IA hace el trabajo pesado.",
+      "duracion": 5.252
+    },
+    {
+      "etiquetas": [
+        "Antes *caos*",
+        "Después *orden*"
+      ],
+      "iconos": [
+        "reloj",
+        "robot"
+      ],
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "voz": "Antes: horas perdidas. Después: 40% menos tiempo, proceso limpio.",
+      "duracion": 5.811
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "reel",
+  "produccion": "look amarillo en escena libre, look azul en contador, fx glitch en escena de palabras",
+  "salida": "videos/2026-12-02-2111-ia-no-arregla-procesos.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-02-2111-ia-no-arregla-procesos.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

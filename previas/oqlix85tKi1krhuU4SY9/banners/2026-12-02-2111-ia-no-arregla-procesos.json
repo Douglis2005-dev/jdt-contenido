@@ -1,0 +1,14 @@
+{
+  "cta": "Recupera el control de tus datos",
+  "etiqueta": "CONTROL",
+  "icono": "nube",
+  "puntos": [
+    "Crea backups en servidor propio",
+    "Usa VPN para transferir datos",
+    "Configura permisos de export"
+  ],
+  "subtitulo": "No puedes exportarla fácilmente",
+  "titulo": "Tu información vive en la *nube* de otros",
+  "salida": "banners/2026-12-02-2111-ia-no-arregla-procesos.png",
+  "estilo": "editorial"
+}
