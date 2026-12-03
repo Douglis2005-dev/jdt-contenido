@@ -1,0 +1,159 @@
+{
+ "salida": "videos/2026-12-03-0506-app-de-campo-sin-senal-v3.mp4",
+ "formato": "Reel vertical ~22 s tipo útil: afirmación absurda («funciona perfecto… en la oficina») con un técnico-personaje, pantalla dividida oficina/sótano y checklist de 3 exigencias para una app de campo.",
+ "concepto": "Un técnico con casco presume que su app funciona perfecto... en la oficina; al bajar al sótano la pantalla dividida muestra el contraste (oficina feliz y todo verde, sótano sin señal y cara de susto). Remate útil: las 3 cosas que debe cumplir una app de campo (guardar sin internet, sincronizar sola, que la oficina lo vea). JDT la hace a medida.",
+ "produccion": "Personaje con actitud (técnico con casco amarillo, cara que cambia de orgullo a susto a alivio) como protagonista y pantalla dividida dinámica de apoyo (oficina vs sótano con divisor diagonal que se mueve). Fondo azul marino propio y sobrio; subtítulos de 110 a 170 px; un solo glitch en el golpe «sin señal»; un destello al revelar JDT; logo con fundido suave.",
+ "fuente": "marca.md",
+ "url": "jdt:app-de-campo-sin-internet",
+ "titulo": "Tu equipo en campo necesita trabajar donde no hay señal",
+ "tema": "Plan B de JDT: apps móviles para equipos en campo, tipo útil, sin cifras (mejora v3)",
+ "tendencias": {
+  "video": "mascota-con-actitud",
+  "apoyo": "pantalla-dividida-dinamica",
+  "gancho": "afirmacion-absurda",
+  "ritmo": "rapido",
+  "banner": "cromo-dorado",
+  "pulso": "2026-12-03: dos búsquedas solo dieron títulos (metricool.com/es/tendencias-instagram; marketing4ecommerce.net/que-funciona-en-instagram-en-2026; advids.co/blog/ui-animation-motion-design-trends). Señal débil: UI en acción, texto legible sin sonido, menos hashtags. Aplicación: personaje + pantalla dividida con gancho absurdo.",
+  "fuentes": [
+   "https://metricool.com/es/tendencias-instagram/",
+   "https://advids.co/blog/ui-animation-motion-design-trends"
+  ]
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "texto": "Mi app funciona *perfecto*… en la oficina",
+   "voz": "Mi app de campo funciona perfecto... ¡en la oficina!",
+   "duracion": 3.761
+  },
+  {
+   "tipo": "titular",
+   "texto": "Sótano: cero *señal*",
+   "voz": "Bajo al sótano: cero señal. Uy, no.",
+   "duracion": 3.2
+  },
+  {
+   "tipo": "titular",
+   "texto": "Exige *3 cosas*",
+   "voz": "Antes de pagar una app, exige tres cosas: que guarde sin internet, que sincronice sola y que la oficina lo vea.",
+   "duracion": 7.047
+  },
+  {
+   "tipo": "titular",
+   "texto": "Una app *a tu medida*",
+   "voz": "Eso es una app a medida. JDT TECHNOLOGICS la hace. ¡Guárdalo!",
+   "duracion": 4.959
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Hablemos de tu proyecto.",
+   "voz": "Hablemos de tu proyecto.",
+   "subtexto": "@technologicsjdt",
+   "duracion": 3.4
+  }
+ ],
+ "voz_motor": "local",
+ "audio": "videos/2026-12-03-0506-app-de-campo-sin-senal-v3.mp3",
+ "sincronia": "exacta",
+ "tiempos": {
+  "inicios": [
+   0.0,
+   3.95,
+   6.34,
+   14.2,
+   19.16
+  ],
+  "retardo": 0.3,
+  "duracion": 21.79
+ },
+ "direccion": {
+  "hook": "«MI APP FUNCIONA PERFECTO» + técnico sonriente en la oficina en el cuadro 0; el giro absurdo llega en 2 s: «…EN LA OFICINA»",
+  "payoff": "Las tres exigencias de una app de campo cumplidas y JDT TECHNOLOGICS como quien hace la app móvil a medida; guárdalo y CTA",
+  "familias": [
+   "motion-graphics",
+   "vfx-tracking",
+   "mixed-media"
+  ],
+  "hipotesis": "Personaje con actitud y contraste oficina/sótano dan un gancho con humor que se entiende sin sonido; el checklist final se guarda. Contrastar con % visto y guardados.",
+  "beats": [
+   {
+    "inicio": 0,
+    "fin": 1.9,
+    "funcion": "hook",
+    "familia": "mixed-media",
+    "visual": "«MI APP FUNCIONA PERFECTO» y el técnico con casco sonriente en la oficina, teléfono con visitas con check, desde el cuadro 0; los checks del teléfono aparecen uno a uno y la cámara se acerca despacio"
+   },
+   {
+    "inicio": 1.9,
+    "fin": 3.95,
+    "funcion": "tension",
+    "familia": "motion-graphics",
+    "visual": "«…EN LA OFICINA» golpea; el personaje presume con cabeceo"
+   },
+   {
+    "inicio": 3.95,
+    "fin": 6.34,
+    "funcion": "tension",
+    "familia": "vfx-tracking",
+    "visual": "Pantalla dividida: el sótano entra con divisor amarillo, un glitch, personaje con susto y teléfono «ERROR SIN SEÑAL»"
+   },
+   {
+    "inicio": 6.34,
+    "fin": 8.3,
+    "funcion": "contexto",
+    "familia": "motion-graphics",
+    "visual": "«EXIGE 3 COSAS»: las tres tarjetas entran deslizando; el personaje chico mira preocupado"
+   },
+   {
+    "inicio": 8.3,
+    "fin": 10.4,
+    "funcion": "demostracion",
+    "familia": "motion-graphics",
+    "visual": "Tarjeta 1 se enciende amarilla (sin internet, guarda en el celular) y el personaje se alivia"
+   },
+   {
+    "inicio": 10.4,
+    "fin": 12.2,
+    "funcion": "recompensa",
+    "familia": "motion-graphics",
+    "visual": "Tarjeta 2: anillo que gira y se enciende (sincroniza sola)"
+   },
+   {
+    "inicio": 12.2,
+    "fin": 14.2,
+    "funcion": "recompensa",
+    "familia": "motion-graphics",
+    "visual": "Tarjeta 3: monitor con check (la oficina lo ve todo)"
+   },
+   {
+    "inicio": 14.2,
+    "fin": 16.4,
+    "funcion": "giro",
+    "familia": "mixed-media",
+    "visual": "«UNA APP A TU MEDIDA»: vuelve la pantalla dividida; el sótano muestra «✓ GUARDADO · se envía solo al volver la señal» y el técnico respira aliviado"
+   },
+   {
+    "inicio": 16.4,
+    "fin": 18.2,
+    "funcion": "payoff",
+    "familia": "motion-graphics",
+    "visual": "Destello y placa JDT TECHNOLOGICS — apps móviles a tu medida, con el técnico aliviado a un lado"
+   },
+   {
+    "inicio": 18.2,
+    "fin": 19.16,
+    "funcion": "payoff",
+    "familia": "motion-graphics",
+    "visual": "¡Guárdalo! con marcador amarillo"
+   },
+   {
+    "inicio": 19.16,
+    "fin": 21.8,
+    "funcion": "cierre",
+    "familia": "motion-graphics",
+    "visual": "Logo con fundido, «Hablemos de tu proyecto» y @technologicsjdt"
+   }
+  ]
+ },
+ "validacion": "corregido: JSON igual al HTML; pantalla dividida vuelve en 14.2-16.4 con remate del sótano; técnico aliviado en la placa JDT; checks animados en el gancho (opus, nota interna 7,5 antes de correcciones)"
+}

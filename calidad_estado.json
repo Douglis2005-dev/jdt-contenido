@@ -33,7 +33,8 @@
     "2026-11-29-1510-web-con-fecha-de-vencimiento": 8.0,
     "2026-11-30-0506-app-de-campo-sin-senal": 8.0,
     "2026-12-01-0506-app-de-campo-sin-senal-v2": 9.0,
-    "2026-12-02-0506-software-a-tu-forma": 8.5
+    "2026-12-02-0506-software-a-tu-forma": 8.5,
+    "2026-12-03-0506-app-de-campo-sin-senal-v3": 8.0
   },
   "revisados": {
     "2026-11-25-0606-cotizar-a-mano": {
@@ -45,6 +46,11 @@
       "nueva_version": "2026-12-01-0506-app-de-campo-sin-senal-v2",
       "fecha": "2026-12-01",
       "cambio": "Concepto POV nuevo, subtítulos cinéticos de 120-200 px, logo con fundido y desenfoque; estilo tipografía cinética en lugar de zine"
+    },
+    "2026-12-01-0506-app-de-campo-sin-senal-v2": {
+      "nueva_version": "2026-12-03-0506-app-de-campo-sin-senal-v3",
+      "fecha": "2026-12-03",
+      "cambio": "Reel rehecho con personaje, pantalla dividida y gancho absurdo; se agregó banner"
     }
   }
 }
