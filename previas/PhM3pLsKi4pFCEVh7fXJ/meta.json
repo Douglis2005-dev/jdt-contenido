@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-03-1513-reportes-automaticos-gerencia",
+  "video": "videos/2026-12-03-1513-reportes-automaticos-gerencia.mp4",
+  "guion": "videos/2026-12-03-1513-reportes-automaticos-gerencia.json",
+  "banner": "banners/2026-12-03-1513-reportes-automaticos-gerencia.png",
+  "audio": "videos/2026-12-03-1513-reportes-automaticos-gerencia.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "tipografia-gigante",
+  "duracion_s": 22.11,
+  "archivos": [
+    "banners/2026-12-03-1513-reportes-automaticos-gerencia.caption.txt",
+    "banners/2026-12-03-1513-reportes-automaticos-gerencia.json",
+    "banners/2026-12-03-1513-reportes-automaticos-gerencia.png",
+    "borradores/2026-12-03-1513-reportes-automaticos-gerencia.md",
+    "videos/2026-12-03-1513-reportes-automaticos-gerencia.caption.txt",
+    "videos/2026-12-03-1513-reportes-automaticos-gerencia.json",
+    "videos/2026-12-03-1513-reportes-automaticos-gerencia.mp3",
+    "videos/2026-12-03-1513-reportes-automaticos-gerencia.mp4"
+  ],
+  "propuesta": "PhM3pLsKi4pFCEVh7fXJ"
+}
