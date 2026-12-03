@@ -83,5 +83,10 @@
     "id": "2026-12-03-1214-apps-moviles-campo",
     "tipo": "venta",
     "fecha": "2026-12-03T19:28:28.005833+00:00"
+  },
+  {
+    "id": "2026-12-03-1513-reportes-automaticos-gerencia",
+    "tipo": "util",
+    "fecha": "2026-12-03T21:42:04.188665+00:00"
   }
 ]
