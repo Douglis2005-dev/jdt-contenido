@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-03-0913-automatiza-transferencia-datos",
+  "video": "videos/2026-12-03-0913-automatiza-transferencia-datos.mp4",
+  "guion": "videos/2026-12-03-0913-automatiza-transferencia-datos.json",
+  "banner": "banners/2026-12-03-0913-automatiza-transferencia-datos.png",
+  "audio": "videos/2026-12-03-0913-automatiza-transferencia-datos.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "tipografia-gigante",
+  "duracion_s": 22.73,
+  "archivos": [
+    "banners/2026-12-03-0913-automatiza-transferencia-datos.caption.txt",
+    "banners/2026-12-03-0913-automatiza-transferencia-datos.json",
+    "banners/2026-12-03-0913-automatiza-transferencia-datos.png",
+    "borradores/2026-12-03-0913-automatiza-transferencia-datos.md",
+    "videos/2026-12-03-0913-automatiza-transferencia-datos.caption.txt",
+    "videos/2026-12-03-0913-automatiza-transferencia-datos.json",
+    "videos/2026-12-03-0913-automatiza-transferencia-datos.mp3",
+    "videos/2026-12-03-0913-automatiza-transferencia-datos.mp4"
+  ],
+  "propuesta": "7ByuAHSXM5OwJd51c3Xm"
+}
