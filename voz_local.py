@@ -62,6 +62,8 @@ PRONUNCIA = [
     (r"\bapps\b", "aps"),
     (r"\bapp\b", "ap"),
 ]
+# Eliminar duplicados de la lista PRONUNCIA (por si se agregan en el futuro)
+PRONUNCIA = list(dict.fromkeys(PRONUNCIA))
 
 
 def normalizar(texto: str) -> str:
