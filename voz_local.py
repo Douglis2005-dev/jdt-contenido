@@ -48,7 +48,7 @@ PRONUNCIA = [
     (r"\bJDT\s+TECHNOLOGICS\b", "jota de te tecnolóyics"),
     (r"\bTECHNOLOGICS\b", "tecnolóyics"),
     (r"\bJDT\b", "jota de te"),
-    (r"\bIA\b", "í a"),
+    (r"\bIA\b", "I A"),
     (r"\bTI\b", "te í"),
     (r"\bAPIs?\b", "a pe í"),
     (r"\bCRM\b", "ce erre eme"),
@@ -90,7 +90,7 @@ def pausa_tras(texto: str) -> float:
 
 def inferencia_modelo() -> dict:
     """Los valores con que se entrenó la voz (en su .onnx.json): son los que menos suenan a robot."""
-    base = {"noise_scale": 0.667, "length_scale": 1.0, "noise_w": 0.8}
+    base = {"noise_scale": 0.7, "length_scale": 1.0, "noise_w": 0.8}
     try:
         datos = json.loads(MODELO.with_suffix(".onnx.json").read_text(encoding="utf-8")).get("inference") or {}
         base.update({k: float(v) for k, v in datos.items() if k in base})
