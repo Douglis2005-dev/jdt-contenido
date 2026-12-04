@@ -1,0 +1,149 @@
+{
+  "concepto": "Señales de alerta cuando el software no se adapta a tu proceso",
+  "escenas": [
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "tabla",
+          "tam": 30,
+          "x": 50,
+          "y": 40
+        },
+        {
+          "color": "dorado",
+          "el": "icono",
+          "nombre": "grafica",
+          "tam": 20,
+          "x": 35,
+          "y": 55
+        },
+        {
+          "color": "azul",
+          "el": "icono",
+          "nombre": "codigo",
+          "tam": 20,
+          "x": 65,
+          "y": 55
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Tu proceso se encoge al software",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "look": "amarillo",
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Tu proceso se encoge cuando el software no encaja.",
+      "duracion": 3.288
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "ciclo",
+          "tam": 30,
+          "x": 50,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "*Alerta 2*",
+          "x": 50,
+          "y": 55
+        },
+        {
+          "el": "texto",
+          "tam": "s",
+          "texto": "el flujo retrocede",
+          "x": 50,
+          "y": 65
+        }
+      ],
+      "texto": "",
+      "tipo": "libre",
+      "voz": "El flujo retrocede y el equipo repite pasos sin avanzar.",
+      "transicion": "barrido",
+      "duracion": 3.878
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "candado",
+          "tam": 20,
+          "x": 45,
+          "y": 40
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "candado",
+          "tam": 20,
+          "x": 55,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "*Alerta 3*",
+          "x": 50,
+          "y": 55
+        },
+        {
+          "el": "texto",
+          "tam": "s",
+          "texto": "reportes bloqueados",
+          "x": 50,
+          "y": 65
+        }
+      ],
+      "fx": [
+        "pulso"
+      ],
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Reportes bloqueados, cada clic detiene decisiones críticas.",
+      "duracion": 4.112
+    },
+    {
+      "etiquetas": [
+        "Antes",
+        "Después"
+      ],
+      "iconos": [
+        "flecha",
+        "flecha"
+      ],
+      "rotulos": [
+        "FLUJO PROPIO",
+        "FLUJO IMPUESTO"
+      ],
+      "tipo": "dividida",
+      "voz": "Antes tu flujo era libre, ahora está impuesto y genera retrasos.",
+      "duracion": 5.54
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Con software a medida, tu proceso vuelve a liderar.",
+      "duracion": 4.068
+    }
+  ],
+  "formato": "util",
+  "produccion": "look amarillo en escena 1, fx pulso en escena 4, transicion fundido entre todas",
+  "salida": "videos/2026-12-04-0614-software-generico-proceso-proprio.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 5 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-04-0614-software-generico-proceso-proprio.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
