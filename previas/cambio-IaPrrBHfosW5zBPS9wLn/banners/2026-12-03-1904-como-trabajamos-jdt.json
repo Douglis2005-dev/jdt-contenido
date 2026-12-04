@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "CONTROL",
+  "icono": "engranaje",
+  "puntos": [
+    "Identifica propietarios de datos",
+    "Establece políticas de acceso",
+    "Monitorea uso en tiempo real"
+  ],
+  "subtitulo": "¿Quién tiene el poder sobre la información de tu negocio?",
+  "titulo": "Controla tus *Datos* sin complicaciones",
+  "salida": "banners/2026-12-03-1904-como-trabajamos-jdt.png",
+  "estilo": "vidrio-liquido"
+}

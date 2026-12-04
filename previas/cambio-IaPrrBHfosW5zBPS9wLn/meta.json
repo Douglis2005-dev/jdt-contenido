@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-03-1904-como-trabajamos-jdt",
+  "video": "videos/2026-12-03-1904-como-trabajamos-jdt.mp4",
+  "guion": "videos/2026-12-03-1904-como-trabajamos-jdt.json",
+  "banner": "banners/2026-12-03-1904-como-trabajamos-jdt.png",
+  "audio": "videos/2026-12-03-1904-como-trabajamos-jdt.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 23.24,
+  "archivos": [
+    "banners/2026-12-03-1904-como-trabajamos-jdt.caption.txt",
+    "banners/2026-12-03-1904-como-trabajamos-jdt.json",
+    "banners/2026-12-03-1904-como-trabajamos-jdt.png",
+    "borradores/2026-12-03-1904-como-trabajamos-jdt.md",
+    "videos/2026-12-03-1904-como-trabajamos-jdt.caption.txt",
+    "videos/2026-12-03-1904-como-trabajamos-jdt.json",
+    "videos/2026-12-03-1904-como-trabajamos-jdt.mp3",
+    "videos/2026-12-03-1904-como-trabajamos-jdt.mp4"
+  ],
+  "propuesta": "cambio-IaPrrBHfosW5zBPS9wLn"
+}

@@ -1,0 +1,115 @@
+{
+  "concepto": "Proceso transparente paso a paso",
+  "escenas": [
+    {
+      "texto": "Nuestro proceso en 3 pasos",
+      "tipo": "titular",
+      "voz": "¿Listo para ver cómo trabajamos?",
+      "duracion": 2.6
+    },
+    {
+      "elementos": [
+        {
+          "color": "dorado",
+          "el": "icono",
+          "entra": "pop",
+          "mueve": "flota",
+          "nombre": "caja",
+          "tam": 30,
+          "x": 30,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Analizamos",
+          "x": 30,
+          "y": 45
+        },
+        {
+          "color": "dorado",
+          "el": "icono",
+          "entra": "pop",
+          "mueve": "flota",
+          "nombre": "caja",
+          "tam": 30,
+          "x": 50,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Desarrollamos",
+          "x": 50,
+          "y": 45
+        },
+        {
+          "color": "dorado",
+          "el": "icono",
+          "entra": "pop",
+          "mueve": "flota",
+          "nombre": "caja",
+          "tam": 30,
+          "x": 70,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Entregamos",
+          "x": 50,
+          "y": 45
+        }
+      ],
+      "look": "amarillo",
+      "texto": "Diagrama rápido",
+      "tipo": "libre",
+      "voz": "Analizamos tus necesidades, hacemos preguntas clave y elegimos entre web, app o automatización.",
+      "duracion": 6.912
+    },
+    {
+      "frases": [
+        "Analizamos",
+        "Desarrollamos",
+        "Entregamos"
+      ],
+      "tipo": "palabras",
+      "voz": "Así avanzamos, paso a paso, sin sorpresas.",
+      "transicion": "barrido",
+      "duracion": 3.191
+    },
+    {
+      "etiqueta": "Sin que *nadie* se quede atrás",
+      "tipo": "contador",
+      "unidad": "soporte",
+      "valor": "24/7",
+      "voz": "Te acompañamos siempre, con soporte total.",
+      "duracion": 3.202
+    },
+    {
+      "frases": [
+        "Listo",
+        "Todo bajo control"
+      ],
+      "look": "azul",
+      "tipo": "palabras",
+      "voz": "¡Listo! Todo bajo control.",
+      "duracion": 2.6
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Contáctanos y construyamos juntos la solución perfecta.",
+      "duracion": 4.433
+    }
+  ],
+  "formato": "narrativa",
+  "produccion": "look amarillo en escena 2",
+  "salida": "videos/2026-12-03-1904-como-trabajamos-jdt.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-03-1904-como-trabajamos-jdt.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
