@@ -3,7 +3,7 @@
 - Origen: oficina de agentes (propuesta cambio-7dmaHIqnkwounpFmIPJk), aprobada por el dueño en /admin.
 - Tipo de pieza: util · Nota del revisor: 8/10
 - Fuente: https://github.com/pihedy/laravel-cobol · Servicio: Software a medida (modernizar e integrar sistemas heredados)
-- Voz: local (voz local de respaldo) · Banner: motor html, estilo vidrio-liquido
+- Voz: local (voz local de respaldo) · Banner: motor html, estilo collage-recorte
 - Banner sobre: Clientes que escriben todos los días para preguntar cómo va su caso
 
 ## Quién hizo qué
