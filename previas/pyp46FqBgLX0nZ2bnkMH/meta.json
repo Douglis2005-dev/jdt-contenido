@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-04-1515-automatiza-flujo-trabajo",
+  "video": "videos/2026-12-04-1515-automatiza-flujo-trabajo.mp4",
+  "guion": "videos/2026-12-04-1515-automatiza-flujo-trabajo.json",
+  "banner": "banners/2026-12-04-1515-automatiza-flujo-trabajo.png",
+  "audio": "videos/2026-12-04-1515-automatiza-flujo-trabajo.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 23.31,
+  "archivos": [
+    "banners/2026-12-04-1515-automatiza-flujo-trabajo.caption.txt",
+    "banners/2026-12-04-1515-automatiza-flujo-trabajo.json",
+    "banners/2026-12-04-1515-automatiza-flujo-trabajo.png",
+    "borradores/2026-12-04-1515-automatiza-flujo-trabajo.md",
+    "videos/2026-12-04-1515-automatiza-flujo-trabajo.caption.txt",
+    "videos/2026-12-04-1515-automatiza-flujo-trabajo.json",
+    "videos/2026-12-04-1515-automatiza-flujo-trabajo.mp3",
+    "videos/2026-12-04-1515-automatiza-flujo-trabajo.mp4"
+  ],
+  "propuesta": "pyp46FqBgLX0nZ2bnkMH"
+}
