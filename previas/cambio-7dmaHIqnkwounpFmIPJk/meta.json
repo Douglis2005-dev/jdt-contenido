@@ -1,25 +1,25 @@
 {
-  "base": "2026-12-04-0705-sistema-antiguo-modernizar",
-  "video": "videos/2026-12-04-0705-sistema-antiguo-modernizar.mp4",
-  "guion": "videos/2026-12-04-0705-sistema-antiguo-modernizar.json",
-  "banner": "banners/2026-12-04-0705-sistema-antiguo-modernizar.png",
-  "audio": "videos/2026-12-04-0705-sistema-antiguo-modernizar.mp3",
+  "base": "2026-12-04-0810-sistema-antiguo-modernizar",
+  "video": "videos/2026-12-04-0810-sistema-antiguo-modernizar.mp4",
+  "guion": "videos/2026-12-04-0810-sistema-antiguo-modernizar.json",
+  "banner": "banners/2026-12-04-0810-sistema-antiguo-modernizar.png",
+  "audio": "videos/2026-12-04-0810-sistema-antiguo-modernizar.mp3",
   "voz": {
     "motor": "local",
     "voz": "voz local de respaldo"
   },
   "motor_banner": "html",
   "estilo_banner": "vidrio-liquido",
-  "duracion_s": 22.74,
+  "duracion_s": 22.84,
   "archivos": [
-    "banners/2026-12-04-0705-sistema-antiguo-modernizar.caption.txt",
-    "banners/2026-12-04-0705-sistema-antiguo-modernizar.json",
-    "banners/2026-12-04-0705-sistema-antiguo-modernizar.png",
-    "borradores/2026-12-04-0705-sistema-antiguo-modernizar.md",
-    "videos/2026-12-04-0705-sistema-antiguo-modernizar.caption.txt",
-    "videos/2026-12-04-0705-sistema-antiguo-modernizar.json",
-    "videos/2026-12-04-0705-sistema-antiguo-modernizar.mp3",
-    "videos/2026-12-04-0705-sistema-antiguo-modernizar.mp4"
+    "banners/2026-12-04-0810-sistema-antiguo-modernizar.caption.txt",
+    "banners/2026-12-04-0810-sistema-antiguo-modernizar.json",
+    "banners/2026-12-04-0810-sistema-antiguo-modernizar.png",
+    "borradores/2026-12-04-0810-sistema-antiguo-modernizar.md",
+    "videos/2026-12-04-0810-sistema-antiguo-modernizar.caption.txt",
+    "videos/2026-12-04-0810-sistema-antiguo-modernizar.json",
+    "videos/2026-12-04-0810-sistema-antiguo-modernizar.mp3",
+    "videos/2026-12-04-0810-sistema-antiguo-modernizar.mp4"
   ],
   "propuesta": "cambio-7dmaHIqnkwounpFmIPJk"
 }

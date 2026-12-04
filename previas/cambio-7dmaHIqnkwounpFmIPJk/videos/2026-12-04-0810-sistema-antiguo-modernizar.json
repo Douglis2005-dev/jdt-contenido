@@ -30,7 +30,7 @@
       "tipo": "libre",
       "transicion": "fundido",
       "voz": "¿Solo una persona entiende tu software? Cambia eso ya.",
-      "duracion": 4.116
+      "duracion": 4.131
     },
     {
       "elementos": [
@@ -65,7 +65,7 @@
       "tipo": "libre",
       "transicion": "desliza-izq",
       "voz": "1️⃣ Audita y detecta cuellos de botella al instante.",
-      "duracion": 3.721
+      "duracion": 3.747
     },
     {
       "elementos": [
@@ -97,7 +97,7 @@
       "tipo": "libre",
       "transicion": "desliza-arriba",
       "voz": "2️⃣ Mapea flujos críticos con diagramas simples.",
-      "duracion": 3.441
+      "duracion": 3.593
     },
     {
       "elementos": [
@@ -131,7 +131,7 @@
       "tipo": "libre",
       "transicion": "zoom",
       "voz": "3️⃣ API puente que integra apps sin fricción.",
-      "duracion": 3.743
+      "duracion": 3.646
     },
     {
       "elementos": [
@@ -162,7 +162,7 @@
       "tipo": "libre",
       "transicion": "desliza-izq",
       "voz": "4️⃣ Prueba y migra en vivo, sin detener la operación.",
-      "duracion": 4.019
+      "duracion": 4.023
     },
     {
       "subtexto": "@technologicsjdt",
@@ -174,10 +174,10 @@
   ],
   "formato": "util",
   "produccion": "look amarillo en la segunda escena, transicion fundido entre escenas",
-  "salida": "videos/2026-12-04-0705-sistema-antiguo-modernizar.mp4",
+  "salida": "videos/2026-12-04-0810-sistema-antiguo-modernizar.mp4",
   "origen": "oficina de agentes",
   "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
-  "audio": "videos/2026-12-04-0705-sistema-antiguo-modernizar.mp3",
+  "audio": "videos/2026-12-04-0810-sistema-antiguo-modernizar.mp3",
   "sincronia": "exacta",
   "voz_motor": "local"
 }
