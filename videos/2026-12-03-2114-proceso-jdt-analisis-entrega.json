@@ -1,0 +1,97 @@
+{
+  "concepto": "Transformar datos sueltos en control total",
+  "escenas": [
+    {
+      "frases": [
+        "¿Cansado de datos sueltos?",
+        "¡Ordena ya!"
+      ],
+      "tipo": "palabras",
+      "voz": "¿Cansado de datos sueltos?",
+      "duracion": 2.6
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "engranaje",
+          "tam": 30,
+          "x": 50,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Reunión inicial: *dolores* y visión",
+          "x": 50,
+          "y": 75
+        },
+        {
+          "alto": 20,
+          "ancho": 20,
+          "el": "forma",
+          "forma": "circulo",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "a": [
+            80,
+            55
+          ],
+          "el": "linea",
+          "estilo": "solida",
+          "pulso": true,
+          "x": 50,
+          "y": 55
+        }
+      ],
+      "look": "azul",
+      "tipo": "libre",
+      "voz": "En la primera charla escuchamos tus problemas y definimos si necesitas una web, una app o automatización.",
+      "duracion": 7.827
+    },
+    {
+      "etiqueta": "Sin que *nadie* se desvele",
+      "tipo": "contador",
+      "unidad": "atención",
+      "valor": "24/7",
+      "voz": "Te damos soporte continuo, siempre disponible.",
+      "duracion": 2.991
+    },
+    {
+      "detalles": [
+        "Tablero único",
+        "Acceso rápido"
+      ],
+      "etiquetas": [
+        "Datos organizados",
+        "Control total"
+      ],
+      "iconos": [
+        "check",
+        "caja"
+      ],
+      "tipo": "notificaciones",
+      "voz": "Así tienes la información donde la necesitas, sin caos.",
+      "duracion": 4.022
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "transicion": "barrido",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "narrativa",
+  "produccion": "look azul en escena libre",
+  "salida": "videos/2026-12-03-2114-proceso-jdt-analisis-entrega.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-03-2114-proceso-jdt-analisis-entrega.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
