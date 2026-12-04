@@ -1,25 +1,25 @@
 {
-  "base": "2026-12-04-0700-software-generico-proceso-proprio",
-  "video": "videos/2026-12-04-0700-software-generico-proceso-proprio.mp4",
-  "guion": "videos/2026-12-04-0700-software-generico-proceso-proprio.json",
-  "banner": "banners/2026-12-04-0700-software-generico-proceso-proprio.png",
-  "audio": "videos/2026-12-04-0700-software-generico-proceso-proprio.mp3",
+  "base": "2026-12-04-0800-software-generico-proceso-proprio",
+  "video": "videos/2026-12-04-0800-software-generico-proceso-proprio.mp4",
+  "guion": "videos/2026-12-04-0800-software-generico-proceso-proprio.json",
+  "banner": "banners/2026-12-04-0800-software-generico-proceso-proprio.png",
+  "audio": "videos/2026-12-04-0800-software-generico-proceso-proprio.mp3",
   "voz": {
     "motor": "local",
     "voz": "voz local de respaldo"
   },
   "motor_banner": "html",
-  "estilo_banner": "vidrio-liquido",
-  "duracion_s": 21.26,
+  "estilo_banner": "neobrutal",
+  "duracion_s": 21.28,
   "archivos": [
-    "banners/2026-12-04-0700-software-generico-proceso-proprio.caption.txt",
-    "banners/2026-12-04-0700-software-generico-proceso-proprio.json",
-    "banners/2026-12-04-0700-software-generico-proceso-proprio.png",
-    "borradores/2026-12-04-0700-software-generico-proceso-proprio.md",
-    "videos/2026-12-04-0700-software-generico-proceso-proprio.caption.txt",
-    "videos/2026-12-04-0700-software-generico-proceso-proprio.json",
-    "videos/2026-12-04-0700-software-generico-proceso-proprio.mp3",
-    "videos/2026-12-04-0700-software-generico-proceso-proprio.mp4"
+    "banners/2026-12-04-0800-software-generico-proceso-proprio.caption.txt",
+    "banners/2026-12-04-0800-software-generico-proceso-proprio.json",
+    "banners/2026-12-04-0800-software-generico-proceso-proprio.png",
+    "borradores/2026-12-04-0800-software-generico-proceso-proprio.md",
+    "videos/2026-12-04-0800-software-generico-proceso-proprio.caption.txt",
+    "videos/2026-12-04-0800-software-generico-proceso-proprio.json",
+    "videos/2026-12-04-0800-software-generico-proceso-proprio.mp3",
+    "videos/2026-12-04-0800-software-generico-proceso-proprio.mp4"
   ],
   "propuesta": "cambio-f94KQN3TmjD9V6Wj1osr"
 }

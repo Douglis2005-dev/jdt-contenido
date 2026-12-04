@@ -39,7 +39,7 @@
       "texto": "",
       "tipo": "libre",
       "voz": "Tu proceso se encoge cuando el software no encaja.",
-      "duracion": 3.425
+      "duracion": 3.344
     },
     {
       "elementos": [
@@ -70,7 +70,7 @@
       "tipo": "libre",
       "voz": "El flujo retrocede y el equipo repite pasos sin avanzar.",
       "transicion": "barrido",
-      "duracion": 3.845
+      "duracion": 3.998
     },
     {
       "elementos": [
@@ -111,7 +111,7 @@
       "texto": "",
       "tipo": "libre",
       "voz": "Reportes bloqueados, cada clic detiene decisiones críticas.",
-      "duracion": 4.161
+      "duracion": 4.043
     },
     {
       "etiquetas": [
@@ -128,22 +128,22 @@
       ],
       "tipo": "dividida",
       "voz": "Antes tu flujo era libre, ahora está impuesto y genera retrasos.",
-      "duracion": 5.525
+      "duracion": 5.502
     },
     {
       "subtexto": "@technologicsjdt",
       "texto": "Hablemos de tu proyecto",
       "tipo": "cierre",
       "voz": "Con software a medida, tu proceso vuelve a liderar.",
-      "duracion": 4.052
+      "duracion": 4.145
     }
   ],
   "formato": "util",
   "produccion": "look amarillo en escena 1, fx pulso en escena 4, transicion fundido entre todas",
-  "salida": "videos/2026-12-04-0700-software-generico-proceso-proprio.mp4",
+  "salida": "videos/2026-12-04-0800-software-generico-proceso-proprio.mp4",
   "origen": "oficina de agentes",
   "validacion": "oficina: nota 5 del revisor + aprobado por el dueño",
-  "audio": "videos/2026-12-04-0700-software-generico-proceso-proprio.mp3",
+  "audio": "videos/2026-12-04-0800-software-generico-proceso-proprio.mp3",
   "sincronia": "exacta",
   "voz_motor": "local"
 }

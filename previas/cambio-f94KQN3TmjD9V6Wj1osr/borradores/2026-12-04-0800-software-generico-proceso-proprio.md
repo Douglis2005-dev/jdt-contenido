@@ -3,7 +3,7 @@
 - Origen: oficina de agentes (propuesta cambio-f94KQN3TmjD9V6Wj1osr), aprobada por el dueño en /admin.
 - Tipo de pieza: util · Nota del revisor: 5/10
 - Fuente: https://drawsolve.com/blog/building-with-ai · Servicio: Software a medida («se adapta a tu proceso, no al revés»)
-- Voz: local (voz local de respaldo) · Banner: motor html, estilo vidrio-liquido
+- Voz: local (voz local de respaldo) · Banner: motor html, estilo neobrutal
 - Banner sobre: Cobros que se siguen en un cuaderno y la cartera se vuelve un misterio
 
 ## Quién hizo qué
