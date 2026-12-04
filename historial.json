@@ -483,5 +483,15 @@
     "url": "jdt:portal-de-clientes",
     "titulo": "Clientes que llaman diez veces para saber cómo va su pedido",
     "fecha": "2026-12-04T12:00:52.171978+00:00"
+  },
+  {
+    "url": "jdt:proceso-detras",
+    "titulo": "Cómo trabaja JDT: proceso Analizamos, Desarrollamos y Entregamos",
+    "fecha": "2026-12-04T19:36:18.532765+00:00"
+  },
+  {
+    "url": "jdt:documentos-a-mano",
+    "titulo": "Facturas y documentos que alguien transcribe dato por dato",
+    "fecha": "2026-12-04T19:36:18.613003+00:00"
   }
 ]
