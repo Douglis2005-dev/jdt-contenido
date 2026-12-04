@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-04-1814-app-movil-campo",
+  "video": "videos/2026-12-04-1814-app-movil-campo.mp4",
+  "guion": "videos/2026-12-04-1814-app-movil-campo.json",
+  "banner": "banners/2026-12-04-1814-app-movil-campo.png",
+  "audio": "videos/2026-12-04-1814-app-movil-campo.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "collage-recorte",
+  "duracion_s": 25.64,
+  "archivos": [
+    "banners/2026-12-04-1814-app-movil-campo.caption.txt",
+    "banners/2026-12-04-1814-app-movil-campo.json",
+    "banners/2026-12-04-1814-app-movil-campo.png",
+    "borradores/2026-12-04-1814-app-movil-campo.md",
+    "videos/2026-12-04-1814-app-movil-campo.caption.txt",
+    "videos/2026-12-04-1814-app-movil-campo.json",
+    "videos/2026-12-04-1814-app-movil-campo.mp3",
+    "videos/2026-12-04-1814-app-movil-campo.mp4"
+  ],
+  "propuesta": "Tu173NauTAphBO9NkrYL"
+}
