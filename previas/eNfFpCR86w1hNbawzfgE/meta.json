@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-03-2114-proceso-jdt-analisis-entrega",
+  "video": "videos/2026-12-03-2114-proceso-jdt-analisis-entrega.mp4",
+  "guion": "videos/2026-12-03-2114-proceso-jdt-analisis-entrega.json",
+  "banner": "banners/2026-12-03-2114-proceso-jdt-analisis-entrega.png",
+  "audio": "videos/2026-12-03-2114-proceso-jdt-analisis-entrega.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "collage-recorte",
+  "duracion_s": 21.09,
+  "archivos": [
+    "banners/2026-12-03-2114-proceso-jdt-analisis-entrega.caption.txt",
+    "banners/2026-12-03-2114-proceso-jdt-analisis-entrega.json",
+    "banners/2026-12-03-2114-proceso-jdt-analisis-entrega.png",
+    "borradores/2026-12-03-2114-proceso-jdt-analisis-entrega.md",
+    "videos/2026-12-03-2114-proceso-jdt-analisis-entrega.caption.txt",
+    "videos/2026-12-03-2114-proceso-jdt-analisis-entrega.json",
+    "videos/2026-12-03-2114-proceso-jdt-analisis-entrega.mp3",
+    "videos/2026-12-03-2114-proceso-jdt-analisis-entrega.mp4"
+  ],
+  "propuesta": "eNfFpCR86w1hNbawzfgE"
+}
