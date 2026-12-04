@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "ALERTA",
+  "icono": "campana",
+  "puntos": [
+    "Configura alertas tempranas",
+    "Monitorea KPIs clave",
+    "Revisa logs semanalmente"
+  ],
+  "subtitulo": "Detecta problemas antes de que afecten tu negocio",
+  "titulo": "Alertas Tardías *Cuidado*",
+  "salida": "banners/2026-12-04-1215-proceso-analizamos-desarrollamos-entregamos.png",
+  "estilo": "vidrio-liquido"
+}

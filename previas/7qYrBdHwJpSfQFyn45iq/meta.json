@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-04-1215-proceso-analizamos-desarrollamos-entregamos",
+  "video": "videos/2026-12-04-1215-proceso-analizamos-desarrollamos-entregamos.mp4",
+  "guion": "videos/2026-12-04-1215-proceso-analizamos-desarrollamos-entregamos.json",
+  "banner": "banners/2026-12-04-1215-proceso-analizamos-desarrollamos-entregamos.png",
+  "audio": "videos/2026-12-04-1215-proceso-analizamos-desarrollamos-entregamos.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 23.54,
+  "archivos": [
+    "banners/2026-12-04-1215-proceso-analizamos-desarrollamos-entregamos.caption.txt",
+    "banners/2026-12-04-1215-proceso-analizamos-desarrollamos-entregamos.json",
+    "banners/2026-12-04-1215-proceso-analizamos-desarrollamos-entregamos.png",
+    "borradores/2026-12-04-1215-proceso-analizamos-desarrollamos-entregamos.md",
+    "videos/2026-12-04-1215-proceso-analizamos-desarrollamos-entregamos.caption.txt",
+    "videos/2026-12-04-1215-proceso-analizamos-desarrollamos-entregamos.json",
+    "videos/2026-12-04-1215-proceso-analizamos-desarrollamos-entregamos.mp3",
+    "videos/2026-12-04-1215-proceso-analizamos-desarrollamos-entregamos.mp4"
+  ],
+  "propuesta": "7qYrBdHwJpSfQFyn45iq"
+}
