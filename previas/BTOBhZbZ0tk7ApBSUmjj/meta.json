@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-04-1314-proceso-jdt-detras",
+  "video": "videos/2026-12-04-1314-proceso-jdt-detras.mp4",
+  "guion": "videos/2026-12-04-1314-proceso-jdt-detras.json",
+  "banner": "banners/2026-12-04-1314-proceso-jdt-detras.png",
+  "audio": "videos/2026-12-04-1314-proceso-jdt-detras.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "neobrutal",
+  "duracion_s": 16.82,
+  "archivos": [
+    "banners/2026-12-04-1314-proceso-jdt-detras.caption.txt",
+    "banners/2026-12-04-1314-proceso-jdt-detras.json",
+    "banners/2026-12-04-1314-proceso-jdt-detras.png",
+    "borradores/2026-12-04-1314-proceso-jdt-detras.md",
+    "videos/2026-12-04-1314-proceso-jdt-detras.caption.txt",
+    "videos/2026-12-04-1314-proceso-jdt-detras.json",
+    "videos/2026-12-04-1314-proceso-jdt-detras.mp3",
+    "videos/2026-12-04-1314-proceso-jdt-detras.mp4"
+  ],
+  "propuesta": "BTOBhZbZ0tk7ApBSUmjj"
+}
