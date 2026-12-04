@@ -50,7 +50,7 @@ PRONUNCIA = [
     (r"\bJDT\b", "jota de te"),
     (r"\bIA\b", "í a"),
     (r"\bTI\b", "te í"),
-    (r"\bAPIs?\b", "a pe í"),
+    (r"\bAPIs?\b", "A P I"),
     (r"\bCRM\b", "ce erre eme"),
     (r"\bERP\b", "e erre pe"),
     (r"\bSEO\b", "seo"),

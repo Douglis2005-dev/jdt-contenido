@@ -590,17 +590,26 @@ def esc_flujo(capa, d, esc, t, dur):
         activo = t > 0.5 + paso * i
         lado = -1 if variante(esc, 2) == 1 and i % 2 else 1
         x = 120 + (1 - k) * 160 * lado
-        tarjeta(d, [x, y, W - 120 + (1 - k) * 160 * lado, y + alto], relleno=(30, 40, 88) if activo else SUPERFICIE,
-                borde=AMARILLO if activo else BORDE, ancho=5 if activo else 3, a=k)
-        d.ellipse([x + 36, y + 45, x + 116, y + 125], fill=con_alfa(AMARILLO if activo else (36, 46, 96), k))
-        if activo:
-            palomita(d, x + 76, y + 85, 40, (t - 0.5 - paso * i) / 0.3)
-        else:
-            d.text((x + 76, y + 83), str(i + 1), font=fuente(44), fill=con_alfa(GRIS, k), anchor="mm")
+        # Ajustar ancho de la tarjeta al texto real
         f = fuente(54)
         while f.getlength(nombre) > W - 440 and f.size > 30:
             f = fuente(f.size - 4)
-        d.text((x + 150, y + 85), nombre, font=f, fill=con_alfa(BLANCO, k), anchor="lm")
+        texto_w = f.getlength(nombre)
+        tarjeta_w = min(W - 240, max(300, texto_w + 220))  # padding izq/der + espacio para círculo
+        x_fin = x + tarjeta_w
+        if nombre.strip():
+            tarjeta(d, [x, y, x_fin, y + alto], relleno=(30, 40, 88) if activo else SUPERFICIE,
+                    borde=AMARILLO if activo else BORDE, ancho=5 if activo else 3, a=k)
+            # Círculo indicador (número o palomita) sin fondo amarillo que tape el texto
+            circ_x = x + 76
+            circ_y = y + 85
+            d.ellipse([circ_x - 40, circ_y - 40, circ_x + 40, circ_y + 40],
+                      fill=con_alfa((36, 46, 96) if not activo else AMARILLO, k), outline=con_alfa(AMARILLO, k), width=3)
+            if activo:
+                palomita(d, circ_x, circ_y, 40, (t - 0.5 - paso * i) / 0.3)
+            else:
+                d.text((circ_x, circ_y - 2), str(i + 1), font=fuente(44), fill=con_alfa(GRIS, k), anchor="mm")
+            d.text((x + 150, y + 85), nombre, font=f, fill=con_alfa(BLANCO, k), anchor="lm")
         if i < n - 1:
             ya, yb = y + alto + 10, y + alto + hueco - 10
             d.line([(W / 2, ya), (W / 2, yb)], fill=con_alfa(BORDE, k), width=6)

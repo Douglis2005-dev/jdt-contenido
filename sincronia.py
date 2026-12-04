@@ -64,7 +64,7 @@ def letras(s):
 
 def limpiar_acentos_voz(texto):
     # Normaliza la 'i' acentuada erronea u otros detalles segun pedido local
-    return texto.replace("í a ", "ia ").replace("í-a", "ia")
+    return texto.replace("í a ", "ia ").replace("í-a", "ia").replace("a pe í", "A P I").replace("A P Í", "A P I").replace("Á P Í", "A P I")
 
 
 def norm(w):
