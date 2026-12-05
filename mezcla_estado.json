@@ -118,5 +118,10 @@
     "id": "2026-12-05-0015-ia-borra-datos-sin-aviso",
     "tipo": "util",
     "fecha": "2026-12-05T16:26:56.498805+00:00"
+  },
+  {
+    "id": "2026-12-05-1214-cliente-habla-humano",
+    "tipo": "util",
+    "fecha": "2026-12-05T19:20:39.127643+00:00"
   }
 ]
