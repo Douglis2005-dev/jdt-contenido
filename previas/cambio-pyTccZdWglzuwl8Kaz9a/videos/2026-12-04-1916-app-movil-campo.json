@@ -1,0 +1,126 @@
+{
+  "concepto": "App interna que ordena fotos y notas del campo",
+  "escenas": [
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "chat",
+          "tam": 30,
+          "x": 30,
+          "y": 60
+        },
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "campana",
+          "tam": 20,
+          "x": 70,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "*Fotos sueltas* y notas perdidas",
+          "x": 50,
+          "y": 75
+        }
+      ],
+      "look": "amarillo",
+      "texto": "Chat caótico",
+      "tipo": "libre",
+      "transicion": "fundido",
+      "voz": "¡Mira el chat revuelto! Mensajes y fotos sin orden.",
+      "duracion": 4.257
+    },
+    {
+      "etiquetas": [
+        "Antes",
+        "Después"
+      ],
+      "iconos": [
+        "papeles",
+        "robot"
+      ],
+      "rotulos": [
+        "CAOS",
+        "ORDEN"
+      ],
+      "texto": "De caos a orden",
+      "tipo": "dividida",
+      "voz": "Transforma el caos en orden visual.",
+      "duracion": 2.6
+    },
+    {
+      "elementos": [
+        {
+          "el": "tarjeta",
+          "icono": "check",
+          "texto": "Reportar visita",
+          "x": 30,
+          "y": 60
+        },
+        {
+          "el": "tarjeta",
+          "icono": "documento",
+          "texto": "Adjuntar foto",
+          "x": 70,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Todo en *una* app",
+          "x": 50,
+          "y": 80
+        }
+      ],
+      "fx": [
+        "pulso"
+      ],
+      "texto": "Interfaz limpia",
+      "tipo": "libre",
+      "voz": "Interfaz simple: reporta, adjunta foto y envía.",
+      "duracion": 4.741
+    },
+    {
+      "etiqueta": "Sin que *nadie* se desvele",
+      "fx": [
+        "glitch"
+      ],
+      "tipo": "contador",
+      "unidad": "soporte",
+      "valor": "24/7",
+      "voz": "Soporte 24/7, siempre activo sin que lo notes.",
+      "duracion": 3.731
+    },
+    {
+      "frases": [
+        "Captura",
+        "Organiza",
+        "*Entrega.*",
+        "Sin errores"
+      ],
+      "look": "amarillo",
+      "tipo": "palabras",
+      "voz": "Captura, organiza y entrega al instante.",
+      "duracion": 3.39
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Olvida el caos. App ordena fotos y notas al instante. Ahorra tiempo, mejora precisión.",
+      "duracion": 6.612
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look amarillo en escena 1, look azul en escena 2, fx glitch en escena 4",
+  "salida": "videos/2026-12-04-1916-app-movil-campo.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-04-1916-app-movil-campo.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
