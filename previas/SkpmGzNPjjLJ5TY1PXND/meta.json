@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-05-0314-seo-web-oculta",
+  "video": "videos/2026-12-05-0314-seo-web-oculta.mp4",
+  "guion": "videos/2026-12-05-0314-seo-web-oculta.json",
+  "banner": "banners/2026-12-05-0314-seo-web-oculta.png",
+  "audio": "videos/2026-12-05-0314-seo-web-oculta.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "editorial",
+  "duracion_s": 24.75,
+  "archivos": [
+    "banners/2026-12-05-0314-seo-web-oculta.caption.txt",
+    "banners/2026-12-05-0314-seo-web-oculta.json",
+    "banners/2026-12-05-0314-seo-web-oculta.png",
+    "borradores/2026-12-05-0314-seo-web-oculta.md",
+    "videos/2026-12-05-0314-seo-web-oculta.caption.txt",
+    "videos/2026-12-05-0314-seo-web-oculta.json",
+    "videos/2026-12-05-0314-seo-web-oculta.mp3",
+    "videos/2026-12-05-0314-seo-web-oculta.mp4"
+  ],
+  "propuesta": "SkpmGzNPjjLJ5TY1PXND"
+}
