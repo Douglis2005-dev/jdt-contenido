@@ -1,0 +1,142 @@
+{
+  "concepto": "Checklist de datos clave para un portal de clientes sin interrupciones",
+  "escenas": [
+    {
+      "elementos": [
+        {
+          "color": "azul",
+          "el": "icono",
+          "nombre": "telefono",
+          "tam": 30,
+          "x": 20,
+          "y": 60
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "chat",
+          "tam": 20,
+          "x": 55,
+          "y": 55
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "chat",
+          "tam": 20,
+          "x": 80,
+          "y": 65
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "¡Alto! Tu móvil vibra, chats sin respuesta.",
+          "x": 50,
+          "y": 80
+        }
+      ],
+      "texto": "",
+      "tipo": "libre",
+      "voz": "¡Alto! Tu móvil vibra, chats sin respuesta.",
+      "duracion": 3.724
+    },
+    {
+      "elementos": [
+        {
+          "alto": 15,
+          "ancho": 60,
+          "color": "amarillo",
+          "el": "forma",
+          "forma": "rect",
+          "x": 50,
+          "y": 55
+        },
+        {
+          "el": "texto",
+          "tam": "s",
+          "texto": "Paso 1: barra de progreso muestra fase del pedido",
+          "x": 50,
+          "y": 58
+        }
+      ],
+      "look": "amarillo",
+      "texto": "",
+      "tipo": "libre",
+      "transicion": "fundido",
+      "voz": "Paso 1: barra de progreso muestra fase del pedido.",
+      "duracion": 3.67
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "calendario",
+          "tam": 30,
+          "x": 30,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "s",
+          "texto": "Paso 2: fecha estimada en tiempo real",
+          "x": 55,
+          "y": 65
+        }
+      ],
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Paso 2: fecha estimada en tiempo real.",
+      "transicion": "barrido",
+      "duracion": 3.125
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "documento",
+          "tam": 30,
+          "x": 30,
+          "y": 60
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "persona-feliz",
+          "tam": 25,
+          "x": 70,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "s",
+          "texto": "Paso 3: historial y responsable en un portal único",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Paso 3: historial y responsable en un portal único.",
+      "transicion": "desliza-izq",
+      "duracion": 4.588
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Guarda este checklist y mejora tu atención. Hablemos de tu proyecto.",
+      "transicion": "zoom",
+      "duracion": 4.93
+    }
+  ],
+  "formato": "checklist",
+  "produccion": "look amarillo en escena 2, transición fundido entre escenas",
+  "salida": "videos/2026-12-05-1515-portal-clientes-sin-preguntas.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-05-1515-portal-clientes-sin-preguntas.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

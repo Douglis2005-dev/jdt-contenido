@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-05-1515-portal-clientes-sin-preguntas",
+  "video": "videos/2026-12-05-1515-portal-clientes-sin-preguntas.mp4",
+  "guion": "videos/2026-12-05-1515-portal-clientes-sin-preguntas.json",
+  "banner": "banners/2026-12-05-1515-portal-clientes-sin-preguntas.png",
+  "audio": "videos/2026-12-05-1515-portal-clientes-sin-preguntas.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 20.29,
+  "archivos": [
+    "banners/2026-12-05-1515-portal-clientes-sin-preguntas.caption.txt",
+    "banners/2026-12-05-1515-portal-clientes-sin-preguntas.json",
+    "banners/2026-12-05-1515-portal-clientes-sin-preguntas.png",
+    "borradores/2026-12-05-1515-portal-clientes-sin-preguntas.md",
+    "videos/2026-12-05-1515-portal-clientes-sin-preguntas.caption.txt",
+    "videos/2026-12-05-1515-portal-clientes-sin-preguntas.json",
+    "videos/2026-12-05-1515-portal-clientes-sin-preguntas.mp3",
+    "videos/2026-12-05-1515-portal-clientes-sin-preguntas.mp4"
+  ],
+  "propuesta": "gy4DEqxd7ebMISIrmJ6n"
+}
