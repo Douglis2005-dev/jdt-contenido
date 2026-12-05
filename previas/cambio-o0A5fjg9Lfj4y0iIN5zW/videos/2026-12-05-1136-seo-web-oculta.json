@@ -1,0 +1,95 @@
+{
+  "concepto": "El sitio está en la red pero es invisible en buscadores",
+  "escenas": [
+    {
+      "frases": [
+        "Web invisible.",
+        "Cero visitas.",
+        "*Pérdida* total."
+      ],
+      "tipo": "palabras",
+      "voz": "Tu web está en línea, pero los buscadores no la muestran. Sin aparecer pierdes clientes.",
+      "look": "amarillo",
+      "duracion": 5.861
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "lupa",
+          "tam": 24,
+          "x": 30,
+          "y": 45
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Palabras clave",
+          "x": 30,
+          "y": 70
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "crecimiento",
+          "tam": 24,
+          "x": 70,
+          "y": 45
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Más velocidad",
+          "x": 70,
+          "y": 70
+        }
+      ],
+      "tipo": "libre",
+      "voz": "Revisa palabras clave y acelera tu sitio web para ser encontrado.",
+      "transicion": "barrido",
+      "duracion": 4.593
+    },
+    {
+      "detalles": [
+        "Sin visitas",
+        "Sin leads"
+      ],
+      "etiquetas": [
+        "Alerta SEO",
+        "Tráfico cero"
+      ],
+      "iconos": [
+        "alerta",
+        "campana"
+      ],
+      "tipo": "notificaciones",
+      "voz": "Señales de alerta: tráfico cero y clientes perdidos, actúa ya.",
+      "duracion": 5.297
+    },
+    {
+      "etiqueta": "Tu web visible *siempre*",
+      "tipo": "contador",
+      "unidad": "soporte",
+      "valor": "24/7",
+      "voz": "Haz que tu sitio aparezca todo el día y genere oportunidades sin interrupción.",
+      "duracion": 5.491
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "transicion": "desliza-izq",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "storytelling",
+  "produccion": "look:amarillo",
+  "salida": "videos/2026-12-05-1136-seo-web-oculta.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-05-1136-seo-web-oculta.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
