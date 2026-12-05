@@ -1,0 +1,90 @@
+{
+  "concepto": "Detecta si tu software borra datos por falta de trazabilidad en la API",
+  "escenas": [
+    {
+      "frases": [
+        "¿Perdiste *datos*?",
+        "Cuidado con la *IA*."
+      ],
+      "tipo": "palabras",
+      "transicion": "desliza-izq",
+      "voz": "Cuidado con la inteligencia y los permisos en la red.",
+      "look": "amarillo",
+      "duracion": 3.457
+    },
+    {
+      "camara": "acerca",
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "alerta",
+          "tam": 32,
+          "x": 50,
+          "y": 50
+        },
+        {
+          "el": "tarjeta",
+          "icono": "datos",
+          "texto": "Sin historial",
+          "x": 50,
+          "y": 75
+        }
+      ],
+      "texto": "Señales de *alerta*",
+      "tipo": "libre",
+      "voz": "Revisa cambios sin registrar en tus conexiones.",
+      "duracion": 3.142
+    },
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "candado",
+          "tam": 32,
+          "x": 50,
+          "y": 50
+        },
+        {
+          "el": "tarjeta",
+          "icono": "documento",
+          "texto": "Cero respaldos",
+          "x": 50,
+          "y": 75
+        }
+      ],
+      "fx": [
+        "pulso"
+      ],
+      "texto": "Riesgo de *borrado*",
+      "tipo": "libre",
+      "voz": "Evita pérdidas asegurando respaldos y auditoría.",
+      "duracion": 3.181
+    },
+    {
+      "etiqueta": "Con *trazabilidad* total",
+      "tipo": "contador",
+      "transicion": "zoom",
+      "unidad": "puente seguro",
+      "valor": "1 solo",
+      "voz": "Implementa un único punto seguro con trazabilidad.",
+      "duracion": 3.609
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "narrativa",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-05-0015-ia-borra-datos-sin-aviso.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-05-0015-ia-borra-datos-sin-aviso.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
