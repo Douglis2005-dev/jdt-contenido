@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-04-2114-sobrino-ia-codigo-inmantenible",
+  "video": "videos/2026-12-04-2114-sobrino-ia-codigo-inmantenible.mp4",
+  "guion": "videos/2026-12-04-2114-sobrino-ia-codigo-inmantenible.json",
+  "banner": "banners/2026-12-04-2114-sobrino-ia-codigo-inmantenible.png",
+  "audio": "videos/2026-12-04-2114-sobrino-ia-codigo-inmantenible.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 24.75,
+  "archivos": [
+    "banners/2026-12-04-2114-sobrino-ia-codigo-inmantenible.caption.txt",
+    "banners/2026-12-04-2114-sobrino-ia-codigo-inmantenible.json",
+    "banners/2026-12-04-2114-sobrino-ia-codigo-inmantenible.png",
+    "borradores/2026-12-04-2114-sobrino-ia-codigo-inmantenible.md",
+    "videos/2026-12-04-2114-sobrino-ia-codigo-inmantenible.caption.txt",
+    "videos/2026-12-04-2114-sobrino-ia-codigo-inmantenible.json",
+    "videos/2026-12-04-2114-sobrino-ia-codigo-inmantenible.mp3",
+    "videos/2026-12-04-2114-sobrino-ia-codigo-inmantenible.mp4"
+  ],
+  "propuesta": "1KepfAy4BnSQDCAqiq5O"
+}

@@ -1,0 +1,170 @@
+{
+  "concepto": "Señales de alerta y preguntas clave antes de contratar software a medida",
+  "escenas": [
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "alerta",
+          "tam": 30,
+          "x": 30,
+          "y": 50
+        },
+        {
+          "el": "texto",
+          "tam": "xl",
+          "texto": "Tu sistema no tiene dueño",
+          "x": 50,
+          "y": 55
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "telefono",
+          "tam": 30,
+          "x": 70,
+          "y": 50
+        }
+      ],
+      "look": "amarillo",
+      "texto": "",
+      "tipo": "libre",
+      "voz": "¿Tu negocio atrapado en un programa que nadie entiende?",
+      "duracion": 4.005
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "codigo",
+          "tam": 28,
+          "x": 25,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Código sin docs",
+          "x": 50,
+          "y": 35
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "candado",
+          "tam": 28,
+          "x": 75,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Proveedor ausente",
+          "x": 50,
+          "y": 55
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Cambios imposibles",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Señales: código sin documentación, proveedor ausente y cambios imposibles.",
+      "transicion": "barrido",
+      "duracion": 5.563
+    },
+    {
+      "elementos": [
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "¿Quién documenta?",
+          "x": 50,
+          "y": 30
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "¿El código es mío?",
+          "x": 50,
+          "y": 45
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "¿Qué pasa si se va?",
+          "x": 50,
+          "y": 60
+        }
+      ],
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Antes de contratar, respóndete: ¿Quién documenta?, ¿El código es mío?, ¿Qué pasa si se va?",
+      "transicion": "desliza-izq",
+      "duracion": 6.65
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "caja",
+          "tam": 40,
+          "x": 30,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "CÓDIGO",
+          "x": 30,
+          "y": 45
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "robot",
+          "tam": 40,
+          "x": 70,
+          "y": 40
+        },
+        {
+          "color": "amarillo",
+          "el": "texto",
+          "tam": "xl",
+          "texto": "JDT",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Tu código es una caja fuerte. Con JDT la llave es tuya.",
+      "duracion": 4.887
+    },
+    {
+      "fx": [
+        "glitch"
+      ],
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "lista",
+  "produccion": "look amarillo en escena 1, transicion fundido, fx destello en escena 4",
+  "salida": "videos/2026-12-04-2114-sobrino-ia-codigo-inmantenible.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-04-2114-sobrino-ia-codigo-inmantenible.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
