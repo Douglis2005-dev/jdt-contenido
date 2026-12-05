@@ -1,0 +1,127 @@
+{
+  "concepto": "Antes y después del portal de cliente",
+  "escenas": [
+    {
+      "frases": [
+        "Mensajes sin fin",
+        "¿Cómo va mi caso?",
+        "*Urgente*"
+      ],
+      "tipo": "palabras",
+      "voz": "Cada día llegan preguntas y el equipo se ahoga.",
+      "duracion": 3.257
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "persona-triste",
+          "tam": 30,
+          "x": 45,
+          "y": 50
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "alerta",
+          "tam": 30,
+          "x": 55,
+          "y": 50
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Equipo saturado",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Los agentes pierden tiempo, la frustración crece.",
+      "transicion": "barrido",
+      "duracion": 3.726
+    },
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "engranaje",
+          "tam": 34,
+          "x": 50,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Portal activo *en tiempo real*",
+          "x": 50,
+          "y": 65
+        }
+      ],
+      "look": "amarillo",
+      "tipo": "libre",
+      "voz": "Un clic abre el dashboard, todo claro al instante.",
+      "duracion": 3.711
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "persona-feliz",
+          "tam": 30,
+          "x": 45,
+          "y": 50
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "check",
+          "tam": 30,
+          "x": 55,
+          "y": 50
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Cliente sonríe",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "tipo": "libre",
+      "voz": "El cliente recibe la notificación, ya no llama; la respuesta llega al instante.",
+      "transicion": "desliza-izq",
+      "duracion": 5.714
+    },
+    {
+      "palabras": [
+        "TODO",
+        "EN",
+        "UN",
+        "LUGAR"
+      ],
+      "tipo": "marquesina",
+      "voz": "Todo en un solo lugar, sin esperas.",
+      "duracion": 2.637
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Listo para simplificar tu atención? Hablemos de tu proyecto.",
+      "duracion": 4.454
+    }
+  ],
+  "formato": "storytelling",
+  "produccion": "look amarillo en escena 3, transicion fundido",
+  "salida": "videos/2026-12-05-0914-clientes-estado-portal.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-05-0914-clientes-estado-portal.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
