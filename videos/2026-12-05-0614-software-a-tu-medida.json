@@ -1,0 +1,121 @@
+{
+  "concepto": "Software a medida que encaja como pieza de puzzle",
+  "escenas": [
+    {
+      "frases": [
+        "¿Tu software te limita?",
+        "¡Rompe esas barreras!"
+      ],
+      "tipo": "palabras",
+      "voz": "¿Tu software te frena? Rompe la barrera y avanza.",
+      "duracion": 3.848
+    },
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "alerta",
+          "tam": 12,
+          "x": 15,
+          "y": 42
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "*Error:* usar solución genérica",
+          "x": 50,
+          "y": 58
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "caja",
+          "tam": 24,
+          "x": 70,
+          "y": 42
+        }
+      ],
+      "texto": "Paso 1",
+      "tipo": "libre",
+      "voz": "Error común: solución genérica que no sigue tu flujo.",
+      "transicion": "barrido",
+      "duracion": 3.898
+    },
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "bombilla",
+          "tam": 24,
+          "x": 15,
+          "y": 42
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "*Alerta:* procesos pierden tiempo",
+          "x": 50,
+          "y": 58
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "engranaje",
+          "tam": 24,
+          "x": 70,
+          "y": 42
+        }
+      ],
+      "look": "amarillo",
+      "texto": "Paso 2",
+      "tipo": "libre",
+      "voz": "Alerta: procesos lentos por falta de adaptación.",
+      "duracion": 3.411
+    },
+    {
+      "detalles": [
+        "Ventas lentas",
+        "Errores al guardar"
+      ],
+      "etiquetas": [
+        "Proceso forzado",
+        "Datos incompletos"
+      ],
+      "iconos": [
+        "candado",
+        "megafono"
+      ],
+      "tipo": "notificaciones",
+      "voz": "Notificaciones: datos incompletos y ventas lentas.",
+      "duracion": 3.881
+    },
+    {
+      "etiqueta": "Sin que *nadie* se desvele",
+      "fx": [
+        "destello"
+      ],
+      "tipo": "contador",
+      "unidad": "soporte",
+      "valor": "24/7",
+      "voz": "Soporte 24/7 sin que nadie se desvele, todo activo.",
+      "duracion": 4.45
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto @technologicsjdt",
+      "duracion": 3.809
+    }
+  ],
+  "formato": "util",
+  "produccion": "look amarillo en escena 3, fx:destello en escena 5, transicion:desliza-izq",
+  "salida": "videos/2026-12-05-0614-software-a-tu-medida.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 5 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-05-0614-software-a-tu-medida.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
