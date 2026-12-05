@@ -103,5 +103,10 @@
     "id": "2026-12-04-1314-proceso-jdt-detras",
     "tipo": "detras",
     "fecha": "2026-12-04T19:36:18.655400+00:00"
+  },
+  {
+    "id": "2026-12-04-1515-automatiza-flujo-trabajo",
+    "tipo": "util",
+    "fecha": "2026-12-05T00:03:41.788041+00:00"
   }
 ]
