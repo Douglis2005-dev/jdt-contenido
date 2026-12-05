@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-05-0015-ia-borra-datos-sin-aviso",
+  "video": "videos/2026-12-05-0015-ia-borra-datos-sin-aviso.mp4",
+  "guion": "videos/2026-12-05-0015-ia-borra-datos-sin-aviso.json",
+  "banner": "banners/2026-12-05-0015-ia-borra-datos-sin-aviso.png",
+  "audio": "videos/2026-12-05-0015-ia-borra-datos-sin-aviso.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "neobrutal",
+  "duracion_s": 17.04,
+  "archivos": [
+    "banners/2026-12-05-0015-ia-borra-datos-sin-aviso.caption.txt",
+    "banners/2026-12-05-0015-ia-borra-datos-sin-aviso.json",
+    "banners/2026-12-05-0015-ia-borra-datos-sin-aviso.png",
+    "borradores/2026-12-05-0015-ia-borra-datos-sin-aviso.md",
+    "videos/2026-12-05-0015-ia-borra-datos-sin-aviso.caption.txt",
+    "videos/2026-12-05-0015-ia-borra-datos-sin-aviso.json",
+    "videos/2026-12-05-0015-ia-borra-datos-sin-aviso.mp3",
+    "videos/2026-12-05-0015-ia-borra-datos-sin-aviso.mp4"
+  ],
+  "propuesta": "MDc5naouD6GXOh2rMX3w"
+}
