@@ -543,5 +543,15 @@
     "url": "jdt:senales-excel-no-alcanza",
     "titulo": "3 señales: tu negocio ya no cabe en Excel",
     "fecha": "2026-12-06T10:20:16.817466+00:00"
+  },
+  {
+    "url": "jdt:proveedores-sin-portal",
+    "titulo": "Tus proveedores mandan la factura por correo y nadie sabe cuál está aprobada",
+    "fecha": "2026-12-06T14:23:41.126599+00:00"
+  },
+  {
+    "url": "jdt:hojas-de-calculo-dispersas",
+    "titulo": "Tu negocio vive en diez hojas de cálculo que nadie cuadra",
+    "fecha": "2026-12-06T14:23:41.185719+00:00"
   }
 ]
