@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-06T08:49:10+00:00",
-  "calificados": 67,
+  "actualizado": "2026-12-06T22:48:45+00:00",
+  "calificados": 72,
   "metricas": {
     "disponible": true,
     "actualizado": "2026-12-06 03:48",
@@ -26,9 +26,9 @@
   },
   "calibracion": {
     "promedio_total": 8.3,
-    "promedio_ultimas_5": 8.4,
+    "promedio_ultimas_5": 8.6,
     "tendencia": "estable",
-    "minima_reciente": 6.4,
+    "minima_reciente": 6.5,
     "maxima_reciente": 9.1,
     "sesgo_autoevaluacion": 0.7,
     "nota_interna_minima": 8.0,
@@ -37,11 +37,11 @@
   "temas": {
     "mejores": [
       {
-        "tema": "el no del cafe",
+        "tema": "software a tu forma",
         "nota": 9.1
       },
       {
-        "tema": "software a tu forma",
+        "tema": "ia con revision humana v2",
         "nota": 9.1
       },
       {
@@ -68,13 +68,13 @@
     "formato": [
       {
         "nombre": "narrativa",
-        "n": 6,
+        "n": 7,
         "promedio": 8.2
       },
       {
         "nombre": "lista de pasos",
-        "n": 3,
-        "promedio": 7.8
+        "n": 5,
+        "promedio": 8.1
       },
       {
         "nombre": "narrativo",
@@ -85,18 +85,18 @@
     "tipo": [
       {
         "nombre": "detras",
-        "n": 5,
+        "n": 6,
+        "promedio": 8.3
+      },
+      {
+        "nombre": "util",
+        "n": 18,
         "promedio": 8.2
       },
       {
         "nombre": "venta",
         "n": 2,
         "promedio": 8.2
-      },
-      {
-        "nombre": "util",
-        "n": 14,
-        "promedio": 8.1
       }
     ]
   },
@@ -104,71 +104,77 @@
     "video": [
       {
         "tema": "transicion",
-        "veces": 15,
+        "veces": 12,
         "de": 20,
         "instruccion": "transiciones más fluidas entre escenas"
       },
       {
-        "tema": "subtitulos",
-        "veces": 8,
-        "de": 20,
-        "instruccion": "subtítulos o palabras clave resaltadas para ver sin sonido"
-      },
-      {
         "tema": "gancho",
-        "veces": 8,
+        "veces": 9,
         "de": 20,
         "instruccion": "gancho más fuerte en los primeros 2 segundos"
       },
       {
         "tema": "contraste",
-        "veces": 6,
+        "veces": 7,
         "de": 20,
         "instruccion": "texto secundario con más contraste y legible en celular"
       },
       {
-        "tema": "voz",
-        "veces": 4,
+        "tema": "subtitulos",
+        "veces": 7,
         "de": 20,
-        "instruccion": "locución con mejor ritmo y sincronía con lo que se ve"
+        "instruccion": "subtítulos o palabras clave resaltadas para ver sin sonido"
       },
       {
-        "tema": "cierre",
+        "tema": "ejemplo",
+        "veces": 6,
+        "de": 20,
+        "instruccion": "un ejemplo concreto y tangible del beneficio"
+      },
+      {
+        "tema": "voz",
         "veces": 3,
         "de": 20,
-        "instruccion": "cierre con llamado a la acción más visible"
+        "instruccion": "locución con mejor ritmo y sincronía con lo que se ve"
       }
     ],
     "banner": [
       {
         "tema": "contraste",
-        "veces": 14,
-        "de": 19,
+        "veces": 16,
+        "de": 20,
         "instruccion": "texto secundario con más contraste y legible en celular"
       },
       {
         "tema": "aire",
         "veces": 6,
-        "de": 19,
+        "de": 20,
         "instruccion": "más aire: espaciado, márgenes y menos elementos"
       },
       {
         "tema": "visual",
-        "veces": 4,
-        "de": 19,
+        "veces": 5,
+        "de": 20,
         "instruccion": "iconos y visuales específicos del tema, no genéricos"
       },
       {
         "tema": "cierre",
         "veces": 3,
-        "de": 19,
+        "de": 20,
         "instruccion": "cierre con llamado a la acción más visible"
       },
       {
         "tema": "tipografia",
         "veces": 2,
-        "de": 19,
+        "de": 20,
         "instruccion": "una sola tipografía coherente de principio a fin"
+      },
+      {
+        "tema": "subtitulos",
+        "veces": 2,
+        "de": 20,
+        "instruccion": "subtítulos o palabras clave resaltadas para ver sin sonido"
       }
     ]
   },
@@ -195,10 +201,10 @@
     }
   ],
   "por_rol": {
-    "investigador": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nInstagram: 0 de 30 publicaciones maduras tienen alcance suficiente (>= 30) para sacar conclusiones. Guardados: 0 · compartidos: 0.\nNotas del revisor externo: promedio 8.3 (últimas 5: 8.4, tendencia estable). Meta: 9.0.\nTemas con mejor nota: el no del cafe (9.1); software a tu forma (9.1); copiar y pegar entre sistemas (9.0)\nTemas con peor nota: ia con revision humana (6.5); mvp movil validar (7.0); automatiza transferencia datos (7.5)\nNota por tipo de pieza: detras 8.2 (5 notas); venta 8.2 (2 notas); util 8.1 (14 notas)\nAviso de métricas: Solo 0 publicaciones maduras con alcance >= 30: no hay evidencia suficiente para sacar reglas de formato, hora ni duración. No uses el Top 3, las Lecciones ni las tasas de metricas.md como si fueran tendencia.\nAviso de métricas: El 44 % de las vistas de 28 días vino de anuncios: los picos de alcance no prueban que la idea funcione sola.\nAviso de métricas: Cero guardados y cero compartidos en todas las publicaciones: el contenido no se está percibiendo útil. Prioriza piezas de tipo «útil» (mezcla.py) que valga la pena guardar.\nFormatos narrativos con mejor nota: narrativa 8.2 (6 notas); lista de pasos 7.8 (3 notas); narrativo 7.4 (2 notas)",
-    "jefe": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nInstagram: 0 de 30 publicaciones maduras tienen alcance suficiente (>= 30) para sacar conclusiones. Guardados: 0 · compartidos: 0.\nNotas del revisor externo: promedio 8.3 (últimas 5: 8.4, tendencia estable). Meta: 9.0.\nPor qué bajó la nota antes (no lo repitas): app de campo sin senal 5.9, app de campo sin senal v2 6.4 → faltó el banner: entrega SIEMPRE Reel y banner completos; ia con revision humana 6.5 → El texto principal 'IA que responde sin revisión, mejor con humana' resulta confuso y carece de fluidez gramatical\nTemas con mejor nota: el no del cafe (9.1); software a tu forma (9.1); copiar y pegar entre sistemas (9.0)\nTemas con peor nota: ia con revision humana (6.5); mvp movil validar (7.0); automatiza transferencia datos (7.5)\nLo que el revisor más pide en el video (inclúyelo en el brief): transiciones más fluidas entre escenas (15 de 20); subtítulos o palabras clave resaltadas para ver sin sonido (8 de 20); gancho más fuerte en los primeros 2 segundos (8 de 20); texto secundario con más contraste y legible en celular (6 de 20); locución con mejor ritmo y sincronía con lo que se ve (4 de 20); cierre con llamado a la acción más visible (3 de 20)\nLo que el revisor más pide en el banner (inclúyelo en el brief): texto secundario con más contraste y legible en celular (14 de 19); más aire: espaciado, márgenes y menos elementos (6 de 19); iconos y visuales específicos del tema, no genéricos (4 de 19); cierre con llamado a la acción más visible (3 de 19); una sola tipografía coherente de principio a fin (2 de 19)\nNota por tipo de pieza: detras 8.2 (5 notas); venta 8.2 (2 notas); util 8.1 (14 notas)",
-    "guionista": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nNotas del revisor externo: promedio 8.3 (últimas 5: 8.4, tendencia estable). Meta: 9.0.\nLo que el revisor más pide en el video (cúmplelo desde el primer intento): transiciones más fluidas entre escenas (15 de 20); subtítulos o palabras clave resaltadas para ver sin sonido (8 de 20); gancho más fuerte en los primeros 2 segundos (8 de 20); texto secundario con más contraste y legible en celular (6 de 20); locución con mejor ritmo y sincronía con lo que se ve (4 de 20); cierre con llamado a la acción más visible (3 de 20)\nPor qué bajó la nota antes (no lo repitas): app de campo sin senal 5.9, app de campo sin senal v2 6.4 → faltó el banner: entrega SIEMPRE Reel y banner completos; ia con revision humana 6.5 → El texto principal 'IA que responde sin revisión, mejor con humana' resulta confuso y carece de fluidez gramatical\nFormatos narrativos con mejor nota: narrativa 8.2 (6 notas); lista de pasos 7.8 (3 notas); narrativo 7.4 (2 notas)\nAviso de métricas: Solo 0 publicaciones maduras con alcance >= 30: no hay evidencia suficiente para sacar reglas de formato, hora ni duración. No uses el Top 3, las Lecciones ni las tasas de metricas.md como si fueran tendencia.\nAviso de métricas: El 44 % de las vistas de 28 días vino de anuncios: los picos de alcance no prueban que la idea funcione sola.",
-    "disenador": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nNotas del revisor externo: promedio 8.3 (últimas 5: 8.4, tendencia estable). Meta: 9.0.\nLo que el revisor más pide en el banner (cúmplelo desde el primer intento): texto secundario con más contraste y legible en celular (14 de 19); más aire: espaciado, márgenes y menos elementos (6 de 19); iconos y visuales específicos del tema, no genéricos (4 de 19); cierre con llamado a la acción más visible (3 de 19); una sola tipografía coherente de principio a fin (2 de 19)\nPor qué bajó la nota antes (no lo repitas): app de campo sin senal 5.9, app de campo sin senal v2 6.4 → faltó el banner: entrega SIEMPRE Reel y banner completos; ia con revision humana 6.5 → El texto principal 'IA que responde sin revisión, mejor con humana' resulta confuso y carece de fluidez gramatical",
-    "revisor": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nNotas del revisor externo: promedio 8.3 (últimas 5: 8.4, tendencia estable). Meta: 9.0.\nRango reciente del revisor externo: 6.4 a 9.1.\nLas autoevaluaciones quedaron 0.7 puntos por debajo del revisor externo: no hace falta ser más duro, pero pide siempre lo de la lista de abajo si falta.\nLo que el revisor más pide en el video (revísalo siempre y pídelo si falta): transiciones más fluidas entre escenas (15 de 20); subtítulos o palabras clave resaltadas para ver sin sonido (8 de 20); gancho más fuerte en los primeros 2 segundos (8 de 20); texto secundario con más contraste y legible en celular (6 de 20); locución con mejor ritmo y sincronía con lo que se ve (4 de 20); cierre con llamado a la acción más visible (3 de 20)\nLo que el revisor más pide en el banner (revísalo siempre y pídelo si falta): texto secundario con más contraste y legible en celular (14 de 19); más aire: espaciado, márgenes y menos elementos (6 de 19); iconos y visuales específicos del tema, no genéricos (4 de 19); cierre con llamado a la acción más visible (3 de 19); una sola tipografía coherente de principio a fin (2 de 19)\nPor qué bajó la nota antes (no lo repitas): app de campo sin senal 5.9, app de campo sin senal v2 6.4 → faltó el banner: entrega SIEMPRE Reel y banner completos; ia con revision humana 6.5 → El texto principal 'IA que responde sin revisión, mejor con humana' resulta confuso y carece de fluidez gramatical"
+    "investigador": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nInstagram: 0 de 30 publicaciones maduras tienen alcance suficiente (>= 30) para sacar conclusiones. Guardados: 0 · compartidos: 0.\nNotas del revisor externo: promedio 8.3 (últimas 5: 8.6, tendencia estable). Meta: 9.0.\nTemas con mejor nota: software a tu forma (9.1); ia con revision humana v2 (9.1); copiar y pegar entre sistemas (9.0)\nTemas con peor nota: ia con revision humana (6.5); mvp movil validar (7.0); automatiza transferencia datos (7.5)\nNota por tipo de pieza: detras 8.3 (6 notas); util 8.2 (18 notas); venta 8.2 (2 notas)\nAviso de métricas: Solo 0 publicaciones maduras con alcance >= 30: no hay evidencia suficiente para sacar reglas de formato, hora ni duración. No uses el Top 3, las Lecciones ni las tasas de metricas.md como si fueran tendencia.\nAviso de métricas: El 44 % de las vistas de 28 días vino de anuncios: los picos de alcance no prueban que la idea funcione sola.\nAviso de métricas: Cero guardados y cero compartidos en todas las publicaciones: el contenido no se está percibiendo útil. Prioriza piezas de tipo «útil» (mezcla.py) que valga la pena guardar.\nFormatos narrativos con mejor nota: narrativa 8.2 (7 notas); lista de pasos 8.1 (5 notas); narrativo 7.4 (2 notas)",
+    "jefe": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nInstagram: 0 de 30 publicaciones maduras tienen alcance suficiente (>= 30) para sacar conclusiones. Guardados: 0 · compartidos: 0.\nNotas del revisor externo: promedio 8.3 (últimas 5: 8.6, tendencia estable). Meta: 9.0.\nPor qué bajó la nota antes (no lo repitas): app de campo sin senal 5.9, app de campo sin senal v2 6.4 → faltó el banner: entrega SIEMPRE Reel y banner completos; ia con revision humana 6.5 → El texto principal 'IA que responde sin revisión, mejor con humana' resulta confuso y carece de fluidez gramatical\nTemas con mejor nota: software a tu forma (9.1); ia con revision humana v2 (9.1); copiar y pegar entre sistemas (9.0)\nTemas con peor nota: ia con revision humana (6.5); mvp movil validar (7.0); automatiza transferencia datos (7.5)\nLo que el revisor más pide en el video (inclúyelo en el brief): transiciones más fluidas entre escenas (12 de 20); gancho más fuerte en los primeros 2 segundos (9 de 20); texto secundario con más contraste y legible en celular (7 de 20); subtítulos o palabras clave resaltadas para ver sin sonido (7 de 20); un ejemplo concreto y tangible del beneficio (6 de 20); locución con mejor ritmo y sincronía con lo que se ve (3 de 20)\nLo que el revisor más pide en el banner (inclúyelo en el brief): texto secundario con más contraste y legible en celular (16 de 20); más aire: espaciado, márgenes y menos elementos (6 de 20); iconos y visuales específicos del tema, no genéricos (5 de 20); cierre con llamado a la acción más visible (3 de 20); una sola tipografía coherente de principio a fin (2 de 20); subtítulos o palabras clave resaltadas para ver sin sonido (2 de 20)",
+    "guionista": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nNotas del revisor externo: promedio 8.3 (últimas 5: 8.6, tendencia estable). Meta: 9.0.\nLo que el revisor más pide en el video (cúmplelo desde el primer intento): transiciones más fluidas entre escenas (12 de 20); gancho más fuerte en los primeros 2 segundos (9 de 20); texto secundario con más contraste y legible en celular (7 de 20); subtítulos o palabras clave resaltadas para ver sin sonido (7 de 20); un ejemplo concreto y tangible del beneficio (6 de 20); locución con mejor ritmo y sincronía con lo que se ve (3 de 20)\nPor qué bajó la nota antes (no lo repitas): app de campo sin senal 5.9, app de campo sin senal v2 6.4 → faltó el banner: entrega SIEMPRE Reel y banner completos; ia con revision humana 6.5 → El texto principal 'IA que responde sin revisión, mejor con humana' resulta confuso y carece de fluidez gramatical\nFormatos narrativos con mejor nota: narrativa 8.2 (7 notas); lista de pasos 8.1 (5 notas); narrativo 7.4 (2 notas)\nAviso de métricas: Solo 0 publicaciones maduras con alcance >= 30: no hay evidencia suficiente para sacar reglas de formato, hora ni duración. No uses el Top 3, las Lecciones ni las tasas de metricas.md como si fueran tendencia.\nAviso de métricas: El 44 % de las vistas de 28 días vino de anuncios: los picos de alcance no prueban que la idea funcione sola.",
+    "disenador": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nNotas del revisor externo: promedio 8.3 (últimas 5: 8.6, tendencia estable). Meta: 9.0.\nLo que el revisor más pide en el banner (cúmplelo desde el primer intento): texto secundario con más contraste y legible en celular (16 de 20); más aire: espaciado, márgenes y menos elementos (6 de 20); iconos y visuales específicos del tema, no genéricos (5 de 20); cierre con llamado a la acción más visible (3 de 20); una sola tipografía coherente de principio a fin (2 de 20); subtítulos o palabras clave resaltadas para ver sin sonido (2 de 20)\nPor qué bajó la nota antes (no lo repitas): app de campo sin senal 5.9, app de campo sin senal v2 6.4 → faltó el banner: entrega SIEMPRE Reel y banner completos; ia con revision humana 6.5 → El texto principal 'IA que responde sin revisión, mejor con humana' resulta confuso y carece de fluidez gramatical",
+    "revisor": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nNotas del revisor externo: promedio 8.3 (últimas 5: 8.6, tendencia estable). Meta: 9.0.\nRango reciente del revisor externo: 6.5 a 9.1.\nLas autoevaluaciones quedaron 0.7 puntos por debajo del revisor externo: no hace falta ser más duro, pero pide siempre lo de la lista de abajo si falta.\nLo que el revisor más pide en el video (revísalo siempre y pídelo si falta): transiciones más fluidas entre escenas (12 de 20); gancho más fuerte en los primeros 2 segundos (9 de 20); texto secundario con más contraste y legible en celular (7 de 20); subtítulos o palabras clave resaltadas para ver sin sonido (7 de 20); un ejemplo concreto y tangible del beneficio (6 de 20); locución con mejor ritmo y sincronía con lo que se ve (3 de 20)\nLo que el revisor más pide en el banner (revísalo siempre y pídelo si falta): texto secundario con más contraste y legible en celular (16 de 20); más aire: espaciado, márgenes y menos elementos (6 de 20); iconos y visuales específicos del tema, no genéricos (5 de 20); cierre con llamado a la acción más visible (3 de 20); una sola tipografía coherente de principio a fin (2 de 20); subtítulos o palabras clave resaltadas para ver sin sonido (2 de 20)\nPor qué bajó la nota antes (no lo repitas): app de campo sin senal 5.9, app de campo sin senal v2 6.4 → faltó el banner: entrega SIEMPRE Reel y banner completos; ia con revision humana 6.5 → El texto principal 'IA que responde sin revisión, mejor con humana' resulta confuso y carece de fluidez gramatical"
   }
 }
