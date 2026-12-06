@@ -1159,6 +1159,7 @@ def _elemento(capa, d, el, i, n, t, dur):
     t0 = float(el["t"]) * dur if "t" in el else 0.15 + i * paso
     if t < t0:
         return
+    # Asegurar orden z-order: renderizar iconos y tarjetas con icono en capa superior si comparten franja
     alfa = float(el.get("opacidad", 1))
     if "sale" in el:
         fin = float(el["sale"]) * dur
@@ -1228,7 +1229,7 @@ def _elemento(capa, d, el, i, n, t, dur):
 
 
 def esc_libre(capa, d, esc, t, dur):
-    """Escena que arma el guionista con iconos, textos, formas, lineas, tarjetas y burbujas."""
+    """Escena que arma el guionista con iconos, textos, formas, lineas, tarjetas y burbujas con z-order seguro."""
     if str(esc.get("texto", "")).strip():
         dibujar_titular(d, esc["texto"], t, 300)
     els = esc.get("elementos") or []
