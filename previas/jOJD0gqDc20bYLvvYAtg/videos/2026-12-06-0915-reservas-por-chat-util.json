@@ -1,0 +1,113 @@
+{
+  "concepto": "Evita que tus citas se pierdan en el chat",
+  "escenas": [
+    {
+      "frases": [
+        "¿Citas perdidas?",
+        "¡No más!"
+      ],
+      "tipo": "palabras",
+      "voz": "¿Citas perdidas? ¡No más!",
+      "duracion": 2.6
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "chat",
+          "tam": 30,
+          "x": 50,
+          "y": 60
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "calendario",
+          "tam": 30,
+          "x": 50,
+          "y": 80
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Los chats no guardan *tu agenda*",
+          "x": 50,
+          "y": 78
+        }
+      ],
+      "look": "azul",
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Los chats no guardan *tu agenda* y nunca pierdas una cita.",
+      "duracion": 3.53
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "caja",
+          "tam": 30,
+          "x": 50,
+          "y": 60
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "engranaje",
+          "tam": 20,
+          "x": 70,
+          "y": 80
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Convierte cada solicitud en *cita segura*",
+          "x": 50,
+          "y": 78
+        }
+      ],
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Convierte cada solicitud en *cita segura*.",
+      "transicion": "barrido",
+      "duracion": 2.791
+    },
+    {
+      "etiqueta": "Se pierden *cada día*",
+      "look": "amarillo",
+      "tipo": "contador",
+      "unidad": "citas",
+      "valor": "3",
+      "voz": "Solo 3 citas se pierden hoy por falta de organización.",
+      "duracion": 3.541
+    },
+    {
+      "frases": [
+        "Agenda al día",
+        "Control total",
+        "Todo bajo control"
+      ],
+      "tipo": "palabras",
+      "voz": "Agenda al día. Control total. Todo bajo control.",
+      "transicion": "desliza-izq",
+      "duracion": 3.685
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look azul en escena 2, look amarillo en escena 4",
+  "salida": "videos/2026-12-06-0915-reservas-por-chat-util.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-06-0915-reservas-por-chat-util.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
