@@ -1,0 +1,144 @@
+{
+  "concepto": "IA local que genera reportes exactos sin exponer datos",
+  "escenas": [
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "campana",
+          "tam": 20,
+          "x": 30,
+          "y": 45
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "persona-pensando",
+          "tam": 20,
+          "x": 70,
+          "y": 45
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "¡Informe urgente!",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "texto": "",
+      "tipo": "libre",
+      "voz": "El gerente pide el informe y el equipo está perdido.",
+      "duracion": 4.045
+    },
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "candado",
+          "tam": 24,
+          "x": 20,
+          "y": 50
+        },
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "lupa",
+          "tam": 24,
+          "x": 80,
+          "y": 50
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "pantalla",
+          "tam": 30,
+          "x": 50,
+          "y": 30
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Datos seguros, IA local",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "look": "azul",
+      "texto": "",
+      "tipo": "libre",
+      "voz": "IA local cuida tus datos en la laptop, sin nube.",
+      "duracion": 3.831
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "robot",
+          "tam": 26,
+          "x": 40,
+          "y": 45
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "check",
+          "tam": 26,
+          "x": 60,
+          "y": 45
+        },
+        {
+          "el": "texto",
+          "tam": "s",
+          "texto": "Reporte automático listo",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "texto": "",
+      "tipo": "libre",
+      "voz": "El robot genera el reporte y lo aprueba con un check.",
+      "transicion": "barrido",
+      "duracion": 3.308
+    },
+    {
+      "lineas": [
+        "> Ventas: $12 450",
+        "Cifras correctas y listas"
+      ],
+      "tipo": "terminal",
+      "titulo": "Reporte Final",
+      "voz": "La pantalla muestra el informe listo, sin errores.",
+      "duracion": 3.396
+    },
+    {
+      "frases": [
+        "Ahorro 3 h/día",
+        "Datos seguros",
+        "Sin nube"
+      ],
+      "tipo": "palabras",
+      "voz": "Ahorra tiempo, protege datos, sin nube.",
+      "transicion": "desliza-izq",
+      "duracion": 2.743
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Pide tu demo y mejora tus reportes con IA local.",
+      "duracion": 4.811
+    }
+  ],
+  "formato": "narrativa",
+  "produccion": "look azul, transicion fluida, efecto destello en cierre",
+  "salida": "videos/2026-12-06-1808-ia-local-reportes-privados.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-06-1808-ia-local-reportes-privados.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
