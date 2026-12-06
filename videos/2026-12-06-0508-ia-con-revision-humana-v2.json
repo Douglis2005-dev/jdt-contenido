@@ -1,0 +1,167 @@
+{
+  "salida": "videos/2026-12-06-0508-ia-con-revision-humana-v2.mp4",
+  "formato": "Reel vertical ~20 s tipo «detrás»: resultado primero (borrador de IA ya aprobado) y luego cómo se llegó: la IA redacta, una persona revisa y da el OK.",
+  "concepto": "Un cliente escribe a las diez de la noche y la respuesta ya está lista, pero no se envía sola: la IA redacta el borrador y una persona del equipo lo revisa y aprueba con un botón. JDT automatiza procesos con IA y siempre con revisión humana.",
+  "produccion": "Interfaz en movimiento sobre fondo azul marino propio: bandeja de mensajes y tarjeta de borrador con cursor, botón Aprobar y un check; apoyo bucle hipnótico (anillo que gira mientras la IA redacta). Subtítulos grandes legibles desde el cuadro 0; un solo glitch en el momento del error corregido; un destello al revelar JDT; sin fondos amarillos completos.",
+  "fuente": "marca.md",
+  "url": "jdt:ia-con-revision-humana",
+  "titulo": "IA que redacta, una persona que aprueba",
+  "tema": "Tema propio de JDT (mejora v2 de 2026-12-02-1457-ia-con-revision-humana): automatización con IA con revisión humana según marca.md, sin cifras.",
+  "tendencias": {
+    "video": "interfaz-en-movimiento",
+    "apoyo": "bucle-hipnotico",
+    "gancho": "resultado-primero",
+    "ritmo": "mixto",
+    "banner": "neobrutal",
+    "pulso": "2026-12-06: 2 búsquedas (Reels marcas dic 2026; motion B2B) solo dieron títulos (metricool.com/es/tendencias-instagram; marketing4ecommerce.net/que-funciona-en-instagram-en-2026). Señal débil: UI/proceso en acción, texto legible sin sonido, menos hashtags. Aplicación: interfaz con borrador de IA aprobado por una persona.",
+    "fuentes": [
+      "https://metricool.com/es/tendencias-instagram/",
+      "https://marketing4ecommerce.net/que-funciona-en-instagram-en-2026/"
+    ]
+  },
+  "escenas": [
+    {
+      "tipo": "palabras",
+      "frases": [
+        "La respuesta *ya está lista*"
+      ],
+      "voz": "Diez de la noche: te escriben y la respuesta ya está lista.",
+      "duracion": 4.467
+    },
+    {
+      "tipo": "titular",
+      "texto": "La *IA* redacta",
+      "voz": "La IA redacta el borrador en segundos.",
+      "duracion": 3.24
+    },
+    {
+      "tipo": "titular",
+      "texto": "Una persona *aprueba*",
+      "voz": "Pero no sale sola: tu equipo la revisa y da el OK.",
+      "duracion": 4.081
+    },
+    {
+      "tipo": "titular",
+      "texto": "Algo no cuadra: se *corrige*",
+      "voz": "¿Algo no cuadra? Lo corrige antes. Cero sustos.",
+      "duracion": 3.714
+    },
+    {
+      "tipo": "titular",
+      "texto": "JDT: IA con *revisión humana*",
+      "voz": "JDT TECHNOLOGICS automatiza con IA y revisión humana.",
+      "duracion": 4.588
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Hablemos de tu proyecto",
+      "subtexto": "@technologicsjdt",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.4
+    }
+  ],
+  "audio": "videos/2026-12-06-0508-ia-con-revision-humana-v2.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "tiempos": {
+    "inicios": [
+      0.0,
+      4.65,
+      7.9,
+      11.98,
+      15.69,
+      20.28
+    ],
+    "retardo": 0.3,
+    "duracion": 22.89
+  },
+  "direccion": {
+    "hook": "«DIEZ DE LA NOCHE · YA RESPONDIDO» + ventana con la respuesta aprobada y ENVIADO AL CLIENTE en el cuadro 0 (resultado primero)",
+    "payoff": "La IA redacta, tu equipo aprueba y el cliente recibe: JDT TECHNOLOGICS automatiza con IA y revisión humana; CTA",
+    "familias": [
+      "motion-graphics",
+      "vfx-tracking"
+    ],
+    "hipotesis": "Mostrar primero el resultado y luego el proceso con una interfaz en uso, texto grande y un solo glitch debería retener más que el v1 (texto confuso, fondos amarillos). Contrastar con % visto y guardados.",
+    "beats": [
+      {
+        "inicio": 0,
+        "fin": 2.4,
+        "funcion": "hook",
+        "familia": "motion-graphics",
+        "visual": "«DIEZ DE LA NOCHE» y la ventana ya muestra el resultado: mensaje de cliente y respuesta con chip ✓ APROBADO, desde el cuadro 0"
+      },
+      {
+        "inicio": 2.4,
+        "fin": 4.65,
+        "funcion": "tension",
+        "familia": "motion-graphics",
+        "visual": "«LA RESPUESTA YA ESTÁ LISTA»; aparece «ENVIADO AL CLIENTE ✓» y un cursor se asoma"
+      },
+      {
+        "inicio": 4.65,
+        "fin": 6.2,
+        "funcion": "contexto",
+        "familia": "vfx-tracking",
+        "visual": "Se reinicia la tarjeta: anillo con puntos que orbitan y chip «IA REDACTANDO…» (bucle)"
+      },
+      {
+        "inicio": 6.2,
+        "fin": 7.9,
+        "funcion": "demostracion",
+        "familia": "motion-graphics",
+        "visual": "El borrador se escribe solo, letra a letra, en la tarjeta"
+      },
+      {
+        "inicio": 7.9,
+        "fin": 9.9,
+        "funcion": "tension",
+        "familia": "vfx-tracking",
+        "visual": "Entra el avatar de una persona, chip EN REVISIÓN y el cursor recorre el texto del borrador; botón APROBAR"
+      },
+      {
+        "inicio": 9.9,
+        "fin": 11.98,
+        "funcion": "recompensa",
+        "familia": "vfx-tracking",
+        "visual": "El cursor viaja al botón, clic, se pone amarillo ✓ APROBADO y aparece ENVIADO AL CLIENTE"
+      },
+      {
+        "inicio": 11.98,
+        "fin": 13.8,
+        "funcion": "giro",
+        "familia": "motion-graphics",
+        "visual": "Otro caso: la bandeja cambia, un solo glitch y la frase dudosa subrayada con ⚠ NO CUADRA"
+      },
+      {
+        "inicio": 13.8,
+        "fin": 15.69,
+        "funcion": "recompensa",
+        "familia": "vfx-tracking",
+        "visual": "La persona corrige: el texto se reescribe, chip ✓ CORREGIDO y luego ✓ APROBADO"
+      },
+      {
+        "inicio": 15.69,
+        "fin": 18.0,
+        "funcion": "payoff",
+        "familia": "motion-graphics",
+        "visual": "Destello, la ventana se aleja y entra la placa JDT TECHNOLOGICS · Automatización con IA"
+      },
+      {
+        "inicio": 18.0,
+        "fin": 20.28,
+        "funcion": "payoff",
+        "familia": "motion-graphics",
+        "visual": "La placa sube y tres pasos se encienden: la IA redacta, tu equipo aprueba, el cliente recibe"
+      },
+      {
+        "inicio": 20.28,
+        "fin": 22.89,
+        "funcion": "cierre",
+        "familia": "motion-graphics",
+        "visual": "Logo JDT, «Hablemos de tu proyecto» y @technologicsjdt"
+      }
+    ]
+  },
+  "validacion": "corregido: opus 7,5 → cursor fuera del texto con subrayado de revisión, nota «verificar horario» en el caso que no cuadra, chip corregido al terminar la reescritura, píldoras alineadas y completas antes del cierre, gancho «DIEZ DE LA NOCHE · YA RESPONDIDO» con ENVIADO desde el cuadro 0"
+}

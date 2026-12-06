@@ -533,5 +533,15 @@
     "url": "jdt:web-que-no-aparece",
     "titulo": "Tu página web existe, pero nadie la encuentra en Google",
     "fecha": "2026-12-05T19:20:39.091378+00:00"
+  },
+  {
+    "url": "jdt:ia-con-revision-humana",
+    "titulo": "IA que redacta, una persona que aprueba",
+    "fecha": "2026-12-06T10:20:16.726363+00:00"
+  },
+  {
+    "url": "jdt:senales-excel-no-alcanza",
+    "titulo": "3 señales: tu negocio ya no cabe en Excel",
+    "fecha": "2026-12-06T10:20:16.817466+00:00"
   }
 ]
