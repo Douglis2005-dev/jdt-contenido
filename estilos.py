@@ -31,6 +31,10 @@ VIDEO = {
     "tipografia-cinetica": {
         "nombre": "Tipografia cinetica",
         "por_que": "El texto en movimiento es la tendencia de motion mas citada de 2026: casi todo se ve sin sonido y la letra carga el mensaje.",
+        "look": "amarillo",
+        "transicion": "desliza-izq",
+        "camara": "empuja",
+        "fx": ["grano"],
         "receta": "Frases de 110 a 180 px que golpean la pantalla palabra por palabra al ritmo EXACTO de la voz (JDT.letras / JDT.revelar con los tiempos de palabras.json). "
                   "Palabra clave en amarillo; una palabra que se estira, se parte o cae; una marquesina de palabras gigantes en sentidos opuestos. Subtitulo legible desde el segundo 0.",
         "pillow": "escenas 'palabras' y 'marquesina'",
@@ -38,6 +42,10 @@ VIDEO = {
     "vidrio-liquido": {
         "nombre": "Vidrio liquido",
         "por_que": "Liquid glass: transparencias, refraccion y formas liquidas dominan interfaces y motion de 2026.",
+        "look": "azul",
+        "transicion": "zoom",
+        "camara": "acerca",
+        "fx": ["vineta"],
         "receta": "Paneles .vidrio con backdrop-filter sobre manchas doradas y azules que se mueven lento (JDT.metaballs, JDT.fondo), camara 3D suave (JDT.camara con rx/ry), "
                   "destello dorado que recorre el borde del panel. Un panel = una idea. Mucho aire.",
         "pillow": "look azul con 'camara' empuja y escenas 'panel'",
@@ -45,6 +53,10 @@ VIDEO = {
     "interfaz-en-movimiento": {
         "nombre": "Interfaz en movimiento",
         "por_que": "En videos de software de 2026 ganaron las pantallas de producto en accion sobre los dibujos abstractos: se entiende que es real y util.",
+        "look": "oscuro",
+        "transicion": "barrido",
+        "camara": "paneo",
+        "fx": ["pulso"],
         "receta": "Dibuja en HTML una ventana, un telefono o un tablero genericos (sin marcas) y haz que ALGO SE USE: cursor que se mueve y hace clic, casilla que se marca, tarjeta que se arrastra, "
                   "numero que sube, JDT.tipear para escribir. Zoom (JDT.camara s) a UN detalle por escena. El producto es el protagonista, no un icono.",
         "pillow": "escenas 'telefono', 'web', 'panel' o 'terminal'",

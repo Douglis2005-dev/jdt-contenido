@@ -217,7 +217,9 @@ def renderizar(p: dict, permitir_elevenlabs: bool = True, registrar_estado: bool
     voz = poner_voz(guion, ruta_guion, permitir_elevenlabs)
 
     # 3) Video
-    r = correr("render_video.py", str(ruta_guion.relative_to(CARPETA)))
+    estilo_nombre = banner.get("estilo")
+    cmd_video = ["render_video.py", str(ruta_guion.relative_to(CARPETA))]
+    r = correr(*cmd_video)
     salida_video = json.loads(r.stdout.strip().splitlines()[-1]) if r.stdout.strip() else {}
 
     # 4) Banner (estilo de moda que toque hoy)

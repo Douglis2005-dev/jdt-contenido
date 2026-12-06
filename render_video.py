@@ -161,13 +161,23 @@ ESTILO = {"n": 0, "fondo": "rejilla", "acento": ACENTOS[0], "entrada": "sube", "
           "esquinas": "ne-so", "ambiente": "ninguno", "camara": "quieta", "semilla": 0}
 
 
-def fijar_estilo(n: int, esquinas=None) -> dict:
+def fijar_estilo(n: int, esquinas=None, estilo_nombre=None) -> dict:
     """Elige el estilo del video numero n: dos videos seguidos nunca comparten fondo,
     color de apoyo, entrada de texto, transicion ni ambiente."""
     esq = esquinas or ESQUINAS
     ESTILO.update(n=n, fondo=FONDOS[n % len(FONDOS)], acento=ACENTOS[n % 4], entrada=ENTRADAS[(n * 5 + 1) % 6],
                   transicion=TRANSICIONES[(n * 3 + 1) % len(TRANSICIONES)], esquinas=esq[n % len(esq)],
                   ambiente=AMBIENTES[n % 3], camara="quieta", semilla=n * 7919 + 13)
+    if estilo_nombre:
+        try:
+            import estilos
+            v_data = estilos.VIDEO.get(estilo_nombre, {})
+            if "transicion" in v_data:
+                ESTILO["transicion"] = v_data["transicion"]
+            if "camara" in v_data:
+                ESTILO["camara"] = v_data["camara"]
+        except Exception:
+            pass
     return ESTILO
 
 
