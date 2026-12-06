@@ -1,0 +1,126 @@
+{
+  "concepto": "Tres fallas que frenan tu negocio",
+  "escenas": [
+    {
+      "frases": [
+        "¡Alerta!",
+        "Tres fallas",
+        "¡Anótalas!"
+      ],
+      "look": "amarillo",
+      "tipo": "palabras",
+      "voz": "¡Alerta! Tres fallas que frenan tu negocio, anótalas.",
+      "duracion": 4.299
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "chat",
+          "tam": 14,
+          "x": 20,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "*WhatsApp* interrumpe",
+          "x": 55,
+          "y": 60
+        }
+      ],
+      "texto": "Falla 1: El equipo se distrae con WhatsApp",
+      "tipo": "libre",
+      "voz": "Falla 1: El equipo se distrae con WhatsApp.",
+      "transicion": "barrido",
+      "duracion": 3.107
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "reloj",
+          "tam": 14,
+          "x": 20,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "*Retraso* percibido",
+          "x": 55,
+          "y": 60
+        }
+      ],
+      "texto": "Falla 2: El cliente percibe retraso aunque avances",
+      "tipo": "libre",
+      "voz": "Falla 2: El cliente percibe retraso aunque avances.",
+      "transicion": "desliza-izq",
+      "duracion": 3.868
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "persona-pensando",
+          "tam": 14,
+          "x": 20,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "*Memoria* humana",
+          "x": 55,
+          "y": 60
+        }
+      ],
+      "texto": "Falla 3: Dependes solo de la memoria humana",
+      "tipo": "libre",
+      "voz": "Falla 3: Solo usas la memoria para seguir pedidos.",
+      "transicion": "zoom",
+      "duracion": 4.094
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "pantalla",
+          "tam": 14,
+          "x": 20,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "*Portal* en tiempo real",
+          "x": 55,
+          "y": 60
+        }
+      ],
+      "texto": "Solución: Portal autoservicio en tiempo real",
+      "tipo": "libre",
+      "voz": "Solución: Portal autoservicio con seguimiento en tiempo real.",
+      "duracion": 3.811
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look:amarillo",
+  "salida": "videos/2026-12-06-1140-clientes-piden-estado-portal.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-06-1140-clientes-piden-estado-portal.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
