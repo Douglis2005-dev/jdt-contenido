@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-06-0613-centraliza-datos-una-sola-verdad",
+  "video": "videos/2026-12-06-0613-centraliza-datos-una-sola-verdad.mp4",
+  "guion": "videos/2026-12-06-0613-centraliza-datos-una-sola-verdad.json",
+  "banner": "banners/2026-12-06-0613-centraliza-datos-una-sola-verdad.png",
+  "audio": "videos/2026-12-06-0613-centraliza-datos-una-sola-verdad.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 22.83,
+  "archivos": [
+    "banners/2026-12-06-0613-centraliza-datos-una-sola-verdad.caption.txt",
+    "banners/2026-12-06-0613-centraliza-datos-una-sola-verdad.json",
+    "banners/2026-12-06-0613-centraliza-datos-una-sola-verdad.png",
+    "borradores/2026-12-06-0613-centraliza-datos-una-sola-verdad.md",
+    "videos/2026-12-06-0613-centraliza-datos-una-sola-verdad.caption.txt",
+    "videos/2026-12-06-0613-centraliza-datos-una-sola-verdad.json",
+    "videos/2026-12-06-0613-centraliza-datos-una-sola-verdad.mp3",
+    "videos/2026-12-06-0613-centraliza-datos-una-sola-verdad.mp4"
+  ],
+  "propuesta": "rQiSQjkbgy73mImLO4yi"
+}

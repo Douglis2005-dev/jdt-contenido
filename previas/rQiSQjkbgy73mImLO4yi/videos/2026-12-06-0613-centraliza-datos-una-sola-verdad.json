@@ -1,0 +1,117 @@
+{
+  "concepto": "Transforma mensajes caóticos en agenda organizada",
+  "escenas": [
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "chat",
+          "tam": 30,
+          "x": 50,
+          "y": 35
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "¿Cuántas citas pierdes?",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "tipo": "libre",
+      "voz": "Mira la avalancha de mensajes, ¿cuántas citas se escapan?",
+      "duracion": 4.441
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "chat",
+          "tam": 24,
+          "x": 30,
+          "y": 45
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "calendario",
+          "tam": 24,
+          "x": 70,
+          "y": 45
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Solicitudes se pierden en el chat",
+          "x": 50,
+          "y": 78
+        }
+      ],
+      "tipo": "libre",
+      "voz": "Cada solicitud perdida es una venta que se va, sin agenda.",
+      "transicion": "barrido",
+      "duracion": 3.997
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "robot",
+          "tam": 30,
+          "x": 50,
+          "y": 45
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "App que transcribe y agenda al instante",
+          "x": 50,
+          "y": 78
+        }
+      ],
+      "tipo": "libre",
+      "voz": "Una app transcribe y agenda al instante, sin errores.",
+      "transicion": "desliza-izq",
+      "duracion": 4.027
+    },
+    {
+      "etiqueta": "Sin *caos*",
+      "look": "amarillo",
+      "tipo": "contador",
+      "unidad": "citas",
+      "valor": "24/7",
+      "voz": "Agenda llena, notificaciones claras, cero caos.",
+      "duracion": 3.641
+    },
+    {
+      "palabras": [
+        "GUARDA",
+        "ESTE",
+        "PASO",
+        "Y",
+        "DESCUBRE"
+      ],
+      "tipo": "marquesina",
+      "voz": "Guarda este paso y descubre la solución.",
+      "duracion": 3.029
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look amarillo en escena 4, sin efectos fuertes",
+  "salida": "videos/2026-12-06-0613-centraliza-datos-una-sola-verdad.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-06-0613-centraliza-datos-una-sola-verdad.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
