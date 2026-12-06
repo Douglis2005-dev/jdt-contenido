@@ -1,0 +1,96 @@
+{
+  "concepto": "Checklist de seguridad para facturas de proveedores",
+  "escenas": [
+    {
+      "texto": "¡Alerta! Factura idéntica, pero cambió el número de cuenta",
+      "tipo": "titular",
+      "voz": "¡Alerta! Factura idéntica, pero cambió el número de cuenta.",
+      "duracion": 4.705
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "alerta",
+          "tam": 30,
+          "x": 25,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "1. Verifica dominio del remitente, no solo nombre",
+          "x": 55,
+          "y": 70
+        }
+      ],
+      "look": "amarillo",
+      "tipo": "libre",
+      "voz": "1. Verifica dominio del remitente, no solo nombre.",
+      "duracion": 3.892
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "chat",
+          "tam": 30,
+          "x": 25,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "2. Confirma por otro canal si la cuenta cambió",
+          "x": 55,
+          "y": 70
+        }
+      ],
+      "look": "azul",
+      "tipo": "libre",
+      "voz": "2. Confirma por otro canal si la cuenta cambió.",
+      "duracion": 3.511
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "documento",
+          "tam": 30,
+          "x": 25,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "3. Registra en portal central facturas autorizadas",
+          "x": 55,
+          "y": 70
+        }
+      ],
+      "tipo": "libre",
+      "voz": "3. Registra en portal central facturas autorizadas.",
+      "transicion": "barrido",
+      "duracion": 3.846
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Usa el portal de proveedores de JDT Technologics y elimina el riesgo.",
+      "transicion": "desliza-izq",
+      "duracion": 5.069
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look amarillo en paso 1, look azul en paso 2, transición fundido",
+  "salida": "videos/2026-12-05-2050-factura-proveedor-phishing-evitar.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-05-2050-factura-proveedor-phishing-evitar.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
