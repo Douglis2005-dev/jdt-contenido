@@ -1,0 +1,105 @@
+{
+  "concepto": "Centraliza reservas y elimina el caos en el chat",
+  "escenas": [
+    {
+      "frases": [
+        "¿Cansado de buscar reservas?",
+        "Chat saturado?"
+      ],
+      "tipo": "palabras",
+      "voz": "¿Cansado de buscar reservas en el chat?",
+      "look": "amarillo",
+      "duracion": 2.854
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "chat",
+          "tam": 24,
+          "x": 50,
+          "y": 20
+        },
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "alerta",
+          "tam": 20,
+          "x": 80,
+          "y": 20
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Mensajes sin fin",
+          "x": 45,
+          "y": 70
+        }
+      ],
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Mensajes sin fin, citas perdidas, caos total.",
+      "transicion": "barrido",
+      "duracion": 3.64
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "persona-triste",
+          "tam": 24,
+          "x": 50,
+          "y": 25
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "¿Dónde está la reserva?",
+          "x": 55,
+          "y": 70
+        }
+      ],
+      "texto": "",
+      "tipo": "libre",
+      "voz": "El dueño revisa cientos de burbujas y no encuentra nada.",
+      "transicion": "desliza-izq",
+      "duracion": 3.961
+    },
+    {
+      "etiqueta": "Gestión sin *errores*",
+      "tipo": "contador",
+      "unidad": "soporte",
+      "valor": "24/7",
+      "voz": "Una app centraliza reservas, agenda clara y notificaciones al instante.",
+      "duracion": 4.997
+    },
+    {
+      "palabras": [
+        "AGENDA",
+        "CLARA",
+        "SIN",
+        "CAOS"
+      ],
+      "tipo": "marquesina",
+      "voz": "Mira la agenda organizada, colores vivos, sin perder detalle.",
+      "duracion": 4.305
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look:amarillo",
+  "salida": "videos/2026-12-06-0015-equipo-campo-app.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-06-0015-equipo-campo-app.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
