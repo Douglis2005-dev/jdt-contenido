@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-07-1219-equipo-campo-sin-senal",
+  "video": "videos/2026-12-07-1219-equipo-campo-sin-senal.mp4",
+  "guion": "videos/2026-12-07-1219-equipo-campo-sin-senal.json",
+  "banner": "banners/2026-12-07-1219-equipo-campo-sin-senal.png",
+  "audio": "videos/2026-12-07-1219-equipo-campo-sin-senal.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "terminal-ui",
+  "duracion_s": 16.91,
+  "archivos": [
+    "banners/2026-12-07-1219-equipo-campo-sin-senal.caption.txt",
+    "banners/2026-12-07-1219-equipo-campo-sin-senal.json",
+    "banners/2026-12-07-1219-equipo-campo-sin-senal.png",
+    "borradores/2026-12-07-1219-equipo-campo-sin-senal.md",
+    "videos/2026-12-07-1219-equipo-campo-sin-senal.caption.txt",
+    "videos/2026-12-07-1219-equipo-campo-sin-senal.json",
+    "videos/2026-12-07-1219-equipo-campo-sin-senal.mp3",
+    "videos/2026-12-07-1219-equipo-campo-sin-senal.mp4"
+  ],
+  "propuesta": "yfy8zph8iibr31RVQzLT"
+}

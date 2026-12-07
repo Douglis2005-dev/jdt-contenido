@@ -1,0 +1,13 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "CONSEJO",
+  "icono": "wifi",
+  "puntos": [
+    "Offline: mapear rutas sin señal",
+    "Verifica señal antes de tareas"
+  ],
+  "subtitulo": "Conecta con tu equipo donde la cobertura sea limitada",
+  "titulo": "Trabaja sin señal en *campo*",
+  "salida": "banners/2026-12-07-1219-equipo-campo-sin-senal.png",
+  "estilo": "terminal-ui"
+}
