@@ -1,0 +1,106 @@
+{
+  "concepto": "Inbox caótico vs portal ordenado",
+  "escenas": [
+    {
+      "detalles": [
+        "Cliente A",
+        "Cliente B"
+      ],
+      "etiquetas": [
+        "¿Qué sigue?",
+        "Urgente"
+      ],
+      "iconos": [
+        "campana",
+        "alerta"
+      ],
+      "look": "azul",
+      "tipo": "notificaciones",
+      "voz": "Inbox lleno de alertas, el equipo pierde foco.",
+      "duracion": 3.534
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "bolsa",
+          "tam": 30,
+          "x": 20,
+          "y": 55
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "persona-triste",
+          "tam": 20,
+          "x": 55,
+          "y": 55
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Demasiado ruido",
+          "x": 55,
+          "y": 75
+        }
+      ],
+      "look": "amarillo",
+      "tipo": "libre",
+      "voz": "El ruido de pedidos desordenados ahoga la productividad.",
+      "duracion": 3.8
+    },
+    {
+      "etiquetas": [
+        "Inbox caótico",
+        "Portal activo"
+      ],
+      "iconos": [
+        "bolsa",
+        "pantalla"
+      ],
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "voz": "Con el portal el cliente revisa su caso en un clic, sin pausas.",
+      "duracion": 4.76
+    },
+    {
+      "etiqueta": "Sin que *nadie* interrumpa",
+      "look": "azul",
+      "tipo": "contador",
+      "unidad": "acceso",
+      "valor": "24/7",
+      "voz": "24/7, el equipo respira y el cliente recibe respuesta al instante.",
+      "duracion": 5.172
+    },
+    {
+      "frases": [
+        "Adiós caos",
+        "Hola orden",
+        "Todo bajo control"
+      ],
+      "look": "amarillo",
+      "tipo": "palabras",
+      "voz": "Adiós caos, hola productividad.",
+      "duracion": 2.6
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Implementa el portal y elimina el caos. ¡Contáctanos!",
+      "duracion": 5.263
+    }
+  ],
+  "formato": "narrativo",
+  "produccion": "look amarillo en palabras, transición fundido, fx pulso en notificaciones",
+  "salida": "videos/2026-12-06-1215-portal-estado-cliente.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-06-1215-portal-estado-cliente.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
