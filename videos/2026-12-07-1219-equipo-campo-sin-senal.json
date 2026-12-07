@@ -1,0 +1,108 @@
+{
+  "concepto": "Soluciona la frustración de la falta de señal con una app offline que sincroniza al volver, ahorrando tiempo y costos.",
+  "escenas": [
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "entra": "pop",
+          "mueve": "tiembla",
+          "nombre": "wifi",
+          "tam": 36,
+          "x": 50,
+          "y": 45
+        },
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "entra": "pop",
+          "nombre": "equis",
+          "tam": 14,
+          "x": 65,
+          "y": 60
+        }
+      ],
+      "look": "azul",
+      "texto": "Sin señal, *todo* se para",
+      "tipo": "libre",
+      "transicion": "desliza-izq",
+      "voz": "Sin señal, ¿tu negocio se queda a medias?",
+      "duracion": 3.056
+    },
+    {
+      "lineas": [
+        "> modo sin conexion",
+        "> guardando ventas localmente"
+      ],
+      "look": "azul",
+      "tipo": "terminal",
+      "titulo": "sistema@offline",
+      "transicion": "zoom",
+      "voz": "Activa el modo offline y sigue vendiendo sin parar.",
+      "duracion": 3.643
+    },
+    {
+      "elementos": [
+        {
+          "color": "blanco",
+          "el": "icono",
+          "entra": "sube",
+          "nombre": "telefono",
+          "tam": 32,
+          "x": 50,
+          "y": 50
+        },
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "entra": "pop",
+          "nombre": "check",
+          "tam": 16,
+          "x": 65,
+          "y": 40
+        }
+      ],
+      "look": "azul",
+      "texto": "Ventas *seguras* sin red",
+      "tipo": "libre",
+      "transicion": "barrido",
+      "voz": "Cada venta queda guardada en el dispositivo de inmediato.",
+      "duracion": 3.428
+    },
+    {
+      "detalles": [
+        "Red conectada",
+        "Datos al dia"
+      ],
+      "etiquetas": [
+        "Sincronizado",
+        "Actualizado"
+      ],
+      "iconos": [
+        "wifi",
+        "nube"
+      ],
+      "look": "azul",
+      "tipo": "notificaciones",
+      "transicion": "fundido",
+      "voz": "Al volver la señal, todo se sincroniza solo.",
+      "duracion": 3.135
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "problema-solucion",
+  "produccion": "Look azul tech con acentos amarillos.",
+  "salida": "videos/2026-12-07-1219-equipo-campo-sin-senal.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-07-1219-equipo-campo-sin-senal.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

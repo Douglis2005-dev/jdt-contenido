@@ -603,5 +603,15 @@
     "url": "jdt:datos-que-no-son-tuyos",
     "titulo": "Tu información vive en la nube de otro y no puedes exportarla fácil",
     "fecha": "2026-12-07T14:48:24.841023+00:00"
+  },
+  {
+    "url": "jdt:app-de-campo-sin-internet",
+    "titulo": "¿Tu equipo en campo trabaja sin señal?",
+    "fecha": "2026-12-07T20:20:31.099056+00:00"
+  },
+  {
+    "url": "jdt:app-de-campo-sin-internet",
+    "titulo": "Tu equipo en campo necesita trabajar donde no hay señal",
+    "fecha": "2026-12-07T20:20:31.168526+00:00"
   }
 ]
