@@ -64,9 +64,21 @@ PRONUNCIA = [
 ]
 
 
+ACENTOS_SUELTOS = str.maketrans("áéíóúÁÉÍÓÚ", "aeiouAEIOU")
+
+
+def quitar_acento_suelto(texto: str) -> str:
+    """Quita el acento solo a las vocales que quedan sueltas (las que arma la tabla PRONUNCIA,
+    como la 'í' de "í a"): Piper las lee como letras sueltas y la voz suena mal. No toca
+    palabras como "país" o "también"."""
+    return re.sub(r"(?<![\wáéíóúñüÁÉÍÓÚÑÜ])[áéíóúÁÉÍÓÚ](?![\wáéíóúñüÁÉÍÓÚÑÜ])",
+                  lambda m: m.group().translate(ACENTOS_SUELTOS), texto)
+
+
 def normalizar(texto: str) -> str:
     for patron, cambio in PRONUNCIA:
         texto = re.sub(patron, cambio, texto, flags=re.IGNORECASE)
+    texto = quitar_acento_suelto(texto)
     texto = texto.replace('/', ' ')
     return puntuar(re.sub(r"\s+", " ", texto).strip())
 

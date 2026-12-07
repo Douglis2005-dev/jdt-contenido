@@ -62,9 +62,16 @@ def letras(s):
     return max(1, len(re.sub(r"[^\wáéíóúñü]", "", s, flags=re.I)))
 
 
+ACENTOS_SUELTOS = str.maketrans("áéíóúÁÉÍÓÚ", "aeiouAEIOU")
+
+
 def limpiar_acentos_voz(texto):
     # Normaliza la 'i' acentuada erronea u otros detalles segun pedido local
-    return texto.replace("í a ", "ia ").replace("í-a", "ia").replace("a pe í", "A P I").replace("A P Í", "A P I").replace("Á P Í", "A P I")
+    texto = texto.replace("í a ", "i a ").replace("í-a", "ia").replace("a pe í", "A P I").replace("A P Í", "A P I").replace("Á P Í", "A P I")
+    # Quita el acento solo a las vocales sueltas (como la 'í' de "í a"): Piper las leeria como
+    # letras y la voz suena mal. No toca palabras como "país" o "también".
+    return re.sub(r"(?<![\wáéíóúñüÁÉÍÓÚÑÜ])[áéíóúÁÉÍÓÚ](?![\wáéíóúñüÁÉÍÓÚÑÜ])",
+                  lambda m: m.group().translate(ACENTOS_SUELTOS), texto)
 
 
 def norm(w):
