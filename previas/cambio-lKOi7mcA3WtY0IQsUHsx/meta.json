@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-06-1929-ia-local-reportes-privados",
+  "video": "videos/2026-12-06-1929-ia-local-reportes-privados.mp4",
+  "guion": "videos/2026-12-06-1929-ia-local-reportes-privados.json",
+  "banner": "banners/2026-12-06-1929-ia-local-reportes-privados.png",
+  "audio": "videos/2026-12-06-1929-ia-local-reportes-privados.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "tipografia-gigante",
+  "duracion_s": 21.62,
+  "archivos": [
+    "banners/2026-12-06-1929-ia-local-reportes-privados.caption.txt",
+    "banners/2026-12-06-1929-ia-local-reportes-privados.json",
+    "banners/2026-12-06-1929-ia-local-reportes-privados.png",
+    "borradores/2026-12-06-1929-ia-local-reportes-privados.md",
+    "videos/2026-12-06-1929-ia-local-reportes-privados.caption.txt",
+    "videos/2026-12-06-1929-ia-local-reportes-privados.json",
+    "videos/2026-12-06-1929-ia-local-reportes-privados.mp3",
+    "videos/2026-12-06-1929-ia-local-reportes-privados.mp4"
+  ],
+  "propuesta": "cambio-lKOi7mcA3WtY0IQsUHsx"
+}
