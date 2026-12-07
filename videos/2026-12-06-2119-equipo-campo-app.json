@@ -1,0 +1,133 @@
+{
+  "concepto": "De caos en WhatsApp a control con una app interna",
+  "escenas": [
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "chat",
+          "tam": 30,
+          "x": 25,
+          "y": 60
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "papeles",
+          "tam": 30,
+          "x": 75,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "WhatsApp lleno de fotos y chats",
+          "x": 50,
+          "y": 80
+        }
+      ],
+      "produccion": "look amarillo",
+      "texto": "",
+      "tipo": "libre",
+      "voz": "WhatsApp se llena de fotos y chats, pierdes oportunidades.",
+      "look": "amarillo",
+      "duracion": 3.774
+    },
+    {
+      "detalles": [
+        "Equipo campo",
+        "Sin filtro"
+      ],
+      "etiquetas": [
+        "Mensaje nuevo",
+        "Foto sin etiqueta"
+      ],
+      "iconos": [
+        "campana",
+        "alerta"
+      ],
+      "produccion": "fx:destello",
+      "tipo": "notificaciones",
+      "voz": "Los datos llegan sueltos, sin tags, y se pierden.",
+      "duracion": 3.76
+    },
+    {
+      "elementos": [
+        {
+          "color": "azul",
+          "el": "icono",
+          "nombre": "codigo",
+          "tam": 28,
+          "x": 30,
+          "y": 35
+        },
+        {
+          "color": "azul",
+          "el": "icono",
+          "nombre": "tabla",
+          "tam": 28,
+          "x": 70,
+          "y": 35
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "App móvil estructurada",
+          "x": 50,
+          "y": 60
+        }
+      ],
+      "produccion": "look azul",
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Con formularios y envío automático, todo queda registrado al instante.",
+      "transicion": "barrido",
+      "duracion": 5.782
+    },
+    {
+      "etiquetas": [
+        "Mucho menos tiempo",
+        "Mayor precisión"
+      ],
+      "iconos": [
+        "reloj",
+        "estrella"
+      ],
+      "produccion": "transicion:zoom",
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "voz": "Ahora el reporte lleva menos tiempo y la precisión mejora.",
+      "duracion": 4.097
+    },
+    {
+      "frases": [
+        "Captura datos",
+        "Organiza rápido",
+        "*Sin caos*"
+      ],
+      "produccion": "look amarillo",
+      "tipo": "palabras",
+      "voz": "Captura, organiza y elimina el caos.",
+      "transicion": "desliza-izq",
+      "duracion": 3.029
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Guarda este paso y crea tu app interna hoy.",
+      "duracion": 3.896
+    }
+  ],
+  "formato": "narrativa",
+  "salida": "videos/2026-12-06-2119-equipo-campo-app.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-06-2119-equipo-campo-app.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
