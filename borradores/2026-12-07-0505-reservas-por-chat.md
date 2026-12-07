@@ -1,0 +1,18 @@
+# 2026-12-07-0505-reservas-por-chat
+
+- Modo: nuevo. Tipo de pieza: util (mezcla 70/20/10). Modo de tema: propio de JDT (plan B) — ninguna noticia del recolector servía para dueños de negocio (política, matemáticas, hardware). Tema: Citas y reservas que se pierden entre mensajes de chat (jdt:reservas-por-chat), servicio Apps móviles (reservas y citas). Fuente: marca.md.
+- Estilo del día: video minimalismo-audaz, apoyo datos-que-se-arman, gancho tres-senales, ritmo rapido, banner collage-recorte (bento rechazado por ventana de no repetición).
+- Investigación 2026-12-07: 2 búsquedas que solo dieron títulos (metricool.com/es/tendencias-instagram, marketing4ecommerce.net/que-funciona-en-instagram-en-2026, advids.co/blog/ui-animation-motion-design-trends). Señal débil: UI/proceso en acción, texto legible sin sonido, menos hashtags. Tres rasgos visibles: número gigante amarillo por señal, una sola metáfora por escena con texto grande, agenda que se arma casilla a casilla; en el gancho, «?» gigante + chat ya lleno desde el cuadro 0.
+- Concepto: tu agenda vive en un chat sin que lo sepas: 3 señales (doble reserva, cliente que no llega, respuestas a las once de la noche) y JDT con apps móviles de reservas como atajo.
+- Guion/locución: ver videos/2026-12-07-0505-reservas-por-chat.json. Voz: «¿Tu agenda vive en un chat? Guarda estas tres señales. Una: dos clientes, la misma hora, y tú en medio. Dos: nadie confirma, y el cliente no llega. Tres: respondes reservas a las once de la noche. JDT TECHNOLOGICS hace apps móviles de reservas, con agenda y confirmaciones. Guárdalo. ¿Tu app? Hablemos de tu proyecto.»
+- Voz usada: LOCAL de respaldo (Piper es_MX). Motivo: ElevenLabs sin créditos (39 993 de 40 000 usados). Créditos gastados hoy: 0. Turno de voz avanzado: Juan.
+- Video: videos/2026-12-07-0505-reservas-por-chat.mp4 (25,2 s, 1080x1920, con audio; mezcla con música discreta). Aviso: dura ~1 s más que el tope de 24 s por la cola de la mezcla de audio.
+- Caption del Reel: videos/2026-12-07-0505-reservas-por-chat.caption.txt (validado OK).
+- Banner (tema distinto: informes de gerencia, jdt:gerencia-espera-el-informe, servicio Automatización de procesos): banners/2026-12-07-0505-reservas-por-chat.png, estilo collage-recorte. Título «¿Gerencia pide el informe y nadie sabe qué cifra vale?»; consejos: una sola fuente por cifra, misma fecha de corte, quien revisa no es quien captura; CTA Hablemos de tu proyecto. Caption: banners/2026-12-07-0505-reservas-por-chat.caption.txt (validado OK).
+- Revisión con el modelo capaz: fable no disponible (sin créditos), se usó opus. 2 consultas (validación 3b: 8,0 con correcciones aplicadas a chips, estado «visto», etiqueta de cierre y píldora 3; revisión final: APROBADO con 3 correcciones de texto en captions, aplicadas).
+- Nota interna final: 8,0. Lecciones aplicadas: gancho legible desde el cuadro 0, chips completos antes de apagarse, fondo propio sin lavanda, JDT con servicio nombrado en pantalla antes del cierre, sin trazos sobre texto.
+- Métricas: sin datos suficientes (0 de 24 publicaciones maduras con alcance ≥30). Avisos: 44 % de vistas por anuncios; cero guardados y compartidos; varias piezas publicadas en el mismo minuto; 19 temas con Reel y banner iguales. Por eso se eligió pieza «util» guardable y banner con otro tema.
+- Hipótesis de retención: un «3 señales» con número gigante y una metáfora por escena, y gancho ya lleno en el cuadro 0, debería subir guardados/compartidos y la finalización; contrastar con % visto y guardados cuando haya datos.
+- Duración elegida: ~24 s, 12 beats (retencion.py ok).
+
+Para calificar: agrega en calificaciones.md la fila | 2026-12-07-0505-reservas-por-chat | nota | comentario |
