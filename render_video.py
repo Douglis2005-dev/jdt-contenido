@@ -96,6 +96,7 @@ import functools
 import json
 from collections import Counter
 import math
+import os
 import random
 import re
 import subprocess
@@ -1616,6 +1617,10 @@ def revisar_repeticion(guion: dict, ruta: Path) -> None:
     """Pedido del dueno: los videos no pueden parecerse entre si. Compara el guion con los 4 anteriores
     de la misma carpeta y consigo mismo, y se detiene si una escena libre repite la composicion de otra."""
     if ruta.stem.startswith(("prueba", "_")) or isinstance(guion.get("estilo"), int):
+        return
+    if os.environ.get("JDT_MUESTRA") == "1":
+        # Una muestra re-renderiza una pieza que ya existe para oir/ver el codigo nuevo (voz, Reel, banner):
+        # compararla con los videos anteriores siempre la rechazaba por "ser igual" a si misma.
         return
     escenas = guion["escenas"]
     libres = [(i, _firma(e)) for i, e in enumerate(escenas, 1) if e.get("tipo") == "libre"]

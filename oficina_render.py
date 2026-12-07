@@ -395,12 +395,19 @@ def revisar_propuesta(p: dict) -> list[str]:
     return errores
 
 
+def es_muestra(p: dict) -> bool:
+    """Las muestras (cambios de codigo y 'Generar muestra') repiten una pieza existente: no se comparan con los videos anteriores."""
+    return str(p.get("id") or "").startswith("cambio-") or p.get("slug") == "muestra"
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if not args:
         raise SystemExit(__doc__)
     propuesta = json.loads(Path(args[0]).read_text(encoding="utf-8"))
+    if "--previa" in sys.argv and es_muestra(propuesta):
+        os.environ["JDT_MUESTRA"] = "1"          # lo heredan render_video.py y la validacion de variedad
     if "--validar" in sys.argv:
         errores = revisar_propuesta(propuesta)
         print(json.dumps({"ok": not errores, "errores": errores}, ensure_ascii=False))

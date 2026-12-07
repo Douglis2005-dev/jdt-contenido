@@ -78,3 +78,26 @@ class IconoBannerTest(unittest.TestCase):
         """El icono 'factura' pedido por Juan debe ser válido para el banner."""
         errores = oficina_render.revisar_propuesta({"tema": {"titulo": "x"}, "banner": {"titulo": "Algo", "puntos": ["a", "b"], "icono": "factura"}})
         self.assertFalse(any("icono" in e for e in errores), errores)
+
+
+def test_muestra_no_se_compara_con_los_videos_anteriores(tmp_path, monkeypatch):
+    """Una muestra repite una pieza existente: antes la rechazaba la regla de 'secuencia igual a un video anterior'."""
+    import json
+    import oficina_render
+    import render_video
+    escenas = [{"tipo": t, "look": "amarillo"} for t in ("palabras", "notificaciones", "dividida", "palabras", "cierre")]
+    for n in ("2026-01-01-0900-a", "2026-01-01-1000-b"):
+        (tmp_path / f"{n}.json").write_text(json.dumps({"escenas": escenas}), encoding="utf-8")
+    guion = {"escenas": escenas}
+    ruta = tmp_path / "2026-01-01-1100-c.json"
+    monkeypatch.delenv("JDT_MUESTRA", raising=False)
+    try:
+        render_video.revisar_repeticion(guion, ruta)
+        seguia_validando = False
+    except SystemExit:
+        seguia_validando = True
+    monkeypatch.setenv("JDT_MUESTRA", "1")
+    render_video.revisar_repeticion(guion, ruta)      # con muestra no se detiene
+    assert oficina_render.es_muestra({"id": "cambio-abc"}) and oficina_render.es_muestra({"slug": "muestra"})
+    assert not oficina_render.es_muestra({"id": "xyz", "slug": "tema"})
+    assert seguia_validando
