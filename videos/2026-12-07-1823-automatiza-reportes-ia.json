@@ -1,0 +1,111 @@
+{
+  "concepto": "Automatiza tus reportes semanales y olvida el Excel manual",
+  "escenas": [
+    {
+      "frases": [
+        "Lunes sin Excel",
+        "*Reportes* al instante",
+        "Adiós al caos"
+      ],
+      "tipo": "palabras",
+      "transicion": "fundido",
+      "voz": "Cansado de pasar horas en Excel cada lunes?",
+      "duracion": 3.184
+    },
+    {
+      "detalles": [
+        "30 min",
+        "Error 5%"
+      ],
+      "etiquetas": [
+        "Informe manual",
+        "Cierre mensual"
+      ],
+      "iconos": [
+        "campana",
+        "reloj"
+      ],
+      "look": "azul",
+      "tipo": "notificaciones",
+      "voz": "Ese proceso genera errores y roba tiempo.",
+      "duracion": 3.059
+    },
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "robot",
+          "tam": 32,
+          "x": 30,
+          "y": 45
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "engranaje",
+          "tam": 24,
+          "x": 70,
+          "y": 45
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "*Datos* listos",
+          "x": 50,
+          "y": 78
+        }
+      ],
+      "look": "amarillo",
+      "texto": "IA revisa datos",
+      "tipo": "libre",
+      "voz": "Con IA los datos se organizan y el reporte sale al instante.",
+      "duracion": 3.995
+    },
+    {
+      "etiquetas": [
+        "Antes",
+        "Ahora"
+      ],
+      "fx": [
+        "destello"
+      ],
+      "iconos": [
+        "papeles",
+        "robot"
+      ],
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "voz": "Antes papeles; ahora tiempo para decidir.",
+      "duracion": 2.855
+    },
+    {
+      "frases": [
+        "Reportes listos",
+        "*Sin errores*",
+        "Tiempo libre"
+      ],
+      "tipo": "palabras",
+      "voz": "Automatiza y dedica tu tiempo a lo que importa.",
+      "duracion": 3.672
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Guarda este paso y transforma tus lunes. Hablemos de tu proyecto.",
+      "duracion": 5.013
+    }
+  ],
+  "formato": "pasos",
+  "produccion": "look amarillo en escena 3, transicion fundido entre escenas, fx destello en escena 4",
+  "salida": "videos/2026-12-07-1823-automatiza-reportes-ia.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-07-1823-automatiza-reportes-ia.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
