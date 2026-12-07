@@ -613,5 +613,15 @@
     "url": "jdt:app-de-campo-sin-internet",
     "titulo": "Tu equipo en campo necesita trabajar donde no hay señal",
     "fecha": "2026-12-07T20:20:31.168526+00:00"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50795410",
+    "titulo": "Dejar los datos de clientes en manos de terceros y brechas de seguridad masivas",
+    "fecha": "2026-12-07T20:34:15.235855+00:00"
+  },
+  {
+    "url": "jdt:control-de-tus-datos",
+    "titulo": "¿Quién controla los datos de tu negocio?",
+    "fecha": "2026-12-07T20:34:15.296347+00:00"
   }
 ]
