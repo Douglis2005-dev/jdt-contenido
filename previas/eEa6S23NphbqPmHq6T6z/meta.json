@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-06-2119-equipo-campo-app",
+  "video": "videos/2026-12-06-2119-equipo-campo-app.mp4",
+  "guion": "videos/2026-12-06-2119-equipo-campo-app.json",
+  "banner": "banners/2026-12-06-2119-equipo-campo-app.png",
+  "audio": "videos/2026-12-06-2119-equipo-campo-app.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "editorial",
+  "duracion_s": 24.64,
+  "archivos": [
+    "banners/2026-12-06-2119-equipo-campo-app.caption.txt",
+    "banners/2026-12-06-2119-equipo-campo-app.json",
+    "banners/2026-12-06-2119-equipo-campo-app.png",
+    "borradores/2026-12-06-2119-equipo-campo-app.md",
+    "videos/2026-12-06-2119-equipo-campo-app.caption.txt",
+    "videos/2026-12-06-2119-equipo-campo-app.json",
+    "videos/2026-12-06-2119-equipo-campo-app.mp3",
+    "videos/2026-12-06-2119-equipo-campo-app.mp4"
+  ],
+  "propuesta": "eEa6S23NphbqPmHq6T6z"
+}
