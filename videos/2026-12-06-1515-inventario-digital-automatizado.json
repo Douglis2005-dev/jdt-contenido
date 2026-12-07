@@ -1,0 +1,157 @@
+{
+  "concepto": "Digitaliza el inventario y elimina el papel",
+  "escenas": [
+    {
+      "elementos": [
+        {
+          "color": "blanco",
+          "el": "icono",
+          "nombre": "documento",
+          "tam": 30,
+          "x": 20,
+          "y": 40
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "candado",
+          "tam": 30,
+          "x": 50,
+          "y": 40
+        },
+        {
+          "color": "azul",
+          "el": "icono",
+          "nombre": "grafica",
+          "tam": 30,
+          "x": 80,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "¿Aún usas papel? Pierdes notas y ventas.",
+          "x": 50,
+          "y": 75
+        }
+      ],
+      "look": "amarillo",
+      "texto": "",
+      "tipo": "libre",
+      "voz": "¿Aún usas papel? Pierdes notas y ventas.",
+      "duracion": 3.228
+    },
+    {
+      "elementos": [
+        {
+          "color": "blanco",
+          "el": "icono",
+          "nombre": "nube",
+          "tam": 30,
+          "x": 30,
+          "y": 40
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "reloj",
+          "tam": 30,
+          "x": 70,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Datos en la nube, se actualizan al instante.",
+          "x": 50,
+          "y": 75
+        }
+      ],
+      "fx": [
+        "glitch"
+      ],
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Datos en la nube, se actualizan al instante.",
+      "duracion": 3.357
+    },
+    {
+      "elementos": [
+        {
+          "color": "blanco",
+          "el": "icono",
+          "nombre": "telefono",
+          "tam": 34,
+          "x": 50,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Con tablet, controla stock en tiempo real.",
+          "x": 50,
+          "y": 75
+        }
+      ],
+      "texto": "",
+      "tipo": "libre",
+      "transicion": "desliza-izq",
+      "voz": "Con tablet, controla stock en tiempo real.",
+      "duracion": 3.097
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "escudo",
+          "tam": 30,
+          "x": 25,
+          "y": 40
+        },
+        {
+          "color": "azul",
+          "el": "icono",
+          "nombre": "caja",
+          "tam": 30,
+          "x": 55,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Olvida candados, la plataforma muestra stock al instante.",
+          "x": 50,
+          "y": 75
+        }
+      ],
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Olvida candados, la plataforma muestra stock al instante.",
+      "duracion": 3.926
+    },
+    {
+      "etiqueta": "Sin que *nadie* se desvele",
+      "tipo": "contador",
+      "unidad": "atención",
+      "valor": "24/7",
+      "voz": "Atención 24/7, nunca te dejaremos solo.",
+      "duracion": 3.625
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Solicita demo gratis y digitaliza tu inventario.",
+      "duracion": 3.88
+    }
+  ],
+  "formato": "narrativa",
+  "produccion": "look dinámico con íconos claros",
+  "salida": "videos/2026-12-06-1515-inventario-digital-automatizado.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-06-1515-inventario-digital-automatizado.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
