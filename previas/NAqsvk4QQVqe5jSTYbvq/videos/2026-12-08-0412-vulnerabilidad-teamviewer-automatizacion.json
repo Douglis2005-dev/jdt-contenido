@@ -1,0 +1,82 @@
+{
+  "escenas": [
+    {
+      "texto": "Proceso *detenido*",
+      "tipo": "titular",
+      "transicion": "barrido",
+      "voz": "Una falla frena tu operación, pierdes ventas al instante.",
+      "duracion": 4.231
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "mueve": "tiembla",
+          "nombre": "candado",
+          "tam": 30,
+          "x": 50,
+          "y": 42
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "*Falla* detectada",
+          "x": 50,
+          "y": 62
+        },
+        {
+          "el": "tarjeta",
+          "icono": "alerta",
+          "texto": "Sin acceso",
+          "x": 50,
+          "y": 78
+        }
+      ],
+      "look": "amarillo",
+      "tipo": "libre",
+      "voz": "JDT detecta la anomalía y bloquea el acceso a tu flujo.",
+      "duracion": 4.418
+    },
+    {
+      "camara": "empuja",
+      "frases": [
+        "Detecta.",
+        "Bloquea.",
+        "*Revisa*."
+      ],
+      "look": "azul",
+      "tipo": "palabras",
+      "transicion": "desliza-izq",
+      "voz": "Actúa rápido y evita el daño antes de que crezca.",
+      "duracion": 3.801
+    },
+    {
+      "camara": "latido",
+      "etiqueta": "Sin que *nadie* se desvele",
+      "look": "amarillo",
+      "tipo": "contador",
+      "transicion": "fundido",
+      "unidad": "atención",
+      "valor": "24/7",
+      "voz": "JDT aísla la amenaza y protege tu negocio sin pausa.",
+      "duracion": 4.486
+    },
+    {
+      "camara": "acerca",
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Protege tu operación y evita pérdidas hoy.",
+      "duracion": 3.545
+    }
+  ],
+  "formato": "lista",
+  "produccion": "look:amarillo + fx:destello",
+  "salida": "videos/2026-12-08-0412-vulnerabilidad-teamviewer-automatizacion.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-08-0412-vulnerabilidad-teamviewer-automatizacion.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

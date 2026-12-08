@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-08-0412-vulnerabilidad-teamviewer-automatizacion",
+  "video": "videos/2026-12-08-0412-vulnerabilidad-teamviewer-automatizacion.mp4",
+  "guion": "videos/2026-12-08-0412-vulnerabilidad-teamviewer-automatizacion.json",
+  "banner": "banners/2026-12-08-0412-vulnerabilidad-teamviewer-automatizacion.png",
+  "audio": "videos/2026-12-08-0412-vulnerabilidad-teamviewer-automatizacion.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 20.73,
+  "archivos": [
+    "banners/2026-12-08-0412-vulnerabilidad-teamviewer-automatizacion.caption.txt",
+    "banners/2026-12-08-0412-vulnerabilidad-teamviewer-automatizacion.json",
+    "banners/2026-12-08-0412-vulnerabilidad-teamviewer-automatizacion.png",
+    "borradores/2026-12-08-0412-vulnerabilidad-teamviewer-automatizacion.md",
+    "videos/2026-12-08-0412-vulnerabilidad-teamviewer-automatizacion.caption.txt",
+    "videos/2026-12-08-0412-vulnerabilidad-teamviewer-automatizacion.json",
+    "videos/2026-12-08-0412-vulnerabilidad-teamviewer-automatizacion.mp3",
+    "videos/2026-12-08-0412-vulnerabilidad-teamviewer-automatizacion.mp4"
+  ],
+  "propuesta": "NAqsvk4QQVqe5jSTYbvq"
+}
