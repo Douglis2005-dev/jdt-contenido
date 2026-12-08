@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "CONSEJO",
+  "icono": "lupa",
+  "puntos": [
+    "Revisa certificados SSL",
+    "Actualiza CMS regularmente",
+    "Escanea vulnerabilidades mens."
+  ],
+  "subtitulo": "Protege tu web y atrae clientes con seguridad",
+  "titulo": "¿Tu web sufre vulnerabilidades? *Web*",
+  "salida": "banners/2026-12-08-0029-software-vulnerable-solucion.png",
+  "estilo": "tipografia-gigante"
+}

@@ -1,0 +1,95 @@
+{
+  "concepto": "El sistema se cae, tú pierdes; te lo resolvemos para que no vuelva a pasar.",
+  "escenas": [
+    {
+      "texto": "Riesgo total hoy",
+      "tipo": "titular",
+      "transicion": "barrido",
+      "voz": "Mira esa alerta: tus procesos están al borde de la caída.",
+      "duracion": 4.512
+    },
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "entra": "pop",
+          "mueve": "tiembla",
+          "nombre": "alerta",
+          "tam": 34,
+          "x": 50,
+          "y": 46
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Sistemas *caídos*",
+          "x": 50,
+          "y": 74
+        }
+      ],
+      "look": "amarillo",
+      "tipo": "libre",
+      "transicion": "zoom",
+      "voz": "Una sola falla simple y tu negocio se queda parado.",
+      "duracion": 4.128
+    },
+    {
+      "elementos": [
+        {
+          "color": "azul",
+          "el": "icono",
+          "nombre": "candado",
+          "tam": 30,
+          "x": 35,
+          "y": 46
+        },
+        {
+          "color": "azul",
+          "el": "icono",
+          "mueve": "gira",
+          "nombre": "engranaje",
+          "tam": 30,
+          "x": 65,
+          "y": 46
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Estabilidad *real*",
+          "x": 50,
+          "y": 74
+        }
+      ],
+      "look": "azul",
+      "tipo": "libre",
+      "transicion": "desliza-izq",
+      "voz": "Con JDT no usamos parches; construimos estabilidad exacta.",
+      "duracion": 4.602
+    },
+    {
+      "etiqueta": "Sin *interrupciones*",
+      "tipo": "contador",
+      "transicion": "fundido",
+      "unidad": "operación",
+      "valor": "24/7",
+      "voz": "Asegura tu continuidad y protege tu operación de una vez.",
+      "duracion": 3.879
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto y blindemos tu operación desde ahora mismo.",
+      "duracion": 4.771
+    }
+  ],
+  "formato": "Problema-Solución",
+  "produccion": "Estética tecnológica seria pero ágil, alternando colores de alerta (amarillo) y confianza (azul) con transiciones rápidas que den dinamismo sin perder claridad.",
+  "salida": "videos/2026-12-08-0029-software-vulnerable-solucion.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-08-0029-software-vulnerable-solucion.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

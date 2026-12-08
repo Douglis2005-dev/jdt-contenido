@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-08-0029-software-vulnerable-solucion",
+  "video": "videos/2026-12-08-0029-software-vulnerable-solucion.mp4",
+  "guion": "videos/2026-12-08-0029-software-vulnerable-solucion.json",
+  "banner": "banners/2026-12-08-0029-software-vulnerable-solucion.png",
+  "audio": "videos/2026-12-08-0029-software-vulnerable-solucion.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "tipografia-gigante",
+  "duracion_s": 22.14,
+  "archivos": [
+    "banners/2026-12-08-0029-software-vulnerable-solucion.caption.txt",
+    "banners/2026-12-08-0029-software-vulnerable-solucion.json",
+    "banners/2026-12-08-0029-software-vulnerable-solucion.png",
+    "borradores/2026-12-08-0029-software-vulnerable-solucion.md",
+    "videos/2026-12-08-0029-software-vulnerable-solucion.caption.txt",
+    "videos/2026-12-08-0029-software-vulnerable-solucion.json",
+    "videos/2026-12-08-0029-software-vulnerable-solucion.mp3",
+    "videos/2026-12-08-0029-software-vulnerable-solucion.mp4"
+  ],
+  "propuesta": "QNEqy8CoAEmr6Zc3ggi5"
+}
