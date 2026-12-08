@@ -311,6 +311,14 @@
       "gancho": "tres-senales",
       "ritmo": "rapido",
       "banner": "collage-recorte"
+    },
+    {
+      "fecha": "2026-12-08T05:06:23",
+      "video": "creator-autentico",
+      "apoyo": "pantalla-dividida-dinamica",
+      "gancho": "confesion",
+      "ritmo": "contemplativo",
+      "banner": "terminal-ui"
     }
   ]
 }

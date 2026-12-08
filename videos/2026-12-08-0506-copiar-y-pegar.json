@@ -1,0 +1,175 @@
+{
+  "salida": "videos/2026-12-08-0506-copiar-y-pegar.mp4",
+  "formato": "Reel «util» con voz de personaje: las teclas copiar y pegar confiesan y dan 3 señales de que tu equipo pasa datos a mano; el flujo automático llega como atajo.",
+  "concepto": "Dos teclitas (copiar y pegar) confiesan que llevan años pasando datos entre las herramientas de tu negocio; tres señales para detectarlo y un flujo que viaja solo.",
+  "produccion": "Creador auténtico: notas adhesivas, subrayados a mano y cámara que se acerca suave sobre azul marino propio; gancho de confesión con las dos teclas desde el cuadro 0; apoyo pantalla dividida: a mano contra flujo automático con divisor y barrido; un solo glitch al ver el dato duplicado y un destello al revelar JDT.",
+  "fuente": "marca.md",
+  "url": "jdt:integrar-sin-copiar-y-pegar",
+  "titulo": "Pasar datos de una herramienta a otra a mano cada día",
+  "tema": "Tema propio de JDT (plan B): sin noticia verificable útil para pymes; servicio automatización de procesos (flujos entre sistemas).",
+  "tipo_pieza": "util",
+  "tendencias": {
+    "video": "creator-autentico",
+    "apoyo": "pantalla-dividida-dinamica",
+    "gancho": "confesion",
+    "ritmo": "contemplativo",
+    "banner": "terminal-ui",
+    "pulso": "2026-12-08: 2 búsquedas (Reels marcas dic 2026; motion B2B/automatización 2026) solo dieron títulos. Señal débil: proceso/UI en acción, texto legible sin sonido, menos hashtags. Aplicación: confesión de personaje con notas adhesivas y pantalla dividida a mano contra automático.",
+    "fuentes": [
+      "https://metricool.com/es/tendencias-instagram/",
+      "https://marketing4ecommerce.net/que-funciona-en-instagram-en-2026/",
+      "https://advids.co/blog/ui-animation-motion-design-trends"
+    ]
+  },
+  "escenas": [
+    {
+      "tipo": "titular",
+      "texto": "Confieso: soy el *copiar y pegar*",
+      "voz": "Confieso: soy el copiar y pegar. Llevo años pasando datos a mano.",
+      "duracion": 5.163
+    },
+    {
+      "tipo": "titular",
+      "texto": "Mismo dato, *dos sitios*",
+      "voz": "Señal uno: el mismo dato en dos sitios.",
+      "duracion": 3.116
+    },
+    {
+      "tipo": "titular",
+      "texto": "El reporte, *a mano*",
+      "voz": "Dos: el reporte se arma a mano cada viernes.",
+      "duracion": 3.377
+    },
+    {
+      "tipo": "titular",
+      "texto": "Cifras que *no cuadran*",
+      "voz": "Tres: las cifras no cuadran entre hojas.",
+      "duracion": 3.106
+    },
+    {
+      "tipo": "titular",
+      "texto": "El dato *viaja solo*",
+      "voz": "JDT TECHNOLOGICS automatiza esos flujos: el dato viaja solo.",
+      "duracion": 4.692
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Hablemos de tu proyecto",
+      "subtexto": "@technologicsjdt",
+      "voz": "Guárdalo. ¿Lo automatizamos? Hablemos de tu proyecto.",
+      "duracion": 4.198
+    }
+  ],
+  "direccion": {
+    "hook": "«CONFIESO: SOY EL COPIAR Y PEGAR» con las dos teclas con ojos y un dato viajando desde el cuadro 0",
+    "payoff": "JDT TECHNOLOGICS automatiza flujos entre sistemas: el dato viaja solo; CTA y guárdalo",
+    "familias": [
+      "motion-graphics",
+      "vfx-tracking",
+      "mixed-media"
+    ],
+    "hipotesis": "Un «3 señales» guardable con personaje (teclas copiar y pegar) que confiesa debería subir guardados y compartidos y sostener la retención con un cambio visual cada 1-3 s. Contrastar con % visto y guardados.",
+    "beats": [
+      {
+        "inicio": 0.0,
+        "fin": 2.21,
+        "funcion": "hook",
+        "familia": "motion-graphics",
+        "visual": "Titular «CONFIESO: SOY EL COPIAR Y PEGAR» y las teclas C y V con ojos desde el cuadro 0; un «dato» viaja de HOJA a SISTEMA"
+      },
+      {
+        "inicio": 2.21,
+        "fin": 5.35,
+        "funcion": "contexto",
+        "familia": "vfx-tracking",
+        "visual": "Más datos viajan en arcos de HOJA a SISTEMA y las pupilas siguen el recorrido; las teclas se cansan y un subrayado a mano marca «AÑOS A MANO»"
+      },
+      {
+        "inicio": 5.35,
+        "fin": 7.04,
+        "funcion": "tension",
+        "familia": "mixed-media",
+        "visual": "Número 1 gigante y dos notas adhesivas con el mismo cliente, una en hoja y otra en sistema"
+      },
+      {
+        "inicio": 7.04,
+        "fin": 8.47,
+        "funcion": "giro",
+        "familia": "motion-graphics",
+        "visual": "Signo = entre las notas, glitch único y rótulo REPETIDO A MANO"
+      },
+      {
+        "inicio": 8.47,
+        "fin": 10.1,
+        "funcion": "tension",
+        "familia": "motion-graphics",
+        "visual": "Número 2 gigante y tarjeta de reporte de viernes 5:00 PM con tres filas vacías"
+      },
+      {
+        "inicio": 10.1,
+        "fin": 11.84,
+        "funcion": "recompensa",
+        "familia": "vfx-tracking",
+        "visual": "Un cursor rellena fila por fila; rótulo UNA CELDA A LA VEZ"
+      },
+      {
+        "inicio": 11.84,
+        "fin": 13.4,
+        "funcion": "tension",
+        "familia": "mixed-media",
+        "visual": "Número 3 gigante y dos hojas de cálculo con filas y un total cada una"
+      },
+      {
+        "inicio": 13.4,
+        "fin": 14.95,
+        "funcion": "giro",
+        "familia": "motion-graphics",
+        "visual": "Signo distinto (≠) entre los totales de distinto largo; rótulo DOS HOJAS, DOS TOTALES"
+      },
+      {
+        "inicio": 14.95,
+        "fin": 16.73,
+        "funcion": "payoff",
+        "familia": "motion-graphics",
+        "visual": "Destello y placa JDT TECHNOLOGICS · Automatización de procesos que sube y se achica"
+      },
+      {
+        "inicio": 16.73,
+        "fin": 19.64,
+        "funcion": "demostracion",
+        "familia": "vfx-tracking",
+        "visual": "Pantalla dividida: A MANO (copiar-pegar, uno por uno) contra AUTOMÁTICO con engranaje y datos fluyendo; el lado manual se apaga y marca ✓ LISTO"
+      },
+      {
+        "inicio": 19.64,
+        "fin": 22.07,
+        "funcion": "cierre",
+        "familia": "motion-graphics",
+        "visual": "Logo JDT, «Hablemos de tu proyecto» y @technologicsjdt"
+      },
+      {
+        "inicio": 22.07,
+        "fin": 24.0,
+        "funcion": "cierre",
+        "familia": "motion-graphics",
+        "visual": "Pulso del @ y «Guárdalo para cuando lo necesites»"
+      }
+    ]
+  },
+  "validacion": "corregido: opus 8,5 → fichas «dato» ya no cruzan los rótulos HOJA y SISTEMA (arco por encima de las cajas)",
+  "audio": "videos/2026-12-08-0506-copiar-y-pegar.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "tiempos": {
+    "inicios": [
+      0.0,
+      5.35,
+      8.47,
+      11.84,
+      14.95,
+      19.64
+    ],
+    "retardo": 0.3,
+    "duracion": 24.0
+  }
+}
