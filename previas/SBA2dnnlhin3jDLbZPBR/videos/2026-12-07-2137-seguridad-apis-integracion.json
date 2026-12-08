@@ -1,0 +1,120 @@
+{
+  "concepto": "Migrar de la vulnerabilidad al control total con APIs.",
+  "escenas": [
+    {
+      "frases": [
+        "Datos expuestos.",
+        "Riesgo alto.",
+        "*Solución* clara."
+      ],
+      "look": "amarillo",
+      "tipo": "palabras",
+      "transicion": "zoom",
+      "voz": "Tus datos expuestos? Pásate a una API segura. Menos dolor.",
+      "duracion": 5.343
+    },
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "entra": "pop",
+          "nombre": "candado",
+          "tam": 30,
+          "x": 50,
+          "y": 60
+        },
+        {
+          "alto": 40,
+          "ancho": 40,
+          "color": "azul",
+          "el": "forma",
+          "forma": "anillo",
+          "mueve": "late",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "codigo",
+          "tam": 12,
+          "x": 20,
+          "y": 45
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "codigo",
+          "tam": 12,
+          "x": 80,
+          "y": 45
+        }
+      ],
+      "tipo": "libre",
+      "voz": "Blindamos cada byte sin enredos. Orden, cero líos.",
+      "transicion": "barrido",
+      "duracion": 3.808
+    },
+    {
+      "etiqueta": "Sin *dormir*",
+      "look": "azul",
+      "tipo": "contador",
+      "transicion": "barrido",
+      "unidad": "vigilancia",
+      "valor": "24/7",
+      "voz": "Vigilancia activa que deja tu sistema respirar tranquilo. Siempre.",
+      "duracion": 4.519
+    },
+    {
+      "elementos": [
+        {
+          "el": "tarjeta",
+          "entra": "sube",
+          "icono": "check",
+          "texto": "Proceso verificado",
+          "x": 50,
+          "y": 45
+        },
+        {
+          "el": "tarjeta",
+          "entra": "sube",
+          "icono": "moneda",
+          "texto": "Pago aprobado",
+          "x": 50,
+          "y": 65
+        }
+      ],
+      "tipo": "libre",
+      "voz": "Cero fallas, máxima confianza hoy. No más sustos.",
+      "duracion": 4.087
+    },
+    {
+      "look": "amarillo",
+      "palabras": [
+        "SEGURIDAD",
+        "RAPIDEZ",
+        "CONTROL"
+      ],
+      "tipo": "marquesina",
+      "transicion": "desliza-arriba",
+      "voz": "Migra y domina tu negocio. Más fácil de lo que crees.",
+      "duracion": 3.601
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "narrativo",
+  "produccion": "Look alto contraste amarillo y azul, ritmo ágil",
+  "salida": "videos/2026-12-07-2137-seguridad-apis-integracion.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-07-2137-seguridad-apis-integracion.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

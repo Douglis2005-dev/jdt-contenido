@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "CONSEJO",
+  "icono": "escudo",
+  "puntos": [
+    "OAuth 2.0: acceso controlado",
+    "Valida tokens en cada solicitud",
+    "Registra logs de autenticación"
+  ],
+  "subtitulo": "Protege tu flujo con autenticación",
+  "titulo": "Seguridad API: Evita errores humanos",
+  "salida": "banners/2026-12-07-2137-seguridad-apis-integracion.png",
+  "estilo": "vidrio-liquido"
+}
