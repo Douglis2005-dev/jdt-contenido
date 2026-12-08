@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-08-1629-seo-web-marca-visible",
+  "video": "videos/2026-12-08-1629-seo-web-marca-visible.mp4",
+  "guion": "videos/2026-12-08-1629-seo-web-marca-visible.json",
+  "banner": "banners/2026-12-08-1629-seo-web-marca-visible.png",
+  "audio": "videos/2026-12-08-1629-seo-web-marca-visible.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "bento",
+  "duracion_s": 19.93,
+  "archivos": [
+    "banners/2026-12-08-1629-seo-web-marca-visible.caption.txt",
+    "banners/2026-12-08-1629-seo-web-marca-visible.json",
+    "banners/2026-12-08-1629-seo-web-marca-visible.png",
+    "borradores/2026-12-08-1629-seo-web-marca-visible.md",
+    "videos/2026-12-08-1629-seo-web-marca-visible.caption.txt",
+    "videos/2026-12-08-1629-seo-web-marca-visible.json",
+    "videos/2026-12-08-1629-seo-web-marca-visible.mp3",
+    "videos/2026-12-08-1629-seo-web-marca-visible.mp4"
+  ],
+  "propuesta": "cambio-CjoCY5ISHv6VfjYOZdFU"
+}

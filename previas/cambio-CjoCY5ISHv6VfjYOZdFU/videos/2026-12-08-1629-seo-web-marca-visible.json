@@ -1,0 +1,108 @@
+{
+  "concepto": "Acelerar la web para vender más",
+  "escenas": [
+    {
+      "frases": [
+        "¿Tu web",
+        "es lenta",
+        "y espanta",
+        "*clientes*?"
+      ],
+      "fx": [
+        "pulso"
+      ],
+      "look": "amarillo",
+      "tipo": "palabras",
+      "transicion": "zoom",
+      "voz": "¿Tu web es lenta y espanta clientes?",
+      "duracion": 2.795
+    },
+    {
+      "frases": [
+        "Repara",
+        "el código",
+        "y acelera",
+        "tu *sitio*."
+      ],
+      "fx": [
+        "destello"
+      ],
+      "look": "azul",
+      "tipo": "palabras",
+      "transicion": "desliza-izq",
+      "voz": "El SEO técnico repara el código y acelera tu sitio.",
+      "duracion": 3.734
+    },
+    {
+      "etiqueta": "Menos demora, más *ventas*",
+      "look": "amarillo",
+      "tipo": "contador",
+      "transicion": "zoom",
+      "unidad": "segundos",
+      "valor": "1 solo",
+      "voz": "Cada segundo extra es una venta que pierdes.",
+      "duracion": 2.914
+    },
+    {
+      "lineas": [
+        "> limpiar errores",
+        "velocidad lista"
+      ],
+      "look": "azul",
+      "tipo": "terminal",
+      "titulo": "seo@sistema",
+      "transicion": "desliza-izq",
+      "voz": "Optimiza tu plataforma y gana visibilidad real.",
+      "duracion": 3.689
+    },
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "entra": "pop",
+          "mueve": "gira",
+          "nombre": "grafica",
+          "tam": 36,
+          "x": 50,
+          "y": 35
+        },
+        {
+          "alto": 12,
+          "ancho": 70,
+          "color": "azul",
+          "el": "forma",
+          "forma": "pildora",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Tráfico *orgánico*",
+          "x": 50,
+          "y": 60
+        }
+      ],
+      "tipo": "libre",
+      "transicion": "zoom",
+      "voz": "Atrae clientes fijos que compran sin fricción.",
+      "duracion": 3.101
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "comparativa",
+  "produccion": "Look dinámico y directo con transiciones fluidas de zoom y deslizamiento para pymes",
+  "salida": "videos/2026-12-08-1629-seo-web-marca-visible.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-08-1629-seo-web-marca-visible.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
