@@ -48,7 +48,7 @@ PRONUNCIA = [
     (r"\bJDT\s+TECHNOLOGICS\b", "jota de te tecnolóyics"),
     (r"\bTECHNOLOGICS\b", "tecnolóyics"),
     (r"\bJDT\b", "jota de te"),
-    (r"\bIA\b", "í a"),
+    (r"\bIA\b", "i a"),  # Sin acento: evita pronunciación "í a" que suena artificial (ref: test_voz_local.py)
     (r"\bTI\b", "te í"),
     (r"\bAPIs?\b", "A P I"),
     (r"\bCRM\b", "ce erre eme"),
@@ -68,9 +68,9 @@ ACENTOS_SUELTOS = str.maketrans("áéíóúÁÉÍÓÚ", "aeiouAEIOU")
 
 
 def quitar_acento_suelto(texto: str) -> str:
-    """Quita el acento solo a las vocales que quedan sueltas (las que arma la tabla PRONUNCIA,
-    como la 'í' de "í a"): Piper las lee como letras sueltas y la voz suena mal. No toca
-    palabras como "país" o "también"."""
+    """Quita el acento solo a las vocales que quedan sueltas (las que arma la tabla PRONUNCIA):
+    Piper las lee como letras sueltas y la voz suena mal. No toca palabras como "país" o "también".
+    Nota: PRONUNCIA ya no genera "í a" para IA (ref: test_voz_local.py)."""
     return re.sub(r"(?<![\wáéíóúñüÁÉÍÓÚÑÜ])[áéíóúÁÉÍÓÚ](?![\wáéíóúñüÁÉÍÓÚÑÜ])",
                   lambda m: m.group().translate(ACENTOS_SUELTOS), texto)
 
@@ -102,7 +102,7 @@ def pausa_tras(texto: str) -> float:
 
 def inferencia_modelo() -> dict:
     """Los valores con que se entrenó la voz (en su .onnx.json): son los que menos suenan a robot."""
-    base = {"noise_scale": 0.667, "length_scale": 1.0, "noise_w": 0.8}
+    base = {"noise_scale": 0.65, "length_scale": 1.1, "noise_w": 0.75}  # Ajuste fino: noise_scale menor reduce variabilidad, length_scale >1 alarga y suaviza, noise_w menor da más naturalidad (ref: test_voz_local.py)
     try:
         datos = json.loads(MODELO.with_suffix(".onnx.json").read_text(encoding="utf-8")).get("inference") or {}
         base.update({k: float(v) for k, v in datos.items() if k in base})
