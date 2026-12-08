@@ -643,5 +643,15 @@
     "url": "jdt:la-pagina-que-no-convierte",
     "titulo": "Tu sitio se ve bien, pero no llega ni a un contacto al mes",
     "fecha": "2026-12-08T10:14:18.049660+00:00"
+  },
+  {
+    "url": "jdt:mvp-para-validar",
+    "titulo": "MVP de apps móviles: valida tu idea sin gastar de más",
+    "fecha": "2026-12-08T20:17:02.170991+00:00"
+  },
+  {
+    "url": "jdt:documentos-a-mano",
+    "titulo": "Facturas y documentos que alguien transcribe dato por dato",
+    "fecha": "2026-12-08T20:17:02.231876+00:00"
   }
 ]
