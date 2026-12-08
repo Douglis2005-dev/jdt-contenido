@@ -1,0 +1,95 @@
+{
+  "concepto": "Inventario automatizado para pymes",
+  "escenas": [
+    {
+      "camara": "empuja",
+      "frases": [
+        "¿Excel",
+        "te",
+        "queda",
+        "pequeño?",
+        "*Automatiza*"
+      ],
+      "tipo": "palabras",
+      "transicion": "zoom",
+      "voz": "¿Cansado de adivinar el stock real en hojas de cálculo viejas? ¡Automatiza ya!",
+      "look": "amarillo",
+      "duracion": 5.261
+    },
+    {
+      "camara": "paneo",
+      "etiqueta": "Control total sin enredos",
+      "fx": [
+        "pulso"
+      ],
+      "tipo": "contador",
+      "transicion": "desliza-izq",
+      "unidad": "sistema",
+      "valor": "1 solo",
+      "voz": "Ten todo sincronizado en un solo lugar y evita pérdidas de mercancía.",
+      "duracion": 4.448
+    },
+    {
+      "camara": "aleja",
+      "detalles": [
+        "Alerta en tiempo real",
+        "Cero errores"
+      ],
+      "etiquetas": [
+        "Stock actualizado",
+        "Venta registrada"
+      ],
+      "iconos": [
+        "caja",
+        "check"
+      ],
+      "tipo": "notificaciones",
+      "transicion": "barrido",
+      "voz": "Recibe alertas exactas cada vez que entra o sale producto de tu negocio.",
+      "duracion": 4.512
+    },
+    {
+      "camara": "acerca",
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "mueve": "flota",
+          "nombre": "cohete",
+          "tam": 36,
+          "x": 50,
+          "y": 45
+        },
+        {
+          "color": "blanco",
+          "el": "texto",
+          "tam": "l",
+          "texto": "Tu inventario *al día*",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "texto": "Cero pérdidas de stock",
+      "tipo": "libre",
+      "transicion": "circulo",
+      "voz": "Mide el crecimiento real de tu pyme con tecnología hecha a tu medida.",
+      "duracion": 4.54
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "transicion": "fundido",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "palabras",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-08-0845-como-trabaja-jdt-proceso.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-08-0845-como-trabaja-jdt-proceso.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
