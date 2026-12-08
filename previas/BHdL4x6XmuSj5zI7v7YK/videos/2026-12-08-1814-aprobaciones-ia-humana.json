@@ -1,0 +1,200 @@
+{
+  "concepto": "Aprobaciones por email sin atascos con IA híbrida",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "mueve": "late",
+          "nombre": "correo",
+          "tam": 32,
+          "x": 30,
+          "y": 40
+        },
+        {
+          "color": "blanco",
+          "el": "icono",
+          "mueve": "tiembla",
+          "nombre": "alerta",
+          "tam": 24,
+          "x": 70,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "¿Bandeja llena y *decisiones* paradas?",
+          "x": 50,
+          "y": 75
+        }
+      ],
+      "texto": "*Correos* atascados",
+      "tipo": "libre",
+      "transicion": "desliza-izq",
+      "voz": "¿Cansado de que tus correos se conviertan en un laberinto?",
+      "duracion": 3.557
+    },
+    {
+      "camara": "empuja",
+      "elementos": [
+        {
+          "color": "blanco",
+          "el": "icono",
+          "mueve": "gira",
+          "nombre": "reloj",
+          "tam": 32,
+          "x": 30,
+          "y": 40
+        },
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "mueve": "flota",
+          "nombre": "moneda",
+          "tam": 24,
+          "x": 70,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Cada *minuto* cuesta dinero",
+          "x": 50,
+          "y": 75
+        }
+      ],
+      "look": "azul",
+      "texto": "Pérdida de *tiempo*",
+      "tipo": "libre",
+      "transicion": "zoom",
+      "voz": "Cada minuto que pasa, se aleja el dinero de tu negocio.",
+      "duracion": 3.789
+    },
+    {
+      "camara": "latido",
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "mueve": "late",
+          "nombre": "robot",
+          "tam": 32,
+          "x": 30,
+          "y": 40
+        },
+        {
+          "color": "blanco",
+          "el": "icono",
+          "mueve": "flota",
+          "nombre": "chat",
+          "tam": 24,
+          "x": 70,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "IA sugiere, tú *apruebas*",
+          "x": 50,
+          "y": 75
+        }
+      ],
+      "fx": [
+        "glitch"
+      ],
+      "texto": "*IA* híbrida",
+      "tipo": "libre",
+      "transicion": "destello",
+      "voz": "Una IA sugiere la respuesta y tú la apruebas al instante.",
+      "duracion": 4.847
+    },
+    {
+      "camara": "aleja",
+      "elementos": [
+        {
+          "color": "blanco",
+          "el": "icono",
+          "mueve": "late",
+          "nombre": "check",
+          "tam": 32,
+          "x": 30,
+          "y": 40
+        },
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "mueve": "flota",
+          "nombre": "crecimiento",
+          "tam": 24,
+          "x": 70,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Más pagos, cero *fricción*",
+          "x": 50,
+          "y": 75
+        }
+      ],
+      "texto": "*Flujo* veloz",
+      "tipo": "libre",
+      "transicion": "persiana",
+      "voz": "Aceleras pagos, aumentas flujo y liberas tiempo vital.",
+      "duracion": 4.383
+    },
+    {
+      "camara": "empuja",
+      "elementos": [
+        {
+          "alto": 20,
+          "ancho": 70,
+          "color": "amarillo",
+          "el": "forma",
+          "forma": "pildora",
+          "mueve": "flota",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "color": "blanco",
+          "el": "icono",
+          "mueve": "orbita",
+          "nombre": "candado",
+          "tam": 30,
+          "x": 50,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Barrera de *aprobación* activa",
+          "x": 50,
+          "y": 75
+        }
+      ],
+      "texto": "Paso *seguro*",
+      "tipo": "libre",
+      "transicion": "circulo",
+      "voz": "Ponle un filtro inteligente a tus decisiones hoy mismo.",
+      "duracion": 3.538
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto y automatiza tus respuestas.",
+      "duracion": 4.157
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look azul en escena 2, fx:glitch en escena 3, transicion:desliza-izq, camara:acerca",
+  "salida": "videos/2026-12-08-1814-aprobaciones-ia-humana.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-08-1814-aprobaciones-ia-humana.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
