@@ -683,5 +683,15 @@
     "url": "jdt:portal-de-clientes",
     "titulo": "Clientes que preguntan dónde va su pedido: 3 pasos",
     "fecha": "2026-12-09T10:13:14.725720+00:00"
+  },
+  {
+    "url": "jdt:aprobaciones-por-correo",
+    "titulo": "Aprobaciones atascadas en correos: cómo la automatización híbrida de IA y humanos acelera decisiones",
+    "fecha": "2026-12-09T13:19:57.172410+00:00"
+  },
+  {
+    "url": "jdt:ia-que-borra-tu-trabajo",
+    "titulo": "¿Una IA que responde por ti sin que nadie revise? Mejor con revisión humana",
+    "fecha": "2026-12-09T13:19:57.226608+00:00"
   }
 ]
