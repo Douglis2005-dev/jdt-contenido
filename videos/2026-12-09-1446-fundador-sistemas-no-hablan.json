@@ -1,0 +1,103 @@
+{
+  "concepto": "Diálogo rápido sobre control de stock con máxima fluidez y alto contraste",
+  "escenas": [
+    {
+      "camara": "empuja",
+      "etiquetas": [
+        "Cliente: ¿Hay stock?",
+        "Sistema: 5 unidades",
+        "Sistema: ¡Aparta ya!"
+      ],
+      "texto": "Inventario *activo*",
+      "tipo": "chat",
+      "transicion": "desliza-izq",
+      "voz": "El cliente pregunta y el sistema contesta rápido.",
+      "duracion": 3.499
+    },
+    {
+      "detalles": [
+        "Mesa 4",
+        "Generado"
+      ],
+      "etiquetas": [
+        "Stock bajo",
+        "Pedido sugerido"
+      ],
+      "iconos": [
+        "alerta",
+        "carrito"
+      ],
+      "look": "azul",
+      "tipo": "notificaciones",
+      "transicion": "zoom",
+      "voz": "Alertas automáticas eviten que pierdas ventas.",
+      "duracion": 3.024
+    },
+    {
+      "frases": [
+        "Cero",
+        "huecos",
+        "*control*"
+      ],
+      "fx": [
+        "pulso"
+      ],
+      "look": "amarillo",
+      "tipo": "palabras",
+      "transicion": "barrido",
+      "voz": "Menos errores y muchas más ventas cada día.",
+      "duracion": 3.183
+    },
+    {
+      "camara": "acerca",
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "mueve": "gira",
+          "nombre": "crecimiento",
+          "tam": 34,
+          "x": 30,
+          "y": 40
+        },
+        {
+          "color": "blanco",
+          "el": "icono",
+          "mueve": "flota",
+          "nombre": "bolsa",
+          "tam": 28,
+          "x": 70,
+          "y": 40
+        },
+        {
+          "color": "blanco",
+          "el": "texto",
+          "tam": "l",
+          "texto": "Sin *estrés*",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "look": "azul",
+      "tipo": "libre",
+      "transicion": "persiana",
+      "voz": "Todo en orden sin estrés ni complicaciones.",
+      "duracion": 2.703
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto, ¡vamos ya!",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "Conversación",
+  "produccion": "Look dinámico con contraste fuerte y transiciones fluidas",
+  "salida": "videos/2026-12-09-1446-fundador-sistemas-no-hablan.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-09-1446-fundador-sistemas-no-hablan.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
