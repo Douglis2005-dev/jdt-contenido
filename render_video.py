@@ -1643,7 +1643,16 @@ def revisar_repeticion(guion: dict, ruta: Path) -> None:
         raise SystemExit("Ninguna escena cambia de fondo: pon 'look': 'amarillo' o 'azul' en al menos una (libre, palabras, "
                          "contador, marquesina, terminal o notificaciones).")
     tipos = [e.get("tipo") for e in escenas]
-    previos = sorted(p for p in ruta.parent.glob("*.json") if p.stem < ruta.stem and es_guion(p))[-4:]
+    anteriores = sorted(p for p in ruta.parent.glob("*.json") if p.stem < ruta.stem and es_guion(p))
+    previos = anteriores[-4:]
+    for p in anteriores[-10:]:          # la misma secuencia de escenas no puede repetirse en los 10 videos anteriores
+        try:
+            viejas_seq = [e.get("tipo") for e in (json.loads(p.read_text(encoding="utf-8")).get("escenas") or [])]
+        except (OSError, ValueError):
+            continue
+        if len(libres) < 2 and viejas_seq == tipos and p not in previos:
+            raise SystemExit(f"La secuencia de escenas {tipos} es la misma de {p.name}. Arma este video distinto: "
+                             "otros tipos de escena u otro orden.")
     for p in previos:
         try:
             viejas = json.loads(p.read_text(encoding="utf-8")).get("escenas") or []

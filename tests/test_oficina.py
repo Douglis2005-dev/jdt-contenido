@@ -101,3 +101,21 @@ def test_muestra_no_se_compara_con_los_videos_anteriores(tmp_path, monkeypatch):
     assert oficina_render.es_muestra({"id": "cambio-abc"}) and oficina_render.es_muestra({"slug": "muestra"})
     assert not oficina_render.es_muestra({"id": "xyz", "slug": "tema"})
     assert seguia_validando
+
+
+def test_secuencia_repetida_se_detecta_en_los_10_videos_anteriores(tmp_path, monkeypatch):
+    import json
+    import render_video
+    monkeypatch.delenv("JDT_MUESTRA", raising=False)
+    iguales = [{"tipo": t, "look": "amarillo", "camara": "acerca"} for t in ("palabras", "notificaciones", "dividida", "palabras", "cierre")]
+    otros = [{"tipo": t, "look": "azul", "camara": "aleja"} for t in ("terminal", "contador", "marquesina", "cierre")]
+    (tmp_path / "2026-01-01-0100-viejo.json").write_text(json.dumps({"escenas": iguales}), encoding="utf-8")
+    for i in range(2, 8):                                    # 6 videos distintos en medio: el igual queda a 7 de distancia
+        (tmp_path / f"2026-01-01-{i:02d}00-otro{i}.json").write_text(json.dumps({"escenas": otros + [{"tipo": "libre"}]}), encoding="utf-8")
+    ruta = tmp_path / "2026-01-02-0900-nuevo.json"
+    try:
+        render_video.revisar_repeticion({"escenas": iguales}, ruta)
+    except SystemExit as e:
+        assert "es la misma de 2026-01-01-0100-viejo.json" in str(e)
+    else:
+        raise AssertionError("no detectó la secuencia repetida a 7 videos de distancia")
