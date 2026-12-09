@@ -1073,7 +1073,10 @@ def _sprite(el: dict) -> Image.Image:
         return el["_s"]
     tipo = el["el"]
     if tipo == "icono":
-        s = iconos.icono(el["nombre"], int(float(el.get("tam", 22)) / 100 * W), color_de(el.get("color"), LOOK["icono"]))
+        color_icono = color_de(el.get("color"), LOOK["icono"])
+        if LOOK["nombre"] == "amarillo" and el.get("color") is None:
+            color_icono = AZUL
+        s = iconos.icono(el["nombre"], int(float(el.get("tam", 22)) / 100 * W), color_icono)
     elif tipo == "texto":
         s = sprite_texto(str(el["texto"]), float(el.get("ancho", 84)) / 100 * W, TAM_TEXTO[el.get("tam", "m")], 3,
                          color_de(el.get("color"), LOOK["tinta"]))

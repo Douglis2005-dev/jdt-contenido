@@ -175,6 +175,7 @@ body { background:radial-gradient(120% 80% at 20% 0%, #131A3A 0%, #0A0E27 60%); 
 
 
 def estilo_tipografia_gigante(b, logo, ico):
+    ico = _icono_uri(b.get("icono"), NAVY) if b.get("icono") else ico
     palabras = _plano(b["titulo"]).upper().split()
     fondo = ""
     for i in range(7):
