@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-09-0929-ia-inventario-mano-realtime",
+  "video": "videos/2026-12-09-0929-ia-inventario-mano-realtime.mp4",
+  "guion": "videos/2026-12-09-0929-ia-inventario-mano-realtime.json",
+  "banner": "banners/2026-12-09-0929-ia-inventario-mano-realtime.png",
+  "audio": "videos/2026-12-09-0929-ia-inventario-mano-realtime.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "editorial",
+  "duracion_s": 19.46,
+  "archivos": [
+    "banners/2026-12-09-0929-ia-inventario-mano-realtime.caption.txt",
+    "banners/2026-12-09-0929-ia-inventario-mano-realtime.json",
+    "banners/2026-12-09-0929-ia-inventario-mano-realtime.png",
+    "borradores/2026-12-09-0929-ia-inventario-mano-realtime.md",
+    "videos/2026-12-09-0929-ia-inventario-mano-realtime.caption.txt",
+    "videos/2026-12-09-0929-ia-inventario-mano-realtime.json",
+    "videos/2026-12-09-0929-ia-inventario-mano-realtime.mp3",
+    "videos/2026-12-09-0929-ia-inventario-mano-realtime.mp4"
+  ],
+  "propuesta": "cDUx3GWWgmInn2kHUen9"
+}
