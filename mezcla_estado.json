@@ -213,5 +213,10 @@
     "id": "2026-12-09-0836-inventario-digital-ia",
     "tipo": "util",
     "fecha": "2026-12-09T15:14:00.444033+00:00"
+  },
+  {
+    "id": "2026-12-09-0929-ia-inventario-mano-realtime",
+    "tipo": "venta",
+    "fecha": "2026-12-09T15:15:05.989266+00:00"
   }
 ]

@@ -713,5 +713,15 @@
     "url": "jdt:pagos-y-cobros-a-mano",
     "titulo": "Cobros que se siguen en un cuaderno y la cartera se vuelve un misterio",
     "fecha": "2026-12-09T15:14:00.405398+00:00"
+  },
+  {
+    "url": "jdt:inventario-digital",
+    "titulo": "Pequeña IA que digitaliza inventarios escritos a mano y actualiza stock en tiempo real",
+    "fecha": "2026-12-09T15:15:05.908880+00:00"
+  },
+  {
+    "url": "jdt:pagos-y-cobros-a-mano",
+    "titulo": "Cobros que se siguen en un cuaderno y la cartera se vuelve un misterio",
+    "fecha": "2026-12-09T15:15:05.961513+00:00"
   }
 ]
