@@ -1,0 +1,167 @@
+{
+  "salida": "videos/2026-12-09-0505-copiar-y-pegar-v2.mp4",
+  "formato": "Reel «util»: cuenta regresiva de un viernes 4:59 PM; 3 señales guardables de que toca automatizar y el flujo que arma el reporte solo.",
+  "concepto": "Un reloj de cristal marca 4:59 PM de viernes mientras el equipo copia datos uno a uno; tres señales para detectarlo y un flujo automático que cierra el reporte antes de las 5:00.",
+  "produccion": "Vidrio líquido: paneles de cristal esmerilado y gotas doradas sobre azul marino propio; gancho de cuenta regresiva 4:59 desde el cuadro 0; apoyo motion modular: rótulos y chips modulares de las 3 señales; un solo glitch en el 4:59 y un destello al revelar a JDT; cierre largo y quieto.",
+  "fuente": "marca.md",
+  "url": "jdt:integrar-sin-copiar-y-pegar",
+  "titulo": "Pasar datos de una herramienta a otra a mano cada día (v2)",
+  "tema": "Tema propio de JDT (plan B); mejora del contenido 2026-12-08-0506-copiar-y-pegar; servicio automatización de procesos.",
+  "tipo_pieza": "util",
+  "tendencias": {
+    "video": "vidrio-liquido",
+    "apoyo": "motion-modular",
+    "gancho": "cuenta-regresiva",
+    "ritmo": "mixto",
+    "banner": "bento",
+    "pulso": "2026-12-09: Reels 2026 = más Reels y menos hashtags; motion B2B 2026 = producto/UI en acción y texto legible sin sonido. Aplicación: paneles de cristal con interfaz de reporte genérica, cuenta regresiva y rótulos modulares.",
+    "fuentes": [
+      "https://marketing4ecommerce.net/que-funciona-en-instagram-en-2026/",
+      "https://metricool.com/es/tendencias-instagram/",
+      "https://advids.co/blog/ui-animation-motion-design-trends"
+    ]
+  },
+  "escenas": [
+    {
+      "tipo": "titular",
+      "texto": "Viernes, *4:59 PM*. Un minuto para el reporte",
+      "voz": "Viernes, cuatro cincuenta y nueve. ¡Falta un minuto para el reporte!",
+      "duracion": 5.144
+    },
+    {
+      "tipo": "titular",
+      "texto": "Y sigues *copiando* uno por uno",
+      "voz": "Y tú, copiando datos uno por uno.",
+      "duracion": 2.6
+    },
+    {
+      "tipo": "titular",
+      "texto": "Tres señales de *automatizar*",
+      "voz": "Tres señales: repites datos, armas reportes a mano, las cifras no cuadran.",
+      "duracion": 5.792
+    },
+    {
+      "tipo": "titular",
+      "texto": "El reporte *se arma solo*",
+      "voz": "JDT TECHNOLOGICS automatiza flujos entre tus sistemas: el reporte se arma solo.",
+      "duracion": 5.817
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Hablemos de tu proyecto",
+      "subtexto": "@technologicsjdt",
+      "voz": "Guárdalo para tu viernes. Hablemos de tu proyecto.",
+      "duracion": 3.817
+    }
+  ],
+  "voz_motor": "local",
+  "audio": "videos/2026-12-09-0505-copiar-y-pegar-v2.mp3",
+  "sincronia": "exacta",
+  "tiempos": {
+    "inicios": [
+      0.0,
+      5.33,
+      7.93,
+      13.72,
+      19.54
+    ],
+    "retardo": 0.3,
+    "duracion": 23.95
+  },
+  "direccion": {
+    "hook": "Reloj de cristal 4:59 PM de viernes con cuenta regresiva: falta un minuto para el reporte",
+    "payoff": "El reporte se arma solo gracias a un flujo automático de JDT TECHNOLOGICS y queda LISTO ANTES DE LAS 5:00; guárdalo y CTA",
+    "familias": [
+      "motion-graphics",
+      "vfx-tracking"
+    ],
+    "hipotesis": "Una cuenta regresiva con tensión reconocible (reporte del viernes) y tres señales guardables debería subir guardados y % visto frente a la v1; cierre más largo para que el CTA respire. Contrastar con métricas reales.",
+    "beats": [
+      {
+        "inicio": 0,
+        "fin": 2.0,
+        "funcion": "hook",
+        "familia": "motion-graphics",
+        "visual": "Reloj de cristal 4:59 PM de viernes con cuenta regresiva y subtítulo VIERNES 4:59 PM desde el cuadro 0; un glitch único en las cifras"
+      },
+      {
+        "inicio": 2.0,
+        "fin": 4.0,
+        "funcion": "tension",
+        "familia": "motion-graphics",
+        "visual": "Aparece la tarjeta de reporte vacía y el subtítulo FALTA UN MINUTO; la barra de tiempo se acorta"
+      },
+      {
+        "inicio": 4.0,
+        "fin": 5.3,
+        "funcion": "tension",
+        "familia": "vfx-tracking",
+        "visual": "Las filas del reporte empiezan a llenarse despacio y la cuenta baja a 0:45"
+      },
+      {
+        "inicio": 5.3,
+        "fin": 7.9,
+        "funcion": "demostracion",
+        "familia": "vfx-tracking",
+        "visual": "El reloj se vuelve píldora; un cursor lleva datos uno por uno de HOJA a SISTEMA con gotas de cristal detrás"
+      },
+      {
+        "inicio": 7.9,
+        "fin": 10.8,
+        "funcion": "contexto",
+        "familia": "motion-graphics",
+        "visual": "Panel 3 SEÑALES; la señal 1 repites datos entra con dos fichas duplicadas y un signo igual"
+      },
+      {
+        "inicio": 10.8,
+        "fin": 12.4,
+        "funcion": "giro",
+        "familia": "motion-graphics",
+        "visual": "Señal 2 reportes a mano: el módulo crece y dos barras se llenan despacio"
+      },
+      {
+        "inicio": 12.4,
+        "fin": 13.7,
+        "funcion": "tension",
+        "familia": "motion-graphics",
+        "visual": "Señal 3 cifras que no cuadran: dos totales distintos y un signo distinto que gira"
+      },
+      {
+        "inicio": 13.7,
+        "fin": 16.0,
+        "funcion": "recompensa",
+        "familia": "vfx-tracking",
+        "visual": "Destello único y panel de cristal dorado JDT TECHNOLOGICS que gira en 3D, con Automatización de procesos"
+      },
+      {
+        "inicio": 16.0,
+        "fin": 17.9,
+        "funcion": "demostracion",
+        "familia": "motion-graphics",
+        "visual": "HOJA y SISTEMA unidos por un engranaje dorado; las fichas viajan solas"
+      },
+      {
+        "inicio": 17.9,
+        "fin": 19.54,
+        "funcion": "payoff",
+        "familia": "motion-graphics",
+        "visual": "Reporte grande con filas que se llenan solas y el sello LISTO ANTES DE LAS 5:00; la cuenta se detiene en 0:07"
+      },
+      {
+        "inicio": 19.54,
+        "fin": 21.5,
+        "funcion": "cierre",
+        "familia": "motion-graphics",
+        "visual": "Logo JDT y GUÁRDALO PARA TU VIERNES sobre fondo limpio"
+      },
+      {
+        "inicio": 21.5,
+        "fin": 23.95,
+        "funcion": "cierre",
+        "familia": "motion-graphics",
+        "visual": "Hablemos de tu proyecto y @technologicsjdt, pausa final tranquila"
+      }
+    ]
+  },
+  "validacion": "corregido: glitch propio sin lavanda, tarjeta de reporte visible desde t=0, sello LISTO más largo, fichas del flujo en carriles, subtítulo para el beat de JDT, gota de cristal reducida, cursor fuera del texto, línea de contacto en el cierre"
+}

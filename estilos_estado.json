@@ -1,14 +1,6 @@
 {
   "historial": [
     {
-      "fecha": "2026-11-22T03:09:22",
-      "video": "tipografia-cinetica",
-      "apoyo": "pantalla-dividida-dinamica",
-      "gancho": "pregunta-incomoda",
-      "ritmo": "mixto",
-      "banner": "editorial"
-    },
-    {
       "fecha": "2026-11-22T06:09:26",
       "video": "microdocumental-cinematico",
       "apoyo": "motion-modular",
@@ -319,6 +311,14 @@
       "gancho": "confesion",
       "ritmo": "contemplativo",
       "banner": "terminal-ui"
+    },
+    {
+      "fecha": "2026-12-09T05:06:24",
+      "video": "vidrio-liquido",
+      "apoyo": "motion-modular",
+      "gancho": "cuenta-regresiva",
+      "ritmo": "mixto",
+      "banner": "neobrutal"
     }
   ]
 }

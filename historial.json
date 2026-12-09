@@ -673,5 +673,15 @@
     "url": "jdt:web-que-no-aparece",
     "titulo": "Tu web invisible, clientes perdidos",
     "fecha": "2026-12-08T23:06:58.041375+00:00"
+  },
+  {
+    "url": "jdt:integrar-sin-copiar-y-pegar",
+    "titulo": "Pasar datos de una herramienta a otra a mano cada día (v2)",
+    "fecha": "2026-12-09T10:13:14.663873+00:00"
+  },
+  {
+    "url": "jdt:portal-de-clientes",
+    "titulo": "Clientes que preguntan dónde va su pedido: 3 pasos",
+    "fecha": "2026-12-09T10:13:14.725720+00:00"
   }
 ]
