@@ -1,0 +1,80 @@
+{
+  "concepto": "Transición de caos Excel a precisión en la nube",
+  "escenas": [
+    {
+      "frases": [
+        "¿Vendes más",
+        "de lo que",
+        "*tienes* en stock?"
+      ],
+      "tipo": "palabras",
+      "voz": "¿Vendes más de lo que tienes en stock hoy mismo?",
+      "duracion": 3.187
+    },
+    {
+      "look": "amarillo",
+      "palabras": [
+        "ERRORES",
+        "EXCEL",
+        "DINERO"
+      ],
+      "tipo": "marquesina",
+      "transicion": "desliza-izq",
+      "voz": "Los errores manuales te hacen perder dinero todos los días.",
+      "duracion": 3.601
+    },
+    {
+      "lineas": [
+        "> conectar nube",
+        "sincronizado"
+      ],
+      "tipo": "terminal",
+      "titulo": "inventario@jdt",
+      "transicion": "zoom",
+      "voz": "JDT conecta de una vez todo tu inventario a la nube segura.",
+      "duracion": 4.393
+    },
+    {
+      "elementos": [
+        {
+          "color": "azul",
+          "el": "icono",
+          "mueve": "flota",
+          "nombre": "nube",
+          "tam": 32,
+          "x": 50,
+          "y": 45
+        },
+        {
+          "color": "blanco",
+          "el": "texto",
+          "tam": "m",
+          "texto": "Acceso móvil sin filas",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "texto": "Control *total*",
+      "tipo": "libre",
+      "transicion": "fundido",
+      "voz": "Accede rápido desde el celular y evita faltantes molestos.",
+      "duracion": 3.825
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "transicion": "barrido",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "Problema-Solución",
+  "produccion": "look:amarillo",
+  "salida": "videos/2026-12-09-0536-digitaliza-inventario-con-ia.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-09-0536-digitaliza-inventario-con-ia.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

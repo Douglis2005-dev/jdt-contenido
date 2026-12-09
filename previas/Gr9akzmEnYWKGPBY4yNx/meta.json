@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-09-0536-digitaliza-inventario-con-ia",
+  "video": "videos/2026-12-09-0536-digitaliza-inventario-con-ia.mp4",
+  "guion": "videos/2026-12-09-0536-digitaliza-inventario-con-ia.json",
+  "banner": "banners/2026-12-09-0536-digitaliza-inventario-con-ia.png",
+  "audio": "videos/2026-12-09-0536-digitaliza-inventario-con-ia.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "cromo-dorado",
+  "duracion_s": 18.66,
+  "archivos": [
+    "banners/2026-12-09-0536-digitaliza-inventario-con-ia.caption.txt",
+    "banners/2026-12-09-0536-digitaliza-inventario-con-ia.json",
+    "banners/2026-12-09-0536-digitaliza-inventario-con-ia.png",
+    "borradores/2026-12-09-0536-digitaliza-inventario-con-ia.md",
+    "videos/2026-12-09-0536-digitaliza-inventario-con-ia.caption.txt",
+    "videos/2026-12-09-0536-digitaliza-inventario-con-ia.json",
+    "videos/2026-12-09-0536-digitaliza-inventario-con-ia.mp3",
+    "videos/2026-12-09-0536-digitaliza-inventario-con-ia.mp4"
+  ],
+  "propuesta": "Gr9akzmEnYWKGPBY4yNx"
+}
