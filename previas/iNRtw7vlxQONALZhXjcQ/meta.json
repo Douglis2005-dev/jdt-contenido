@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-09-1728-portal-facturas-proveedores",
+  "video": "videos/2026-12-09-1728-portal-facturas-proveedores.mp4",
+  "guion": "videos/2026-12-09-1728-portal-facturas-proveedores.json",
+  "banner": "banners/2026-12-09-1728-portal-facturas-proveedores.png",
+  "audio": "videos/2026-12-09-1728-portal-facturas-proveedores.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "bento",
+  "duracion_s": 19.25,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 19.25 s, 148 palabras/min, 2 pausas (la mayor 0.4 s), tono variacion 3.43 st, mediana 203 Hz.\n- Lo que se oye coincide 81% con el guion. Transcripcion: «sigue buscando facturas a mano y perdiendo plata cada dila, eso ya pasó y te cuesta, visualizabentas, esto es real sin abrir hojas lentas, control total, automátizato, inventario y deja que el software trabaje por ti rí, hablemos de tu proyecto.»\n- Escenas: 1) notificaciones/oscuro/acerca 6.43 s — Sin control, Cuentas ciegas, Facturas a mano, ¡Perdiendo plata!, papel; 2) contador/amarillo/latido 4.82 s — Control *total* y sin enredos, desliza-arriba, sistema, 1 solo; 3) terminal/azul/empuja 4.75 s — > stock sincronizado, > ventas al día, sistema@jdt, giro; 4) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto, fundido\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-09-1728-portal-facturas-proveedores.hoja.jpg",
+    "coincide_con_guion": 0.81,
+    "audio": {
+      "duracion_s": 19.25,
+      "palabras_por_min": 148,
+      "pausas": 2,
+      "pausa_mas_larga_s": 0.4,
+      "tono": {
+        "mediana_hz": 203,
+        "variacion_st": 3.43,
+        "rango_st": 8.51
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-09-1728-portal-facturas-proveedores.caption.txt",
+    "banners/2026-12-09-1728-portal-facturas-proveedores.json",
+    "banners/2026-12-09-1728-portal-facturas-proveedores.png",
+    "borradores/2026-12-09-1728-portal-facturas-proveedores.hoja.jpg",
+    "borradores/2026-12-09-1728-portal-facturas-proveedores.informe.json",
+    "borradores/2026-12-09-1728-portal-facturas-proveedores.informe.md",
+    "borradores/2026-12-09-1728-portal-facturas-proveedores.md",
+    "videos/2026-12-09-1728-portal-facturas-proveedores.caption.txt",
+    "videos/2026-12-09-1728-portal-facturas-proveedores.json",
+    "videos/2026-12-09-1728-portal-facturas-proveedores.mp3",
+    "videos/2026-12-09-1728-portal-facturas-proveedores.mp4"
+  ],
+  "propuesta": "iNRtw7vlxQONALZhXjcQ"
+}

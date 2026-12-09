@@ -1,0 +1,64 @@
+{
+  "concepto": "Control de inventario y ventas con software a medida",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "detalles": [
+        "Sin control",
+        "Cuentas ciegas"
+      ],
+      "etiquetas": [
+        "Facturas a mano",
+        "¡Perdiendo plata!"
+      ],
+      "iconos": [
+        "papeles",
+        "alerta"
+      ],
+      "tipo": "notificaciones",
+      "transicion": "zoom",
+      "voz": "¿Sigues buscando facturas a mano y perdiendo plata cada día? ¡Eso ya pasó y te cuesta!",
+      "duracion": 6.376
+    },
+    {
+      "camara": "latido",
+      "etiqueta": "Control *total* y sin enredos",
+      "look": "amarillo",
+      "tipo": "contador",
+      "transicion": "desliza-arriba",
+      "unidad": "sistema",
+      "valor": "1 solo",
+      "voz": "Visualiza ventas y stock real sin abrir hojas lentas. ¡Control total!",
+      "duracion": 4.77
+    },
+    {
+      "camara": "empuja",
+      "lineas": [
+        "> stock sincronizado",
+        "> ventas al día"
+      ],
+      "look": "azul",
+      "tipo": "terminal",
+      "titulo": "sistema@jdt",
+      "transicion": "giro",
+      "voz": "Automatiza tu inventario y deja que el software trabaje por ti.",
+      "duracion": 4.702
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "transicion": "fundido",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "dinamico",
+  "produccion": "Look amarillo con transiciones de zoom y camara dinamica",
+  "salida": "videos/2026-12-09-1728-portal-facturas-proveedores.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-09-1728-portal-facturas-proveedores.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
