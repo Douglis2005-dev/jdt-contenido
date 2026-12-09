@@ -1,0 +1,109 @@
+{
+  "concepto": "Sincronización de stock con dinamismo visual",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "frases": [
+        "Papel viejo,",
+        "pérdida",
+        "segura."
+      ],
+      "fx": [
+        "vibra"
+      ],
+      "look": "amarillo",
+      "tipo": "palabras",
+      "transicion": "desliza-izq",
+      "voz": "Anotar stock en papel frena tu negocio hoy mismo y te hace perder clientes valiosos.",
+      "duracion": 5.882
+    },
+    {
+      "frases": [
+        "Stock",
+        "en vivo",
+        "sin *retrasos*"
+      ],
+      "tipo": "palabras",
+      "transicion": "barrido",
+      "voz": "Usa una plataforma que conecta tu tienda física y virtual al instante.",
+      "duracion": 4.438
+    },
+    {
+      "camara": "paneo",
+      "elementos": [
+        {
+          "alto": 40,
+          "ancho": 60,
+          "color": "borde",
+          "el": "forma",
+          "forma": "rect",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "el": "icono",
+          "mueve": "gira",
+          "nombre": "crecimiento",
+          "tam": 28,
+          "x": 35,
+          "y": 45
+        },
+        {
+          "el": "icono",
+          "nombre": "grafica",
+          "tam": 28,
+          "x": 65,
+          "y": 45
+        },
+        {
+          "color": "blanco",
+          "el": "texto",
+          "tam": "m",
+          "texto": "Datos *claros*",
+          "x": 50,
+          "y": 75
+        }
+      ],
+      "fx": [
+        "pulso",
+        "destello"
+      ],
+      "look": "amarillo",
+      "texto": "Cero *fugas*",
+      "tipo": "libre",
+      "transicion": "zoom",
+      "voz": "Visualiza datos muy claros para todo tu equipo de trabajo.",
+      "duracion": 3.83
+    },
+    {
+      "camara": "aleja",
+      "fx": [
+        "grano"
+      ],
+      "lineas": [
+        "> syncing",
+        "ok: cero faltantes"
+      ],
+      "tipo": "terminal",
+      "titulo": "stock@jdt",
+      "transicion": "fundido",
+      "voz": "Controla niveles exactos hoy mismo sin complicaciones.",
+      "duracion": 3.692
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "problema-solucion",
+  "produccion": "look:amarillo",
+  "salida": "videos/2026-12-09-0127-inventario-digital-ia-movil.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-09-0127-inventario-digital-ia-movil.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

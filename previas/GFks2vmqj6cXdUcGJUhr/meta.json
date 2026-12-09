@@ -1,0 +1,25 @@
+{
+  "base": "2026-12-09-0127-inventario-digital-ia-movil",
+  "video": "videos/2026-12-09-0127-inventario-digital-ia-movil.mp4",
+  "guion": "videos/2026-12-09-0127-inventario-digital-ia-movil.json",
+  "banner": "banners/2026-12-09-0127-inventario-digital-ia-movil.png",
+  "audio": "videos/2026-12-09-0127-inventario-digital-ia-movil.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "tipografia-gigante",
+  "duracion_s": 21.49,
+  "archivos": [
+    "banners/2026-12-09-0127-inventario-digital-ia-movil.caption.txt",
+    "banners/2026-12-09-0127-inventario-digital-ia-movil.json",
+    "banners/2026-12-09-0127-inventario-digital-ia-movil.png",
+    "borradores/2026-12-09-0127-inventario-digital-ia-movil.md",
+    "videos/2026-12-09-0127-inventario-digital-ia-movil.caption.txt",
+    "videos/2026-12-09-0127-inventario-digital-ia-movil.json",
+    "videos/2026-12-09-0127-inventario-digital-ia-movil.mp3",
+    "videos/2026-12-09-0127-inventario-digital-ia-movil.mp4"
+  ],
+  "propuesta": "GFks2vmqj6cXdUcGJUhr"
+}
