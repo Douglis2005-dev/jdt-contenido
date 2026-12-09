@@ -75,6 +75,7 @@ jobs:
           set +e
           [ -f /tmp/out/ok ] || exit 0
           python -m pip install --quiet -r oficina/requirements.txt > /tmp/out/muestra_error.txt 2>&1
+          python -m pip install --quiet faster-whisper >> /tmp/out/muestra_error.txt 2>&1 || true     # opcional: transcripción para el informe
           python -c "import os; open('/tmp/muestra.json','w',encoding='utf-8').write(os.environ['MUESTRA'])"
           python oficina_render.py /tmp/muestra.json --previa /tmp/out/muestra --sin-voz-elevenlabs > /tmp/out/muestra.json 2> /tmp/out/muestra_error.txt
           if [ $? = 0 ] && [ -f /tmp/out/muestra/meta.json ]; then rm -f /tmp/out/muestra_error.txt; else rm -rf /tmp/out/muestra; fi

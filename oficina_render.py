@@ -304,6 +304,13 @@ def archivos_de(base: str) -> list[Path]:
 def guardar_previa(p: dict, destino: Path, permitir_elevenlabs: bool) -> dict:
     """Renderiza sin registrar nada y deja los archivos en destino/ (videos/, banners/, borradores/) con meta.json."""
     r = renderizar(p, permitir_elevenlabs, registrar_estado=False)
+    try:                                                # lo que los agentes no pueden ver ni oir, en datos y texto (nunca rompe la previa)
+        import inspeccion
+        inf = inspeccion.escribir(r["base"])
+        r["informe"] = {k: inf.get(k) for k in ("resumen", "graves", "avisos", "hoja", "coincide_con_guion")}
+        r["informe"]["audio"] = {k: (inf.get("audio") or {}).get(k) for k in ("duracion_s", "palabras_por_min", "pausas", "pausa_mas_larga_s", "tono")}
+    except Exception as err:                            # noqa: BLE001
+        print(f"AVISO: no se pudo generar el informe de inspeccion ({err}).", file=sys.stderr)
     destino.mkdir(parents=True, exist_ok=True)
     copiados = []
     for f in archivos_de(r["base"]):
