@@ -1,0 +1,132 @@
+{
+  "concepto": "IA + revision humana = cero errores de inventario",
+  "escenas": [
+    {
+      "lineas": [
+        "> error de sku",
+        "stock desajustado"
+      ],
+      "look": "amarillo",
+      "tipo": "terminal",
+      "voz": "Cuando la IA falla, tu negocio pierde dinero de inmediato.",
+      "duracion": 4.367
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "entra": "aparece",
+          "nombre": "alerta",
+          "tam": 26,
+          "x": 30,
+          "y": 45
+        },
+        {
+          "color": "dorado",
+          "el": "texto",
+          "mueve": "late",
+          "tam": "m",
+          "texto": "Costo alto",
+          "x": 70,
+          "y": 55
+        },
+        {
+          "alto": 12,
+          "ancho": 40,
+          "color": "borde",
+          "el": "forma",
+          "forma": "pildora",
+          "x": 50,
+          "y": 75
+        }
+      ],
+      "look": "azul",
+      "tipo": "libre",
+      "transicion": "zoom",
+      "voz": "Sin un filtro humano adecuado, tus costos se disparan.",
+      "duracion": 3.457
+    },
+    {
+      "elementos": [
+        {
+          "color": "blanco",
+          "el": "texto",
+          "mueve": "gira",
+          "tam": "m",
+          "texto": "IA + HUMANO",
+          "x": 30,
+          "y": 40
+        },
+        {
+          "color": "dorado",
+          "el": "icono",
+          "entra": "sube",
+          "nombre": "check",
+          "tam": 28,
+          "x": 70,
+          "y": 40
+        },
+        {
+          "a": [
+            80,
+            60
+          ],
+          "el": "linea",
+          "estilo": "punteada",
+          "pulso": true,
+          "x": 20,
+          "y": 60
+        }
+      ],
+      "look": "amarillo",
+      "tipo": "libre",
+      "transicion": "desliza-izq",
+      "voz": "Por eso la IA procesa y tu equipo aprueba lo critico.",
+      "duracion": 4.27
+    },
+    {
+      "elementos": [
+        {
+          "color": "blanco",
+          "el": "icono",
+          "mueve": "orbita",
+          "nombre": "escudo",
+          "tam": 32,
+          "x": 50,
+          "y": 45
+        },
+        {
+          "el": "tarjeta",
+          "icono": "caja",
+          "texto": "Stock validado",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "fx": [
+        "glitch"
+      ],
+      "look": "azul",
+      "tipo": "libre",
+      "transicion": "fundido",
+      "voz": "Logras pedidos exactos y entregas siempre a tiempo.",
+      "duracion": 3.448
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "Problem-Solution-CTA",
+  "produccion": "Estetica tecnologica con look amarillo y azul, transiciones rapidas.",
+  "salida": "videos/2026-12-08-2331-automatiza-revision-ia.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-08-2331-automatiza-revision-ia.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
