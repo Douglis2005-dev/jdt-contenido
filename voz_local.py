@@ -27,16 +27,13 @@ from pathlib import Path
 
 CARPETA = Path(__file__).resolve().parent
 MODELO = CARPETA / "recursos" / "voz" / "es_MX-claude-high.onnx"
-PAUSA, ENTRADA, COLA = 0.15, 0.2, 0.6       # silencio optimizado entre escenas, inicio y final para mayor fluidez
-# Una pregunta o una exclamación respiran un poco más que un punto: el ritmo parejo es lo que más suena a robot.
-PAUSA_EXTRA = {"?": 0.14, "!": 0.10, "…": 0.16}
-# Cadena de audio para quitar lo «seco» del TTS: corta graves sucios, baja lo opaco (≈250 Hz), da presencia
-# a la voz (≈3.5 kHz), comprime suave y le pone una sala muy corta (sin eco audible) antes de normalizar.
-FILTROS_VOZ = ("highpass=f=80,"
-               "equalizer=f=200:t=q:w=1.0:g=-2.0,"
-               "equalizer=f=4000:t=q:w=1.2:g=2.0,"
-               "acompressor=threshold=-18dB:ratio=2.0:attack=10:release=100:makeup=1.2,"
-               "aecho=0.85:0.5:23|41:0.07|0.04,"
+PAUSA, ENTRADA, COLA = 0.12, 0.15, 0.5       # silencios optimizados para mayor fluidez y naturalidad
+PAUSA_EXTRA = {"?": 0.12, "!": 0.08, "…": 0.14}
+# Cadena de audio mejorada para mayor naturalidad y claridad sin eco artificial
+FILTROS_VOZ = ("highpass=f=90,"
+               "equalizer=f=220:t=q:w=1.0:g=-1.5,"
+               "equalizer=f=3500:t=q:w=1.2:g=2.5,"
+               "acompressor=threshold=-16dB:ratio=2.5:attack=5:release=80:makeup=1.5,"
                "loudnorm=I=-16:TP=-1.5:LRA=9")
 MIN_ESCENA, MIN_CIERRE = 2.4, 3.2           # una escena no dura menos que esto
 
@@ -101,8 +98,8 @@ def pausa_tras(texto: str) -> float:
 
 
 def inferencia_modelo() -> dict:
-    """Los valores con que se entrenó la voz (en su .onnx.json): son los que menos suenan a robot."""
-    base = {"noise_scale": 0.6, "length_scale": 1.1, "noise_w": 0.7}
+    """Parámetros ajustados de síntesis para un balance óptimo de expresividad y claridad humana."""
+    base = {"noise_scale": 0.55, "length_scale": 1.05, "noise_w": 0.8}
     try:
         datos = json.loads(MODELO.with_suffix(".onnx.json").read_text(encoding="utf-8")).get("inference") or {}
         base.update({k: float(v) for k, v in datos.items() if k in base})
