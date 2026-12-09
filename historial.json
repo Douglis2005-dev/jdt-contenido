@@ -733,5 +733,15 @@
     "url": "jdt:proveedores-sin-portal",
     "titulo": "Proveedores que mandan facturas por correo y nadie sabe cuál está aprobada",
     "fecha": "2026-12-09T20:04:10.276570+00:00"
+  },
+  {
+    "url": "jdt:proveedores-sin-portal",
+    "titulo": "¿Aún gestionas facturas de proveedores por correo? Descubre cómo un portal a medida elimina la incertidumbre",
+    "fecha": "2026-12-09T22:38:58.909438+00:00"
+  },
+  {
+    "url": "jdt:inventario-en-una-libreta",
+    "titulo": "El inventario vive en una libreta o en la cabeza de una persona",
+    "fecha": "2026-12-09T22:38:58.962784+00:00"
   }
 ]
