@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-10-1412-analizamos-desarrollamos-entregamos",
+  "video": "videos/2026-12-10-1412-analizamos-desarrollamos-entregamos.mp4",
+  "guion": "videos/2026-12-10-1412-analizamos-desarrollamos-entregamos.json",
+  "banner": "banners/2026-12-10-1412-analizamos-desarrollamos-entregamos.png",
+  "audio": "videos/2026-12-10-1412-analizamos-desarrollamos-entregamos.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "editorial",
+  "duracion_s": 16.97,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 16.97 s, 163 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.75 st, mediana 193 Hz.\n- Lo que se oye coincide 88% con el guion. Transcripcion: «deja de tirar horas a la basura en procesos manuales, automátiza y recupera el control de tu operación diaria, el sistema se encarga de lo pesado mientras tú descansas, si erramas ventas y descuidar tu negocio, habremos de tu proyecto o in mismo.»\n- Escenas: 1) reloj/oscuro/acerca 3.45 s — Horas, Papeleo, Errores, Retrasos, 1 solo clic, zoom; 2) contador/amarillo/aleja 3.9 s — El software *trabaja* por ti, desliza-izq, sistema, 24/7; 3) terminal/azul 3.51 s — > optimizando stock, proceso completado, destello, sistema@automatiza; 4) libre/oscuro 2.86 s — icono, late, reloj, forma, anillo, texto; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-10-1412-analizamos-desarrollamos-entregamos.hoja.jpg",
+    "coincide_con_guion": 0.88,
+    "audio": {
+      "duracion_s": 16.97,
+      "palabras_por_min": 163,
+      "pausas": 0,
+      "pausa_mas_larga_s": 0.0,
+      "tono": {
+        "mediana_hz": 193,
+        "variacion_st": 2.75,
+        "rango_st": 7.23
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-10-1412-analizamos-desarrollamos-entregamos.caption.txt",
+    "banners/2026-12-10-1412-analizamos-desarrollamos-entregamos.json",
+    "banners/2026-12-10-1412-analizamos-desarrollamos-entregamos.png",
+    "borradores/2026-12-10-1412-analizamos-desarrollamos-entregamos.hoja.jpg",
+    "borradores/2026-12-10-1412-analizamos-desarrollamos-entregamos.informe.json",
+    "borradores/2026-12-10-1412-analizamos-desarrollamos-entregamos.informe.md",
+    "borradores/2026-12-10-1412-analizamos-desarrollamos-entregamos.md",
+    "videos/2026-12-10-1412-analizamos-desarrollamos-entregamos.caption.txt",
+    "videos/2026-12-10-1412-analizamos-desarrollamos-entregamos.json",
+    "videos/2026-12-10-1412-analizamos-desarrollamos-entregamos.mp4",
+    "videos/2026-12-10-1412-analizamos-desarrollamos-entregamos.wav"
+  ],
+  "propuesta": "ggPwgOPQAsngCNRYkYsR"
+}
