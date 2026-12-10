@@ -1,0 +1,102 @@
+{
+  "base": "2026-12-10-0939-app-pedidos-whatsapp-proceso",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "contador",
+      "look": "amarillo",
+      "camara": "latido",
+      "voz": "Tu inventario miente, pierdes dinero cada día sin saberlo.",
+      "palabras": 9,
+      "textos": [
+        "Sin que *nadie* se desvele",
+        "zoom",
+        "atención",
+        "24/7"
+      ],
+      "dur_s": 4.33
+    },
+    {
+      "n": 2,
+      "tipo": "palabras",
+      "look": "azul",
+      "camara": "empuja",
+      "voz": "Cada error es una fuga en tu caja.",
+      "palabras": 8,
+      "textos": [
+        "STOCK",
+        "FALSO",
+        "*MUERTE*"
+      ],
+      "dur_s": 2.64
+    },
+    {
+      "n": 3,
+      "tipo": "terminal",
+      "look": "azul",
+      "camara": "paneo",
+      "voz": "Controla cada insumo al instante, datos claros en tu pantalla.",
+      "palabras": 10,
+      "textos": [
+        "> revisando stock...",
+        "> datos precisos",
+        "stock@control",
+        "desliza-izq"
+      ],
+      "dur_s": 4.57
+    },
+    {
+      "n": 4,
+      "tipo": "marquesina",
+      "look": "azul",
+      "camara": "",
+      "voz": "Ordena tu operación, elimina pérdidas y gana eficiencia.",
+      "palabras": 8,
+      "textos": [
+        "ORDENA",
+        "EFICIENCIA",
+        "GANANCIA"
+      ],
+      "dur_s": 3.96
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-10-0939-app-pedidos-whatsapp-proceso.hoja.jpg",
+  "transcripcion": "Puy inventario miente, pierdes dinero cada dila sin saberlo, cada error es una fútbol a la en tu caja, controla cada insumo al instante, datos claros en tu pantalla, por de una operación, elimina perdidas tican a eficiencia, ablemos de tu proyecto.",
+  "coincide_con_guion": 0.79,
+  "audio": {
+    "duracion_s": 18.75,
+    "habla_s": 16.5,
+    "inicio_habla_s": 0.14,
+    "pausas": 2,
+    "pausa_mas_larga_s": 0.46,
+    "tono": {
+      "mediana_hz": 189,
+      "variacion_st": 3.03,
+      "rango_st": 8.58
+    },
+    "silencio_total": false,
+    "palabras_por_min": 142
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-10-0939-app-pedidos-whatsapp-proceso.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 18.75 s, 142 palabras/min, 2 pausas (la mayor 0.46 s), tono variacion 3.03 st, mediana 189 Hz.\n- Lo que se oye coincide 79% con el guion. Transcripcion: «Puy inventario miente, pierdes dinero cada dila sin saberlo, cada error es una fútbol a la en tu caja, controla cada insumo al instante, datos claros en tu pantalla, por de una operación, elimina perdidas tican a eficiencia, ablemos de tu proyecto.»\n- Escenas: 1) contador/amarillo/latido 4.33 s — Sin que *nadie* se desvele, zoom, atención, 24/7; 2) palabras/azul/empuja 2.64 s — STOCK, FALSO, *MUERTE*; 3) terminal/azul/paneo 4.57 s — > revisando stock..., > datos precisos, stock@control, desliza-izq; 4) marquesina/azul 3.96 s — ORDENA, EFICIENCIA, GANANCIA; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

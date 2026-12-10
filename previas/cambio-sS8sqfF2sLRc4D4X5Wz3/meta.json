@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-10-0939-app-pedidos-whatsapp-proceso",
+  "video": "videos/2026-12-10-0939-app-pedidos-whatsapp-proceso.mp4",
+  "guion": "videos/2026-12-10-0939-app-pedidos-whatsapp-proceso.json",
+  "banner": "banners/2026-12-10-0939-app-pedidos-whatsapp-proceso.png",
+  "audio": "videos/2026-12-10-0939-app-pedidos-whatsapp-proceso.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "amarillo-total",
+  "duracion_s": 18.75,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 18.75 s, 142 palabras/min, 2 pausas (la mayor 0.46 s), tono variacion 3.03 st, mediana 189 Hz.\n- Lo que se oye coincide 79% con el guion. Transcripcion: «Puy inventario miente, pierdes dinero cada dila sin saberlo, cada error es una fútbol a la en tu caja, controla cada insumo al instante, datos claros en tu pantalla, por de una operación, elimina perdidas tican a eficiencia, ablemos de tu proyecto.»\n- Escenas: 1) contador/amarillo/latido 4.33 s — Sin que *nadie* se desvele, zoom, atención, 24/7; 2) palabras/azul/empuja 2.64 s — STOCK, FALSO, *MUERTE*; 3) terminal/azul/paneo 4.57 s — > revisando stock..., > datos precisos, stock@control, desliza-izq; 4) marquesina/azul 3.96 s — ORDENA, EFICIENCIA, GANANCIA; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-10-0939-app-pedidos-whatsapp-proceso.hoja.jpg",
+    "coincide_con_guion": 0.79,
+    "audio": {
+      "duracion_s": 18.75,
+      "palabras_por_min": 142,
+      "pausas": 2,
+      "pausa_mas_larga_s": 0.46,
+      "tono": {
+        "mediana_hz": 189,
+        "variacion_st": 3.03,
+        "rango_st": 8.58
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-10-0939-app-pedidos-whatsapp-proceso.caption.txt",
+    "banners/2026-12-10-0939-app-pedidos-whatsapp-proceso.json",
+    "banners/2026-12-10-0939-app-pedidos-whatsapp-proceso.png",
+    "borradores/2026-12-10-0939-app-pedidos-whatsapp-proceso.hoja.jpg",
+    "borradores/2026-12-10-0939-app-pedidos-whatsapp-proceso.informe.json",
+    "borradores/2026-12-10-0939-app-pedidos-whatsapp-proceso.informe.md",
+    "borradores/2026-12-10-0939-app-pedidos-whatsapp-proceso.md",
+    "videos/2026-12-10-0939-app-pedidos-whatsapp-proceso.caption.txt",
+    "videos/2026-12-10-0939-app-pedidos-whatsapp-proceso.json",
+    "videos/2026-12-10-0939-app-pedidos-whatsapp-proceso.mp4",
+    "videos/2026-12-10-0939-app-pedidos-whatsapp-proceso.wav"
+  ],
+  "propuesta": "cambio-sS8sqfF2sLRc4D4X5Wz3"
+}
