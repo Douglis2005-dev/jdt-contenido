@@ -783,5 +783,15 @@
     "url": "jdt:pedidos-por-whatsapp",
     "titulo": "Pedidos y pagos que se pierden entre mensajes de WhatsApp",
     "fecha": "2026-12-10T19:19:36.154154+00:00"
+  },
+  {
+    "url": "jdt:pedidos-por-whatsapp",
+    "titulo": "¿Tu app pierde pedidos por WhatsApp? Aprende de la vulnerabilidad de GitHub Sponsors y protege tus transacciones",
+    "fecha": "2026-12-10T19:31:21.446472+00:00"
+  },
+  {
+    "url": "jdt:como-trabaja-jdt",
+    "titulo": "Analizamos, desarrollamos, entregamos: así se construye tu sistema",
+    "fecha": "2026-12-10T19:31:21.503853+00:00"
   }
 ]
