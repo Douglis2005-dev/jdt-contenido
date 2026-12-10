@@ -27,14 +27,14 @@ from pathlib import Path
 
 CARPETA = Path(__file__).resolve().parent
 MODELO = CARPETA / "recursos" / "voz" / "es_MX-claude-high.onnx"
-PAUSA, ENTRADA, COLA = 0.12, 0.15, 0.5       # silencios optimizados para mayor fluidez y naturalidad
+PAUSA, ENTRADA, COLA = 0.15, 0.10, 0.4       # silencios optimizados para mayor fluidez y naturalidad
 PAUSA_EXTRA = {"?": 0.12, "!": 0.08, "…": 0.14}
 # Cadena de audio mejorada para mayor naturalidad y claridad sin eco artificial
-FILTROS_VOZ = ("highpass=f=90,"
-               "equalizer=f=220:t=q:w=1.0:g=-1.5,"
-               "equalizer=f=3500:t=q:w=1.2:g=2.5,"
-               "acompressor=threshold=-16dB:ratio=2.5:attack=5:release=80:makeup=1.5,"
-               "loudnorm=I=-16:TP=-1.5:LRA=9")
+FILTROS_VOZ = ("highpass=f=85,"
+               "equalizer=f=180:t=q:w=1.2:g=-2.0,"
+               "equalizer=f=2500:t=q:w=1.1:g=3.5,"
+               "acompressor=threshold=-20dB:ratio=3.0:attack=5:release=100:makeup=2.0:level=true,"
+               "loudnorm=I=-16:TP=-1.5:LRA=11")
 MIN_ESCENA, MIN_CIERRE = 2.4, 3.2           # una escena no dura menos que esto
 
 # Como se LEE lo que en pantalla se escribe distinto (siglas, marca, anglicismos).
@@ -99,7 +99,7 @@ def pausa_tras(texto: str) -> float:
 
 def inferencia_modelo() -> dict:
     """Parámetros ajustados de síntesis para un balance óptimo de expresividad y claridad humana."""
-    base = {"noise_scale": 0.55, "length_scale": 1.05, "noise_w": 0.8}
+    base = {"noise_scale": 0.45, "length_scale": 1.12, "noise_w": 0.95}
     try:
         datos = json.loads(MODELO.with_suffix(".onnx.json").read_text(encoding="utf-8")).get("inference") or {}
         base.update({k: float(v) for k, v in datos.items() if k in base})
