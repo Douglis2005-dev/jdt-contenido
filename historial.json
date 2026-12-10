@@ -763,5 +763,15 @@
     "url": "jdt:gerencia-espera-el-informe",
     "titulo": "Gerencia espera el informe y nadie sabe qué cifra es la correcta",
     "fecha": "2026-12-10T12:20:34.867180+00:00"
+  },
+  {
+    "url": "jdt:como-trabaja-jdt",
+    "titulo": "Analizamos, desarrollamos, entregamos: así se construye tu sistema",
+    "fecha": "2026-12-10T19:18:41.408166+00:00"
+  },
+  {
+    "url": "jdt:datos-que-no-son-tuyos",
+    "titulo": "Tu información vive en la nube de otro y no puedes exportarla fácil",
+    "fecha": "2026-12-10T19:18:41.459185+00:00"
   }
 ]
