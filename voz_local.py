@@ -155,7 +155,7 @@ def configuracion(Config, velocidad: float):
 
 
 def decir(voz, config, texto: str) -> tuple[array, int]:
-    """Devuelve (muestras de 16 bits, frecuencia) de una frase, sin silencios largos en las puntas."""
+    """Devuelve (muestras de 16 bits, frecuencia) de una frase, sin silencios largos en las puntas, manejando reintentos o fallos."""
     buf = io.BytesIO()
     with wave.open(buf, "wb") as w:
         voz.synthesize_wav(texto, w, syn_config=config)

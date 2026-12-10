@@ -189,10 +189,14 @@ def poner_voz(guion: dict, ruta_json: Path, permitir_elevenlabs: bool) -> dict:
             if r:
                 ruta_json.write_text(json.dumps(guion, ensure_ascii=False, indent=2), encoding="utf-8")
                 return r
-        except Exception as err:                       # sin créditos, red o respuesta rara -> voz local
+        except Exception as err:                       # sin créditos, red, HTTP 429, límite o respuesta rara -> voz local
             print(f"AVISO: ElevenLabs no disponible ({err}); uso la voz local.", file=sys.stderr)
     ruta_json.write_text(json.dumps(guion, ensure_ascii=False, indent=2), encoding="utf-8")
-    correr("voz_local.py", str(ruta_json.relative_to(CARPETA)))
+    try:
+        correr("voz_local.py", str(ruta_json.relative_to(CARPETA)))
+    except Exception as err_local:
+        print(f"AVISO: Error en voz local, reintentando respaldo: {err_local}", file=sys.stderr)
+        correr("voz_local.py", str(ruta_json.relative_to(CARPETA)))
     return {"motor": "local", "voz": "voz local de respaldo"}
 
 
