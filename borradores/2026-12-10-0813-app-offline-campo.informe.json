@@ -1,0 +1,92 @@
+{
+  "base": "2026-12-10-0813-app-offline-campo",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "palabras",
+      "look": "azul",
+      "camara": "empuja",
+      "voz": "Olvídate de perseguir facturas puestas a mano que siempre se pierden.",
+      "palabras": 11,
+      "textos": [
+        "Facturas",
+        "en papel.",
+        "*Se pierden.*",
+        "desliza-izq"
+      ],
+      "dur_s": 4.5
+    },
+    {
+      "n": 2,
+      "tipo": "documento",
+      "look": "oscuro",
+      "camara": "acerca",
+      "voz": "Conviértela en cifras ordenadas que se mueven solas.",
+      "palabras": 8,
+      "textos": [
+        "Cliente",
+        "Monto",
+        "Estado",
+        "Base *actualizada*",
+        "barrido"
+      ],
+      "dur_s": 3.35
+    },
+    {
+      "n": 3,
+      "tipo": "terminal",
+      "look": "amarillo",
+      "camara": "",
+      "voz": "Tu inventario y caja se cuadran en tiempo real.",
+      "palabras": 9,
+      "textos": [
+        "> sincronizando",
+        "> stock OK",
+        "> venta cerrada",
+        "sistema@datos",
+        "zoom"
+      ],
+      "dur_s": 3.91
+    },
+    {
+      "n": 4,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto y demos el salto digital hoy mismo.",
+      "palabras": 11,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto",
+        "barrido"
+      ],
+      "dur_s": 4.54
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-10-0813-app-offline-campo.hoja.jpg",
+  "transcripcion": "Olvídate de perseguir facturas puestas a mano que siempre se pierden, convierte la en cifra sordenadas que se mueven solas, tu inventario y caja se cuadran en tiempo real, hablemos de tu proyecto y demos el salto digital o emismo.",
+  "coincide_con_guion": 0.87,
+  "audio": {
+    "duracion_s": 16.31,
+    "habla_s": 15.4,
+    "inicio_habla_s": 0.18,
+    "pausas": 2,
+    "pausa_mas_larga_s": 0.38,
+    "tono": {
+      "mediana_hz": 188,
+      "variacion_st": 2.86,
+      "rango_st": 7.84
+    },
+    "silencio_total": false,
+    "palabras_por_min": 152
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-10-0813-app-offline-campo.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 16.31 s, 152 palabras/min, 2 pausas (la mayor 0.38 s), tono variacion 2.86 st, mediana 188 Hz.\n- Lo que se oye coincide 87% con el guion. Transcripcion: «Olvídate de perseguir facturas puestas a mano que siempre se pierden, convierte la en cifra sordenadas que se mueven solas, tu inventario y caja se cuadran en tiempo real, hablemos de tu proyecto y demos el salto digital o emismo.»\n- Escenas: 1) palabras/azul/empuja 4.5 s — Facturas, en papel., *Se pierden.*, desliza-izq; 2) documento/oscuro/acerca 3.35 s — Cliente, Monto, Estado, Base *actualizada*, barrido; 3) terminal/amarillo 3.91 s — > sincronizando, > stock OK, > venta cerrada, sistema@datos, zoom; 4) cierre/oscuro 4.54 s — @technologicsjdt, Hablemos de tu proyecto, barrido\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
