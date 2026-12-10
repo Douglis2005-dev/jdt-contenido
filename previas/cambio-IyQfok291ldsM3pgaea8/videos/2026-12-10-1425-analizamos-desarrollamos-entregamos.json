@@ -1,0 +1,99 @@
+{
+  "concepto": "Tiempo ganado",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "etiquetas": [
+        "Horas",
+        "Papeleo",
+        "Errores",
+        "Retrasos"
+      ],
+      "texto": "1 solo clic",
+      "tipo": "reloj",
+      "transicion": "zoom",
+      "voz": "Deja de tirar horas a la basura en procesos manuales.",
+      "duracion": 3.325
+    },
+    {
+      "camara": "aleja",
+      "etiqueta": "El software *trabaja* por ti",
+      "look": "amarillo",
+      "tipo": "contador",
+      "transicion": "desliza-izq",
+      "unidad": "sistema",
+      "valor": "24/7",
+      "voz": "Automatiza y recupera el control de tu operación diaria.",
+      "duracion": 3.947
+    },
+    {
+      "lineas": [
+        "> optimizando stock",
+        "proceso completado"
+      ],
+      "look": "azul",
+      "tipo": "terminal",
+      "transicion": "destello",
+      "título": "sistema@automatiza",
+      "voz": "El sistema se encarga de lo pesado mientras tú descansas.",
+      "duracion": 3.442
+    },
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "mueve": "late",
+          "nombre": "reloj",
+          "tam": 32,
+          "x": 50,
+          "y": 45
+        },
+        {
+          "alto": 45,
+          "ancho": 45,
+          "color": "borde",
+          "el": "forma",
+          "forma": "anillo",
+          "x": 50,
+          "y": 45
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Más eficiencia",
+          "x": 50,
+          "y": 75
+        },
+        {
+          "color": "dorado",
+          "el": "icono",
+          "mueve": "flota",
+          "nombre": "chispa",
+          "tam": 14,
+          "x": 75,
+          "y": 25
+        }
+      ],
+      "tipo": "libre",
+      "transicion": "fundido",
+      "voz": "Cierra más ventas sin descuidar tu negocio.",
+      "duracion": 2.872
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "comparar",
+  "produccion": "Ritmo rápido y cortes secos con alto contraste.",
+  "salida": "videos/2026-12-10-1425-analizamos-desarrollamos-entregamos.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-10-1425-analizamos-desarrollamos-entregamos.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

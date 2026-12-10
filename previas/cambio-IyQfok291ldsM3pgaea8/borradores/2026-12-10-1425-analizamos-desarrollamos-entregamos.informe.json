@@ -1,0 +1,108 @@
+{
+  "base": "2026-12-10-1425-analizamos-desarrollamos-entregamos",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "reloj",
+      "look": "oscuro",
+      "camara": "acerca",
+      "voz": "Deja de tirar horas a la basura en procesos manuales.",
+      "palabras": 10,
+      "textos": [
+        "Horas",
+        "Papeleo",
+        "Errores",
+        "Retrasos",
+        "1 solo clic",
+        "zoom"
+      ],
+      "dur_s": 3.38
+    },
+    {
+      "n": 2,
+      "tipo": "contador",
+      "look": "amarillo",
+      "camara": "aleja",
+      "voz": "Automatiza y recupera el control de tu operación diaria.",
+      "palabras": 9,
+      "textos": [
+        "El software *trabaja* por ti",
+        "desliza-izq",
+        "sistema",
+        "24/7"
+      ],
+      "dur_s": 4.0
+    },
+    {
+      "n": 3,
+      "tipo": "terminal",
+      "look": "azul",
+      "camara": "",
+      "voz": "El sistema se encarga de lo pesado mientras tú descansas.",
+      "palabras": 10,
+      "textos": [
+        "> optimizando stock",
+        "proceso completado",
+        "destello",
+        "sistema@automatiza"
+      ],
+      "dur_s": 3.49
+    },
+    {
+      "n": 4,
+      "tipo": "libre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Cierra más ventas sin descuidar tu negocio.",
+      "palabras": 7,
+      "textos": [
+        "icono",
+        "late",
+        "reloj",
+        "forma",
+        "anillo",
+        "texto"
+      ],
+      "dur_s": 2.92
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "palabras": 6,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-10-1425-analizamos-desarrollamos-entregamos.hoja.jpg",
+  "transcripcion": "Deja de tirar horas a la basura en procesos manuales, automátiza y recupera el control de tu operación diaria. El sistema se encarga de lo pesado mientras tú descansas, si erramas ventas sin descuidar tu negocio. Hablemos de tu proyecto o y mismo.",
+  "coincide_con_guion": 0.93,
+  "audio": {
+    "duracion_s": 17.04,
+    "habla_s": 15.42,
+    "inicio_habla_s": 0.14,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "tono": {
+      "mediana_hz": 193,
+      "variacion_st": 2.85,
+      "rango_st": 6.97
+    },
+    "silencio_total": false,
+    "palabras_por_min": 163
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-10-1425-analizamos-desarrollamos-entregamos.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 17.04 s, 163 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.85 st, mediana 193 Hz.\n- Lo que se oye coincide 93% con el guion. Transcripcion: «Deja de tirar horas a la basura en procesos manuales, automátiza y recupera el control de tu operación diaria. El sistema se encarga de lo pesado mientras tú descansas, si erramas ventas sin descuidar tu negocio. Hablemos de tu proyecto o y mismo.»\n- Escenas: 1) reloj/oscuro/acerca 3.38 s — Horas, Papeleo, Errores, Retrasos, 1 solo clic, zoom; 2) contador/amarillo/aleja 4.0 s — El software *trabaja* por ti, desliza-izq, sistema, 24/7; 3) terminal/azul 3.49 s — > optimizando stock, proceso completado, destello, sistema@automatiza; 4) libre/oscuro 2.92 s — icono, late, reloj, forma, anillo, texto; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
