@@ -773,5 +773,25 @@
     "url": "jdt:datos-que-no-son-tuyos",
     "titulo": "Tu información vive en la nube de otro y no puedes exportarla fácil",
     "fecha": "2026-12-10T19:18:41.459185+00:00"
+  },
+  {
+    "url": "jdt:equipo-en-campo-sin-app",
+    "titulo": "¿Tu equipo en campo pierde tiempo sin señal? Descubre cómo una app offline evita errores y mejora la productividad",
+    "fecha": "2026-12-10T19:19:36.085742+00:00"
+  },
+  {
+    "url": "jdt:pedidos-por-whatsapp",
+    "titulo": "Pedidos y pagos que se pierden entre mensajes de WhatsApp",
+    "fecha": "2026-12-10T19:19:36.154154+00:00"
+  },
+  {
+    "url": "jdt:pedidos-por-whatsapp",
+    "titulo": "¿Tu app pierde pedidos por WhatsApp? Aprende de la vulnerabilidad de GitHub Sponsors y protege tus transacciones",
+    "fecha": "2026-12-10T19:31:21.446472+00:00"
+  },
+  {
+    "url": "jdt:como-trabaja-jdt",
+    "titulo": "Analizamos, desarrollamos, entregamos: así se construye tu sistema",
+    "fecha": "2026-12-10T19:31:21.503853+00:00"
   }
 ]

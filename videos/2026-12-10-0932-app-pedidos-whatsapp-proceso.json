@@ -1,0 +1,73 @@
+{
+  "concepto": "El inventario falso y la pérdida oculta en tu negocio",
+  "escenas": [
+    {
+      "camara": "latido",
+      "etiqueta": "Sin que *nadie* se desvele",
+      "fx": [
+        "destello"
+      ],
+      "look": "amarillo",
+      "tipo": "contador",
+      "transicion": "zoom",
+      "unidad": "atención",
+      "valor": "24/7",
+      "voz": "Tu inventario miente, pierdes dinero cada día sin saberlo.",
+      "duracion": 4.28
+    },
+    {
+      "camara": "empuja",
+      "frases": [
+        "STOCK",
+        "FALSO",
+        "*MUERTE*"
+      ],
+      "look": "azul",
+      "tipo": "palabras",
+      "voz": "Cada error es una fuga en tu caja.",
+      "duracion": 2.606
+    },
+    {
+      "camara": "paneo",
+      "fx": [
+        "escaneo"
+      ],
+      "lineas": [
+        "> revisando stock...",
+        " > datos precisos"
+      ],
+      "look": "azul",
+      "tipo": "terminal",
+      "titulo": "stock@control",
+      "transicion": "desliza-izq",
+      "voz": "Controla cada insumo al instante, datos claros en tu pantalla.",
+      "duracion": 4.414
+    },
+    {
+      "look": "azul",
+      "palabras": [
+        "ORDENA",
+        "EFICIENCIA",
+        "GANANCIA"
+      ],
+      "tipo": "marquesina",
+      "voz": "Ordena tu operación, elimina pérdidas y gana eficiencia.",
+      "duracion": 3.937
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "tipografia-cinetica",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-10-0932-app-pedidos-whatsapp-proceso.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 9 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-10-0932-app-pedidos-whatsapp-proceso.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
