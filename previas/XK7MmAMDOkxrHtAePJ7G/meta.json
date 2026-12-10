@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-10-0813-app-offline-campo",
+  "video": "videos/2026-12-10-0813-app-offline-campo.mp4",
+  "guion": "videos/2026-12-10-0813-app-offline-campo.json",
+  "banner": "banners/2026-12-10-0813-app-offline-campo.png",
+  "audio": "videos/2026-12-10-0813-app-offline-campo.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 16.31,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 16.31 s, 152 palabras/min, 2 pausas (la mayor 0.38 s), tono variacion 2.86 st, mediana 188 Hz.\n- Lo que se oye coincide 87% con el guion. Transcripcion: «Olvídate de perseguir facturas puestas a mano que siempre se pierden, convierte la en cifra sordenadas que se mueven solas, tu inventario y caja se cuadran en tiempo real, hablemos de tu proyecto y demos el salto digital o emismo.»\n- Escenas: 1) palabras/azul/empuja 4.5 s — Facturas, en papel., *Se pierden.*, desliza-izq; 2) documento/oscuro/acerca 3.35 s — Cliente, Monto, Estado, Base *actualizada*, barrido; 3) terminal/amarillo 3.91 s — > sincronizando, > stock OK, > venta cerrada, sistema@datos, zoom; 4) cierre/oscuro 4.54 s — @technologicsjdt, Hablemos de tu proyecto, barrido\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-10-0813-app-offline-campo.hoja.jpg",
+    "coincide_con_guion": 0.87,
+    "audio": {
+      "duracion_s": 16.31,
+      "palabras_por_min": 152,
+      "pausas": 2,
+      "pausa_mas_larga_s": 0.38,
+      "tono": {
+        "mediana_hz": 188,
+        "variacion_st": 2.86,
+        "rango_st": 7.84
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-10-0813-app-offline-campo.caption.txt",
+    "banners/2026-12-10-0813-app-offline-campo.json",
+    "banners/2026-12-10-0813-app-offline-campo.png",
+    "borradores/2026-12-10-0813-app-offline-campo.hoja.jpg",
+    "borradores/2026-12-10-0813-app-offline-campo.informe.json",
+    "borradores/2026-12-10-0813-app-offline-campo.informe.md",
+    "borradores/2026-12-10-0813-app-offline-campo.md",
+    "videos/2026-12-10-0813-app-offline-campo.caption.txt",
+    "videos/2026-12-10-0813-app-offline-campo.json",
+    "videos/2026-12-10-0813-app-offline-campo.mp3",
+    "videos/2026-12-10-0813-app-offline-campo.mp4"
+  ],
+  "propuesta": "XK7MmAMDOkxrHtAePJ7G"
+}
