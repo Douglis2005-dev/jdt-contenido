@@ -743,5 +743,15 @@
     "url": "jdt:inventario-en-una-libreta",
     "titulo": "El inventario vive en una libreta o en la cabeza de una persona",
     "fecha": "2026-12-09T22:38:58.962784+00:00"
+  },
+  {
+    "url": "jdt:integrar-sin-copiar-y-pegar",
+    "titulo": "Pasar datos de una herramienta a otra a mano cada día (v3)",
+    "fecha": "2026-12-10T10:12:13.058121+00:00"
+  },
+  {
+    "url": "jdt:catalogo-y-tienda-online",
+    "titulo": "Vender por catálogo en PDF cuando podrías tener tienda online",
+    "fecha": "2026-12-10T10:12:13.118611+00:00"
   }
 ]

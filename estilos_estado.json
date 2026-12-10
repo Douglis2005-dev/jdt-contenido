@@ -1,14 +1,6 @@
 {
   "historial": [
     {
-      "fecha": "2026-11-22T06:09:26",
-      "video": "microdocumental-cinematico",
-      "apoyo": "motion-modular",
-      "gancho": "nadie-te-cuenta",
-      "ritmo": "contemplativo",
-      "banner": "bento"
-    },
-    {
       "fecha": "2026-11-22T12:10:02",
       "video": "interfaz-en-movimiento",
       "apoyo": "datos-que-se-arman",
@@ -319,6 +311,14 @@
       "gancho": "cuenta-regresiva",
       "ritmo": "mixto",
       "banner": "neobrutal"
+    },
+    {
+      "fecha": "2026-12-10T05:06:23",
+      "video": "mascota-con-actitud",
+      "apoyo": "datos-que-se-arman",
+      "gancho": "pregunta-incomoda",
+      "ritmo": "rapido",
+      "banner": "tipografia-gigante"
     }
   ]
 }
