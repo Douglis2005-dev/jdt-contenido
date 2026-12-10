@@ -1,0 +1,77 @@
+{
+  "concepto": "Mapa de conexiones entre sistemas aislados",
+  "escenas": [
+    {
+      "centro": "Negocio",
+      "texto": "¿Sistemas aislados?",
+      "tipo": "conexion",
+      "voz": "¿Tus sistemas hablan idiomas distintos? Esa desconexión te cuesta plata y tiempo cada día.",
+      "duracion": 6.007
+    },
+    {
+      "camara": "empuja",
+      "elementos": [
+        {
+          "color": "blanco",
+          "el": "icono",
+          "mueve": "late",
+          "nombre": "red",
+          "tam": 34,
+          "x": 50,
+          "y": 45
+        }
+      ],
+      "look": "amarillo",
+      "texto": "Conexión total",
+      "tipo": "libre",
+      "transicion": "desliza-izq",
+      "voz": "Conecta cada punto clave de tu operación y haz que la información fluya sin trabas.",
+      "duracion": 5.345
+    },
+    {
+      "detalles": [
+        "Mesa 4",
+        "Actualizado"
+      ],
+      "etiquetas": [
+        "Venta POS",
+        "Stock actual"
+      ],
+      "iconos": [
+        "carrito",
+        "caja"
+      ],
+      "texto": "Tiempo real",
+      "tipo": "notificaciones",
+      "voz": "Cada evento se registra al instante.",
+      "duracion": 2.4
+    },
+    {
+      "etiqueta": "Cero fricción",
+      "look": "azul",
+      "texto": "1 solo flujo",
+      "tipo": "contador",
+      "transicion": "zoom",
+      "unidad": "flujo",
+      "valor": "1 solo",
+      "voz": "Un solo flujo operativo sin errores ni reprocesos manuales.",
+      "duracion": 4.088
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "transicion": "fundido",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "Explicativo dinámico",
+  "produccion": "Look azul profundo, transiciones rápidas y efectos de pulso energéticos",
+  "salida": "videos/2026-12-10-0511-app-offline-campo-productividad.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-10-0511-app-offline-campo-productividad.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
