@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "CONSEJO",
+  "icono": "reloj",
+  "puntos": [
+    "Define metas claras por sprint",
+    "Automatiza pruebas recurrentes",
+    "Reduce dependencias de terceros"
+  ],
+  "subtitulo": "Tu software actual no debería ralentizar tu crecimiento.",
+  "titulo": "¿Cada cambio pequeño se vuelve *una semana* de espera?",
+  "salida": "banners/2026-12-11-1811-hojas-de-calculo-dispersas.png",
+  "estilo": "bento"
+}
