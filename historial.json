@@ -813,5 +813,15 @@
     "url": "jdt:control-de-tus-datos",
     "titulo": "¿Quién controla los datos de tu negocio?",
     "fecha": "2026-12-11T11:03:13.408564+00:00"
+  },
+  {
+    "url": "jdt:pedidos-por-whatsapp",
+    "titulo": "Los pedidos se pierden entre mensajes de WhatsApp: cómo una app móvil centraliza ventas y evita pérdidas",
+    "fecha": "2026-12-11T11:54:03.615557+00:00"
+  },
+  {
+    "url": "jdt:catalogo-y-tienda-online",
+    "titulo": "Vender por catálogo en PDF cuando podrías tener tienda online",
+    "fecha": "2026-12-11T11:54:03.686607+00:00"
   }
 ]
