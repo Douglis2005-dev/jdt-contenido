@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-11-0317-control-de-datos",
+  "video": "videos/2026-12-11-0317-control-de-datos.mp4",
+  "guion": "videos/2026-12-11-0317-control-de-datos.json",
+  "banner": "banners/2026-12-11-0317-control-de-datos.png",
+  "audio": "videos/2026-12-11-0317-control-de-datos.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 21.48,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 21.48 s, 148 palabras/min, 2 pausas (la mayor 0.46 s), tono variacion 3.33 st, mediana 188 Hz.\n- Lo que se oye coincide 82% con el guion. Transcripcion: «Tus datos en software ageno, un ríbesco total para tu negocio. Su ventarifas o sieran sin avisar, dejando tu operación en el aire, pierdes años de información clave de un dilapará otro, con software a medida. El control absoluto es tuyo. Protege tu empresa, hablemos de tu proyecto de narrovatecológi»\n- Escenas: 1) marquesina/oscuro/acerca 4.35 s — SIN CONTROL, DATOS AJENOS, desliza-izq; 2) pasos/oscuro/empuja 4.55 s — 1. Suben tarifas, 2. Cierran sin aviso, 3. Cero respaldo, Riesgos SaaS; 3) terminal/amarillo/paneo 3.63 s — > bloquear acceso, datos retenidos, tu_info@servidor, glitch; 4) libre/oscuro/aleja 3.7 s — icono, candado, texto, l, Software a medida, Dueño de *tus datos*; 5) cierre/oscuro 5.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-11-0317-control-de-datos.hoja.jpg",
+    "coincide_con_guion": 0.82,
+    "audio": {
+      "duracion_s": 21.48,
+      "palabras_por_min": 148,
+      "pausas": 2,
+      "pausa_mas_larga_s": 0.46,
+      "tono": {
+        "mediana_hz": 188,
+        "variacion_st": 3.33,
+        "rango_st": 9.0
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-11-0317-control-de-datos.caption.txt",
+    "banners/2026-12-11-0317-control-de-datos.json",
+    "banners/2026-12-11-0317-control-de-datos.png",
+    "borradores/2026-12-11-0317-control-de-datos.hoja.jpg",
+    "borradores/2026-12-11-0317-control-de-datos.informe.json",
+    "borradores/2026-12-11-0317-control-de-datos.informe.md",
+    "borradores/2026-12-11-0317-control-de-datos.md",
+    "videos/2026-12-11-0317-control-de-datos.caption.txt",
+    "videos/2026-12-11-0317-control-de-datos.json",
+    "videos/2026-12-11-0317-control-de-datos.mp4",
+    "videos/2026-12-11-0317-control-de-datos.wav"
+  ],
+  "propuesta": "HvipHWQcUUTJGuTLqq2h"
+}

@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
+- Voz: 21.48 s, 148 palabras/min, 2 pausas (la mayor 0.46 s), tono variacion 3.33 st, mediana 188 Hz.
+- Lo que se oye coincide 82% con el guion. Transcripcion: «Tus datos en software ageno, un ríbesco total para tu negocio. Su ventarifas o sieran sin avisar, dejando tu operación en el aire, pierdes años de información clave de un dilapará otro, con software a medida. El control absoluto es tuyo. Protege tu empresa, hablemos de tu proyecto de narrovatecológi»
+- Escenas: 1) marquesina/oscuro/acerca 4.35 s — SIN CONTROL, DATOS AJENOS, desliza-izq; 2) pasos/oscuro/empuja 4.55 s — 1. Suben tarifas, 2. Cierran sin aviso, 3. Cero respaldo, Riesgos SaaS; 3) terminal/amarillo/paneo 3.63 s — > bloquear acceso, datos retenidos, tu_info@servidor, glitch; 4) libre/oscuro/aleja 3.7 s — icono, candado, texto, l, Software a medida, Dueño de *tus datos*; 5) cierre/oscuro 5.25 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.
