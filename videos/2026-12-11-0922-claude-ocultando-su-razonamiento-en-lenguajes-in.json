@@ -1,0 +1,76 @@
+{
+  "concepto": "Del papel a los datos: extracción automática de documentos con revisión humana",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "texto": "Basta de *papel* y lápiz",
+      "tipo": "documento",
+      "transicion": "desliza-izq",
+      "voz": "¿Tu equipo todavía pasa facturas a mano en pleno dos mil veinticinco?",
+      "duracion": 5.151
+    },
+    {
+      "fx": [
+        "escaneo"
+      ],
+      "lineas": [
+        "> leyendo documento",
+        "datos listos"
+      ],
+      "look": "azul",
+      "tipo": "terminal",
+      "titulo": "extraccion@ia",
+      "transicion": "zoom",
+      "voz": "Nuestra inteligencia artificial lee el documento y extrae los datos al instante.",
+      "duracion": 5.074
+    },
+    {
+      "camara": "latido",
+      "detalles": [
+        "Revisión humana",
+        "Directo a base"
+      ],
+      "etiquetas": [
+        "Factura validada",
+        "Aprobado en sistema"
+      ],
+      "iconos": [
+        "check",
+        "ojo"
+      ],
+      "texto": "*Control humano* siempre",
+      "tipo": "notificaciones",
+      "transicion": "fundido",
+      "voz": "Una persona de tu equipo solo revisa y aprueba con un clic.",
+      "duracion": 4.302
+    },
+    {
+      "etiqueta": "Cero *copiar y pegar*",
+      "fx": [
+        "destello"
+      ],
+      "look": "amarillo",
+      "tipo": "contador",
+      "transicion": "barrido",
+      "unidad": "clic",
+      "valor": "1 solo",
+      "voz": "¡Adiós al tedioso trabajo de copiar y pegar todo el santo día!",
+      "duracion": 3.94
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Escríbenos y automaticemos tu operación hoy mismo.",
+      "duracion": 3.493
+    }
+  ],
+  "formato": "problema-solucion",
+  "produccion": "Transición de caos manual a flujo limpio con fondos de contraste azul y amarillo",
+  "salida": "videos/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

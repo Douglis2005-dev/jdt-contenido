@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
+- Voz: 22.21 s, 155 palabras/min, 1 pausas (la mayor 0.36 s), tono variacion 2.8 st, mediana 186 Hz.
+- Lo que se oye coincide 78% con el guion. Transcripcion: «Pues equipo todavía pasa facturas a mano, en pleno 2025. Nuestra inteligencia artificial le, el documento y extrae los datos al instante, una persona de tu equipo solo revisa y, aprobaba con un clic, adiós al tedioso trabajo de copiaje y pegar todo el santo dila. Escrídenos y la automatisemos tu ope»
+- Escenas: 1) documento/oscuro/acerca 5.2 s — Basta de *papel* y lápiz, desliza-izq; 2) terminal/azul 5.12 s — > leyendo documento, datos listos, extraccion@ia, zoom; 3) notificaciones/oscuro/latido 4.35 s — Revisión humana, Directo a base, Factura validada, Aprobado en sistema; 4) contador/amarillo 3.99 s — Cero *copiar y pegar*, barrido, clic, 1 solo; 5) cierre/oscuro 3.54 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.

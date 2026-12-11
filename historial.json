@@ -833,5 +833,10 @@
     "url": "jdt:control-de-tus-datos",
     "titulo": "¿Quién controla los datos de tu negocio?",
     "fecha": "2026-12-11T12:11:11.987382+00:00"
+  },
+  {
+    "url": "jdt:2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in",
+    "titulo": "¿Claude ocultando su razonamiento en lenguajes inventados vs tu equipo copiando datos a mano?\",\"url\":\"jdt:documentos-a-mano\",\"servicio\":\"Automatización con IA (extraer datos de documentos, con revisión humana)\"},",
+    "fecha": "2026-12-11T15:41:35.345581+00:00"
   }
 ]
