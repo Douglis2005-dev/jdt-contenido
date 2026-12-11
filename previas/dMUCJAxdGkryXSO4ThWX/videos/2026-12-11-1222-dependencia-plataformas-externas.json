@@ -1,0 +1,65 @@
+{
+  "concepto": "Recupera el control de tu pyme con software a medida",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "frases": [
+        "¡Negocio detenido!",
+        "Minutos perdidos",
+        "Alerta roja"
+      ],
+      "fx": [
+        "pulso"
+      ],
+      "tipo": "palabras",
+      "voz": "¡Tu negocio está detenido! Cada minuto cuesta.",
+      "duracion": 3.105
+    },
+    {
+      "palabras": [
+        "CADENA",
+        "ROTA",
+        "DATOS",
+        "ATAPADOS"
+      ],
+      "tipo": "marquesina",
+      "voz": "Cadena rota, datos atrapados, tiempo perdido.",
+      "duracion": 3.0
+    },
+    {
+      "camara": "paneo",
+      "etiqueta": "Sin que *nadie* se desvele",
+      "tipo": "contador",
+      "unidad": "atención",
+      "valor": "24/7",
+      "voz": "Esperar sin control, sin *software* propio, es caos total.",
+      "duracion": 3.965
+    },
+    {
+      "lineas": [
+        "> iniciar solución a medida",
+        "flujo restablecido"
+      ],
+      "look": "azul",
+      "tipo": "terminal",
+      "titulo": "instalación@jdt",
+      "voz": "Instala tu solución a medida, recupera el flujo al instante.",
+      "duracion": 4.157
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Guarda este post y descubre cómo JDT Technologics puede devolverte el control.",
+      "duracion": 5.513
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look azul en terminal, camara acerca en palabras y camara paneo en contador",
+  "salida": "videos/2026-12-11-1222-dependencia-plataformas-externas.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-11-1222-dependencia-plataformas-externas.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
