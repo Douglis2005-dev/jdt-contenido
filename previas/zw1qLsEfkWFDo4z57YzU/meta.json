@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-11-0650-pedidos-whatsapp-guardados",
+  "video": "videos/2026-12-11-0650-pedidos-whatsapp-guardados.mp4",
+  "guion": "videos/2026-12-11-0650-pedidos-whatsapp-guardados.json",
+  "banner": "banners/2026-12-11-0650-pedidos-whatsapp-guardados.png",
+  "audio": "videos/2026-12-11-0650-pedidos-whatsapp-guardados.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "collage-recorte",
+  "duracion_s": 15.75,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 15.76 s, 145 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 3.11 st, mediana 198 Hz.\n- Lo que se oye coincide 92% con el guion. Transcripcion: «Olvida el caos, armamos el esqueleto de tu proceso, conectamos venta a se inventario al toque, terminal listo para abrir pedidos al instante, atención permanentes sin que nadie se desvelé, hablemos de tu proyecto, diseñamos tu solución.»\n- Escenas: 1) pasos/oscuro/paneo 3.58 s — icono, caja, linea, solida, texto, l; 2) flujo/oscuro/empuja 2.79 s — icono, tienda, icono, caja, linea, punteada; 3) terminal/oscuro 2.95 s — > abrir pedido, pedido abierto, ventas@tienda; 4) contador/azul/acerca 2.91 s — Sin que *nadie* se desvele, atención, 24/7; 5) cierre/oscuro 3.53 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-11-0650-pedidos-whatsapp-guardados.hoja.jpg",
+    "coincide_con_guion": 0.92,
+    "audio": {
+      "duracion_s": 15.76,
+      "palabras_por_min": 145,
+      "pausas": 0,
+      "pausa_mas_larga_s": 0.0,
+      "tono": {
+        "mediana_hz": 198,
+        "variacion_st": 3.11,
+        "rango_st": 8.27
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-11-0650-pedidos-whatsapp-guardados.caption.txt",
+    "banners/2026-12-11-0650-pedidos-whatsapp-guardados.json",
+    "banners/2026-12-11-0650-pedidos-whatsapp-guardados.png",
+    "borradores/2026-12-11-0650-pedidos-whatsapp-guardados.hoja.jpg",
+    "borradores/2026-12-11-0650-pedidos-whatsapp-guardados.informe.json",
+    "borradores/2026-12-11-0650-pedidos-whatsapp-guardados.informe.md",
+    "borradores/2026-12-11-0650-pedidos-whatsapp-guardados.md",
+    "videos/2026-12-11-0650-pedidos-whatsapp-guardados.caption.txt",
+    "videos/2026-12-11-0650-pedidos-whatsapp-guardados.json",
+    "videos/2026-12-11-0650-pedidos-whatsapp-guardados.mp4",
+    "videos/2026-12-11-0650-pedidos-whatsapp-guardados.wav"
+  ],
+  "propuesta": "zw1qLsEfkWFDo4z57YzU"
+}
