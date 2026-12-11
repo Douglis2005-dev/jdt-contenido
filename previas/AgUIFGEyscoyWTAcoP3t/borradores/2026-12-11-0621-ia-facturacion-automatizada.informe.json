@@ -1,0 +1,103 @@
+{
+  "base": "2026-12-11-0621-ia-facturacion-automatizada",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "reloj",
+      "look": "oscuro",
+      "camara": "acerca",
+      "voz": "Tus empleados pierden horas transcribiendo facturas a mano y con errores.",
+      "palabras": 11,
+      "textos": [
+        "Facturas a mano",
+        "Errores",
+        "Horas perdidas"
+      ],
+      "dur_s": 5.06
+    },
+    {
+      "n": 2,
+      "tipo": "marquesina",
+      "look": "amarillo",
+      "camara": "",
+      "voz": "Elimina ese cuello de botella con inteligencia artificial.",
+      "palabras": 8,
+      "textos": [
+        "EXTRAER",
+        "REVISAR",
+        "FACTURAR"
+      ],
+      "dur_s": 4.12
+    },
+    {
+      "n": 3,
+      "tipo": "conexion",
+      "look": "oscuro",
+      "camara": "empuja",
+      "voz": "La IA extrae los datos del documento en segundos.",
+      "palabras": 9,
+      "textos": [
+        "IA",
+        "PDF",
+        "Datos",
+        "Factura",
+        "Extracción IA"
+      ],
+      "dur_s": 3.18
+    },
+    {
+      "n": 4,
+      "tipo": "pasos",
+      "look": "oscuro",
+      "camara": "latido",
+      "voz": "El sistema genera la factura automática lista para enviar.",
+      "palabras": 9,
+      "textos": [
+        "1. Conectar",
+        "2. Extraer",
+        "3. Validar",
+        "Automatización"
+      ],
+      "dur_s": 4.56
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "aleja",
+      "voz": "Automatiza tu negocio con JDT Technologics.",
+      "palabras": 6,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.44
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-11-0621-ia-facturacion-automatizada.hoja.jpg",
+  "transcripcion": "Tus empleados pierden horas transcribiendo facturas a mano, y con errores, elimina ese cuello de botella con inteligencia artificial, la Ia extrae los datos del documento en segundos. El sistema genera la factura automática lista para enviar, automatiza tu negocio con jota de tecnológics.",
+  "coincide_con_guion": 0.95,
+  "audio": {
+    "duracion_s": 20.37,
+    "habla_s": 19.56,
+    "inicio_habla_s": 0.12,
+    "pausas": 2,
+    "pausa_mas_larga_s": 0.38,
+    "tono": {
+      "mediana_hz": 190,
+      "variacion_st": 3.33,
+      "rango_st": 8.3
+    },
+    "silencio_total": false,
+    "palabras_por_min": 132
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-11-0621-ia-facturacion-automatizada.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 20.37 s, 132 palabras/min, 2 pausas (la mayor 0.38 s), tono variacion 3.33 st, mediana 190 Hz.\n- Lo que se oye coincide 95% con el guion. Transcripcion: «Tus empleados pierden horas transcribiendo facturas a mano, y con errores, elimina ese cuello de botella con inteligencia artificial, la Ia extrae los datos del documento en segundos. El sistema genera la factura automática lista para enviar, automatiza tu negocio con jota de tecnológics.»\n- Escenas: 1) reloj/oscuro/acerca 5.06 s — Facturas a mano, Errores, Horas perdidas; 2) marquesina/amarillo 4.12 s — EXTRAER, REVISAR, FACTURAR; 3) conexion/oscuro/empuja 3.18 s — IA, PDF, Datos, Factura, Extracción IA; 4) pasos/oscuro/latido 4.56 s — 1. Conectar, 2. Extraer, 3. Validar, Automatización; 5) cierre/oscuro/aleja 3.44 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

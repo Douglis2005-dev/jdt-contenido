@@ -1,0 +1,68 @@
+{
+  "concepto": "De transcripciones manuales a facturación automática con IA y revisión humana",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "etiquetas": [
+        "Facturas a mano",
+        "Errores"
+      ],
+      "texto": "Horas perdidas",
+      "tipo": "reloj",
+      "voz": "Tus empleados pierden horas transcribiendo facturas a mano y con errores.",
+      "duracion": 5.014
+    },
+    {
+      "look": "amarillo",
+      "palabras": [
+        "EXTRAER",
+        "REVISAR",
+        "FACTURAR"
+      ],
+      "tipo": "marquesina",
+      "voz": "Elimina ese cuello de botella con inteligencia artificial.",
+      "duracion": 4.067
+    },
+    {
+      "camara": "empuja",
+      "centro": "IA",
+      "etiquetas": [
+        "PDF",
+        "Datos",
+        "Factura"
+      ],
+      "texto": "Extracción IA",
+      "tipo": "conexion",
+      "voz": "La IA extrae los datos del documento en segundos.",
+      "duracion": 3.132
+    },
+    {
+      "camara": "latido",
+      "etiquetas": [
+        "1. Conectar",
+        "2. Extraer",
+        "3. Validar"
+      ],
+      "texto": "Automatización",
+      "tipo": "pasos",
+      "voz": "El sistema genera la factura automática lista para enviar.",
+      "duracion": 4.514
+    },
+    {
+      "camara": "aleja",
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Automatiza tu negocio con JDT Technologics.",
+      "duracion": 3.39
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look: azul",
+  "salida": "videos/2026-12-11-0621-ia-facturacion-automatizada.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-11-0621-ia-facturacion-automatizada.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
