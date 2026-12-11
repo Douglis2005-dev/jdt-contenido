@@ -1,0 +1,166 @@
+{
+ "salida": "videos/2026-12-11-0506-informe-lunes-automatico.mp4",
+ "formato": "Reel «util»: lunes a las 8 dividido en dos pantallas (informe a mano vs informe solo), 3 señales guardables y demo de interfaz donde el tablero se llena solo.",
+ "concepto": "El mismo lunes a las 8 en dos mitades: a la izquierda alguien copia de hoja en hoja; a la derecha un tablero ya se llenó solo. Después, tres señales para saber si tu informe debe automatizarse y la demo de cómo se conecta.",
+ "produccion": "Interfaz en movimiento (ventanas de producto genéricas, tablero que se llena) sobre azul marino propio; apoyo pantalla dividida solo en el gancho; un solo destello al revelar a JDT; fondo azul constante; cierre limpio con contacto completo ~3 s.",
+ "fuente": "marca.md",
+ "url": "jdt:reportes-a-mano-gerencia",
+ "titulo": "El informe para gerencia que alguien arma a mano cada lunes",
+ "tema": "Tema propio de JDT (plan B): no hay noticia verificable que encaje con el tipo «util» de hoy; servicio automatización de procesos (reportes automáticos).",
+ "tipo_pieza": "util",
+ "tendencias": {
+  "video": "interfaz-en-movimiento",
+  "apoyo": "pantalla-dividida-dinamica",
+  "gancho": "antes-despues",
+  "ritmo": "mixto",
+  "banner": "bento",
+  "pulso": "2026-12-11: títulos de búsqueda (sin leer páginas): advids.co UI animation videos de 92 empresas de software (ene–ago 2026) y modernretail.co sobre Reels y demos de producto. Aplicación: pantallas de producto en acción y texto legible sin sonido.",
+  "fuentes": [
+   "https://advids.co/blog/ui-animation-motion-design-trends",
+   "https://modernretail.co/marketing/instagram-reels-and-product-demos-are-coming-out-ahead-in-creator-content"
+  ]
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "texto": "Lunes 8:00: a mano o *solo*",
+   "voz": "Lunes, ocho de la mañana. Izquierda, informe a mano. Derecha… informe SOLO.",
+   "duracion": 5.578
+  },
+  {
+   "tipo": "titular",
+   "texto": "Tres *señales* para automatizar",
+   "voz": "Guárdalo: tres señales. Una persona lo arma, copia hojas y llega tarde.",
+   "duracion": 5.295
+  },
+  {
+   "tipo": "titular",
+   "texto": "El tablero se *llena solo*",
+   "voz": "Imagínate: las hojas se conectan y el tablero se llena SOLO.",
+   "duracion": 4.552
+  },
+  {
+   "tipo": "titular",
+   "texto": "JDT *automatiza* tus reportes",
+   "voz": "Eso hace JDT TECHNOLOGICS: automatización de procesos.",
+   "duracion": 4.116
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Hablemos de tu proyecto",
+   "subtexto": "@technologicsjdt",
+   "voz": "Hablemos de tu proyecto.",
+   "duracion": 3.2
+  }
+ ],
+ "audio": "videos/2026-12-11-0506-informe-lunes-automatico.wav",
+ "sincronia": "exacta",
+ "voz_motor": "local",
+ "tiempos": {
+  "inicios": [
+   0.0,
+   5.77,
+   11.06,
+   15.61,
+   19.73
+  ],
+  "retardo": 0.3,
+  "duracion": 22.44
+ },
+ "direccion": {
+  "hook": "Pantalla dividida desde el cuadro 0: lunes 8:00, informe a mano contra informe AUTOMÁTICO que ya está casi lleno.",
+  "payoff": "El tablero se llena y se envía solo gracias a la automatización de procesos de JDT TECHNOLOGICS; guárdalo y CTA.",
+  "familias": [
+   "motion-graphics",
+   "vfx-tracking"
+  ],
+  "hipotesis": "Un gancho antes/después en pantalla dividida más una lista guardable de 3 señales debería subir guardados y % visto frente a Reels de solo explicación; contrastar con métricas reales cuando haya publicaciones maduras.",
+  "beats": [
+   {
+    "inicio": 0,
+    "fin": 1.8,
+    "funcion": "hook",
+    "familia": "motion-graphics",
+    "visual": "Pantalla dividida desde el cuadro 0: LUNES 8:00, hojas con fichas «copiar» a la izquierda y tablero de INFORME con dos filas ya llenas a la derecha; titular A MANO VS AUTOMÁTICO"
+   },
+   {
+    "inicio": 1.8,
+    "fin": 3.5,
+    "funcion": "tension",
+    "familia": "vfx-tracking",
+    "visual": "Fichas «copiar» recorren las tres hojas una y otra vez mientras la última fila y el anillo del tablero se completan solos; un solo glitch en el titular"
+   },
+   {
+    "inicio": 3.5,
+    "fin": 5.77,
+    "funcion": "giro",
+    "familia": "motion-graphics",
+    "visual": "El anillo del tablero se cierra y aparece el sello ✓ LISTO; SE HACE SOLO late en dorado frente a A MANO…"
+   },
+   {
+    "inicio": 5.77,
+    "fin": 7.7,
+    "funcion": "contexto",
+    "familia": "motion-graphics",
+    "visual": "Cambio a lista guardable: titular GUÁRDALO: 3 SEÑALES y las tres tarjetas aparecen tenues"
+   },
+   {
+    "inicio": 7.7,
+    "fin": 9.0,
+    "funcion": "tension",
+    "familia": "motion-graphics",
+    "visual": "Señal 1 se enciende: lo arma una persona, silueta sola con cursor punteado"
+   },
+   {
+    "inicio": 9.0,
+    "fin": 10.2,
+    "funcion": "tension",
+    "familia": "motion-graphics",
+    "visual": "Señal 2: copia de varias hojas, tres bloques que bajan a uno solo"
+   },
+   {
+    "inicio": 10.2,
+    "fin": 11.06,
+    "funcion": "tension",
+    "familia": "motion-graphics",
+    "visual": "Señal 3: llega tarde, el reloj da vueltas y aparece una X"
+   },
+   {
+    "inicio": 11.06,
+    "fin": 13.2,
+    "funcion": "demostracion",
+    "familia": "vfx-tracking",
+    "visual": "Tres fuentes (HOJA, CORREO, SISTEMA) entran y sus líneas doradas se dibujan hasta la ventana INFORME SEMANAL"
+   },
+   {
+    "inicio": 13.2,
+    "fin": 15.61,
+    "funcion": "recompensa",
+    "familia": "vfx-tracking",
+    "visual": "Fichas viajan por las líneas, las filas del tablero se llenan, el interruptor «Cada lunes, solo» se activa y sale ✓ ENVIADO A GERENCIA"
+   },
+   {
+    "inicio": 15.61,
+    "fin": 17.8,
+    "funcion": "payoff",
+    "familia": "motion-graphics",
+    "visual": "Destello único y panel de cristal dorado JDT TECHNOLOGICS gira a su sitio; titular JDT AUTOMATIZA TUS REPORTES"
+   },
+   {
+    "inicio": 17.8,
+    "fin": 19.73,
+    "funcion": "respiro",
+    "familia": "motion-graphics",
+    "visual": "Escena quieta: aparece la píldora Automatización de procesos y el subtítulo REPORTES QUE SE ARMAN SOLOS"
+   },
+   {
+    "inicio": 19.73,
+    "fin": 22.9,
+    "funcion": "cierre",
+    "familia": "motion-graphics",
+    "visual": "Logo JDT, GUÁRDALO PARA TU PRÓXIMO INFORME, Hablemos de tu proyecto, @technologicsjdt y contacto completos y quietos hasta el final"
+   }
+  ]
+ },
+ "validacion": "corregido: panel INFORME casi lleno desde t=0, titular A MANO VS AUTOMÁTICO y rótulo SE HACE SOLO, fichas copiar separadas, tarjetas de señales tenues desde el inicio de la escena, X del reloj desplazada y pop reducido"
+}

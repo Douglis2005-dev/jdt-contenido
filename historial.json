@@ -793,5 +793,15 @@
     "url": "jdt:como-trabaja-jdt",
     "titulo": "Analizamos, desarrollamos, entregamos: así se construye tu sistema",
     "fecha": "2026-12-10T19:31:21.503853+00:00"
+  },
+  {
+    "url": "jdt:reportes-a-mano-gerencia",
+    "titulo": "El informe para gerencia que alguien arma a mano cada lunes",
+    "fecha": "2026-12-11T10:13:33.171399+00:00"
+  },
+  {
+    "url": "jdt:clientes-que-piden-estado",
+    "titulo": "Clientes que escriben todos los días para preguntar cómo va su caso (banner)",
+    "fecha": "2026-12-11T10:13:33.265273+00:00"
   }
 ]

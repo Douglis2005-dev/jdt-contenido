@@ -1,14 +1,6 @@
 {
   "historial": [
     {
-      "fecha": "2026-11-22T12:10:02",
-      "video": "interfaz-en-movimiento",
-      "apoyo": "datos-que-se-arman",
-      "gancho": "cuenta-regresiva",
-      "ritmo": "rapido",
-      "banner": "terminal-ui"
-    },
-    {
       "fecha": "2026-11-22T15:09:40",
       "video": "creator-autentico",
       "apoyo": "minimalismo-audaz",
@@ -319,6 +311,14 @@
       "gancho": "pregunta-incomoda",
       "ritmo": "rapido",
       "banner": "tipografia-gigante"
+    },
+    {
+      "fecha": "2026-12-11T05:07:06",
+      "video": "interfaz-en-movimiento",
+      "apoyo": "pantalla-dividida-dinamica",
+      "gancho": "antes-despues",
+      "ritmo": "mixto",
+      "banner": "neobrutal"
     }
   ]
 }
