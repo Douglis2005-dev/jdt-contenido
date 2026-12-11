@@ -1,0 +1,101 @@
+{
+  "base": "2026-12-11-1222-dependencia-plataformas-externas",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "palabras",
+      "look": "oscuro",
+      "camara": "acerca",
+      "voz": "¡Tu negocio está detenido! Cada minuto cuesta.",
+      "palabras": 7,
+      "textos": [
+        "¡Negocio detenido!",
+        "Minutos perdidos",
+        "Alerta roja"
+      ],
+      "dur_s": 3.15
+    },
+    {
+      "n": 2,
+      "tipo": "marquesina",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Cadena rota, datos atrapados, tiempo perdido.",
+      "palabras": 6,
+      "textos": [
+        "CADENA",
+        "ROTA",
+        "DATOS",
+        "ATAPADOS"
+      ],
+      "dur_s": 3.05
+    },
+    {
+      "n": 3,
+      "tipo": "contador",
+      "look": "oscuro",
+      "camara": "paneo",
+      "voz": "Esperar sin control, sin *software* propio, es caos total.",
+      "palabras": 9,
+      "textos": [
+        "Sin que *nadie* se desvele",
+        "atención",
+        "24/7"
+      ],
+      "dur_s": 4.01
+    },
+    {
+      "n": 4,
+      "tipo": "terminal",
+      "look": "azul",
+      "camara": "",
+      "voz": "Instala tu solución a medida, recupera el flujo al instante.",
+      "palabras": 10,
+      "textos": [
+        "> iniciar solución a medida",
+        "flujo restablecido",
+        "instalación@jdt"
+      ],
+      "dur_s": 4.21
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Guarda este post y descubre cómo JDT Technologics puede devolverte el control.",
+      "palabras": 12,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 5.56
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-11-1222-dependencia-plataformas-externas.hoja.jpg",
+  "transcripcion": "Tune gocio está detenido, cada minuto cuesta, cadena rota datos atrapados tiempo perdido, esperar sin control sin software propio, escauz total, instala tu solución a medida, recupera el flujo al instante, guarda este post y descubre cómo jota de tecnológics puede volverte del control.",
+  "coincide_con_guion": 0.82,
+  "audio": {
+    "duracion_s": 19.99,
+    "habla_s": 19.1,
+    "inicio_habla_s": 0.12,
+    "pausas": 1,
+    "pausa_mas_larga_s": 0.36,
+    "tono": {
+      "mediana_hz": 184,
+      "variacion_st": 2.58,
+      "rango_st": 6.86
+    },
+    "silencio_total": false,
+    "palabras_por_min": 138
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-11-1222-dependencia-plataformas-externas.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 19.99 s, 138 palabras/min, 1 pausas (la mayor 0.36 s), tono variacion 2.58 st, mediana 184 Hz.\n- Lo que se oye coincide 82% con el guion. Transcripcion: «Tune gocio está detenido, cada minuto cuesta, cadena rota datos atrapados tiempo perdido, esperar sin control sin software propio, escauz total, instala tu solución a medida, recupera el flujo al instante, guarda este post y descubre cómo jota de tecnológics puede volverte del control.»\n- Escenas: 1) palabras/oscuro/acerca 3.15 s — ¡Negocio detenido!, Minutos perdidos, Alerta roja; 2) marquesina/oscuro 3.05 s — CADENA, ROTA, DATOS, ATAPADOS; 3) contador/oscuro/paneo 4.01 s — Sin que *nadie* se desvele, atención, 24/7; 4) terminal/azul 4.21 s — > iniciar solución a medida, flujo restablecido, instalación@jdt; 5) cierre/oscuro 5.56 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
