@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "SEGURIDAD",
+  "icono": "candado",
+  "puntos": [
+    "Verifica accesos",
+    "Audita logs",
+    "Cifra datos"
+  ],
+  "subtitulo": "Asegura el control con soluciones a medida",
+  "titulo": "¿Quién controla *los datos* de tu negocio?",
+  "salida": "banners/2026-12-11-0704-reservas-chat-paso-a-paso.png",
+  "estilo": "bento"
+}

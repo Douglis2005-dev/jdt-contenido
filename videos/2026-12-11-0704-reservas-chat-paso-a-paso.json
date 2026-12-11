@@ -1,0 +1,65 @@
+{
+  "concepto": "El control de tu inventario en tiempo real",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "texto": "Control *en tiempo real*",
+      "tipo": "web",
+      "transicion": "desliza-izq",
+      "voz": "¿Tu inventario vive en Excel y te hace perder plata cada día?",
+      "duracion": 4.5
+    },
+    {
+      "camara": "empuja",
+      "texto": "Sin *pérdidas* de tiempo",
+      "tipo": "panel",
+      "transicion": "zoom",
+      "voz": "Pierdes horas buscando existencias que no sabes si tienes en bodega hoy.",
+      "duracion": 4.228
+    },
+    {
+      "camara": "paneo",
+      "texto": "Ventas al *instante*",
+      "tipo": "telefono",
+      "transicion": "fundido",
+      "voz": "Con nuestro sistema a medida, manejas todo desde la pantalla sin enredos.",
+      "duracion": 5.163
+    },
+    {
+      "camara": "latido",
+      "detalles": [
+        "Stock al día",
+        "Corte listo"
+      ],
+      "etiquetas": [
+        "Alerta",
+        "Corte"
+      ],
+      "iconos": [
+        "campana",
+        "moneda"
+      ],
+      "look": "amarillo",
+      "texto": "Todo *al día*",
+      "tipo": "notificaciones",
+      "transicion": "barrido",
+      "voz": "Mira cómo todo se actualiza solo y sin errores en tu caja registradora.",
+      "duracion": 4.695
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "Interfaz en uso",
+  "produccion": "look: azul",
+  "salida": "videos/2026-12-11-0704-reservas-chat-paso-a-paso.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-11-0704-reservas-chat-paso-a-paso.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
