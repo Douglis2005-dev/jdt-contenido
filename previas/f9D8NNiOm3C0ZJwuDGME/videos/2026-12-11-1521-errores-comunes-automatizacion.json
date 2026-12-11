@@ -1,0 +1,92 @@
+{
+  "concepto": "Cómo eliminar errores operativos automatizando flujos con JDT Technologics",
+  "escenas": [
+    {
+      "etiquetas": [
+        "Procesos lentos",
+        "Sistema *veloz*"
+      ],
+      "iconos": [
+        "papeles",
+        "rayo"
+      ],
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "voz": "Los correos lentos y procesos manuales retrasan tu operación cada día.",
+      "duracion": 4.898
+    },
+    {
+      "look": "amarillo",
+      "palabras": [
+        "ERRORES",
+        "RETRASOS",
+        "CAOS"
+      ],
+      "tipo": "marquesina",
+      "voz": "Deja de perder tiempo valioso en enredos que frenan a tu equipo.",
+      "duracion": 4.447
+    },
+    {
+      "lineas": [
+        "> validar datos",
+        "proceso listo",
+        "> flujo 100%"
+      ],
+      "look": "azul",
+      "tipo": "terminal",
+      "titulo": "sistema@jdt",
+      "voz": "Integra todo en un sistema seguro para que rinda al máximo hoy.",
+      "duracion": 3.91
+    },
+    {
+      "elementos": [
+        {
+          "alto": 35,
+          "ancho": 80,
+          "color": "azul",
+          "el": "forma",
+          "forma": "pildora",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "cohete",
+          "tam": 32,
+          "x": 50,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Operación *sin fricción*",
+          "x": 50,
+          "y": 65
+        }
+      ],
+      "look": "amarillo",
+      "tipo": "libre",
+      "voz": "Haz que tu negocio fluya sin trabas con tecnología a la medida.",
+      "duracion": 4.013
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "comparación y solución",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-11-1521-errores-comunes-automatizacion.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-11-1521-errores-comunes-automatizacion.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
