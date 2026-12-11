@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in",
+  "video": "videos/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.mp4",
+  "guion": "videos/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.json",
+  "banner": "banners/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.png",
+  "audio": "videos/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "amarillo-total",
+  "duracion_s": 22.21,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 22.21 s, 155 palabras/min, 1 pausas (la mayor 0.36 s), tono variacion 2.8 st, mediana 186 Hz.\n- Lo que se oye coincide 78% con el guion. Transcripcion: «Pues equipo todavía pasa facturas a mano, en pleno 2025. Nuestra inteligencia artificial le, el documento y extrae los datos al instante, una persona de tu equipo solo revisa y, aprobaba con un clic, adiós al tedioso trabajo de copiaje y pegar todo el santo dila. Escrídenos y la automatisemos tu ope»\n- Escenas: 1) documento/oscuro/acerca 5.2 s — Basta de *papel* y lápiz, desliza-izq; 2) terminal/azul 5.12 s — > leyendo documento, datos listos, extraccion@ia, zoom; 3) notificaciones/oscuro/latido 4.35 s — Revisión humana, Directo a base, Factura validada, Aprobado en sistema; 4) contador/amarillo 3.99 s — Cero *copiar y pegar*, barrido, clic, 1 solo; 5) cierre/oscuro 3.54 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.hoja.jpg",
+    "coincide_con_guion": 0.78,
+    "audio": {
+      "duracion_s": 22.21,
+      "palabras_por_min": 155,
+      "pausas": 1,
+      "pausa_mas_larga_s": 0.36,
+      "tono": {
+        "mediana_hz": 186,
+        "variacion_st": 2.8,
+        "rango_st": 7.02
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.caption.txt",
+    "banners/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.json",
+    "banners/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.png",
+    "borradores/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.hoja.jpg",
+    "borradores/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.informe.json",
+    "borradores/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.informe.md",
+    "borradores/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.md",
+    "videos/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.caption.txt",
+    "videos/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.json",
+    "videos/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.mp4",
+    "videos/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.wav"
+  ],
+  "propuesta": "ATDdiXjIPJC3Y3ZVjyr2"
+}
