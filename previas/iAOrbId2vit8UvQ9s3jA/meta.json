@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-12-0014-proceso-de-trabajo-jdt",
+  "video": "videos/2026-12-12-0014-proceso-de-trabajo-jdt.mp4",
+  "guion": "videos/2026-12-12-0014-proceso-de-trabajo-jdt.json",
+  "banner": "banners/2026-12-12-0014-proceso-de-trabajo-jdt.png",
+  "audio": "videos/2026-12-12-0014-proceso-de-trabajo-jdt.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "amarillo-total",
+  "duracion_s": 19.47,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 19.47 s, 164 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 3.03 st, mediana 195 Hz.\n- Lo que se oye coincide 89% con el guion. Transcripcion: «Del caos a un sistema que sí sirve, así trabajamos en Jota de T, en la primera reunión de finimos y vas por web, a o automatización. Desarrollamos sin rodeos justo lo que tu empresa pide, tres fases directas para que tu operación crezcas sin parches. Hablemos de tu proyecto.»\n- Escenas: 1) dividida/oscuro/empuja 4.68 s — Caos *operativo*, Solución a *medida*, papeles, robot, ANTES, AHORA; 2) comparar/oscuro/latido 4.51 s — Web, App, Auto, IA, look:amarillo, ¿Qué *elegimos*?; 3) libre/amarillo/giro-lento 3.42 s — icono, gira, engranaje, texto, l, Desarrollo *exacto*; 4) contador/oscuro/aleja 3.61 s — Proceso *claro*, look:amarillo, barrido, fases, 3; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-12-0014-proceso-de-trabajo-jdt.hoja.jpg",
+    "coincide_con_guion": 0.89,
+    "audio": {
+      "duracion_s": 19.47,
+      "palabras_por_min": 164,
+      "pausas": 0,
+      "pausa_mas_larga_s": 0.0,
+      "tono": {
+        "mediana_hz": 195,
+        "variacion_st": 3.03,
+        "rango_st": 7.87
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-12-0014-proceso-de-trabajo-jdt.caption.txt",
+    "banners/2026-12-12-0014-proceso-de-trabajo-jdt.json",
+    "banners/2026-12-12-0014-proceso-de-trabajo-jdt.png",
+    "borradores/2026-12-12-0014-proceso-de-trabajo-jdt.hoja.jpg",
+    "borradores/2026-12-12-0014-proceso-de-trabajo-jdt.informe.json",
+    "borradores/2026-12-12-0014-proceso-de-trabajo-jdt.informe.md",
+    "borradores/2026-12-12-0014-proceso-de-trabajo-jdt.md",
+    "videos/2026-12-12-0014-proceso-de-trabajo-jdt.caption.txt",
+    "videos/2026-12-12-0014-proceso-de-trabajo-jdt.json",
+    "videos/2026-12-12-0014-proceso-de-trabajo-jdt.mp4",
+    "videos/2026-12-12-0014-proceso-de-trabajo-jdt.wav"
+  ],
+  "propuesta": "iAOrbId2vit8UvQ9s3jA"
+}
