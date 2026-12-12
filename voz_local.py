@@ -99,7 +99,7 @@ def pausa_tras(texto: str) -> float:
 
 def inferencia_modelo() -> dict:
     """Parámetros ajustados de síntesis para un balance óptimo de expresividad y claridad humana."""
-    base = {"noise_scale": 0.43, "length_scale": 1.10, "noise_w": 0.93}
+    base = {"noise_scale": 0.80, "length_scale": 0.91, "noise_w": 0.88}
     try:
         datos = json.loads(MODELO.with_suffix(".onnx.json").read_text(encoding="utf-8")).get("inference") or {}
         base.update({k: float(v) for k, v in datos.items() if k in base})
