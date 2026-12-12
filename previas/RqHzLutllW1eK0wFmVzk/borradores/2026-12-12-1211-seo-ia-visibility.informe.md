@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
+- Voz: 21.35 s, 140 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.92 st, mediana 190 Hz.
+- Lo que se oye coincide 83% con el guion. Transcripcion: «Tu página piel de clientes en internet, el tráfico cae cada semana, la nueva teclología o culta tu negocio, pierdes ventas valiosas sin saberlo, corrige las etiquetas con código, limpio, ahora semana centeras de trabajo duro, tu portal web supera, la competencia, ablemos de tu proyecto o in mismo.»
+- Escenas: 1) libre/azul/acerca 4.8 s — icono, pop, lupa, icono, sube, alerta; 2) reloj/oscuro/latido 4.98 s — Búsqueda vieja, Resultado falso, Tiempo *perdido*, barrido; 3) terminal/amarillo/empuja 3.0 s — > auditar estructura, meta datos limpios, faro encendido, seo@sitio, z; 4) contador/oscuro/paneo 5.32 s — Para volver al *radar*, persiana, claves, 3; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.

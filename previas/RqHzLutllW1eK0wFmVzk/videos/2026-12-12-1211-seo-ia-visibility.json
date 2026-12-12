@@ -1,0 +1,105 @@
+{
+  "concepto": "Recuperar visibilidad web frente a la manipulación de búsquedas por inteligencia artificial",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "entra": "pop",
+          "nombre": "lupa",
+          "tam": 26,
+          "x": 50,
+          "y": 46
+        },
+        {
+          "color": "dorado",
+          "el": "icono",
+          "entra": "sube",
+          "nombre": "alerta",
+          "tam": 14,
+          "x": 72,
+          "y": 42
+        },
+        {
+          "el": "tarjeta",
+          "entra": "aparece",
+          "icono": "ojo",
+          "texto": "Cero visitas",
+          "x": 50,
+          "y": 66
+        },
+        {
+          "a": [
+            75,
+            80
+          ],
+          "color": "borde",
+          "el": "linea",
+          "estilo": "solida",
+          "pulso": true,
+          "x": 25,
+          "y": 80
+        }
+      ],
+      "look": "azul",
+      "texto": "¿Tu web *desaparece* en internet?",
+      "tipo": "libre",
+      "transicion": "desliza-izq",
+      "voz": "Tu página pierde clientes en internet. El tráfico cae cada semana.",
+      "duracion": 4.755
+    },
+    {
+      "camara": "latido",
+      "etiquetas": [
+        "Búsqueda vieja",
+        "Resultado falso"
+      ],
+      "texto": "Tiempo *perdido*",
+      "tipo": "reloj",
+      "transicion": "barrido",
+      "voz": "La nueva tecnología oculta tu negocio. Pierdes ventas valiosas sin saberlo.",
+      "duracion": 4.929
+    },
+    {
+      "camara": "empuja",
+      "lineas": [
+        "> auditar estructura",
+        "meta datos limpios",
+        "faro encendido"
+      ],
+      "look": "amarillo",
+      "tipo": "terminal",
+      "titulo": "seo@sitio",
+      "transicion": "zoom",
+      "voz": "Corrige las etiquetas con código limpio.",
+      "duracion": 2.954
+    },
+    {
+      "camara": "paneo",
+      "etiqueta": "Para volver al *radar*",
+      "tipo": "contador",
+      "transicion": "persiana",
+      "unidad": "claves",
+      "valor": "3",
+      "voz": "Ahorra semanas enteras de trabajo duro. Tu portal web supera la competencia.",
+      "duracion": 5.266
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "Estilo técnico con look azul y amarillo, cortes secos y foco en tiempo ganado",
+  "salida": "videos/2026-12-12-1211-seo-ia-visibility.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-12-1211-seo-ia-visibility.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
