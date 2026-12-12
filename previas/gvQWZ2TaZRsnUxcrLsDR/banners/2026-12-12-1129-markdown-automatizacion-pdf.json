@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "CONSEJO",
+  "icono": "robot",
+  "puntos": [
+    "Define filtros de validación",
+    "Revisa casos complejos",
+    "Monitorea respuestas clave"
+  ],
+  "subtitulo": "Automatización inteligente con control de calidad",
+  "titulo": "¿Confías en una *IA* sin supervisión humana?",
+  "salida": "banners/2026-12-12-1129-markdown-automatizacion-pdf.png",
+  "estilo": "vidrio-liquido"
+}

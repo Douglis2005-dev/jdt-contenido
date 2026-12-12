@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-12-1129-markdown-automatizacion-pdf",
+  "video": "videos/2026-12-12-1129-markdown-automatizacion-pdf.mp4",
+  "guion": "videos/2026-12-12-1129-markdown-automatizacion-pdf.json",
+  "banner": "banners/2026-12-12-1129-markdown-automatizacion-pdf.png",
+  "audio": "videos/2026-12-12-1129-markdown-automatizacion-pdf.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 17.03,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 17.03 s, 142 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.94 st, mediana 198 Hz.\n- Lo que se oye coincide 86% con el guion. Transcripcion: «cansado de perder tanta soras copiando datos de PDF. Captura cada archivo con el nuevo sistema, transforma cada contrato aformato digital limpio, elimina fallos de transcripción y cana tiempo útil. Hablemos de tu proyecto.»\n- Escenas: 1) documento/oscuro/acerca 3.82 s — PDF lento, Copia manual, Cero orden, ¿Cansado de perder *horas*?, zoom; 2) libre/azul/empuja 2.75 s — forma, pildora, icono, documento, texto, m; 3) terminal/oscuro/paneo 3.55 s — > convertir formato, > limpiar texto, datos listos, markdown@sistema, ; 4) contador/oscuro/latido 3.66 s — Proceso *totalmente* seguro, persiana, errores, cero; 5) cierre/oscuro/aleja 3.25 s — @technologicsjdt, Hablemos de tu proyecto, fundido\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-12-1129-markdown-automatizacion-pdf.hoja.jpg",
+    "coincide_con_guion": 0.86,
+    "audio": {
+      "duracion_s": 17.03,
+      "palabras_por_min": 142,
+      "pausas": 0,
+      "pausa_mas_larga_s": 0.0,
+      "tono": {
+        "mediana_hz": 198,
+        "variacion_st": 2.94,
+        "rango_st": 7.19
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-12-1129-markdown-automatizacion-pdf.caption.txt",
+    "banners/2026-12-12-1129-markdown-automatizacion-pdf.json",
+    "banners/2026-12-12-1129-markdown-automatizacion-pdf.png",
+    "borradores/2026-12-12-1129-markdown-automatizacion-pdf.hoja.jpg",
+    "borradores/2026-12-12-1129-markdown-automatizacion-pdf.informe.json",
+    "borradores/2026-12-12-1129-markdown-automatizacion-pdf.informe.md",
+    "borradores/2026-12-12-1129-markdown-automatizacion-pdf.md",
+    "videos/2026-12-12-1129-markdown-automatizacion-pdf.caption.txt",
+    "videos/2026-12-12-1129-markdown-automatizacion-pdf.json",
+    "videos/2026-12-12-1129-markdown-automatizacion-pdf.mp4",
+    "videos/2026-12-12-1129-markdown-automatizacion-pdf.wav"
+  ],
+  "propuesta": "gvQWZ2TaZRsnUxcrLsDR"
+}

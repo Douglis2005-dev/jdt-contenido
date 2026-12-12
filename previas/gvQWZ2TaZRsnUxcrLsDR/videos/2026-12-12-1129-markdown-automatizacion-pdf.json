@@ -1,0 +1,92 @@
+{
+  "concepto": "Convertir documentos PDF a formato portable markdown con automatización",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "etiquetas": [
+        "PDF lento",
+        "Copia manual",
+        "Cero orden"
+      ],
+      "texto": "¿Cansado de perder *horas*?",
+      "tipo": "documento",
+      "transicion": "zoom",
+      "voz": "¿Cansado de perder tantas horas copiando datos de PDF?",
+      "duracion": 3.77
+    },
+    {
+      "camara": "empuja",
+      "elementos": [
+        {
+          "alto": 20,
+          "ancho": 60,
+          "color": "azul",
+          "el": "forma",
+          "forma": "pildora",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "color": "blanco",
+          "el": "icono",
+          "nombre": "documento",
+          "tam": 28,
+          "x": 50,
+          "y": 50
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Captura el documento",
+          "x": 50,
+          "y": 75
+        }
+      ],
+      "look": "azul",
+      "tipo": "libre",
+      "transicion": "desliza-izq",
+      "voz": "Captura cada archivo con el nuevo sistema.",
+      "duracion": 2.703
+    },
+    {
+      "camara": "paneo",
+      "lineas": [
+        "> convertir formato",
+        "> limpiar texto",
+        "datos listos"
+      ],
+      "tipo": "terminal",
+      "titulo": "markdown@sistema",
+      "transicion": "barrido",
+      "voz": "Transforma cada contrato a formato digital limpio.",
+      "duracion": 3.497
+    },
+    {
+      "camara": "latido",
+      "etiqueta": "Proceso *totalmente* seguro",
+      "tipo": "contador",
+      "transicion": "persiana",
+      "unidad": "errores",
+      "valor": "cero",
+      "voz": "Elimina fallos de transcripción y gana tiempo útil.",
+      "duracion": 3.611
+    },
+    {
+      "camara": "aleja",
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "transicion": "fundido",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look:amarillo",
+  "salida": "videos/2026-12-12-1129-markdown-automatizacion-pdf.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-12-1129-markdown-automatizacion-pdf.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
