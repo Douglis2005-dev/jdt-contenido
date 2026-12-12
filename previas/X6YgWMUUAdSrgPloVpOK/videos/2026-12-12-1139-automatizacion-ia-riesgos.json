@@ -1,0 +1,63 @@
+{
+  "concepto": "Riesgos de la automatizacion sin control humano en pymes",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "frases": [
+        "¿Automatizar?",
+        "Sin control.",
+        "Pierdes *dinero*."
+      ],
+      "tipo": "palabras",
+      "voz": "¡Pierdes dinero al automatizar sin control operativo en tu negocio actual!",
+      "duracion": 4.645
+    },
+    {
+      "camara": "latido",
+      "lineas": [
+        "> error en stock",
+        "revisión manual"
+      ],
+      "look": "azul",
+      "tipo": "terminal",
+      "titulo": "sistema",
+      "voz": "Un fallo técnico genera retrasos graves en tu negocio.",
+      "duracion": 3.603
+    },
+    {
+      "camara": "giro-lento",
+      "etiqueta": "Control humano *siempre* atento",
+      "look": "amarillo",
+      "tipo": "contador",
+      "unidad": "filtro",
+      "valor": "1 solo",
+      "voz": "Mantenemos supervisión directa en cada proceso clave.",
+      "duracion": 3.41
+    },
+    {
+      "camara": "aleja",
+      "palabras": [
+        "ORDEN",
+        "CONTROL"
+      ],
+      "tipo": "marquesina",
+      "voz": "Garantizamos orden operativo seguro para tu empresa.",
+      "duracion": 3.455
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "tipografia cinetica",
+  "produccion": "look: amarillo",
+  "salida": "videos/2026-12-12-1139-automatizacion-ia-riesgos.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-12-1139-automatizacion-ia-riesgos.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

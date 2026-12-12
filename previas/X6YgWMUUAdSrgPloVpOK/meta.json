@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-12-1139-automatizacion-ia-riesgos",
+  "video": "videos/2026-12-12-1139-automatizacion-ia-riesgos.mp4",
+  "guion": "videos/2026-12-12-1139-automatizacion-ia-riesgos.json",
+  "banner": "banners/2026-12-12-1139-automatizacion-ia-riesgos.png",
+  "audio": "videos/2026-12-12-1139-automatizacion-ia-riesgos.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "terminal-ui",
+  "duracion_s": 18.56,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 18.56 s, 140 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.51 st, mediana 203 Hz.\n- Lo que se oye coincide 84% con el guion. Transcripcion: «pierdes dinero al automátizar sin control operativo en tu negocio actual. Un fallotequico genera retrasos graves en tu negocio, mantenemos su pervisión directa en cada proceso clave, garantizamos tor de noperativo seguro para tu empresa, ablemos de tu proyecto.»\n- Escenas: 1) palabras/oscuro/acerca 4.69 s — ¿Automatizar?, Sin control., Pierdes *dinero*.; 2) terminal/azul/latido 3.65 s — > error en stock, revisión manual, sistema; 3) contador/amarillo/giro-lento 3.46 s — Control humano *siempre* atento, filtro, 1 solo; 4) marquesina/oscuro/aleja 3.5 s — ORDEN, CONTROL; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-12-1139-automatizacion-ia-riesgos.hoja.jpg",
+    "coincide_con_guion": 0.84,
+    "audio": {
+      "duracion_s": 18.56,
+      "palabras_por_min": 140,
+      "pausas": 0,
+      "pausa_mas_larga_s": 0.0,
+      "tono": {
+        "mediana_hz": 203,
+        "variacion_st": 2.51,
+        "rango_st": 5.79
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-12-1139-automatizacion-ia-riesgos.caption.txt",
+    "banners/2026-12-12-1139-automatizacion-ia-riesgos.json",
+    "banners/2026-12-12-1139-automatizacion-ia-riesgos.png",
+    "borradores/2026-12-12-1139-automatizacion-ia-riesgos.hoja.jpg",
+    "borradores/2026-12-12-1139-automatizacion-ia-riesgos.informe.json",
+    "borradores/2026-12-12-1139-automatizacion-ia-riesgos.informe.md",
+    "borradores/2026-12-12-1139-automatizacion-ia-riesgos.md",
+    "videos/2026-12-12-1139-automatizacion-ia-riesgos.caption.txt",
+    "videos/2026-12-12-1139-automatizacion-ia-riesgos.json",
+    "videos/2026-12-12-1139-automatizacion-ia-riesgos.mp4",
+    "videos/2026-12-12-1139-automatizacion-ia-riesgos.wav"
+  ],
+  "propuesta": "X6YgWMUUAdSrgPloVpOK"
+}
