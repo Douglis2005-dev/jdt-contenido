@@ -1,0 +1,73 @@
+{
+  "concepto": "Del software genérico que traba tu operación a una solución a medida creada por JDT.",
+  "escenas": [
+    {
+      "camara": "empuja",
+      "etiqueta": "Cuando tu software *falla*",
+      "tipo": "contador",
+      "unidad": "estrés",
+      "valor": "100%",
+      "voz": "El software genérico frena tu operación. ¿Por qué adaptarte tú al sistema?",
+      "duracion": 4.934
+    },
+    {
+      "camara": "paneo",
+      "centro": "JDT",
+      "etiquetas": [
+        "Analizamos",
+        "Desarrollamos",
+        "Entregamos"
+      ],
+      "texto": "Proceso JDT",
+      "tipo": "conexion",
+      "voz": "Analizamos tus procesos, desarrollamos la herramienta y te la entregamos lista.",
+      "duracion": 5.443
+    },
+    {
+      "detalles": [
+        "A tu medida",
+        "Sin límites"
+      ],
+      "etiquetas": [
+        "Flujo ideal",
+        "Cero fricción"
+      ],
+      "fx": [
+        "pulso"
+      ],
+      "iconos": [
+        "check",
+        "engranaje"
+      ],
+      "tipo": "notificaciones",
+      "voz": "Creamos web, app o automatizaciones que conectan con lo que necesitas.",
+      "duracion": 4.395
+    },
+    {
+      "camara": "aleja",
+      "frases": [
+        "Diseño *único*.",
+        "Crecimiento *real*."
+      ],
+      "look": "amarillo",
+      "tipo": "palabras",
+      "voz": "Deja atrás lo que no sirve.",
+      "duracion": 2.4
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "problema-solucion",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-12-0316-desarrollo-a-medida.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-12-0316-desarrollo-a-medida.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

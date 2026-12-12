@@ -1,0 +1,104 @@
+{
+  "base": "2026-12-12-0316-desarrollo-a-medida",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "contador",
+      "look": "oscuro",
+      "camara": "empuja",
+      "voz": "El software genérico frena tu operación. ¿Por qué adaptarte tú al sistema?",
+      "palabras": 12,
+      "textos": [
+        "Cuando tu software *falla*",
+        "estrés",
+        "100%"
+      ],
+      "dur_s": 4.98
+    },
+    {
+      "n": 2,
+      "tipo": "conexion",
+      "look": "oscuro",
+      "camara": "paneo",
+      "voz": "Analizamos tus procesos, desarrollamos la herramienta y te la entregamos lista.",
+      "palabras": 11,
+      "textos": [
+        "JDT",
+        "Analizamos",
+        "Desarrollamos",
+        "Entregamos",
+        "Proceso JDT"
+      ],
+      "dur_s": 5.49
+    },
+    {
+      "n": 3,
+      "tipo": "notificaciones",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Creamos web, app o automatizaciones que conectan con lo que necesitas.",
+      "palabras": 11,
+      "textos": [
+        "A tu medida",
+        "Sin límites",
+        "Flujo ideal",
+        "Cero fricción",
+        "check",
+        "engranaje"
+      ],
+      "dur_s": 4.44
+    },
+    {
+      "n": 4,
+      "tipo": "palabras",
+      "look": "amarillo",
+      "camara": "aleja",
+      "voz": "Deja atrás lo que no sirve.",
+      "palabras": 6,
+      "textos": [
+        "Diseño *único*.",
+        "Crecimiento *real*."
+      ],
+      "dur_s": 2.6
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos.",
+      "palabras": 1,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-12-0316-desarrollo-a-medida.hoja.jpg",
+  "transcripcion": "Esos puergenéricofrena tu operación, porque adaptarte tu al sistema. Analizamos tus procesos, desarrollamos la herramienta y te la entregamos lista. Creamos web, apuautomatizaciones que conectan con lo que necesitas. Deja atrás, lo que no sirve. Ademos.",
+  "coincide_con_guion": 0.76,
+  "audio": {
+    "duracion_s": 20.77,
+    "habla_s": 17.62,
+    "inicio_habla_s": 0.14,
+    "pausas": 1,
+    "pausa_mas_larga_s": 0.38,
+    "tono": {
+      "mediana_hz": 190,
+      "variacion_st": 2.85,
+      "rango_st": 7.44
+    },
+    "silencio_total": false,
+    "palabras_por_min": 140
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-12-0316-desarrollo-a-medida.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 20.77 s, 140 palabras/min, 1 pausas (la mayor 0.38 s), tono variacion 2.85 st, mediana 190 Hz.\n- Lo que se oye coincide 76% con el guion. Transcripcion: «Esos puergenéricofrena tu operación, porque adaptarte tu al sistema. Analizamos tus procesos, desarrollamos la herramienta y te la entregamos lista. Creamos web, apuautomatizaciones que conectan con lo que necesitas. Deja atrás, lo que no sirve. Ademos.»\n- Escenas: 1) contador/oscuro/empuja 4.98 s — Cuando tu software *falla*, estrés, 100%; 2) conexion/oscuro/paneo 5.49 s — JDT, Analizamos, Desarrollamos, Entregamos, Proceso JDT; 3) notificaciones/oscuro 4.44 s — A tu medida, Sin límites, Flujo ideal, Cero fricción, check, engranaje; 4) palabras/amarillo/aleja 2.6 s — Diseño *único*., Crecimiento *real*.; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
