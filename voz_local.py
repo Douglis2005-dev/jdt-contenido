@@ -75,6 +75,7 @@ def quitar_acento_suelto(texto: str) -> str:
 def normalizar(texto: str) -> str:
     for patron, cambio in PRONUNCIA:
         texto = re.sub(patron, cambio, texto, flags=re.IGNORECASE)
+    texto = re.sub(r"\bi a\b", "i a", texto, flags=re.IGNORECASE)
     texto = quitar_acento_suelto(texto)
     texto = texto.replace('/', ' ')
     return puntuar(re.sub(r"\s+", " ", texto).strip())
@@ -94,7 +95,10 @@ def puntuar(texto: str) -> str:
 
 
 def pausa_tras(texto: str) -> float:
-    return PAUSA + PAUSA_EXTRA.get(texto.strip()[-1:] if texto.strip() else "", 0.0)
+    ultimo = texto.strip()[-1:] if texto.strip() else ""
+    if ultimo == ",":
+        ultimo = ""
+    return PAUSA + PAUSA_EXTRA.get(ultimo, 0.0)
 
 
 def inferencia_modelo() -> dict:
