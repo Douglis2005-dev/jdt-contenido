@@ -1,14 +1,6 @@
 {
   "historial": [
     {
-      "fecha": "2026-11-22T15:09:40",
-      "video": "creator-autentico",
-      "apoyo": "minimalismo-audaz",
-      "gancho": "error-falso",
-      "ritmo": "mixto",
-      "banner": "neobrutal"
-    },
-    {
       "fecha": "2026-11-22T18:09:26",
       "video": "editorial-zine",
       "apoyo": "dorado-3d",
@@ -319,6 +311,14 @@
       "gancho": "antes-despues",
       "ritmo": "mixto",
       "banner": "neobrutal"
+    },
+    {
+      "fecha": "2026-12-12T05:06:26",
+      "video": "microdocumental-cinematico",
+      "apoyo": "motion-modular",
+      "gancho": "afirmacion-absurda",
+      "ritmo": "rapido",
+      "banner": "collage-recorte"
     }
   ]
 }

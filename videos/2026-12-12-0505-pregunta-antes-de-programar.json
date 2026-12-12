@@ -1,0 +1,159 @@
+{
+ "salida": "videos/2026-12-12-0505-pregunta-antes-de-programar.mp4",
+ "formato": "Reel «detras»: afirmación absurda y microdocumental del oficio: la primera reunión donde se toman las medidas del proceso, como un sastre.",
+ "concepto": "Un software de talla única te aprieta; en JDT no programamos primero, preguntamos y tomamos medidas de tu proceso como un sastre, para que el software se adapte a ti y no al revés.",
+ "produccion": "Microdocumental sobre azul marino con luz lateral dorada: un personaje apretado en un traje de talla única, burbujas de preguntas de la primera reunión, cinta métrica dorada que mide los pasos reales del negocio (apoyo motion modular: etiqueta, subtítulo y tarjeta de dato) y el traje que por fin queda a la medida. Un solo destello al revelar a JDT.",
+ "fuente": "marca.md",
+ "url": "jdt:software-generico-se-queda-corto",
+ "titulo": "Cuando el software genérico te obliga a cambiar tu proceso",
+ "tema": "Tema propio de JDT (plan B): no se necesita fuente externa; servicio software a medida.",
+ "tipo_pieza": "detras",
+ "tendencias": {
+  "video": "microdocumental-cinematico",
+  "apoyo": "motion-modular",
+  "gancho": "afirmacion-absurda",
+  "ritmo": "rapido",
+  "banner": "collage-recorte",
+  "pulso": "2026-12-12: títulos de búsqueda (sin leer páginas): marketing4ecommerce.net y metricool.com sobre Instagram 2026 (más Reels, menos hashtags) y advids.co sobre motion B2B. Señal débil: proceso en acción y texto legible sin sonido.",
+  "fuentes": [
+   "https://marketing4ecommerce.net/que-funciona-en-instagram-en-2026/",
+   "https://metricool.com/es/tendencias-instagram/"
+  ]
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "texto": "Software que te hace *cambiar*",
+   "voz": "¿Un software que te obliga a cambiar tu forma de trabajar? ¡Qué ABSURDO!",
+   "duracion": 4.764
+  },
+  {
+   "tipo": "titular",
+   "texto": "Primero *preguntamos*",
+   "voz": "En JDT Technologics primero preguntamos: ¿cómo lo haces hoy y dónde se te va el tiempo?",
+   "duracion": 5.946
+  },
+  {
+   "tipo": "titular",
+   "texto": "Tomamos *medidas*",
+   "voz": "Medimos tu proceso como un sastre: software a medida que se adapta a ti, no al revés.",
+   "duracion": 6.009
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Hablemos de tu proyecto",
+   "subtexto": "@technologicsjdt",
+   "voz": "Hablemos de tu proyecto. Te respondemos en menos de 24 horas.",
+   "duracion": 4.477
+  }
+ ],
+ "audio": "videos/2026-12-12-0505-pregunta-antes-de-programar.wav",
+ "sincronia": "exacta",
+ "voz_motor": "local",
+ "tiempos": {
+  "inicios": [
+   0.0,
+   4.95,
+   10.9,
+   16.91
+  ],
+  "retardo": 0.3,
+  "duracion": 22.27
+ },
+ "direccion": {
+  "hook": "Titular «Un software que te hace CAMBIAR» y tres bloques de tu proceso que no caben en un hueco de talla única, desde el cuadro 0.",
+  "payoff": "El hueco se ajusta a los bloques con la medida tomada: A TU MEDIDA; JDT TECHNOLOGICS hace software a medida que se adapta a tu proceso, y CTA.",
+  "familias": [
+   "motion-graphics",
+   "vfx-tracking"
+  ],
+  "hipotesis": "Un gancho absurdo con un objeto reconocible (bloques que no caben) y un match cut con el mismo objeto resuelto a medida debería sostener la atención hasta el final y aumentar el % visto; contrastar con métricas cuando haya publicaciones maduras.",
+  "beats": [
+   {
+    "inicio": 0,
+    "fin": 1.6,
+    "funcion": "hook",
+    "familia": "motion-graphics",
+    "visual": "Titular grande y hueco punteado de talla única; los tres bloques (Recibo el pedido, Reviso stock, Aviso) entran desde los bordes"
+   },
+   {
+    "inicio": 1.6,
+    "fin": 3.4,
+    "funcion": "tension",
+    "familia": "vfx-tracking",
+    "visual": "Los bloques se fuerzan dentro del hueco, se encimen y vibran; el hueco parpadea en blanco"
+   },
+   {
+    "inicio": 3.4,
+    "fin": 4.95,
+    "funcion": "giro",
+    "familia": "motion-graphics",
+    "visual": "Sello ¡ABSURDO! con un solo glitch en el titular; los bloques quedan quietos y apretados"
+   },
+   {
+    "inicio": 4.95,
+    "fin": 7.5,
+    "funcion": "contexto",
+    "familia": "motion-graphics",
+    "visual": "Cambio a la primera reunión: etiqueta 01, titular Primero preguntamos y píldora JDT TECHNOLOGICS"
+   },
+   {
+    "inicio": 7.5,
+    "fin": 8.8,
+    "funcion": "tension",
+    "familia": "motion-graphics",
+    "visual": "Burbuja de vidrio ¿Cómo lo haces hoy? sube y el titular se compacta"
+   },
+   {
+    "inicio": 8.8,
+    "fin": 10.9,
+    "funcion": "demostracion",
+    "familia": "motion-graphics",
+    "visual": "Segunda burbuja ¿Dónde se te va el tiempo? y reloj dorado que gira, con la nota Cada paso, una pregunta"
+   },
+   {
+    "inicio": 10.9,
+    "fin": 12.4,
+    "funcion": "contexto",
+    "familia": "vfx-tracking",
+    "visual": "Vuelven los mismos bloques, ahora ordenados como tu proceso real, dentro de un marco gris que aún no se ajusta"
+   },
+   {
+    "inicio": 12.4,
+    "fin": 13.6,
+    "funcion": "demostracion",
+    "familia": "vfx-tracking",
+    "visual": "Cinta métrica dorada mide el ancho y el alto de los bloques, con marcas"
+   },
+   {
+    "inicio": 13.6,
+    "fin": 15.3,
+    "funcion": "recompensa",
+    "familia": "motion-graphics",
+    "visual": "Destello único: el marco se ajusta a los bloques y se vuelve dorado sólido; sello ✓ A TU MEDIDA y píldora Software a medida"
+   },
+   {
+    "inicio": 15.3,
+    "fin": 16.91,
+    "funcion": "payoff",
+    "familia": "motion-graphics",
+    "visual": "Titular Se adapta a ti, no al revés bajo el marco ajustado"
+   },
+   {
+    "inicio": 16.91,
+    "fin": 19.2,
+    "funcion": "respiro",
+    "familia": "motion-graphics",
+    "visual": "Logo JDT con fundido, nombre JDT TECHNOLOGICS y Hablemos de tu proyecto"
+   },
+   {
+    "inicio": 19.2,
+    "fin": 22.27,
+    "funcion": "cierre",
+    "familia": "motion-graphics",
+    "visual": "Píldora @technologicsjdt, correo, teléfono y la línea Te respondemos en menos de 24 horas, quietos hasta el final"
+   }
+  ]
+ },
+ "validacion": "corregido: bloques y marco escalados 1,25; píldora con JDT TECHNOLOGICS · Software a medida en la escena 2; destello dorado más corto; textos más grandes; separación de la escena 3 (revisor opus; fable sin créditos)"
+}
