@@ -1,0 +1,90 @@
+{
+  "concepto": "Pagas por suscripciones que nadie usa en tu negocio",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "mensajes": [
+        "Factura cobrada",
+        "Nadie usa el sistema",
+        "Cancelar el servicio"
+      ],
+      "remitentes": [
+        "Sistema",
+        "Equipo",
+        "Dueño"
+      ],
+      "texto": "*Gastos* ocultos",
+      "tipo": "chat",
+      "voz": "¿Cuánta plata pierdes en sistemas que nadie usa en tu empresa?",
+      "duracion": 3.966
+    },
+    {
+      "camara": "paneo",
+      "etiquetas": [
+        "Pagar funciones que sobran",
+        "Tu sistema exacto a la medida"
+      ],
+      "iconos": [
+        "tarjeta",
+        "codigo"
+      ],
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "transicion": "barrido",
+      "voz": "Compara gastos y ahorra dinero con una plataforma hecha a tu medida.",
+      "duracion": 4.315
+    },
+    {
+      "camara": "latido",
+      "detalles": [
+        "Cobro recurrente",
+        "Sin retorno"
+      ],
+      "etiquetas": [
+        "Cobro mensual",
+        "Cero uso real"
+      ],
+      "iconos": [
+        "moneda",
+        "alerta"
+      ],
+      "look": "amarillo",
+      "tipo": "notificaciones",
+      "transicion": "zoom",
+      "voz": "Recibes cobros mensuales y no ves utilidad real en pantalla.",
+      "duracion": 4.376
+    },
+    {
+      "camara": "aleja",
+      "frases": [
+        "Pagas",
+        "solo",
+        "lo",
+        "que",
+        "*usas.*"
+      ],
+      "tipo": "palabras",
+      "transicion": "fundido",
+      "voz": "Pagas únicamente por las funciones necesarias para tu negocio.",
+      "duracion": 4.166
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "comparativa",
+  "produccion": "look:amarillo",
+  "salida": "videos/2026-12-12-1509-la-trampa-de-las-suscripciones-recurrentes-miles.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-12-1509-la-trampa-de-las-suscripciones-recurrentes-miles.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
