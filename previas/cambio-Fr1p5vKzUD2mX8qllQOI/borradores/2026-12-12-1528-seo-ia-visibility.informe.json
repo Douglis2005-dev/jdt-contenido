@@ -1,0 +1,107 @@
+{
+  "base": "2026-12-12-1528-seo-ia-visibility",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "libre",
+      "look": "azul",
+      "camara": "acerca",
+      "voz": "Tu página pierde clientes en internet. El tráfico cae cada semana.",
+      "palabras": 11,
+      "textos": [
+        "icono",
+        "pop",
+        "lupa",
+        "icono",
+        "sube",
+        "alerta"
+      ],
+      "dur_s": 4.84
+    },
+    {
+      "n": 2,
+      "tipo": "reloj",
+      "look": "oscuro",
+      "camara": "latido",
+      "voz": "La nueva tecnología oculta tu negocio. Pierdes ventas valiosas sin saberlo.",
+      "palabras": 11,
+      "textos": [
+        "Búsqueda vieja",
+        "Resultado falso",
+        "Tiempo *perdido*",
+        "barrido"
+      ],
+      "dur_s": 4.96
+    },
+    {
+      "n": 3,
+      "tipo": "terminal",
+      "look": "amarillo",
+      "camara": "empuja",
+      "voz": "Corrige las etiquetas con código limpio.",
+      "palabras": 6,
+      "textos": [
+        "> auditar estructura",
+        "meta datos limpios",
+        "faro encendido",
+        "seo@sitio",
+        "zoom"
+      ],
+      "dur_s": 2.94
+    },
+    {
+      "n": 4,
+      "tipo": "contador",
+      "look": "oscuro",
+      "camara": "paneo",
+      "voz": "Ahorra semanas enteras de trabajo duro. Tu portal web supera la competencia.",
+      "palabras": 12,
+      "textos": [
+        "Para volver al *radar*",
+        "persiana",
+        "claves",
+        "3"
+      ],
+      "dur_s": 5.32
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "palabras": 6,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-12-1528-seo-ia-visibility.hoja.jpg",
+  "transcripcion": "Tu página pierde clientes en internet, el tráfico cae cada semana, la nueva teclología o culta tu negocio, pierdes ventas valiosas sin saberlo, corrige las etiquetas con código, limpio, ahora que semanas enteras de trabajo duro, tu portal web supera, la competencia, hablemos de tu proyecto o emismo.",
+  "coincide_con_guion": 0.89,
+  "audio": {
+    "duracion_s": 21.32,
+    "habla_s": 19.82,
+    "inicio_habla_s": 0.12,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "tono": {
+      "mediana_hz": 188,
+      "variacion_st": 2.99,
+      "rango_st": 7.85
+    },
+    "silencio_total": false,
+    "palabras_por_min": 139
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-12-1528-seo-ia-visibility.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 21.32 s, 139 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.99 st, mediana 188 Hz.\n- Lo que se oye coincide 89% con el guion. Transcripcion: «Tu página pierde clientes en internet, el tráfico cae cada semana, la nueva teclología o culta tu negocio, pierdes ventas valiosas sin saberlo, corrige las etiquetas con código, limpio, ahora que semanas enteras de trabajo duro, tu portal web supera, la competencia, hablemos de tu proyecto o emismo.»\n- Escenas: 1) libre/azul/acerca 4.84 s — icono, pop, lupa, icono, sube, alerta; 2) reloj/oscuro/latido 4.96 s — Búsqueda vieja, Resultado falso, Tiempo *perdido*, barrido; 3) terminal/amarillo/empuja 2.94 s — > auditar estructura, meta datos limpios, faro encendido, seo@sitio, z; 4) contador/oscuro/paneo 5.32 s — Para volver al *radar*, persiana, claves, 3; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

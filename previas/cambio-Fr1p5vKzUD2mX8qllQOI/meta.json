@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-12-1528-seo-ia-visibility",
+  "video": "videos/2026-12-12-1528-seo-ia-visibility.mp4",
+  "guion": "videos/2026-12-12-1528-seo-ia-visibility.json",
+  "banner": "banners/2026-12-12-1528-seo-ia-visibility.png",
+  "audio": "videos/2026-12-12-1528-seo-ia-visibility.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "bento",
+  "duracion_s": 21.32,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 21.32 s, 139 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.99 st, mediana 188 Hz.\n- Lo que se oye coincide 89% con el guion. Transcripcion: «Tu página pierde clientes en internet, el tráfico cae cada semana, la nueva teclología o culta tu negocio, pierdes ventas valiosas sin saberlo, corrige las etiquetas con código, limpio, ahora que semanas enteras de trabajo duro, tu portal web supera, la competencia, hablemos de tu proyecto o emismo.»\n- Escenas: 1) libre/azul/acerca 4.84 s — icono, pop, lupa, icono, sube, alerta; 2) reloj/oscuro/latido 4.96 s — Búsqueda vieja, Resultado falso, Tiempo *perdido*, barrido; 3) terminal/amarillo/empuja 2.94 s — > auditar estructura, meta datos limpios, faro encendido, seo@sitio, z; 4) contador/oscuro/paneo 5.32 s — Para volver al *radar*, persiana, claves, 3; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-12-1528-seo-ia-visibility.hoja.jpg",
+    "coincide_con_guion": 0.89,
+    "audio": {
+      "duracion_s": 21.32,
+      "palabras_por_min": 139,
+      "pausas": 0,
+      "pausa_mas_larga_s": 0.0,
+      "tono": {
+        "mediana_hz": 188,
+        "variacion_st": 2.99,
+        "rango_st": 7.85
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-12-1528-seo-ia-visibility.caption.txt",
+    "banners/2026-12-12-1528-seo-ia-visibility.json",
+    "banners/2026-12-12-1528-seo-ia-visibility.png",
+    "borradores/2026-12-12-1528-seo-ia-visibility.hoja.jpg",
+    "borradores/2026-12-12-1528-seo-ia-visibility.informe.json",
+    "borradores/2026-12-12-1528-seo-ia-visibility.informe.md",
+    "borradores/2026-12-12-1528-seo-ia-visibility.md",
+    "videos/2026-12-12-1528-seo-ia-visibility.caption.txt",
+    "videos/2026-12-12-1528-seo-ia-visibility.json",
+    "videos/2026-12-12-1528-seo-ia-visibility.mp4",
+    "videos/2026-12-12-1528-seo-ia-visibility.wav"
+  ],
+  "propuesta": "cambio-Fr1p5vKzUD2mX8qllQOI"
+}
