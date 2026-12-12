@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-12-0615-ia-extrae-datos-facturas",
+  "video": "videos/2026-12-12-0615-ia-extrae-datos-facturas.mp4",
+  "guion": "videos/2026-12-12-0615-ia-extrae-datos-facturas.json",
+  "banner": "banners/2026-12-12-0615-ia-extrae-datos-facturas.png",
+  "audio": "videos/2026-12-12-0615-ia-extrae-datos-facturas.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "amarillo-total",
+  "duracion_s": 19.12,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 19.12 s, 160 palabras/min, 1 pausas (la mayor 0.42 s), tono variacion 2.83 st, mediana 188 Hz.\n- Lo que se oye coincide 78% con el guion. Transcripcion: «De 15 a dos minutos, su vel documento digital sin enredos midemoras, la I extraedatos exactos y un humano valida cada detalle. Importante, con si de cero errores en tu cartera o inismo con este flujo, inteligente, hablemos de tu proyecto para llevar tu negocio al siguiente nivel.»\n- Escenas: 1) pasos/oscuro/acerca 4.96 s — Sube tu archivo, Sin teclear, Rápido, Paso 1: Sube la factura, zoom; 2) dividida/oscuro/paneo 5.49 s — Manual y lento, i a y revisión humana, papeles, robot, ANTES, AHORA; 3) notificaciones/amarillo/latido 4.73 s — Monto OK, Validado, Dato extraído, Revisión lista, campana, check; 4) cierre/oscuro 3.94 s — @technologicsjdt, Hablemos de tu proyecto, barrido\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-12-0615-ia-extrae-datos-facturas.hoja.jpg",
+    "coincide_con_guion": 0.78,
+    "audio": {
+      "duracion_s": 19.12,
+      "palabras_por_min": 160,
+      "pausas": 1,
+      "pausa_mas_larga_s": 0.42,
+      "tono": {
+        "mediana_hz": 188,
+        "variacion_st": 2.83,
+        "rango_st": 7.43
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-12-0615-ia-extrae-datos-facturas.caption.txt",
+    "banners/2026-12-12-0615-ia-extrae-datos-facturas.json",
+    "banners/2026-12-12-0615-ia-extrae-datos-facturas.png",
+    "borradores/2026-12-12-0615-ia-extrae-datos-facturas.hoja.jpg",
+    "borradores/2026-12-12-0615-ia-extrae-datos-facturas.informe.json",
+    "borradores/2026-12-12-0615-ia-extrae-datos-facturas.informe.md",
+    "borradores/2026-12-12-0615-ia-extrae-datos-facturas.md",
+    "videos/2026-12-12-0615-ia-extrae-datos-facturas.caption.txt",
+    "videos/2026-12-12-0615-ia-extrae-datos-facturas.json",
+    "videos/2026-12-12-0615-ia-extrae-datos-facturas.mp4",
+    "videos/2026-12-12-0615-ia-extrae-datos-facturas.wav"
+  ],
+  "propuesta": "Ad2CpPqs6drwulndKK60"
+}

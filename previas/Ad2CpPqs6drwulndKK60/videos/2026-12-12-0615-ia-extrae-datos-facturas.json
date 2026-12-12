@@ -1,0 +1,73 @@
+{
+  "concepto": "Automatiza facturas con i a y revisión humana",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "etiquetas": [
+        "Sube tu archivo",
+        "Sin teclear",
+        "Rápido"
+      ],
+      "texto": "Paso 1: Sube la factura",
+      "tipo": "pasos",
+      "transicion": "zoom",
+      "voz": "De quince a dos minutos. Sube el documento digital sin enredos ni demoras.",
+      "duracion": 4.907
+    },
+    {
+      "camara": "paneo",
+      "etiquetas": [
+        "Manual y lento",
+        "i a y revisión humana"
+      ],
+      "iconos": [
+        "papeles",
+        "robot"
+      ],
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "transicion": "desliza-izq",
+      "voz": "La i a extrae datos exactos y un humano valida cada detalle importante.",
+      "duracion": 5.44
+    },
+    {
+      "camara": "latido",
+      "detalles": [
+        "Monto OK",
+        "Validado"
+      ],
+      "etiquetas": [
+        "Dato extraído",
+        "Revisión lista"
+      ],
+      "iconos": [
+        "campana",
+        "check"
+      ],
+      "look": "amarillo",
+      "tipo": "notificaciones",
+      "transicion": "destello",
+      "voz": "Consigue cero errores en tu cartera hoy mismo con este flujo inteligente.",
+      "duracion": 4.681
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto para llevar tu negocio al siguiente nivel.",
+      "transicion": "barrido",
+      "duracion": 3.895
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look:amarillo",
+  "salida": "videos/2026-12-12-0615-ia-extrae-datos-facturas.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-12-0615-ia-extrae-datos-facturas.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

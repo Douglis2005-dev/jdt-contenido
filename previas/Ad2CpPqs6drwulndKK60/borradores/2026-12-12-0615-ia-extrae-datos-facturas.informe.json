@@ -1,0 +1,95 @@
+{
+  "base": "2026-12-12-0615-ia-extrae-datos-facturas",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "pasos",
+      "look": "oscuro",
+      "camara": "acerca",
+      "voz": "De quince a dos minutos. Sube el documento digital sin enredos ni demoras.",
+      "palabras": 13,
+      "textos": [
+        "Sube tu archivo",
+        "Sin teclear",
+        "Rápido",
+        "Paso 1: Sube la factura",
+        "zoom"
+      ],
+      "dur_s": 4.96
+    },
+    {
+      "n": 2,
+      "tipo": "dividida",
+      "look": "oscuro",
+      "camara": "paneo",
+      "voz": "La i a extrae datos exactos y un humano valida cada detalle importante.",
+      "palabras": 13,
+      "textos": [
+        "Manual y lento",
+        "i a y revisión humana",
+        "papeles",
+        "robot",
+        "ANTES",
+        "AHORA"
+      ],
+      "dur_s": 5.49
+    },
+    {
+      "n": 3,
+      "tipo": "notificaciones",
+      "look": "amarillo",
+      "camara": "latido",
+      "voz": "Consigue cero errores en tu cartera hoy mismo con este flujo inteligente.",
+      "palabras": 12,
+      "textos": [
+        "Monto OK",
+        "Validado",
+        "Dato extraído",
+        "Revisión lista",
+        "campana",
+        "check"
+      ],
+      "dur_s": 4.73
+    },
+    {
+      "n": 4,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto para llevar tu negocio al siguiente nivel.",
+      "palabras": 11,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto",
+        "barrido"
+      ],
+      "dur_s": 3.94
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-12-0615-ia-extrae-datos-facturas.hoja.jpg",
+  "transcripcion": "De 15 a dos minutos, su vel documento digital sin enredos midemoras, la I extraedatos exactos y un humano valida cada detalle. Importante, con si de cero errores en tu cartera o inismo con este flujo, inteligente, hablemos de tu proyecto para llevar tu negocio al siguiente nivel.",
+  "coincide_con_guion": 0.78,
+  "audio": {
+    "duracion_s": 19.12,
+    "habla_s": 18.34,
+    "inicio_habla_s": 0.14,
+    "pausas": 1,
+    "pausa_mas_larga_s": 0.42,
+    "tono": {
+      "mediana_hz": 188,
+      "variacion_st": 2.83,
+      "rango_st": 7.43
+    },
+    "silencio_total": false,
+    "palabras_por_min": 160
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-12-0615-ia-extrae-datos-facturas.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 19.12 s, 160 palabras/min, 1 pausas (la mayor 0.42 s), tono variacion 2.83 st, mediana 188 Hz.\n- Lo que se oye coincide 78% con el guion. Transcripcion: «De 15 a dos minutos, su vel documento digital sin enredos midemoras, la I extraedatos exactos y un humano valida cada detalle. Importante, con si de cero errores en tu cartera o inismo con este flujo, inteligente, hablemos de tu proyecto para llevar tu negocio al siguiente nivel.»\n- Escenas: 1) pasos/oscuro/acerca 4.96 s — Sube tu archivo, Sin teclear, Rápido, Paso 1: Sube la factura, zoom; 2) dividida/oscuro/paneo 5.49 s — Manual y lento, i a y revisión humana, papeles, robot, ANTES, AHORA; 3) notificaciones/amarillo/latido 4.73 s — Monto OK, Validado, Dato extraído, Revisión lista, campana, check; 4) cierre/oscuro 3.94 s — @technologicsjdt, Hablemos de tu proyecto, barrido\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
