@@ -318,5 +318,10 @@
     "id": "2026-12-12-0910-automatizacion-facturas",
     "tipo": "util",
     "fecha": "2026-12-12T14:42:41.647522+00:00"
+  },
+  {
+    "id": "2026-12-12-1129-markdown-automatizacion-pdf",
+    "tipo": "util",
+    "fecha": "2026-12-12T20:15:04.521661+00:00"
   }
 ]

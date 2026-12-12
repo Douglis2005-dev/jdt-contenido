@@ -1,0 +1,109 @@
+{
+  "base": "2026-12-12-1129-markdown-automatizacion-pdf",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "documento",
+      "look": "oscuro",
+      "camara": "acerca",
+      "voz": "¿Cansado de perder tantas horas copiando datos de PDF?",
+      "palabras": 9,
+      "textos": [
+        "PDF lento",
+        "Copia manual",
+        "Cero orden",
+        "¿Cansado de perder *horas*?",
+        "zoom"
+      ],
+      "dur_s": 3.82
+    },
+    {
+      "n": 2,
+      "tipo": "libre",
+      "look": "azul",
+      "camara": "empuja",
+      "voz": "Captura cada archivo con el nuevo sistema.",
+      "palabras": 7,
+      "textos": [
+        "forma",
+        "pildora",
+        "icono",
+        "documento",
+        "texto",
+        "m"
+      ],
+      "dur_s": 2.75
+    },
+    {
+      "n": 3,
+      "tipo": "terminal",
+      "look": "oscuro",
+      "camara": "paneo",
+      "voz": "Transforma cada contrato a formato digital limpio.",
+      "palabras": 7,
+      "textos": [
+        "> convertir formato",
+        "> limpiar texto",
+        "datos listos",
+        "markdown@sistema",
+        "barrido"
+      ],
+      "dur_s": 3.55
+    },
+    {
+      "n": 4,
+      "tipo": "contador",
+      "look": "oscuro",
+      "camara": "latido",
+      "voz": "Elimina fallos de transcripción y gana tiempo útil.",
+      "palabras": 8,
+      "textos": [
+        "Proceso *totalmente* seguro",
+        "persiana",
+        "errores",
+        "cero"
+      ],
+      "dur_s": 3.66
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "aleja",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto",
+        "fundido"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-12-1129-markdown-automatizacion-pdf.hoja.jpg",
+  "transcripcion": "cansado de perder tanta soras copiando datos de PDF. Captura cada archivo con el nuevo sistema, transforma cada contrato aformato digital limpio, elimina fallos de transcripción y cana tiempo útil. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.86,
+  "audio": {
+    "duracion_s": 17.03,
+    "habla_s": 14.78,
+    "inicio_habla_s": 0.14,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "tono": {
+      "mediana_hz": 198,
+      "variacion_st": 2.94,
+      "rango_st": 7.19
+    },
+    "silencio_total": false,
+    "palabras_por_min": 142
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-12-1129-markdown-automatizacion-pdf.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 17.03 s, 142 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.94 st, mediana 198 Hz.\n- Lo que se oye coincide 86% con el guion. Transcripcion: «cansado de perder tanta soras copiando datos de PDF. Captura cada archivo con el nuevo sistema, transforma cada contrato aformato digital limpio, elimina fallos de transcripción y cana tiempo útil. Hablemos de tu proyecto.»\n- Escenas: 1) documento/oscuro/acerca 3.82 s — PDF lento, Copia manual, Cero orden, ¿Cansado de perder *horas*?, zoom; 2) libre/azul/empuja 2.75 s — forma, pildora, icono, documento, texto, m; 3) terminal/oscuro/paneo 3.55 s — > convertir formato, > limpiar texto, datos listos, markdown@sistema, ; 4) contador/oscuro/latido 3.66 s — Proceso *totalmente* seguro, persiana, errores, cero; 5) cierre/oscuro/aleja 3.25 s — @technologicsjdt, Hablemos de tu proyecto, fundido\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
