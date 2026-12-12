@@ -1,0 +1,14 @@
+{
+  "cta": "Descubre cómo",
+  "etiqueta": "CONSEJO",
+  "icono": "documento",
+  "puntos": [
+    "Extrae datos al instante",
+    "Elimina errores manuales",
+    "Optimiza tiempos de equipo"
+  ],
+  "subtitulo": "Reduce costos y aumenta la eficiencia operativa",
+  "titulo": "Automatiza tus *facturas* y documentos con *IA*",
+  "salida": "banners/2026-12-12-0910-automatizacion-facturas.png",
+  "estilo": "terminal-ui"
+}

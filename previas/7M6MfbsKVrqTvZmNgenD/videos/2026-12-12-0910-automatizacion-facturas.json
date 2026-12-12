@@ -1,0 +1,110 @@
+{
+  "concepto": "Automatizar facturas con IA para erradicar la transcripción manual",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "elementos": [
+        {
+          "alto": 32,
+          "ancho": 32,
+          "color": "superficie",
+          "el": "forma",
+          "forma": "circulo",
+          "x": 35,
+          "y": 55
+        },
+        {
+          "color": "azul",
+          "el": "icono",
+          "entra": "pop",
+          "nombre": "documento",
+          "tam": 28,
+          "x": 35,
+          "y": 55
+        },
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "entra": "sube",
+          "nombre": "equis",
+          "tam": 14,
+          "x": 45,
+          "y": 48
+        },
+        {
+          "color": "superficie",
+          "el": "tarjeta",
+          "icono": "alerta",
+          "texto": "Factura #1024",
+          "x": 65,
+          "y": 68
+        }
+      ],
+      "look": "azul",
+      "texto": "¿Sigues *digitando* facturas a mano?",
+      "tipo": "libre",
+      "transicion": "barrido",
+      "voz": "¿Horas pasando facturas a mano a fin de mes? Qué dolor de cabeza.",
+      "duracion": 4.237
+    },
+    {
+      "camara": "empuja",
+      "etiquetas": [
+        "Lectura de datos",
+        "Cero transcripción",
+        "Directo a tu sistema"
+      ],
+      "texto": "Extracción *inmediata*",
+      "tipo": "panel",
+      "transicion": "desliza-izq",
+      "voz": "La inteligencia artificial lee el PDF y saca montos, fechas y NIT.",
+      "duracion": 5.814
+    },
+    {
+      "detalles": [
+        "Datos listos",
+        "Aprobado con un clic"
+      ],
+      "etiquetas": [
+        "Factura procesada",
+        "Revisión humana"
+      ],
+      "iconos": [
+        "documento",
+        "check"
+      ],
+      "look": "azul",
+      "texto": "Tu equipo solo *aprueba*",
+      "tipo": "notificaciones",
+      "transicion": "zoom",
+      "voz": "Tu equipo solo revisa y da el visto bueno en un clic.",
+      "duracion": 3.865
+    },
+    {
+      "etiqueta": "Sin errores de *digitación*",
+      "look": "amarillo",
+      "tipo": "contador",
+      "transicion": "desliza-arriba",
+      "unidad": "más rápido",
+      "valor": "3 veces",
+      "voz": "Procesas el triple de documentos gastando una fracción de tiempo.",
+      "duracion": 3.846
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "transicion": "fundido",
+      "voz": "Automatizamos tus procesos con IA. Escríbenos.",
+      "duracion": 3.754
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "Look dinámico con interfaz de extracción de datos y panel de revisión",
+  "salida": "videos/2026-12-12-0910-automatizacion-facturas.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-12-0910-automatizacion-facturas.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
