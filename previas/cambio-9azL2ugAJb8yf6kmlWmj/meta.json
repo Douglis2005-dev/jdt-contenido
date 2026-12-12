@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-11-2121-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q",
+  "video": "videos/2026-12-11-2121-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q.mp4",
+  "guion": "videos/2026-12-11-2121-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q.json",
+  "banner": "banners/2026-12-11-2121-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q.png",
+  "audio": "videos/2026-12-11-2121-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "amarillo-total",
+  "duracion_s": 16.61,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 16.61 s, 152 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 3.05 st, mediana 188 Hz.\n- Lo que se oye coincide 82% con el guion. Transcripcion: «Castos absurdos en inteligencia artificial ya no tienen sentido hoy, hay opciones casi idénticas que cuesta hasta cuatro veces menos. Protéje tu presupuesto y lanzar tu prototipos sin quemar caja, hablemos de tu proyecto y creemos tu abmóvil hoy.»\n- Escenas: 1) caos/oscuro/empuja 4.4 s — Factura alta, IA costosa, Presupuesto, ¿Gastos *altos* en IA?; 2) contador/amarillo/aleja 4.2 s — Misma potencia al *mejor* precio, menos costo, 4x; 3) dividida/oscuro 4.31 s — Modelo costoso, Opción *inteligente*, moneda, robot, ANTES, AHORA; 4) cierre/oscuro 3.69 s — @technologicsjdt, Hablemos de tu proyecto, barrido\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-11-2121-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q.hoja.jpg",
+    "coincide_con_guion": 0.82,
+    "audio": {
+      "duracion_s": 16.61,
+      "palabras_por_min": 152,
+      "pausas": 0,
+      "pausa_mas_larga_s": 0.0,
+      "tono": {
+        "mediana_hz": 188,
+        "variacion_st": 3.05,
+        "rango_st": 8.39
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-11-2121-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q.caption.txt",
+    "banners/2026-12-11-2121-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q.json",
+    "banners/2026-12-11-2121-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q.png",
+    "borradores/2026-12-11-2121-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q.hoja.jpg",
+    "borradores/2026-12-11-2121-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q.informe.json",
+    "borradores/2026-12-11-2121-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q.informe.md",
+    "borradores/2026-12-11-2121-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q.md",
+    "videos/2026-12-11-2121-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q.caption.txt",
+    "videos/2026-12-11-2121-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q.json",
+    "videos/2026-12-11-2121-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q.mp4",
+    "videos/2026-12-11-2121-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q.wav"
+  ],
+  "propuesta": "cambio-9azL2ugAJb8yf6kmlWmj"
+}
