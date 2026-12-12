@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-12-0316-desarrollo-a-medida",
+  "video": "videos/2026-12-12-0316-desarrollo-a-medida.mp4",
+  "guion": "videos/2026-12-12-0316-desarrollo-a-medida.json",
+  "banner": "banners/2026-12-12-0316-desarrollo-a-medida.png",
+  "audio": "videos/2026-12-12-0316-desarrollo-a-medida.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "collage-recorte",
+  "duracion_s": 20.77,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 20.77 s, 140 palabras/min, 1 pausas (la mayor 0.38 s), tono variacion 2.85 st, mediana 190 Hz.\n- Lo que se oye coincide 76% con el guion. Transcripcion: «Esos puergenéricofrena tu operación, porque adaptarte tu al sistema. Analizamos tus procesos, desarrollamos la herramienta y te la entregamos lista. Creamos web, apuautomatizaciones que conectan con lo que necesitas. Deja atrás, lo que no sirve. Ademos.»\n- Escenas: 1) contador/oscuro/empuja 4.98 s — Cuando tu software *falla*, estrés, 100%; 2) conexion/oscuro/paneo 5.49 s — JDT, Analizamos, Desarrollamos, Entregamos, Proceso JDT; 3) notificaciones/oscuro 4.44 s — A tu medida, Sin límites, Flujo ideal, Cero fricción, check, engranaje; 4) palabras/amarillo/aleja 2.6 s — Diseño *único*., Crecimiento *real*.; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-12-0316-desarrollo-a-medida.hoja.jpg",
+    "coincide_con_guion": 0.76,
+    "audio": {
+      "duracion_s": 20.77,
+      "palabras_por_min": 140,
+      "pausas": 1,
+      "pausa_mas_larga_s": 0.38,
+      "tono": {
+        "mediana_hz": 190,
+        "variacion_st": 2.85,
+        "rango_st": 7.44
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-12-0316-desarrollo-a-medida.caption.txt",
+    "banners/2026-12-12-0316-desarrollo-a-medida.json",
+    "banners/2026-12-12-0316-desarrollo-a-medida.png",
+    "borradores/2026-12-12-0316-desarrollo-a-medida.hoja.jpg",
+    "borradores/2026-12-12-0316-desarrollo-a-medida.informe.json",
+    "borradores/2026-12-12-0316-desarrollo-a-medida.informe.md",
+    "borradores/2026-12-12-0316-desarrollo-a-medida.md",
+    "videos/2026-12-12-0316-desarrollo-a-medida.caption.txt",
+    "videos/2026-12-12-0316-desarrollo-a-medida.json",
+    "videos/2026-12-12-0316-desarrollo-a-medida.mp4",
+    "videos/2026-12-12-0316-desarrollo-a-medida.wav"
+  ],
+  "propuesta": "zqHQHNiw82yvGE9qZZw4"
+}
