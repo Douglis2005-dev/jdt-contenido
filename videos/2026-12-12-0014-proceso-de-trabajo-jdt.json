@@ -1,0 +1,93 @@
+{
+  "concepto": "El proceso exacto de JDT: de la primera reunión a la entrega a medida",
+  "escenas": [
+    {
+      "camara": "empuja",
+      "etiquetas": [
+        "Caos *operativo*",
+        "Solución a *medida*"
+      ],
+      "iconos": [
+        "papeles",
+        "robot"
+      ],
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "transicion": "desliza-izq",
+      "voz": "¿Del caos a un sistema que sí sirve? Así trabajamos en JDT.",
+      "duracion": 4.626
+    },
+    {
+      "camara": "latido",
+      "etiquetas": [
+        "Web",
+        "App",
+        "Auto",
+        "IA"
+      ],
+      "produccion": "look:amarillo",
+      "texto": "¿Qué *elegimos*?",
+      "tipo": "comparar",
+      "transicion": "fundido",
+      "voz": "En la primera reunión definimos si vas por web, app o automatización.",
+      "duracion": 4.464
+    },
+    {
+      "camara": "giro-lento",
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "entra": "gira",
+          "nombre": "engranaje",
+          "tam": 32,
+          "x": 50,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Desarrollo *exacto*",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "produccion": "look:azul",
+      "texto": "Paso a *paso* seguro",
+      "tipo": "libre",
+      "transicion": "zoom",
+      "voz": "Desarrollamos sin rodeos justo lo que tu empresa pide.",
+      "look": "amarillo",
+      "duracion": 3.375
+    },
+    {
+      "camara": "aleja",
+      "etiqueta": "Proceso *claro*",
+      "produccion": "look:amarillo",
+      "tipo": "contador",
+      "transicion": "barrido",
+      "unidad": "fases",
+      "valor": "3",
+      "voz": "Tres fases directas para que tu operación crezca sin parches.",
+      "duracion": 3.556
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "detrás de escena",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-12-0014-proceso-de-trabajo-jdt.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-12-0014-proceso-de-trabajo-jdt.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

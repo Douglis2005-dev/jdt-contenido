@@ -883,5 +883,15 @@
     "url": "jdt:aprobaciones-por-correo",
     "titulo": "¿Por qué tus aprobaciones se atascan en cadenas de correo interminables?",
     "fecha": "2026-12-12T14:06:45.161390+00:00"
+  },
+  {
+    "url": "https://jdttechnologics.com/como-trabajamos",
+    "titulo": "Cómo trabaja JDT: proceso Analizamos/Desarrollamos/Entregamos, qué preguntamos en la primera reunión, cómo decidimos entre web, app o automatización.",
+    "fecha": "2026-12-12T14:08:08.748633+00:00"
+  },
+  {
+    "url": "jdt:proceso-de-trabajo-jdt",
+    "titulo": "¿Sabes cómo podemos ayudarte a mejorar tus procesos?",
+    "fecha": "2026-12-12T14:08:08.808357+00:00"
   }
 ]
