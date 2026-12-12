@@ -298,5 +298,10 @@
     "id": "2026-12-12-0505-pregunta-antes-de-programar",
     "tipo": "detras",
     "fecha": "2026-12-12T10:12:58.418091+00:00"
+  },
+  {
+    "id": "2026-12-12-0615-ia-extrae-datos-facturas",
+    "tipo": "util",
+    "fecha": "2026-12-12T14:06:45.190121+00:00"
   }
 ]
