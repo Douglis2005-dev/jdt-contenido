@@ -1635,8 +1635,8 @@ def revisar_repeticion(guion: dict, ruta: Path) -> None:
     novedosas = sum(1 for e in escenas if e.get("tipo") in TIPOS_NUEVOS or e.get("look", "oscuro") != "oscuro" or e.get("fx")
                     or e.get("transicion") or e.get("camara"))
     if novedosas < 4:
-        raise SystemExit("Este video se ve igual a los anteriores: usa la produccion nueva en al menos 4 escenas (escenas terminal, "
-                         "notificaciones, contador, dividida o marquesina; 'look' amarillo o azul; 'fx'; 'transicion'; 'camara'). "
+        raise SystemExit("Este video se ve igual a los anteriores: usa la produccion nueva o variaciones de look y transicion en al menos 4 escenas "
+                         "(escenas terminal, notificaciones, contador, dividida o marquesina; 'look' amarillo o azul; 'fx'; 'transicion'; 'camara'). "
                          "Mira el encabezado de render_video.py y videos/prueba-produccion.json.")
     looks = {e.get("look", "oscuro") for e in escenas}
     if looks == {"oscuro"}:
@@ -1715,7 +1715,8 @@ def fondo_look(nombre: str) -> Image.Image:
 def _auto_escena(esc: dict, idx: int, ultima: bool) -> tuple:
     """Transicion y efectos de la escena: los que pide el guion o, si no pide, unos suaves que cambian de video a video."""
     n = ESTILO["n"]
-    trans = esc.get("transicion") or TRANSICIONES[(n * 3 + idx * 2 + 1) % len(TRANSICIONES)]
+    rng = random.Random(ESTILO["semilla"] + idx * 31)
+    trans = esc.get("transicion") or rng.choice(TRANSICIONES)
     if "fx" in esc:
         fx = [x for x in esc["fx"] if x in FX_TODOS]
     else:
