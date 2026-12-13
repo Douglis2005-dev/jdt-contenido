@@ -1,0 +1,92 @@
+{
+  "base": "2026-12-13-1809-la-caida-global-de-la-nube-y-el-riesgo-de-depend",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "comparar",
+      "look": "oscuro",
+      "camara": "acerca",
+      "voz": "Si la plataforma de terceros se cae, tu negocio entero se detiene de golpe.",
+      "palabras": 14,
+      "textos": [
+        "Nube caída",
+        "Sin acceso",
+        "Datos seguros",
+        "Control total",
+        "Riesgo total *frente a* control total"
+      ],
+      "dur_s": 5.08
+    },
+    {
+      "n": 2,
+      "tipo": "dividida",
+      "look": "oscuro",
+      "camara": "empuja",
+      "voz": "Desarrollamos software a la medida para que guardes todo bajo tu propio control.",
+      "palabras": 13,
+      "textos": [
+        "Riesgo ajeno",
+        "Servidor propio",
+        "nube",
+        "candado",
+        "ANTES",
+        "AHORA"
+      ],
+      "dur_s": 4.73
+    },
+    {
+      "n": 3,
+      "tipo": "contador",
+      "look": "amarillo",
+      "camara": "aleja",
+      "voz": "Protege tus procesos de cualquier fallo externo y opera sin depender de nadie.",
+      "palabras": 13,
+      "textos": [
+        "Tus datos *siempre* seguros",
+        "sistema",
+        "tres"
+      ],
+      "dur_s": 5.4
+    },
+    {
+      "n": 4,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto",
+        "barrido"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-13-1809-la-caida-global-de-la-nube-y-el-riesgo-de-depend.hoja.jpg",
+  "transcripcion": "Si la plataforma de tercero secáe, tu negocio, entero se detiene de golte, desarrollamos software a la medida para que guardes todo bajo tu propio control. Proteje tus procesos de cualquier fallo externo y opera sin depender de nadie. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.89,
+  "audio": {
+    "duracion_s": 18.47,
+    "habla_s": 16.2,
+    "inicio_habla_s": 0.14,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "tono": {
+      "mediana_hz": 182,
+      "variacion_st": 2.34,
+      "rango_st": 6.06
+    },
+    "silencio_total": false,
+    "palabras_por_min": 163
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-13-1809-la-caida-global-de-la-nube-y-el-riesgo-de-depend.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 18.47 s, 163 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.34 st, mediana 182 Hz.\n- Lo que se oye coincide 89% con el guion. Transcripcion: «Si la plataforma de tercero secáe, tu negocio, entero se detiene de golte, desarrollamos software a la medida para que guardes todo bajo tu propio control. Proteje tus procesos de cualquier fallo externo y opera sin depender de nadie. Hablemos de tu proyecto.»\n- Escenas: 1) comparar/oscuro/acerca 5.08 s — Nube caída, Sin acceso, Datos seguros, Control total, Riesgo total *fr; 2) dividida/oscuro/empuja 4.73 s — Riesgo ajeno, Servidor propio, nube, candado, ANTES, AHORA; 3) contador/amarillo/aleja 5.4 s — Tus datos *siempre* seguros, sistema, tres; 4) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto, barrido\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
