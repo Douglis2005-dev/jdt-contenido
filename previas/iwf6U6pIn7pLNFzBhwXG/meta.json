@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-13-0616-instalar-aplicaciones-web-pyme",
+  "video": "videos/2026-12-13-0616-instalar-aplicaciones-web-pyme.mp4",
+  "guion": "videos/2026-12-13-0616-instalar-aplicaciones-web-pyme.json",
+  "banner": "banners/2026-12-13-0616-instalar-aplicaciones-web-pyme.png",
+  "audio": "videos/2026-12-13-0616-instalar-aplicaciones-web-pyme.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "cromo-dorado",
+  "duracion_s": 20.48,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 20.48 s, 149 palabras/min, 2 pausas (la mayor 0.38 s), tono variacion 2.79 st, mediana 188 Hz.\n- Lo que se oye coincide 89% con el guion. Transcripcion: «cansado de perder dinero con tanto papel acumulado cada semana. Transformar el desorden manual en un sistema digital rápido, y seguro. Centraliza la operación de tonegocio con una plataforma propia, disfruta de control total y cero errores en cada proceso, hablemos de tu proyecto o emismo.»\n- Escenas: 1) documento/oscuro/latido 4.45 s — Facturas en hojas, Archivos perdidos, Cuentas mal, Papel y más *papel*; 2) dividida/oscuro/paneo 4.86 s — Archivos lentos de antes, Datos en la nube ahora, papeles, nube, ANTES; 3) libre/amarillo/empuja 4.3 s — icono, engranaje, tarjeta, Plataforma a medida, Todo en *un lugar*, zo; 4) contador/oscuro/giro-lento 3.62 s — Control total sin *pausas*, persiana, horas, 24/7; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto, fundido\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-13-0616-instalar-aplicaciones-web-pyme.hoja.jpg",
+    "coincide_con_guion": 0.89,
+    "audio": {
+      "duracion_s": 20.48,
+      "palabras_por_min": 149,
+      "pausas": 2,
+      "pausa_mas_larga_s": 0.38,
+      "tono": {
+        "mediana_hz": 188,
+        "variacion_st": 2.79,
+        "rango_st": 7.24
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-13-0616-instalar-aplicaciones-web-pyme.caption.txt",
+    "banners/2026-12-13-0616-instalar-aplicaciones-web-pyme.json",
+    "banners/2026-12-13-0616-instalar-aplicaciones-web-pyme.png",
+    "borradores/2026-12-13-0616-instalar-aplicaciones-web-pyme.hoja.jpg",
+    "borradores/2026-12-13-0616-instalar-aplicaciones-web-pyme.informe.json",
+    "borradores/2026-12-13-0616-instalar-aplicaciones-web-pyme.informe.md",
+    "borradores/2026-12-13-0616-instalar-aplicaciones-web-pyme.md",
+    "videos/2026-12-13-0616-instalar-aplicaciones-web-pyme.caption.txt",
+    "videos/2026-12-13-0616-instalar-aplicaciones-web-pyme.json",
+    "videos/2026-12-13-0616-instalar-aplicaciones-web-pyme.mp4",
+    "videos/2026-12-13-0616-instalar-aplicaciones-web-pyme.wav"
+  ],
+  "propuesta": "iwf6U6pIn7pLNFzBhwXG"
+}
