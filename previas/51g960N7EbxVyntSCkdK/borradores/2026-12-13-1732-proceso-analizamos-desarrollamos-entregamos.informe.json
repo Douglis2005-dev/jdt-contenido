@@ -1,0 +1,106 @@
+{
+  "base": "2026-12-13-1732-proceso-analizamos-desarrollamos-entregamos",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "dividida",
+      "look": "oscuro",
+      "camara": "acerca",
+      "voz": "¿Tus datos están atrapados en mil hojas?",
+      "palabras": 7,
+      "textos": [
+        "Hojas sueltas",
+        "Sistema *único*",
+        "documento",
+        "pantalla",
+        "ANTES",
+        "AHORA"
+      ],
+      "dur_s": 2.92
+    },
+    {
+      "n": 2,
+      "tipo": "chat",
+      "look": "oscuro",
+      "camara": "paneo-der",
+      "voz": "En la primera reunión descubrimos dónde se frena tu negocio.",
+      "palabras": 10,
+      "textos": [
+        "Proceso lento",
+        "Fuga de dinero",
+        "Solución a la medida",
+        "¿Qué duele hoy?",
+        "¿Dónde se frena?",
+        "¿Cuál es la meta?"
+      ],
+      "dur_s": 3.65
+    },
+    {
+      "n": 3,
+      "tipo": "palabras",
+      "look": "amarillo",
+      "camara": "latido",
+      "voz": "Analizamos tus fuentes para armar un plan a la medida.",
+      "palabras": 10,
+      "textos": [
+        "ANALIZAR",
+        "CONSTRUIR",
+        "*ENTREGAR*"
+      ],
+      "dur_s": 3.33
+    },
+    {
+      "n": 4,
+      "tipo": "contador",
+      "look": "azul",
+      "camara": "aleja",
+      "voz": "Desarrollamos el sistema exacto para tu empresa.",
+      "palabras": 7,
+      "textos": [
+        "Control *total* garantizado",
+        "sistema",
+        "1 solo"
+      ],
+      "dur_s": 3.28
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "palabras": 6,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-13-1732-proceso-analizamos-desarrollamos-entregamos.hoja.jpg",
+  "transcripcion": "Tus datos están atrapados en milojas. En la primera reunión descubrimos donde se frena tu neodocio, analizamos tus fuentes para armar un plan a la medida, desarrollamos el sistema exacto para tu empresa, hablemos de tu proyecto o in mismo.",
+  "coincide_con_guion": 0.9,
+  "audio": {
+    "duracion_s": 16.42,
+    "habla_s": 14.8,
+    "inicio_habla_s": 0.14,
+    "pausas": 1,
+    "pausa_mas_larga_s": 0.46,
+    "tono": {
+      "mediana_hz": 200,
+      "variacion_st": 3.03,
+      "rango_st": 7.71
+    },
+    "silencio_total": false,
+    "palabras_por_min": 162
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-13-1732-proceso-analizamos-desarrollamos-entregamos.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 16.42 s, 162 palabras/min, 1 pausas (la mayor 0.46 s), tono variacion 3.03 st, mediana 200 Hz.\n- Lo que se oye coincide 90% con el guion. Transcripcion: «Tus datos están atrapados en milojas. En la primera reunión descubrimos donde se frena tu neodocio, analizamos tus fuentes para armar un plan a la medida, desarrollamos el sistema exacto para tu empresa, hablemos de tu proyecto o in mismo.»\n- Escenas: 1) dividida/oscuro/acerca 2.92 s — Hojas sueltas, Sistema *único*, documento, pantalla, ANTES, AHORA; 2) chat/oscuro/paneo-der 3.65 s — Proceso lento, Fuga de dinero, Solución a la medida, ¿Qué duele hoy?, ; 3) palabras/amarillo/latido 3.33 s — ANALIZAR, CONSTRUIR, *ENTREGAR*; 4) contador/azul/aleja 3.28 s — Control *total* garantizado, sistema, 1 solo; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
