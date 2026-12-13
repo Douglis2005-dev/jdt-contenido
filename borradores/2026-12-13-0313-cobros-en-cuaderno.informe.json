@@ -1,0 +1,100 @@
+{
+  "base": "2026-12-13-0313-cobros-en-cuaderno",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "telefono",
+      "look": "oscuro",
+      "camara": "acerca",
+      "voz": "¿Quién debe y cuánto falta en ese cuaderno viejo?",
+      "palabras": 9,
+      "textos": [
+        "¿Quién debe y cuánto *falta*?"
+      ],
+      "dur_s": 3.56
+    },
+    {
+      "n": 2,
+      "tipo": "notificaciones",
+      "look": "amarillo",
+      "camara": "",
+      "voz": "Buscar notas a mano arruina la cartera del negocio.",
+      "palabras": 9,
+      "textos": [
+        "Hoja manchada",
+        "Sin alerta",
+        "Nota perdida",
+        "Cobro pendiente",
+        "alerta",
+        "reloj"
+      ],
+      "dur_s": 3.33
+    },
+    {
+      "n": 3,
+      "tipo": "web",
+      "look": "oscuro",
+      "camara": "paneo",
+      "voz": "Un sistema a medida centraliza cada pago de forma clara.",
+      "palabras": 10,
+      "textos": [
+        "Un solo *panel* de pagos"
+      ],
+      "dur_s": 3.75
+    },
+    {
+      "n": 4,
+      "tipo": "panel",
+      "look": "oscuro",
+      "camara": "aleja",
+      "voz": "La pasarela integrada muestra saldos al instante sin errores.",
+      "palabras": 9,
+      "textos": [
+        "Entrada",
+        "Saldo",
+        "Alerta",
+        "Cartera al *día*"
+      ],
+      "dur_s": 3.82
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-13-0313-cobros-en-cuaderno.hoja.jpg",
+  "transcripcion": "quien debe y cuánto falta en ese cuaderno viejo. Buscar notas a mano arruina la cartera del negocio, un sistema a medida centralizada cada pago de forma clara, la pasarela integrada muestras saldos al instante sin errores, ablemos de tu proyecto.",
+  "coincide_con_guion": 0.93,
+  "audio": {
+    "duracion_s": 17.72,
+    "habla_s": 15.48,
+    "inicio_habla_s": 0.14,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "tono": {
+      "mediana_hz": 182,
+      "variacion_st": 2.98,
+      "rango_st": 7.6
+    },
+    "silencio_total": false,
+    "palabras_por_min": 159
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-13-0313-cobros-en-cuaderno.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 17.72 s, 159 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.98 st, mediana 182 Hz.\n- Lo que se oye coincide 93% con el guion. Transcripcion: «quien debe y cuánto falta en ese cuaderno viejo. Buscar notas a mano arruina la cartera del negocio, un sistema a medida centralizada cada pago de forma clara, la pasarela integrada muestras saldos al instante sin errores, ablemos de tu proyecto.»\n- Escenas: 1) telefono/oscuro/acerca 3.56 s — ¿Quién debe y cuánto *falta*?; 2) notificaciones/amarillo 3.33 s — Hoja manchada, Sin alerta, Nota perdida, Cobro pendiente, alerta, relo; 3) web/oscuro/paneo 3.75 s — Un solo *panel* de pagos; 4) panel/oscuro/aleja 3.82 s — Entrada, Saldo, Alerta, Cartera al *día*; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

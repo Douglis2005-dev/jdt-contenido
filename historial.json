@@ -983,5 +983,15 @@
     "url": "jdt:pagas-funciones-que-no-usas",
     "titulo": "Pagas licencias llenas de funciones que nunca usas",
     "fecha": "2026-12-13T16:15:44.666412+00:00"
+  },
+  {
+    "url": "jdt:pagos-y-cobros-a-mano",
+    "titulo": "Cobros que se siguen en un cuaderno y la cartera se vuelve un misterio",
+    "fecha": "2026-12-13T16:16:11.152973+00:00"
+  },
+  {
+    "url": "jdt:proveedores-sin-portal",
+    "titulo": "Proveedores que mandan facturas por correo y nadie sabe cuál está aprobada",
+    "fecha": "2026-12-13T16:16:11.206520+00:00"
   }
 ]
