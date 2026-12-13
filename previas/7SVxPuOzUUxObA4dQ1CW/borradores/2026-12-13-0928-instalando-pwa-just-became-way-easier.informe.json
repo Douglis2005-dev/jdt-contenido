@@ -1,0 +1,111 @@
+{
+  "base": "2026-12-13-0928-instalando-pwa-just-became-way-easier",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "libre",
+      "look": "azul",
+      "camara": "acerca",
+      "voz": "¿Cansado de perder tiempo con archivos lentos?",
+      "palabras": 7,
+      "textos": [
+        "texto",
+        "l",
+        "¿Cansado de perder tiempo?",
+        "icono",
+        "documento",
+        "Adiós *excel*"
+      ],
+      "dur_s": 3.04
+    },
+    {
+      "n": 2,
+      "tipo": "notificaciones",
+      "look": "oscuro",
+      "camara": "empuja",
+      "voz": "Tus datos caen en un sistema viejo que frena la venta.",
+      "palabras": 11,
+      "textos": [
+        "Frena la venta",
+        "Sin soporte",
+        "Base lenta",
+        "Error de memoria",
+        "alerta",
+        "equis"
+      ],
+      "dur_s": 3.68
+    },
+    {
+      "n": 3,
+      "tipo": "contador",
+      "look": "amarillo",
+      "camara": "latido",
+      "voz": "Con tres clics instalas tu aplicación propia en cualquier pantalla.",
+      "palabras": 10,
+      "textos": [
+        "Instalas tu *aplicación*",
+        "destello",
+        "clics",
+        "3"
+      ],
+      "dur_s": 4.18
+    },
+    {
+      "n": 4,
+      "tipo": "dividida",
+      "look": "oscuro",
+      "camara": "giro-lento",
+      "voz": "Cero hojas sueltas y datos claros para todo el equipo.",
+      "palabras": 10,
+      "textos": [
+        "Cero hojas sueltas",
+        "Datos claros en vivo",
+        "papeles",
+        "tabla",
+        "ANTES",
+        "AHORA"
+      ],
+      "dur_s": 3.51
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "palabras": 6,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto",
+        "fundido"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-13-0928-instalando-pwa-just-became-way-easier.hoja.jpg",
+  "transcripcion": "cansado de perder tiempo con archivos lentos. Tus datos caen en un sistema viejo, que frena la venta, con tres cliques instala a la estuapicación propia en cualquier pantalla, serojas sueltas y datos claros para todo el equipo, ablemos de tu proyecto o in mismo.",
+  "coincide_con_guion": 0.82,
+  "audio": {
+    "duracion_s": 17.66,
+    "habla_s": 16.2,
+    "inicio_habla_s": 0.12,
+    "pausas": 1,
+    "pausa_mas_larga_s": 0.4,
+    "tono": {
+      "mediana_hz": 193,
+      "variacion_st": 2.9,
+      "rango_st": 7.44
+    },
+    "silencio_total": false,
+    "palabras_por_min": 163
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-13-0928-instalando-pwa-just-became-way-easier.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 17.66 s, 163 palabras/min, 1 pausas (la mayor 0.4 s), tono variacion 2.9 st, mediana 193 Hz.\n- Lo que se oye coincide 82% con el guion. Transcripcion: «cansado de perder tiempo con archivos lentos. Tus datos caen en un sistema viejo, que frena la venta, con tres cliques instala a la estuapicación propia en cualquier pantalla, serojas sueltas y datos claros para todo el equipo, ablemos de tu proyecto o in mismo.»\n- Escenas: 1) libre/azul/acerca 3.04 s — texto, l, ¿Cansado de perder tiempo?, icono, documento, Adiós *excel*; 2) notificaciones/oscuro/empuja 3.68 s — Frena la venta, Sin soporte, Base lenta, Error de memoria, alerta, equ; 3) contador/amarillo/latido 4.18 s — Instalas tu *aplicación*, destello, clics, 3; 4) dividida/oscuro/giro-lento 3.51 s — Cero hojas sueltas, Datos claros en vivo, papeles, tabla, ANTES, AHORA; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto, fundido\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
