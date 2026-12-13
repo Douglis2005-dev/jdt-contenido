@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
+- Voz: 20.8 s, 171 palabras/min, 1 pausas (la mayor 0.46 s), tono variacion 2.94 st, mediana 188 Hz.
+- Lo que se oye coincide 91% con el guion. Transcripcion: «para su una licencia completa para usar solo tres funciones. Reviza su factura y notas que la mayor parte del sistema se queda sin usar, mientras tanto tu equipo trabaja con métodos lentos que frenan tu negocio, con un desarrollo a la medida para solo lo que tu negocio necesita, hablemos de tu proye»
+- Escenas: 1) terminal/oscuro/empuja 4.16 s — > licencia premium, > funciones muertas, pago total aprobado, factura ; 2) pasos/oscuro/paneo 4.85 s — 1. Pagar por todo, 2. funciones ocultas, 3. costo elevado, Módulos que; 3) flujo/oscuro/aleja 4.46 s — hojas sueltas, calculadora vieja, tiempo perdido, Tu equipo *sufre* ho; 4) libre/amarillo/latido 4.09 s — icono, cohete, texto, l, Pagas solo lo justo, Un *sistema* a medida; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.

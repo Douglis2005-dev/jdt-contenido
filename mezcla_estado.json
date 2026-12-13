@@ -343,5 +343,10 @@
     "id": "2026-12-12-2013-clientes-que-llaman-pedido",
     "tipo": "util",
     "fecha": "2026-12-13T16:01:54.582908+00:00"
+  },
+  {
+    "id": "2026-12-13-0012-pagar-licencias-no-usar",
+    "tipo": "util",
+    "fecha": "2026-12-13T16:02:43.519007+00:00"
   }
 ]

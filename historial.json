@@ -953,5 +953,15 @@
     "url": "jdt:pagos-y-cobros-a-mano",
     "titulo": "Cobros que se siguen en un cuaderno y la cartera se vuelve un misterio",
     "fecha": "2026-12-13T16:01:54.554897+00:00"
+  },
+  {
+    "url": "jdt:pagas-funciones-que-no-usas",
+    "titulo": "Pagas una licencia completa para usar tres funciones",
+    "fecha": "2026-12-13T16:02:43.435897+00:00"
+  },
+  {
+    "url": "jdt:pagas-funciones-que-no-usas",
+    "titulo": "Pagas licencias llenas de funciones que nunca usas",
+    "fecha": "2026-12-13T16:02:43.489623+00:00"
   }
 ]
