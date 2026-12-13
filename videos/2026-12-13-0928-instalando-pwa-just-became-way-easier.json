@@ -1,0 +1,95 @@
+{
+  "concepto": "Sustituir los excels lentos y libretas por un sistema propio instalado en segundos.",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "elementos": [
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "¿Cansado de perder tiempo?",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "color": "azul",
+          "el": "icono",
+          "nombre": "documento",
+          "tam": 32,
+          "x": 50,
+          "y": 65
+        }
+      ],
+      "look": "azul",
+      "texto": "Adiós *excel*",
+      "tipo": "libre",
+      "voz": "¿Cansado de perder tiempo con archivos lentos?",
+      "duracion": 2.991
+    },
+    {
+      "camara": "empuja",
+      "detalles": [
+        "Frena la venta",
+        "Sin soporte"
+      ],
+      "etiquetas": [
+        "Base lenta",
+        "Error de memoria"
+      ],
+      "iconos": [
+        "alerta",
+        "equis"
+      ],
+      "tipo": "notificaciones",
+      "transicion": "desliza-izq",
+      "voz": "Tus datos caen en un sistema viejo que frena la venta.",
+      "duracion": 3.63
+    },
+    {
+      "camara": "latido",
+      "etiqueta": "Instalas tu *aplicación*",
+      "look": "amarillo",
+      "tipo": "contador",
+      "transicion": "destello",
+      "unidad": "clics",
+      "valor": "3",
+      "voz": "Con tres clics instalas tu aplicación propia en cualquier pantalla.",
+      "duracion": 4.129
+    },
+    {
+      "camara": "giro-lento",
+      "etiquetas": [
+        "Cero hojas sueltas",
+        "Datos claros en vivo"
+      ],
+      "iconos": [
+        "papeles",
+        "tabla"
+      ],
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "transicion": "giro",
+      "voz": "Cero hojas sueltas y datos claros para todo el equipo.",
+      "duracion": 3.462
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "transicion": "fundido",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-13-0928-instalando-pwa-just-became-way-easier.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-13-0928-instalando-pwa-just-became-way-easier.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
