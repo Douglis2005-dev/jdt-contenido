@@ -1,0 +1,89 @@
+{
+  "concepto": "Del papel a los datos",
+  "escenas": [
+    {
+      "camara": "latido",
+      "etiquetas": [
+        "Facturas en hojas",
+        "Archivos perdidos",
+        "Cuentas mal"
+      ],
+      "texto": "Papel y más *papel*",
+      "tipo": "documento",
+      "transicion": "glitch",
+      "voz": "¡Cansado de perder dinero con tanto papel acumulado cada semana!",
+      "duracion": 4.397
+    },
+    {
+      "camara": "paneo",
+      "etiquetas": [
+        "Archivos lentos de antes",
+        "Datos en la nube ahora"
+      ],
+      "iconos": [
+        "papeles",
+        "nube"
+      ],
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "transicion": "barrido",
+      "voz": "Transforma el desorden manual en un sistema digital rápido y seguro.",
+      "duracion": 4.813
+    },
+    {
+      "camara": "empuja",
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "engranaje",
+          "tam": 32,
+          "x": 50,
+          "y": 45
+        },
+        {
+          "el": "tarjeta",
+          "icono": "check",
+          "texto": "Plataforma a medida",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "look": "amarillo",
+      "texto": "Todo en *un lugar*",
+      "tipo": "libre",
+      "transicion": "zoom",
+      "voz": "Centraliza la operación de tu negocio con una plataforma propia.",
+      "duracion": 4.25
+    },
+    {
+      "camara": "giro-lento",
+      "etiqueta": "Control total sin *pausas*",
+      "tipo": "contador",
+      "transicion": "persiana",
+      "unidad": "horas",
+      "valor": "24/7",
+      "voz": "Disfruta de control total y cero errores en cada proceso.",
+      "duracion": 3.575
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "transicion": "fundido",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "comparativa de procesos",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-13-0616-instalar-aplicaciones-web-pyme.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-13-0616-instalar-aplicaciones-web-pyme.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
