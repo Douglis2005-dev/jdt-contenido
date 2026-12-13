@@ -1516,11 +1516,85 @@ def aplicar_fx(img: Image.Image, fx: list, local: float, t: float, trans_k: floa
     return Image.fromarray(a)
 
 
+def esc_antes_ahora(capa, d, esc, t, dur):
+    px, py = capa.center
+    capa.fill((0, 0, 0))
+    h, w = capa.get_size()
+    capa.text((w//4, h//2 - 20), 'ANTES', font=d.fuente_grande, fill='red', anchor='mm')
+    capa.text((w//4, h//2 + 40), d.etiquetas[0], font=d.fuente_mediana, fill='gray', anchor='mm')
+    capa.text((3*w//4, h//2 - 20), 'AHORA', font=d.fuente_grande, fill='green', anchor='mm')
+    capa.text((3*w//4, h//2 + 40), d.etiquetas[1], font=d.fuente_mediana, fill='white', anchor='mm')
+    capa.line([(w//2, 0), (w//2, h)], fill='white', width=2)
+
+
+def esc_reunion_preguntas(capa, d, esc, t, dur):
+    px, py = capa.center
+    capa.fill((10, 10, 15))
+    h, w = capa.get_size()
+    capa.text((px, 100), d.texto, font=d.fuente_grande, fill='yellow', anchor='mm')
+    import math
+    for i, pregunta in enumerate(d.etiquetas):
+        offset_x = math.sin(t * 2 + i * 10) * 30
+        offset_y = math.cos(t * 1.5 + i * 5) * 20
+        x = px + offset_x + (i - 1) * 150
+        y = py + offset_y + 50
+        capa.text((x, y), pregunta, font=d.fuente_mediana, fill='white', anchor='mm')
+    if t > dur * 0.5:
+        alfa = int(255 * (t - dur * 0.5) / (dur * 0.5))
+        capa2 = capa.copy_paste()
+        capa2.fill((0, 0, 0, alfa))
+        capa.paste(capa2, (0,0), capa2)
+
+
+def esc_pasos_marquesina(capa, d, esc, t, dur):
+    px, py = capa.center
+    capa.fill((20, 20, 20))
+    total_width = sum([capa.gettextsize(p, font=d.fuente_grande)[0] for p in d.palabras]) + 200
+    start_text_x = capa.width - (t / dur) * total_width
+    current_x = start_text_x
+    for i, palabra in enumerate(d.palabras):
+        capa.text((current_x, py), palabra, font=d.fuente_grande, fill=d.color_look, anchor='lm')
+        current_x += capa.gettextsize(palabra, font=d.fuente_grande)[0] + 100
+    capa.text((px, py + 150), d.voz, font=d.fuente_mediana, fill='white', anchor='mm')
+
+
+def esc_contador_sistema_unico(capa, d, esc, t, dur):
+    px, py = capa.center
+    capa.fill((10, 20, 40))
+    progreso = min(t / dur, 1.0)
+    barra_w = 400
+    barra_h = 50
+    barra_x = px - barra_w // 2
+    barra_y = py - 100
+    capa.ellipse([barra_x, barra_y, barra_x + barra_w, barra_y + barra_h], outline='white')
+    fill_w = int(barra_w * progreso)
+    if fill_w > 5:
+        capa.arc([barra_x, barra_y, barra_x + barra_w, barra_y + barra_h], 270, 90 + 180*progreso, fill=d.color_look, width=10)
+    capa.text((px, py + 50), d.valor, font=d.fuente_xl, fill='white', anchor='mm')
+    capa.text((px, py + 120), d.etiqueta, font=d.fuente_mediana, fill='yellow', anchor='mm')
+
+
+def esc_cierre_invitacion(capa, d, esc, t, dur):
+    px, py = capa.center
+    capa.fill((255, 255, 255))
+    capa.text((px, py - 50), d.texto, font=d.fuente_xl, fill=(10, 10, 10), anchor='mm')
+    if t > dur * 0.3:
+        capa.text((px, py + 50), d.subtexto, font=d.fuente_mediana, fill=(100, 100, 100), anchor='mm')
+    if t < dur * 0.3:
+        alfa = int(255 * (t / (dur * 0.3)))
+        capa2 = capa.copy_paste()
+        capa2.fill((255, 255, 255, 255 - alfa))
+        capa.paste(capa2, (0,0), capa2)
+
+
 ESCENAS = {"terminal": esc_terminal, "notificaciones": esc_notificaciones, "contador": esc_contador,
            "dividida": esc_dividida, "marquesina": esc_marquesina, "titular": esc_titular, "caos": esc_caos, "flujo": esc_flujo, "panel": esc_panel,
            "lista": esc_lista, "telefono": esc_telefono, "chat": esc_chat, "comparar": esc_comparar,
            "conexion": esc_conexion, "reloj": esc_reloj, "web": esc_web, "documento": esc_documento,
-           "pasos": esc_pasos, "palabras": esc_palabras, "libre": esc_libre, "cierre": esc_cierre}
+           "pasos": esc_pasos, "palabras": esc_palabras, "libre": esc_libre, "cierre": esc_cierre,
+           "antes_ahora": esc_antes_ahora, "reunion_preguntas": esc_reunion_preguntas,
+           "pasos_marquesina": esc_pasos_marquesina, "contador_sistema_unico": esc_contador_sistema_unico,
+           "cierre_invitacion": esc_cierre_invitacion}
 
 
 # ---------------------------------------------------------------- render
