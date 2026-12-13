@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-12-2114-sistemas-que-no-hablan",
+  "video": "videos/2026-12-12-2114-sistemas-que-no-hablan.mp4",
+  "guion": "videos/2026-12-12-2114-sistemas-que-no-hablan.json",
+  "banner": "banners/2026-12-12-2114-sistemas-que-no-hablan.png",
+  "audio": "videos/2026-12-12-2114-sistemas-que-no-hablan.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "amarillo-total",
+  "duracion_s": 19.28,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 19.28 s, 125 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.75 st, mediana 190 Hz.\n- Lo que se oye coincide 80% con el guion. Transcripcion: «cansado de perder horas copiando facturas entre sistemas complejos. Vas a uno detectar sistemas aslados, vas a dos, diseñar integraciones a la medida, vas a tres, automatizar el flujo, vas a cuatro, me dira ahorro total, ablemos de tu proyecto.»\n- Escenas: 1) conexion/oscuro/acerca 4.58 s — Facturas, Excel, Cartera, Banco, Sistemas *aislados* hoy, zoom; 2) libre/oscuro/paneo 3.06 s — icono, lupa, texto, m, Paso uno, Detectar *sistemas* aislados; 3) notificaciones/oscuro/aleja 3.16 s — Seguro, Rápido, Diseñar API, Conectar datos, enlace, codigo; 4) contador/amarillo/latido 2.63 s — Flujo de *datos* al instante, persiana, errores, cero; 5) marquesina/oscuro/empuja 2.6 s — MEDIR, AHORRO, PRECISION, fundido; 6) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-12-2114-sistemas-que-no-hablan.hoja.jpg",
+    "coincide_con_guion": 0.8,
+    "audio": {
+      "duracion_s": 19.28,
+      "palabras_por_min": 125,
+      "pausas": 0,
+      "pausa_mas_larga_s": 0.0,
+      "tono": {
+        "mediana_hz": 190,
+        "variacion_st": 2.75,
+        "rango_st": 7.21
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-12-2114-sistemas-que-no-hablan.caption.txt",
+    "banners/2026-12-12-2114-sistemas-que-no-hablan.json",
+    "banners/2026-12-12-2114-sistemas-que-no-hablan.png",
+    "borradores/2026-12-12-2114-sistemas-que-no-hablan.hoja.jpg",
+    "borradores/2026-12-12-2114-sistemas-que-no-hablan.informe.json",
+    "borradores/2026-12-12-2114-sistemas-que-no-hablan.informe.md",
+    "borradores/2026-12-12-2114-sistemas-que-no-hablan.md",
+    "videos/2026-12-12-2114-sistemas-que-no-hablan.caption.txt",
+    "videos/2026-12-12-2114-sistemas-que-no-hablan.json",
+    "videos/2026-12-12-2114-sistemas-que-no-hablan.mp4",
+    "videos/2026-12-12-2114-sistemas-que-no-hablan.wav"
+  ],
+  "propuesta": "CuYFER8rck30GVVQfeEO"
+}

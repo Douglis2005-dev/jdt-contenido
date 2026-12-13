@@ -1,0 +1,104 @@
+{
+  "concepto": "Sistemas que no se hablan y cómo conectarlos con software a medida",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "centro": "Facturas",
+      "etiquetas": [
+        "Excel",
+        "Cartera",
+        "Banco"
+      ],
+      "fx": [
+        "pulso"
+      ],
+      "texto": "Sistemas *aislados* hoy",
+      "tipo": "conexion",
+      "transicion": "zoom",
+      "voz": "¿Cansado de perder horas copiando facturas entre sistemas complejos?",
+      "duracion": 4.529
+    },
+    {
+      "camara": "paneo",
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "lupa",
+          "tam": 32,
+          "x": 50,
+          "y": 45
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Paso uno",
+          "x": 50,
+          "y": 65
+        }
+      ],
+      "texto": "Detectar *sistemas* aislados",
+      "tipo": "libre",
+      "transicion": "desliza-izq",
+      "voz": "Paso uno. Detectar sistemas aislados.",
+      "duracion": 3.009
+    },
+    {
+      "camara": "aleja",
+      "detalles": [
+        "Seguro",
+        "Rápido"
+      ],
+      "etiquetas": [
+        "Diseñar API",
+        "Conectar datos"
+      ],
+      "iconos": [
+        "enlace",
+        "codigo"
+      ],
+      "tipo": "notificaciones",
+      "transicion": "barrido",
+      "voz": "Paso dos. Diseñar integraciones a la medida.",
+      "duracion": 3.112
+    },
+    {
+      "camara": "latido",
+      "etiqueta": "Flujo de *datos* al instante",
+      "look": "amarillo",
+      "tipo": "contador",
+      "transicion": "persiana",
+      "unidad": "errores",
+      "valor": "cero",
+      "voz": "Paso tres. Automatizar el flujo.",
+      "duracion": 2.584
+    },
+    {
+      "camara": "empuja",
+      "palabras": [
+        "MEDIR",
+        "AHORRO",
+        "PRECISION"
+      ],
+      "tipo": "marquesina",
+      "transicion": "fundido",
+      "voz": "Paso cuatro. Medir ahorro total.",
+      "duracion": 2.4
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-12-2114-sistemas-que-no-hablan.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-12-2114-sistemas-que-no-hablan.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
