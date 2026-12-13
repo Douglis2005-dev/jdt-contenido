@@ -1003,5 +1003,15 @@
     "url": "jdt:gerencia-espera-el-informe",
     "titulo": "Gerencia espera el informe y nadie sabe qué cifra es la correcta",
     "fecha": "2026-12-13T17:29:52.806642+00:00"
+  },
+  {
+    "url": "jdt:equipo-en-campo-sin-app",
+    "titulo": "Tu equipo en campo reporta por WhatsApp y fotos sueltas",
+    "fecha": "2026-12-13T17:42:15.870839+00:00"
+  },
+  {
+    "url": "jdt:app-de-campo-sin-internet",
+    "titulo": "Tu equipo en campo necesita trabajar donde no hay señal",
+    "fecha": "2026-12-13T17:42:15.940818+00:00"
   }
 ]
