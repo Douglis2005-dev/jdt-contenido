@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-13-0012-pagar-licencias-no-usar",
+  "video": "videos/2026-12-13-0012-pagar-licencias-no-usar.mp4",
+  "guion": "videos/2026-12-13-0012-pagar-licencias-no-usar.json",
+  "banner": "banners/2026-12-13-0012-pagar-licencias-no-usar.png",
+  "audio": "videos/2026-12-13-0012-pagar-licencias-no-usar.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "cromo-dorado",
+  "duracion_s": 20.8,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 20.8 s, 171 palabras/min, 1 pausas (la mayor 0.46 s), tono variacion 2.94 st, mediana 188 Hz.\n- Lo que se oye coincide 91% con el guion. Transcripcion: «para su una licencia completa para usar solo tres funciones. Reviza su factura y notas que la mayor parte del sistema se queda sin usar, mientras tanto tu equipo trabaja con métodos lentos que frenan tu negocio, con un desarrollo a la medida para solo lo que tu negocio necesita, hablemos de tu proye»\n- Escenas: 1) terminal/oscuro/empuja 4.16 s — > licencia premium, > funciones muertas, pago total aprobado, factura ; 2) pasos/oscuro/paneo 4.85 s — 1. Pagar por todo, 2. funciones ocultas, 3. costo elevado, Módulos que; 3) flujo/oscuro/aleja 4.46 s — hojas sueltas, calculadora vieja, tiempo perdido, Tu equipo *sufre* ho; 4) libre/amarillo/latido 4.09 s — icono, cohete, texto, l, Pagas solo lo justo, Un *sistema* a medida; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-13-0012-pagar-licencias-no-usar.hoja.jpg",
+    "coincide_con_guion": 0.91,
+    "audio": {
+      "duracion_s": 20.8,
+      "palabras_por_min": 171,
+      "pausas": 1,
+      "pausa_mas_larga_s": 0.46,
+      "tono": {
+        "mediana_hz": 188,
+        "variacion_st": 2.94,
+        "rango_st": 7.44
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-13-0012-pagar-licencias-no-usar.caption.txt",
+    "banners/2026-12-13-0012-pagar-licencias-no-usar.json",
+    "banners/2026-12-13-0012-pagar-licencias-no-usar.png",
+    "borradores/2026-12-13-0012-pagar-licencias-no-usar.hoja.jpg",
+    "borradores/2026-12-13-0012-pagar-licencias-no-usar.informe.json",
+    "borradores/2026-12-13-0012-pagar-licencias-no-usar.informe.md",
+    "borradores/2026-12-13-0012-pagar-licencias-no-usar.md",
+    "videos/2026-12-13-0012-pagar-licencias-no-usar.caption.txt",
+    "videos/2026-12-13-0012-pagar-licencias-no-usar.json",
+    "videos/2026-12-13-0012-pagar-licencias-no-usar.mp4",
+    "videos/2026-12-13-0012-pagar-licencias-no-usar.wav"
+  ],
+  "propuesta": "JSQNN52Kdur12ctNHYLt"
+}
