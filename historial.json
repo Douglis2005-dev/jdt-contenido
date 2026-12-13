@@ -973,5 +973,15 @@
     "url": "jdt:gerencia-espera-el-informe",
     "titulo": "Gerencia espera el informe y nadie sabe qué cifra es la correcta",
     "fecha": "2026-12-13T16:03:33.803871+00:00"
+  },
+  {
+    "url": "jdt:sistemas-que-no-se-hablan",
+    "titulo": "Sistemas que no se hablan: copiar y pegar facturas y cartera todo el día",
+    "fecha": "2026-12-13T16:15:44.598024+00:00"
+  },
+  {
+    "url": "jdt:pagas-funciones-que-no-usas",
+    "titulo": "Pagas licencias llenas de funciones que nunca usas",
+    "fecha": "2026-12-13T16:15:44.666412+00:00"
   }
 ]
