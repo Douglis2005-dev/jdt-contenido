@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
+- Voz: 25.89 s, 137 palabras/min, 3 pausas (la mayor 0.38 s), tono variacion 2.96 st, mediana 184 Hz.
+- Lo que se oye coincide 83% con el guion. Transcripcion: «Tu equipo en campo pierde tiempo y datos valiosos. Los chats se amontó una ni las imágenes quedan sin trasabilidad, analizamos tu proceso y diseñamos una abque centraliza información, la plataforma funciona o fline y sin troniza todo al reconectar la señal. Así tu gerencia V, el tablero, va actualiz»
+- Escenas: 1) marquesina/azul/acerca 3.91 s — CAOS, FOTOS, DATOS; 2) dividida/oscuro/paneo 3.86 s — Chats desordenados, Archivos sin trazabilidad, chat, documento, ANTES,; 3) chat/oscuro 4.96 s — *mensaje*, *archivo*, Conversación centralizada en la app; 4) contador/oscuro 5.11 s — Operación *continua*, sincroniza, 24/7; 5) libre/oscuro/aleja 4.79 s — icono, engranaje, texto, l, Todo en *un solo* lugar; 6) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.

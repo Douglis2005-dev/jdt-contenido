@@ -1,0 +1,91 @@
+{
+  "concepto": "Eliminar el caos de chats y fotos sin trazabilidad en campo",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "look": "azul",
+      "palabras": [
+        "CAOS",
+        "FOTOS",
+        "DATOS"
+      ],
+      "tipo": "marquesina",
+      "voz": "¿Tu equipo en campo pierde tiempo y datos valiosos?",
+      "duracion": 3.863
+    },
+    {
+      "camara": "paneo",
+      "etiquetas": [
+        "Chats desordenados",
+        "Archivos sin trazabilidad"
+      ],
+      "iconos": [
+        "chat",
+        "documento"
+      ],
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "voz": "Los chats se amontonan y las imágenes quedan sin trazabilidad",
+      "duracion": 3.815
+    },
+    {
+      "etiquetas": [
+        "*mensaje*",
+        "*archivo*"
+      ],
+      "texto": "Conversación centralizada en la app",
+      "tipo": "chat",
+      "voz": "Analizamos tu proceso y diseñamos una app que centraliza información",
+      "duracion": 4.915
+    },
+    {
+      "etiqueta": "Operación *continua*",
+      "tipo": "contador",
+      "unidad": "sincroniza",
+      "valor": "24/7",
+      "voz": "La plataforma funciona offline y sincroniza todo al reconectar la señal",
+      "duracion": 5.063
+    },
+    {
+      "camara": "aleja",
+      "elementos": [
+        {
+          "color": "dorado",
+          "el": "icono",
+          "nombre": "engranaje",
+          "tam": 30,
+          "x": 30,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Todo en *un solo* lugar",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "tipo": "libre",
+      "voz": "Así tu gerencia ve el tablero actualizado en tiempo real",
+      "duracion": 4.736
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "problema-solución",
+  "produccion": "look azul y look amarillo, transiciones fluidas, cámara en varias escenas",
+  "salida": "videos/2026-12-13-1419-detras-equipo-en-campo.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-13-1419-detras-equipo-en-campo.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

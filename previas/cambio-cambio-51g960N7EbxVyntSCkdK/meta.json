@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-13-1419-detras-equipo-en-campo",
+  "video": "videos/2026-12-13-1419-detras-equipo-en-campo.mp4",
+  "guion": "videos/2026-12-13-1419-detras-equipo-en-campo.json",
+  "banner": "banners/2026-12-13-1419-detras-equipo-en-campo.png",
+  "audio": "videos/2026-12-13-1419-detras-equipo-en-campo.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "editorial",
+  "duracion_s": 25.89,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 25.89 s, 137 palabras/min, 3 pausas (la mayor 0.38 s), tono variacion 2.96 st, mediana 184 Hz.\n- Lo que se oye coincide 83% con el guion. Transcripcion: «Tu equipo en campo pierde tiempo y datos valiosos. Los chats se amontó una ni las imágenes quedan sin trasabilidad, analizamos tu proceso y diseñamos una abque centraliza información, la plataforma funciona o fline y sin troniza todo al reconectar la señal. Así tu gerencia V, el tablero, va actualiz»\n- Escenas: 1) marquesina/azul/acerca 3.91 s — CAOS, FOTOS, DATOS; 2) dividida/oscuro/paneo 3.86 s — Chats desordenados, Archivos sin trazabilidad, chat, documento, ANTES,; 3) chat/oscuro 4.96 s — *mensaje*, *archivo*, Conversación centralizada en la app; 4) contador/oscuro 5.11 s — Operación *continua*, sincroniza, 24/7; 5) libre/oscuro/aleja 4.79 s — icono, engranaje, texto, l, Todo en *un solo* lugar; 6) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-13-1419-detras-equipo-en-campo.hoja.jpg",
+    "coincide_con_guion": 0.83,
+    "audio": {
+      "duracion_s": 25.89,
+      "palabras_por_min": 137,
+      "pausas": 3,
+      "pausa_mas_larga_s": 0.38,
+      "tono": {
+        "mediana_hz": 184,
+        "variacion_st": 2.96,
+        "rango_st": 7.92
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-13-1419-detras-equipo-en-campo.caption.txt",
+    "banners/2026-12-13-1419-detras-equipo-en-campo.json",
+    "banners/2026-12-13-1419-detras-equipo-en-campo.png",
+    "borradores/2026-12-13-1419-detras-equipo-en-campo.hoja.jpg",
+    "borradores/2026-12-13-1419-detras-equipo-en-campo.informe.json",
+    "borradores/2026-12-13-1419-detras-equipo-en-campo.informe.md",
+    "borradores/2026-12-13-1419-detras-equipo-en-campo.md",
+    "videos/2026-12-13-1419-detras-equipo-en-campo.caption.txt",
+    "videos/2026-12-13-1419-detras-equipo-en-campo.json",
+    "videos/2026-12-13-1419-detras-equipo-en-campo.mp4",
+    "videos/2026-12-13-1419-detras-equipo-en-campo.wav"
+  ],
+  "propuesta": "cambio-cambio-51g960N7EbxVyntSCkdK"
+}

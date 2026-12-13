@@ -1,0 +1,119 @@
+{
+  "base": "2026-12-13-1419-detras-equipo-en-campo",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "marquesina",
+      "look": "azul",
+      "camara": "acerca",
+      "voz": "¿Tu equipo en campo pierde tiempo y datos valiosos?",
+      "palabras": 9,
+      "textos": [
+        "CAOS",
+        "FOTOS",
+        "DATOS"
+      ],
+      "dur_s": 3.91
+    },
+    {
+      "n": 2,
+      "tipo": "dividida",
+      "look": "oscuro",
+      "camara": "paneo",
+      "voz": "Los chats se amontonan y las imágenes quedan sin trazabilidad",
+      "palabras": 10,
+      "textos": [
+        "Chats desordenados",
+        "Archivos sin trazabilidad",
+        "chat",
+        "documento",
+        "ANTES",
+        "AHORA"
+      ],
+      "dur_s": 3.86
+    },
+    {
+      "n": 3,
+      "tipo": "chat",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Analizamos tu proceso y diseñamos una app que centraliza información",
+      "palabras": 10,
+      "textos": [
+        "*mensaje*",
+        "*archivo*",
+        "Conversación centralizada en la app"
+      ],
+      "dur_s": 4.96
+    },
+    {
+      "n": 4,
+      "tipo": "contador",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "La plataforma funciona offline y sincroniza todo al reconectar la señal",
+      "palabras": 11,
+      "textos": [
+        "Operación *continua*",
+        "sincroniza",
+        "24/7"
+      ],
+      "dur_s": 5.11
+    },
+    {
+      "n": 5,
+      "tipo": "libre",
+      "look": "oscuro",
+      "camara": "aleja",
+      "voz": "Así tu gerencia ve el tablero actualizado en tiempo real",
+      "palabras": 10,
+      "textos": [
+        "icono",
+        "engranaje",
+        "texto",
+        "l",
+        "Todo en *un solo* lugar"
+      ],
+      "dur_s": 4.79
+    },
+    {
+      "n": 6,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-13-1419-detras-equipo-en-campo.hoja.jpg",
+  "transcripcion": "Tu equipo en campo pierde tiempo y datos valiosos. Los chats se amontó una ni las imágenes quedan sin trasabilidad, analizamos tu proceso y diseñamos una abque centraliza información, la plataforma funciona o fline y sin troniza todo al reconectar la señal. Así tu gerencia V, el tablero, va actualizado. En tiempo real, habremos de tu proyecto.",
+  "coincide_con_guion": 0.83,
+  "audio": {
+    "duracion_s": 25.89,
+    "habla_s": 23.58,
+    "inicio_habla_s": 0.14,
+    "pausas": 3,
+    "pausa_mas_larga_s": 0.38,
+    "tono": {
+      "mediana_hz": 184,
+      "variacion_st": 2.96,
+      "rango_st": 7.92
+    },
+    "silencio_total": false,
+    "palabras_por_min": 137
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-13-1419-detras-equipo-en-campo.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 25.89 s, 137 palabras/min, 3 pausas (la mayor 0.38 s), tono variacion 2.96 st, mediana 184 Hz.\n- Lo que se oye coincide 83% con el guion. Transcripcion: «Tu equipo en campo pierde tiempo y datos valiosos. Los chats se amontó una ni las imágenes quedan sin trasabilidad, analizamos tu proceso y diseñamos una abque centraliza información, la plataforma funciona o fline y sin troniza todo al reconectar la señal. Así tu gerencia V, el tablero, va actualiz»\n- Escenas: 1) marquesina/azul/acerca 3.91 s — CAOS, FOTOS, DATOS; 2) dividida/oscuro/paneo 3.86 s — Chats desordenados, Archivos sin trazabilidad, chat, documento, ANTES,; 3) chat/oscuro 4.96 s — *mensaje*, *archivo*, Conversación centralizada en la app; 4) contador/oscuro 5.11 s — Operación *continua*, sincroniza, 24/7; 5) libre/oscuro/aleja 4.79 s — icono, engranaje, texto, l, Todo en *un solo* lugar; 6) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
