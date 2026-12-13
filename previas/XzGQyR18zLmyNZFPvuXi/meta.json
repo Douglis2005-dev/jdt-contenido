@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-12-2013-clientes-que-llaman-pedido",
+  "video": "videos/2026-12-12-2013-clientes-que-llaman-pedido.mp4",
+  "guion": "videos/2026-12-12-2013-clientes-que-llaman-pedido.json",
+  "banner": "banners/2026-12-12-2013-clientes-que-llaman-pedido.png",
+  "audio": "videos/2026-12-12-2013-clientes-que-llaman-pedido.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "cromo-dorado",
+  "duracion_s": 16.95,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 16.95 s, 160 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 3.16 st, mediana 186 Hz.\n- Lo que se oye coincide 90% con el guion. Transcripcion: «Tus clientes llaman cada horas sin certeza sobre su pedido, pierdes tiempo respondiendo lo mismo por cada canal, un sistema a la medida muestra estados al instante, ellos ven en la bán se real desde cualquier pantalla, ablemos de tu proyecto.»\n- Escenas: 1) palabras/azul/empuja 3.87 s — ¿Llamadas., Sin., *Pausar*., desliza-izq; 2) terminal/oscuro/paneo 3.42 s — > ¿ya salió mi pedido?, revisando sistema..., > estado: en ruta, sopor; 3) libre/amarillo/latido 3.2 s — tarjeta, Pedido en ruta, texto, l, Acceso total sin esperar, Tu client; 4) notificaciones/oscuro/aleja 3.21 s — Mesa cuatro, Actualizado, Pedido en línea, Consulta web, pantalla, che; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto, fundido\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-12-2013-clientes-que-llaman-pedido.hoja.jpg",
+    "coincide_con_guion": 0.9,
+    "audio": {
+      "duracion_s": 16.95,
+      "palabras_por_min": 160,
+      "pausas": 0,
+      "pausa_mas_larga_s": 0.0,
+      "tono": {
+        "mediana_hz": 186,
+        "variacion_st": 3.16,
+        "rango_st": 8.17
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-12-2013-clientes-que-llaman-pedido.caption.txt",
+    "banners/2026-12-12-2013-clientes-que-llaman-pedido.json",
+    "banners/2026-12-12-2013-clientes-que-llaman-pedido.png",
+    "borradores/2026-12-12-2013-clientes-que-llaman-pedido.hoja.jpg",
+    "borradores/2026-12-12-2013-clientes-que-llaman-pedido.informe.json",
+    "borradores/2026-12-12-2013-clientes-que-llaman-pedido.informe.md",
+    "borradores/2026-12-12-2013-clientes-que-llaman-pedido.md",
+    "videos/2026-12-12-2013-clientes-que-llaman-pedido.caption.txt",
+    "videos/2026-12-12-2013-clientes-que-llaman-pedido.json",
+    "videos/2026-12-12-2013-clientes-que-llaman-pedido.mp4",
+    "videos/2026-12-12-2013-clientes-que-llaman-pedido.wav"
+  ],
+  "propuesta": "XzGQyR18zLmyNZFPvuXi"
+}

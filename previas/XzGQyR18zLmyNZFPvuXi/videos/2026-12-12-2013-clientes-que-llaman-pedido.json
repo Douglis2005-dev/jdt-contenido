@@ -1,0 +1,94 @@
+{
+  "concepto": "Sustituir llamadas repetitivas de clientes por un panel web automatizado",
+  "escenas": [
+    {
+      "camara": "empuja",
+      "frases": [
+        "¿Llamadas.",
+        "Sin.",
+        "*Pausar*."
+      ],
+      "look": "azul",
+      "tipo": "palabras",
+      "transicion": "desliza-izq",
+      "voz": "Tus clientes llaman cada hora sin certeza sobre su pedido.",
+      "duracion": 3.82
+    },
+    {
+      "camara": "paneo",
+      "lineas": [
+        "> ¿ya salió mi pedido?",
+        "revisando sistema...",
+        "> estado: en ruta"
+      ],
+      "tipo": "terminal",
+      "titulo": "soporte@negocio",
+      "transicion": "zoom",
+      "voz": "Pierdes tiempo respondiendo lo mismo por cada canal.",
+      "duracion": 3.369
+    },
+    {
+      "camara": "latido",
+      "elementos": [
+        {
+          "el": "tarjeta",
+          "icono": "check",
+          "texto": "Pedido en ruta",
+          "x": 50,
+          "y": 45
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Acceso total sin esperar",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "fx": [
+        "pulso"
+      ],
+      "look": "amarillo",
+      "texto": "Tu cliente revisa en un *lugar*",
+      "tipo": "libre",
+      "transicion": "fundido",
+      "voz": "Un sistema a la medida muestra estados al instante.",
+      "duracion": 3.148
+    },
+    {
+      "camara": "aleja",
+      "detalles": [
+        "Mesa cuatro",
+        "Actualizado"
+      ],
+      "etiquetas": [
+        "Pedido en línea",
+        "Consulta web"
+      ],
+      "iconos": [
+        "pantalla",
+        "check"
+      ],
+      "tipo": "notificaciones",
+      "transicion": "barrido",
+      "voz": "Ellos ven el avance real desde cualquier pantalla.",
+      "duracion": 3.163
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "transicion": "fundido",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "terminal_interactivo",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-12-2013-clientes-que-llaman-pedido.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-12-2013-clientes-que-llaman-pedido.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
