@@ -1587,6 +1587,41 @@ def esc_cierre_invitacion(capa, d, esc, t, dur):
         capa.paste(capa2, (0,0), capa2)
 
 
+def esc_split_screen_agotado(capa, d, esc, t, dur):
+    capa.show_split('persona_agotada_excel', 'grafico_tiempo_perdido')
+    capa.add_voice(t['texto_voz'], style='engaging')
+    capa.wait(dur)
+
+
+def esc_animacion_nodos(capa, d, esc, t, dur):
+    capa.animate_nodes(speed='fast')
+    capa.overlay_text('Paso 1 y 2')
+    capa.add_voice(t['texto_voz'], style='energetic')
+    capa.wait(dur)
+
+
+def esc_documento_avion(capa, d, esc, t, dur):
+    capa.animate_document('pdf_final', branding=True)
+    capa.animate_plane('fly')
+    capa.overlay_text('Paso 3, 4 y 5')
+    capa.add_voice(t['texto_voz'], style='confident')
+    capa.wait(dur)
+
+
+def esc_logo_jdt(capa, d, esc, t, dur):
+    capa.show_image('logo_jdt', background='clean')
+    capa.overlay_text('Automatización de reportes')
+    capa.add_voice(t['texto_voz'], style='professional')
+    capa.wait(dur)
+
+
+def esc_cta_guardar(capa, d, esc, t, dur):
+    capa.show_icon('save_highlight')
+    capa.overlay_text('@technologicsjdt')
+    capa.add_voice(t['texto_voz'], style='call_to_action')
+    capa.wait(dur)
+
+
 def esc_pregunta_pedido(capa, d, esc, t, dur):
     frases=["Pedidos perdidos","Sin historial","Alertas"]
     for i,f in enumerate(frases):
@@ -1753,7 +1788,12 @@ ESCENAS = {"terminal": esc_terminal, "notificaciones": esc_notificaciones, "cont
            "chats_perdidos_jdt": esc_chats_perdidos_jdt,
            "multiplataforma_amarillo_jdt": esc_multiplataforma_amarillo_jdt,
            "centraliza_sistema_jdt": esc_centraliza_sistema_jdt,
-           "cierre_proyecto_jdt": esc_cierre_proyecto_jdt}
+           "cierre_proyecto_jdt": esc_cierre_proyecto_jdt,
+           'split_screen_agotado': esc_split_screen_agotado,
+           'animacion_nodos': esc_animacion_nodos,
+           'documento_avion': esc_documento_avion,
+           'logo_jdt': esc_logo_jdt,
+           'cta_guardar': esc_cta_guardar}
 
 
 # ---------------------------------------------------------------- render
