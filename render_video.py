@@ -1775,7 +1775,41 @@ def esc_cierre_proyecto(capa, d, esc, t, dur):
     return capa
 
 
-ESCENAS = {"terminal": esc_terminal, "notificaciones": esc_notificaciones, "contador": esc_contador,
+def esc_seguridad_local_candado(capa, d, esc, t, dur):
+    import random
+    from utilidades import dibujar_icone, dibujar_texto_central, transicion_fade
+    
+    capa.fill((10, 15, 30, 255))
+    if 'glow_pos' not in d:
+        d['glow_pos'] = (50, 45)
+    
+    x_icono, y_icono = 50, 45
+    tam_icono = 32
+    d_draw = ImageDraw.Draw(capa)
+    color_amarillo = d.get('amarillo', (255, 215, 0, 255))
+    
+    d_draw.rectangle([x_icono - tam_icono/2, y_icono - tam_icono/2, x_icono + tam_icono/2, y_icono + tam_icono/2], fill=color_amarillo)
+    d_draw.arc([x_icono - tam_icono/3, y_icono - tam_icono/4 - 10, x_icono + tam_icono/3, y_icono + tam_icono/8], 0, 180, fill=color_amarillo, width=4)
+    
+    texto_principal = esc.get('texto', 'Tu *información* siempre a salvo')
+    dibujar_texto_central(capa, texto_principal.replace('*',''), x_icono, y_icono + 50, font_size=24, color=(255, 255, 255, 255))
+    
+    elementos = esc.get('elementos', [])
+    for el in elementos:
+        if el.get('el') == 'texto':
+            tx = el.get('x', 50)
+            ty = el.get('y', 65)
+            tam = el.get('tam', 'l')
+            txt = el.get('texto', '')
+            fs = 20 if tam == 'l' else 16
+            dibujar_texto_central(capa, txt, tx, ty, font_size=fs, color=(150, 200, 255, 255))
+    
+    if t > dur * 0.8:
+        alpha = int((((dur - t) / (dur * 0.2)) * 255))
+        capa.paste(Image.new('RGBA', capa.size, (0, 0, 0, alpha)), (0, 0))
+
+
+ESCENAS = {"seguridad_local_candado": esc_seguridad_local_candado, "terminal": esc_terminal, "notificaciones": esc_notificaciones, "contador": esc_contador,
            "dividida": esc_dividida, "marquesina": esc_marquesina, "titular": esc_titular, "caos": esc_caos, "flujo": esc_flujo, "panel": esc_panel,
            "lista": esc_lista, "telefono": esc_telefono, "chat": esc_chat, "comparar": esc_comparar,
            "conexion": esc_conexion, "reloj": esc_reloj, "web": esc_web, "documento": esc_documento,
