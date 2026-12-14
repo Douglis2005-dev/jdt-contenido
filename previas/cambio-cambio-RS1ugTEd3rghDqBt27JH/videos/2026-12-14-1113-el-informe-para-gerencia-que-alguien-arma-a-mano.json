@@ -1,0 +1,65 @@
+{
+  "concepto": "El informe gerencial que se arma a mano cada lunes",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "centro": "Gerencia",
+      "etiquetas": [
+        "Excel",
+        "Correo",
+        "PDF"
+      ],
+      "texto": "¿Cansado de armar el *informe*?",
+      "tipo": "conexion",
+      "transicion": "zoom",
+      "voz": "¿Cansado de armar el *informe* cada lunes con estrés? Pierdes tiempo valioso que frena tu negocio.",
+      "duracion": 6.432
+    },
+    {
+      "camara": "paneo",
+      "etiquetas": [
+        "Horas a mano",
+        "Proceso *ágil*"
+      ],
+      "iconos": [
+        "papeles",
+        "robot"
+      ],
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "transicion": "desliza-izq",
+      "voz": "Mientras tu equipo sufre con planillas lentas la competencia avanza mucho más rápido.",
+      "duracion": 5.832
+    },
+    {
+      "camara": "latido",
+      "etiqueta": "Todo listo al *instante*",
+      "look": "amarillo",
+      "tipo": "contador",
+      "transicion": "destello",
+      "unidad": "clic",
+      "valor": "1 solo",
+      "voz": "Nuestra automatización conecta todo y genera el reporte sin errores. Tu sistema trabaja solo.",
+      "duracion": 6.157
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "transicion": "barrido",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look-azul",
+  "salida": "videos/2026-12-14-1113-el-informe-para-gerencia-que-alguien-arma-a-mano.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-14-1113-el-informe-para-gerencia-que-alguien-arma-a-mano.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
