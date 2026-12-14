@@ -1,0 +1,94 @@
+{
+  "base": "2026-12-14-1618-de-whatsapp-a-app-de-pedidos-propia-recupera-el",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "notificaciones",
+      "look": "oscuro",
+      "camara": "acerca",
+      "voz": "¿Sientes que los mensajes dispersos retrasan las ventas de tu negocio?",
+      "palabras": 11,
+      "textos": [
+        "Cliente uno",
+        "Cliente dos",
+        "Cliente tres",
+        "¿Hay stock?",
+        "Mándame el menú",
+        "Confirma pago"
+      ],
+      "dur_s": 4.5
+    },
+    {
+      "n": 2,
+      "tipo": "notificaciones",
+      "look": "amarillo",
+      "camara": "empuja",
+      "voz": "Tus clientes compran directo desde tu propia plataforma sin complicaciones.",
+      "palabras": 10,
+      "textos": [
+        "Mesa cuatro",
+        "Transferencia",
+        "Pedido nuevo",
+        "Pago recibido",
+        "campana",
+        "moneda"
+      ],
+      "dur_s": 4.44
+    },
+    {
+      "n": 3,
+      "tipo": "contador",
+      "look": "oscuro",
+      "camara": "aleja",
+      "voz": "Tu sistema a la medida recibe los pedidos y controla los cobros del negocio.",
+      "palabras": 14,
+      "textos": [
+        "Control total del negocio",
+        "fundido",
+        "sistema",
+        "uno"
+      ],
+      "dur_s": 4.59
+    },
+    {
+      "n": 4,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "palabras": 6,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto",
+        "barrido"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-14-1618-de-whatsapp-a-app-de-pedidos-propia-recupera-el.hoja.jpg",
+  "transcripcion": "Sientes que los mensajes dispersos retrasan las ventas de tu negocio. Tus clientes compran directo desde tu propia plataforma sin complicaciones. Tu sistema a la medida recibe los pedidos y controla los cobros del negocio. Hablemos de tu proyecto o inismo.",
+  "coincide_con_guion": 0.95,
+  "audio": {
+    "duracion_s": 16.79,
+    "habla_s": 15.34,
+    "inicio_habla_s": 0.14,
+    "pausas": 1,
+    "pausa_mas_larga_s": 0.46,
+    "tono": {
+      "mediana_hz": 190,
+      "variacion_st": 3.05,
+      "rango_st": 7.11
+    },
+    "silencio_total": false,
+    "palabras_por_min": 160
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-14-1618-de-whatsapp-a-app-de-pedidos-propia-recupera-el.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 16.79 s, 160 palabras/min, 1 pausas (la mayor 0.46 s), tono variacion 3.05 st, mediana 190 Hz.\n- Lo que se oye coincide 95% con el guion. Transcripcion: «Sientes que los mensajes dispersos retrasan las ventas de tu negocio. Tus clientes compran directo desde tu propia plataforma sin complicaciones. Tu sistema a la medida recibe los pedidos y controla los cobros del negocio. Hablemos de tu proyecto o inismo.»\n- Escenas: 1) notificaciones/oscuro/acerca 4.5 s — Cliente uno, Cliente dos, Cliente tres, ¿Hay stock?, Mándame el menú, ; 2) notificaciones/amarillo/empuja 4.44 s — Mesa cuatro, Transferencia, Pedido nuevo, Pago recibido, campana, mone; 3) contador/oscuro/aleja 4.59 s — Control total del negocio, fundido, sistema, uno; 4) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto, barrido\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

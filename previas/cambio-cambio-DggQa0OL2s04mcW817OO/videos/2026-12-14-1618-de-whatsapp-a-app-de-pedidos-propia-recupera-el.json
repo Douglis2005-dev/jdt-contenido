@@ -1,0 +1,72 @@
+{
+  "concepto": "Dejar el chat de WhatsApp por una aplicación propia para pedidos",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "detalles": [
+        "Cliente uno",
+        "Cliente dos",
+        "Cliente tres"
+      ],
+      "etiquetas": [
+        "¿Hay stock?",
+        "Mándame el menú",
+        "Confirma pago"
+      ],
+      "iconos": [
+        "chat",
+        "chat",
+        "chat"
+      ],
+      "tipo": "notificaciones",
+      "transicion": "desliza-izq",
+      "voz": "¿Sientes que los mensajes dispersos retrasan las ventas de tu negocio?",
+      "duracion": 4.453
+    },
+    {
+      "camara": "empuja",
+      "detalles": [
+        "Mesa cuatro",
+        "Transferencia"
+      ],
+      "etiquetas": [
+        "Pedido nuevo",
+        "Pago recibido"
+      ],
+      "iconos": [
+        "campana",
+        "moneda"
+      ],
+      "look": "amarillo",
+      "tipo": "notificaciones",
+      "voz": "Tus clientes compran directo desde tu propia plataforma sin complicaciones.",
+      "duracion": 4.394
+    },
+    {
+      "camara": "aleja",
+      "etiqueta": "Control total del negocio",
+      "tipo": "contador",
+      "transicion": "fundido",
+      "unidad": "sistema",
+      "valor": "uno",
+      "voz": "Tu sistema a la medida recibe los pedidos y controla los cobros del negocio.",
+      "duracion": 4.539
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "transicion": "barrido",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "comparativa",
+  "produccion": "look: azul",
+  "salida": "videos/2026-12-14-1618-de-whatsapp-a-app-de-pedidos-propia-recupera-el.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-14-1618-de-whatsapp-a-app-de-pedidos-propia-recupera-el.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
