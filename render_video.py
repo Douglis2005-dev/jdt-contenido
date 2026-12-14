@@ -118,7 +118,7 @@ DORADO, AZUL, BORDE = (234, 179, 8), (84, 102, 180), (42, 52, 96)
 PALETA = {"amarillo": AMARILLO, "dorado": DORADO, "blanco": BLANCO, "gris": GRIS, "azul": AZUL,
           "superficie": SUPERFICIE, "borde": BORDE, "fondo": FONDO}
 TIPOS = {"terminal", "notificaciones", "contador", "dividida", "marquesina", "titular", "caos", "flujo", "panel", "lista", "telefono", "chat", "comparar", "conexion",
-         "reloj", "web", "documento", "pasos", "palabras", "libre", "cierre"}
+         "reloj", "web", "documento", "pasos", "palabras", "libre", "cierre", "pregunta_pedido", "chat_caotico", "contador_alertas", "terminal_app", "cierre_proyecto"}
 
 # ---------------------------------------------------------------- look de escena
 # Cada escena puede tener su propio fondo ("look"): oscuro (el de siempre), amarillo (pantalla completa
@@ -1587,6 +1587,50 @@ def esc_cierre_invitacion(capa, d, esc, t, dur):
         capa.paste(capa2, (0,0), capa2)
 
 
+def esc_pregunta_pedido(capa, d, esc, t, dur):
+    frases=["Pedidos perdidos","Sin historial","Alertas"]
+    for i,f in enumerate(frases):
+        capa.text(f, pos=(0.5,0.8-0.1*i), size=0.08, align="center", color="white")
+    esc.camera_zoom(1.5, dur=1.0)
+    return capa
+
+
+def esc_chat_caotico(capa, d, esc, t, dur):
+    capa.split_screen(left="Antes", right="Ahora", color="blue")
+    capa.add_label("ANTES", pos=(0.25,0.9), size=0.07, color="white")
+    capa.add_label("AHORA", pos=(0.75,0.9), size=0.07, color="white")
+    capa.add_icon("chat", pos=(0.25,0.5))
+    capa.add_icon("robot", pos=(0.75,0.5))
+    capa.text("Los chats se vuelven caos y el cliente se queja.", pos=(0.5,0.6), size=0.06, align="center", color="white")
+    esc.camera_pan((-0.2,0), dur=1.2)
+    return capa
+
+
+def esc_contador_alertas(capa, d, esc, t, dur):
+    capa.counter(value="24/7", pos=(0.5,0.5), size=0.2, color="red")
+    capa.text("Cada error cuesta tiempo y el negocio pierde ingresos.", pos=(0.5,0.7), size=0.06, align="center", color="white")
+    esc.camera_move((0,0), dur=0.8)
+    return capa
+
+
+def esc_terminal_app(capa, d, esc, t, dur):
+    lines=["> abrir app","pedido registrado"]
+    for i,linea in enumerate(lines):
+        capa.text(linea, pos=(0.1,0.8-0.1*i), size=0.05, font="monospace", color="lime")
+    capa.title("app@jdttech", pos=(0.5,0.9), size=0.07, color="white")
+    capa.voice("Con nuestra app móvil cada pedido queda registrado en pantalla.")
+    esc.camera_focus((0.5,0.5), dur=0.6)
+    return capa
+
+
+def esc_cierre_proyecto(capa, d, esc, t, dur):
+    capa.text("Hablemos de tu proyecto", pos=(0.5,0.6), size=0.08, align="center", color="white")
+    capa.subtext("@technologicsjdt", pos=(0.5,0.5), size=0.05, color="gray")
+    capa.voice("Hablemos de tu proyecto.")
+    esc.fade_out(dur=1.5)
+    return capa
+
+
 ESCENAS = {"terminal": esc_terminal, "notificaciones": esc_notificaciones, "contador": esc_contador,
            "dividida": esc_dividida, "marquesina": esc_marquesina, "titular": esc_titular, "caos": esc_caos, "flujo": esc_flujo, "panel": esc_panel,
            "lista": esc_lista, "telefono": esc_telefono, "chat": esc_chat, "comparar": esc_comparar,
@@ -1594,7 +1638,9 @@ ESCENAS = {"terminal": esc_terminal, "notificaciones": esc_notificaciones, "cont
            "pasos": esc_pasos, "palabras": esc_palabras, "libre": esc_libre, "cierre": esc_cierre,
            "antes_ahora": esc_antes_ahora, "reunion_preguntas": esc_reunion_preguntas,
            "pasos_marquesina": esc_pasos_marquesina, "contador_sistema_unico": esc_contador_sistema_unico,
-           "cierre_invitacion": esc_cierre_invitacion}
+           "cierre_invitacion": esc_cierre_invitacion, "pregunta_pedido": esc_pregunta_pedido,
+           "chat_caotico": esc_chat_caotico, "contador_alertas": esc_contador_alertas,
+           "terminal_app": esc_terminal_app, "cierre_proyecto": esc_cierre_proyecto}
 
 
 # ---------------------------------------------------------------- render
