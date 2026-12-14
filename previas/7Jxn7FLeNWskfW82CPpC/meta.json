@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano",
+  "video": "videos/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.mp4",
+  "guion": "videos/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.json",
+  "banner": "banners/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.png",
+  "audio": "videos/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "amarillo-total",
+  "duracion_s": 17.0,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 17.0 s, 151 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 3.21 st, mediana 211 Hz.\n- Lo que se oye coincide 95% con el guion. Transcripcion: «Si despeldiendo tiempo valioso, copiando datos para crear un informe. Podemos conectar tu base de datos para generar todo de forma automática, ganas tiempo libre y precisión en cada proceso de tu negocio. Hablemos de tu proyecto.»\n- Escenas: 1) terminal/azul 4.67 s — > copiar datos, > pegar filas, error de calculo, informe@manual, desli; 2) notificaciones/amarillo 4.92 s — Base sincronizada, Proceso exitoso, Informe listo, Cero errores, docum; 3) contador/azul 4.16 s — Todo sale bien, fundido, clic, uno; 4) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto, destello\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.hoja.jpg",
+    "coincide_con_guion": 0.95,
+    "audio": {
+      "duracion_s": 17.0,
+      "palabras_por_min": 151,
+      "pausas": 0,
+      "pausa_mas_larga_s": 0.0,
+      "tono": {
+        "mediana_hz": 211,
+        "variacion_st": 3.21,
+        "rango_st": 7.29
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.caption.txt",
+    "banners/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.json",
+    "banners/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.png",
+    "borradores/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.hoja.jpg",
+    "borradores/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.informe.json",
+    "borradores/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.informe.md",
+    "borradores/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.md",
+    "videos/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.caption.txt",
+    "videos/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.json",
+    "videos/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.mp4",
+    "videos/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.wav"
+  ],
+  "propuesta": "7Jxn7FLeNWskfW82CPpC"
+}
