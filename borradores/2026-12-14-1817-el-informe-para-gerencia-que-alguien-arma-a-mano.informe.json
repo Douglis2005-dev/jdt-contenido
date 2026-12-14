@@ -1,0 +1,93 @@
+{
+  "base": "2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "terminal",
+      "look": "azul",
+      "camara": "",
+      "voz": "¿Sigues perdiendo tiempo valioso copiando datos para crear un informe?",
+      "palabras": 10,
+      "textos": [
+        "> copiar datos",
+        "> pegar filas",
+        "error de calculo",
+        "informe@manual",
+        "desliza-izq"
+      ],
+      "dur_s": 4.67
+    },
+    {
+      "n": 2,
+      "tipo": "notificaciones",
+      "look": "amarillo",
+      "camara": "",
+      "voz": "Podemos conectar tu base de datos para generar todo de forma automática.",
+      "palabras": 12,
+      "textos": [
+        "Base sincronizada",
+        "Proceso exitoso",
+        "Informe listo",
+        "Cero errores",
+        "documento",
+        "check"
+      ],
+      "dur_s": 4.92
+    },
+    {
+      "n": 3,
+      "tipo": "contador",
+      "look": "azul",
+      "camara": "",
+      "voz": "Ganas tiempo libre y precisión en cada proceso de tu negocio.",
+      "palabras": 11,
+      "textos": [
+        "Todo sale bien",
+        "fundido",
+        "clic",
+        "uno"
+      ],
+      "dur_s": 4.16
+    },
+    {
+      "n": 4,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto",
+        "destello"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.hoja.jpg",
+  "transcripcion": "Si despeldiendo tiempo valioso, copiando datos para crear un informe. Podemos conectar tu base de datos para generar todo de forma automática, ganas tiempo libre y precisión en cada proceso de tu negocio. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.95,
+  "audio": {
+    "duracion_s": 17.0,
+    "habla_s": 14.7,
+    "inicio_habla_s": 0.22,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "tono": {
+      "mediana_hz": 211,
+      "variacion_st": 3.21,
+      "rango_st": 7.29
+    },
+    "silencio_total": false,
+    "palabras_por_min": 151
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 17.0 s, 151 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 3.21 st, mediana 211 Hz.\n- Lo que se oye coincide 95% con el guion. Transcripcion: «Si despeldiendo tiempo valioso, copiando datos para crear un informe. Podemos conectar tu base de datos para generar todo de forma automática, ganas tiempo libre y precisión en cada proceso de tu negocio. Hablemos de tu proyecto.»\n- Escenas: 1) terminal/azul 4.67 s — > copiar datos, > pegar filas, error de calculo, informe@manual, desli; 2) notificaciones/amarillo 4.92 s — Base sincronizada, Proceso exitoso, Informe listo, Cero errores, docum; 3) contador/azul 4.16 s — Todo sale bien, fundido, clic, uno; 4) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto, destello\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
