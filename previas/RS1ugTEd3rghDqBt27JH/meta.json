@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-14-1624-pedidos-perdidos-whatsapp",
+  "video": "videos/2026-12-14-1624-pedidos-perdidos-whatsapp.mp4",
+  "guion": "videos/2026-12-14-1624-pedidos-perdidos-whatsapp.json",
+  "banner": "banners/2026-12-14-1624-pedidos-perdidos-whatsapp.png",
+  "audio": "videos/2026-12-14-1624-pedidos-perdidos-whatsapp.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "terminal-ui",
+  "duracion_s": 20.44,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 20.44 s, 155 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.81 st, mediana 190 Hz.\n- Lo que se oye coincide 96% con el guion. Transcripcion: «pierdes pedidos por mensajes y no los encuentras en tu sistema, los chat se vuelven confusión y el cliente se queja del servicio, cada error consume tiempo y reduce los ingresos de negocio, con nuestra aplicación móvil, cada pedido queda registrado, en pantalla, hablemos de tu proyecto.»\n- Escenas: 1) palabras/oscuro 4.13 s — Pedidos perdidos, Sin historial, *Alertas*; 2) chat/oscuro 4.16 s — chat, robot, Los chats se vuelven confusión y el cliente se queja del ; 3) contador/oscuro 4.19 s — Sin que *nadie* se desvele, alertas, 24/7; 4) terminal/amarillo 4.7 s — > abrir app, pedido registrado, app@jdttech; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto, cierre, desliza-izq\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-14-1624-pedidos-perdidos-whatsapp.hoja.jpg",
+    "coincide_con_guion": 0.96,
+    "audio": {
+      "duracion_s": 20.44,
+      "palabras_por_min": 155,
+      "pausas": 0,
+      "pausa_mas_larga_s": 0.0,
+      "tono": {
+        "mediana_hz": 190,
+        "variacion_st": 2.81,
+        "rango_st": 6.77
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-14-1624-pedidos-perdidos-whatsapp.caption.txt",
+    "banners/2026-12-14-1624-pedidos-perdidos-whatsapp.json",
+    "banners/2026-12-14-1624-pedidos-perdidos-whatsapp.png",
+    "borradores/2026-12-14-1624-pedidos-perdidos-whatsapp.hoja.jpg",
+    "borradores/2026-12-14-1624-pedidos-perdidos-whatsapp.informe.json",
+    "borradores/2026-12-14-1624-pedidos-perdidos-whatsapp.informe.md",
+    "borradores/2026-12-14-1624-pedidos-perdidos-whatsapp.md",
+    "videos/2026-12-14-1624-pedidos-perdidos-whatsapp.caption.txt",
+    "videos/2026-12-14-1624-pedidos-perdidos-whatsapp.json",
+    "videos/2026-12-14-1624-pedidos-perdidos-whatsapp.mp4",
+    "videos/2026-12-14-1624-pedidos-perdidos-whatsapp.wav"
+  ],
+  "propuesta": "RS1ugTEd3rghDqBt27JH"
+}

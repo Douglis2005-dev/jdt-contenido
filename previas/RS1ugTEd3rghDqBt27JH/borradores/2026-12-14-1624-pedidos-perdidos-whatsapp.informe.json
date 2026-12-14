@@ -1,0 +1,103 @@
+{
+  "base": "2026-12-14-1624-pedidos-perdidos-whatsapp",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "palabras",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Pierdes pedidos por mensajes y no los encuentras en tu sistema.",
+      "palabras": 11,
+      "textos": [
+        "Pedidos perdidos",
+        "Sin historial",
+        "*Alertas*"
+      ],
+      "dur_s": 4.13
+    },
+    {
+      "n": 2,
+      "tipo": "chat",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Los chats se vuelven confusión y el cliente se queja del servicio.",
+      "palabras": 12,
+      "textos": [
+        "chat",
+        "robot",
+        "Los chats se vuelven confusión y el cliente se queja del servicio.",
+        "barrido"
+      ],
+      "dur_s": 4.16
+    },
+    {
+      "n": 3,
+      "tipo": "contador",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Cada error consume tiempo y reduce los ingresos del negocio.",
+      "palabras": 10,
+      "textos": [
+        "Sin que *nadie* se desvele",
+        "alertas",
+        "24/7"
+      ],
+      "dur_s": 4.19
+    },
+    {
+      "n": 4,
+      "tipo": "terminal",
+      "look": "amarillo",
+      "camara": "",
+      "voz": "Con nuestra aplicación móvil cada pedido queda registrado en pantalla.",
+      "palabras": 10,
+      "textos": [
+        "> abrir app",
+        "pedido registrado",
+        "app@jdttech"
+      ],
+      "dur_s": 4.7
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto",
+        "cierre",
+        "desliza-izq"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-14-1624-pedidos-perdidos-whatsapp.hoja.jpg",
+  "transcripcion": "pierdes pedidos por mensajes y no los encuentras en tu sistema, los chat se vuelven confusión y el cliente se queja del servicio, cada error consume tiempo y reduce los ingresos de negocio, con nuestra aplicación móvil, cada pedido queda registrado, en pantalla, hablemos de tu proyecto.",
+  "coincide_con_guion": 0.96,
+  "audio": {
+    "duracion_s": 20.44,
+    "habla_s": 18.16,
+    "inicio_habla_s": 0.14,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "tono": {
+      "mediana_hz": 190,
+      "variacion_st": 2.81,
+      "rango_st": 6.77
+    },
+    "silencio_total": false,
+    "palabras_por_min": 155
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-14-1624-pedidos-perdidos-whatsapp.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 20.44 s, 155 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.81 st, mediana 190 Hz.\n- Lo que se oye coincide 96% con el guion. Transcripcion: «pierdes pedidos por mensajes y no los encuentras en tu sistema, los chat se vuelven confusión y el cliente se queja del servicio, cada error consume tiempo y reduce los ingresos de negocio, con nuestra aplicación móvil, cada pedido queda registrado, en pantalla, hablemos de tu proyecto.»\n- Escenas: 1) palabras/oscuro 4.13 s — Pedidos perdidos, Sin historial, *Alertas*; 2) chat/oscuro 4.16 s — chat, robot, Los chats se vuelven confusión y el cliente se queja del ; 3) contador/oscuro 4.19 s — Sin que *nadie* se desvele, alertas, 24/7; 4) terminal/amarillo 4.7 s — > abrir app, pedido registrado, app@jdttech; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto, cierre, desliza-izq\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
