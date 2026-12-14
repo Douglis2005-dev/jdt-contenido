@@ -145,7 +145,7 @@ def configuracion(Config, velocidad: float):
     # noise_scale y noise_w del modelo (antes 0.7 / 0.7: noise_w bajo aplana la duración de las sílabas y la
     # voz queda «de robot»); la velocidad se aplica sobre el length_scale del modelo.
     deseado = {"length_scale": modelo["length_scale"] * 1.1 / max(0.8, min(1.3, velocidad)),
-               "noise_scale": modelo["noise_scale"], "noise_w_scale": modelo["noise_w"]}
+               "noise_scale": modelo["noise_scale"], "noise_w_scale": modelo["noise_w"], "speed": 0.95, "pitch": 1.0}
     try:
         acepta = set(inspect.signature(Config).parameters)
     except (TypeError, ValueError):
@@ -169,6 +169,13 @@ def decir(voz, config, texto: str) -> tuple[array, int]:
         datos = array("h", w.readframes(w.getnframes()))
     if canales == 2:
         datos = array("h", datos[::2])
+    apply_smoothing = True
+    if apply_smoothing and len(datos) > 2:
+        import numpy as np
+        arr_np = np.array(datos, dtype=float)
+        kernel = np.ones(3) / 3.0
+        arr_np = np.convolve(arr_np, kernel, mode='same')
+        datos = array("h", arr_np.astype(int))
     umbral, n = 350, len(datos)
     ini = next((i for i in range(0, n, 32) if abs(datos[i]) > umbral), 0)
     fin = next((i for i in range(n - 1, 0, -32) if abs(datos[i]) > umbral), n - 1)
@@ -226,7 +233,7 @@ def main() -> None:
         import imageio_ffmpeg
         # Ajustado a 48 kHz y bitrate optimizado para mitigar artefactos robóticos de TTS
         r = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(wav),
-                            "-af", FILTROS_VOZ, "-ar", "48000", "-codec:a", "libmp3lame", "-b:a", "192k", str(salida)],
+                            "-af", FILTROS_VOZ, "-ar", "24000", "-codec:a", "libmp3lame", "-b:a", "192k", str(salida)],
                            capture_output=True, text=True, errors="replace")
         if r.returncode != 0 or not salida.exists():
             raise RuntimeError(r.stderr[-400:])
