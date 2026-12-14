@@ -1623,6 +1623,115 @@ def esc_terminal_app(capa, d, esc, t, dur):
     return capa
 
 
+def esc_chats_perdidos_jdt(capa, d, esc, t, dur):
+    import math
+    w, h = 1080, 1920
+    capa.color_fondo(d, 0.05, 0.05, 0.08, 1.0)
+    
+    # Título energético y caótico
+    prog = min(1.0, t / 0.5)
+    scale_title = 1.0 + 0.2 * math.sin(t * 8)
+    capa.texto(w/2, 250, "¡CIEN CHATS PERDIDOS AL DÍA!", size=54, color=(1, 0.3, 0.3, 1), bold=True, align="center")
+    capa.texto(w/2, 330, "Pedidos por WhatsApp sin orden", size=38, color=(0.9, 0.9, 0.9, 1), align="center")
+    
+    # Burbujas de chat flotando caóticamente
+    etiquetas = ["¿Hay stock?", "Mándame el menú", "Confirma pago", "Cliente uno", "Cliente dos", "Cliente tres"]
+    for i, et in enumerate(etiquetas):
+        angle = i * (math.pi / 3) + t * (0.5 if i % 2 == 0 else -0.4)
+        radius = 280 + 60 * math.sin(t * 3 + i)
+        cx = w/2 + math.cos(angle) * radius
+        cy = 950 + math.sin(angle * 1.2) * (radius * 0.6)
+        
+        # Caja de chat
+        capa.rectangulo(cx - 180, cy - 45, 360, 90, color=(0.15, 0.2, 0.3, 0.9), radio=20)
+        capa.rectangulo(cx - 180, cy - 45, 360, 90, color=(0.3, 0.6, 1.0, 0.3), radio=20, grueso=2)
+        capa.texto(cx, cy - 15, et, size=28, color=(1, 1, 1, 1), align="center")
+
+
+def esc_multiplataforma_amarillo_jdt(capa, d, esc, t, dur):
+    import math
+    w, h = 1080, 1920
+    # Fondo amarillo vibrante
+    capa.color_fondo(d, 0.98, 0.85, 0.1, 1.0)
+    
+    # Título fuerte
+    capa.texto(w/2, 280, "CADA CLIENTE COMPRA", size=50, color=(0.1, 0.1, 0.1, 1), bold=True, align="center")
+    capa.texto(w/2, 350, "en su propia plataforma", size=40, color=(0.2, 0.2, 0.2, 1), align="center")
+    
+    # Tarjetas dinámicas de notificación
+    notificaciones = [
+        {"titulo": "Pedido nuevo", "desc": "Mesa cuatro", "icon": "🔔"},
+        {"titulo": "Pago recibido", "desc": "Transferencia", "icon": "💰"}
+    ]
+    
+    for i, notif in enumerate(notificaciones):
+        y_pos = 650 + i * 350
+        pulso = math.sin(t * 6 + i) * 15
+        
+        # Tarjeta principal
+        capa.rectangulo(140 + pulso, y_pos, 800, 260, color=(1, 1, 1, 0.95), radio=30)
+        capa.rectangulo(140 + pulso, y_pos, 800, 260, color=(0, 0, 0, 0.1), radio=30, grueso=4)
+        
+        # Contenido
+        capa.texto(200 + pulso, y_pos + 60, notif["icon"] + "  " + notif["titulo"], size=42, color=(0.1, 0.1, 0.1, 1), bold=True)
+        capa.texto(200 + pulso, y_pos + 150, notif["desc"], size=36, color=(0.4, 0.4, 0.4, 1))
+
+
+def esc_centraliza_sistema_jdt(capa, d, esc, t, dur):
+    import math
+    w, h = 1080, 1920
+    capa.color_fondo(d, 0.08, 0.12, 0.2, 1.0)
+    
+    # Pulso central
+    pulse = 1.0 + 0.05 * math.sin(t * 5)
+    
+    # Texto principal
+    capa.texto(w/2, 280, "Centraliza todo", size=54, color=(0.3, 0.8, 1.0, 1), bold=True, align="center")
+    capa.texto(w/2, 350, "en tu propia aplicación", size=42, color=(1, 1, 1, 1), align="center")
+    
+    # Sistema central / App visual
+    cx, cy = w/2, 950
+    r_base = 320 * pulse
+    
+    # Anillos concéntricos animados
+    for i in range(3):
+        radio_anillo = r_base + i * 80 + math.sin(t * 3 + i) * 20
+        capa.circulo(cx, cy, radio_anillo, color=(0.2, 0.6, 1.0, 0.15 - i*0.04), grueso=3)
+        
+    # Núcleo de la app
+    capa.circulo(cx, cy, 180, color=(0.1, 0.4, 0.9, 1.0))
+    capa.circulo(cx, cy, 180, color=(0.4, 0.8, 1.0, 1.0), grueso=6)
+    capa.texto(cx, cy - 25, "SISTEMA", size=48, color=(1, 1, 1, 1), bold=True, align="center")
+    
+    # Etiqueta inferior destacada
+    capa.rectangulo(190, 1400, 700, 120, color=(0.2, 0.7, 0.3, 0.9), radio=25)
+    capa.texto(w/2, 1465, "Control total del negocio", size=38, color=(1, 1, 1, 1), bold=True, align="center")
+
+
+def esc_cierre_proyecto_jdt(capa, d, esc, t, dur):
+    import math
+    w, h = 1080, 1920
+    capa.color_fondo(d, 0.05, 0.05, 0.05, 1.0)
+    
+    # Efecto lumínico de fondo
+    glow = 0.5 + 0.5 * math.sin(t * 4)
+    capa.circulo(w/2, 960, 500, color=(0.1, 0.3, 0.6, 0.2 + 0.1 * glow))
+    
+    # Textos de cierre muy enérgicos
+    capa.texto(w/2, 600, "Hablemos de tu proyecto", size=58, color=(1, 1, 1, 1), bold=True, align="center")
+    capa.texto(w/2, 700, "hoy mismo", size=46, color=(0.3, 0.8, 1.0, 1), bold=True, align="center")
+    
+    # Tarjeta de contacto / Red social
+    y_card = 1100
+    capa.rectangulo(140, y_card, 800, 200, color=(0.12, 0.15, 0.22, 0.95), radio=35)
+    capa.rectangulo(140, y_card, 800, 200, color=(0.3, 0.6, 1.0, 0.5), radio=35, grueso=3)
+    
+    capa.texto(w/2, y_card + 85, "@technologicsjdt", size=48, color=(1, 1, 1, 1), bold=True, align="center")
+    
+    # Detalle final inferior
+    capa.texto(w/2, 1550, "🚀 Transforma tu operación digital", size=32, color=(0.6, 0.6, 0.7, 1), align="center")
+
+
 def esc_cierre_proyecto(capa, d, esc, t, dur):
     capa.text("Hablemos de tu proyecto", pos=(0.5,0.6), size=0.08, align="center", color="white")
     capa.subtext("@technologicsjdt", pos=(0.5,0.5), size=0.05, color="gray")
@@ -1640,7 +1749,11 @@ ESCENAS = {"terminal": esc_terminal, "notificaciones": esc_notificaciones, "cont
            "pasos_marquesina": esc_pasos_marquesina, "contador_sistema_unico": esc_contador_sistema_unico,
            "cierre_invitacion": esc_cierre_invitacion, "pregunta_pedido": esc_pregunta_pedido,
            "chat_caotico": esc_chat_caotico, "contador_alertas": esc_contador_alertas,
-           "terminal_app": esc_terminal_app, "cierre_proyecto": esc_cierre_proyecto}
+           "terminal_app": esc_terminal_app, "cierre_proyecto": esc_cierre_proyecto,
+           "chats_perdidos_jdt": esc_chats_perdidos_jdt,
+           "multiplataforma_amarillo_jdt": esc_multiplataforma_amarillo_jdt,
+           "centraliza_sistema_jdt": esc_centraliza_sistema_jdt,
+           "cierre_proyecto_jdt": esc_cierre_proyecto_jdt}
 
 
 # ---------------------------------------------------------------- render
