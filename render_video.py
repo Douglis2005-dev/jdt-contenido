@@ -118,7 +118,8 @@ DORADO, AZUL, BORDE = (234, 179, 8), (84, 102, 180), (42, 52, 96)
 PALETA = {"amarillo": AMARILLO, "dorado": DORADO, "blanco": BLANCO, "gris": GRIS, "azul": AZUL,
           "superficie": SUPERFICIE, "borde": BORDE, "fondo": FONDO}
 TIPOS = {"terminal", "notificaciones", "contador", "dividida", "marquesina", "titular", "caos", "flujo", "panel", "lista", "telefono", "chat", "comparar", "conexion",
-         "reloj", "web", "documento", "pasos", "palabras", "libre", "cierre", "pregunta_pedido", "chat_caotico", "contador_alertas", "terminal_app", "cierre_proyecto"}
+         "reloj", "web", "documento", "pasos", "palabras", "libre", "cierre", "pregunta_pedido", "chat_caotico", "contador_alertas", "terminal_app", "cierre_proyecto",
+         "manual_informe", "comparativa", "terminal_auto", "contador_lunes"}
 
 # ---------------------------------------------------------------- look de escena
 # Cada escena puede tener su propio fondo ("look"): oscuro (el de siempre), amarillo (pantalla completa
@@ -1775,6 +1776,71 @@ def esc_cierre_proyecto(capa, d, esc, t, dur):
     return capa
 
 
+def esc_escena_manual_informe(capa, d, esc, t, dur):
+    capa.fondo('azul', patron='rejilla')
+    capa.texto('Pierdes *horas* cada lunes', x=0.5, y=0.15, alineacion='centro', tamano=48, color='blanco')
+    pasos = ['Copiar datos', 'Pegar filas', 'Revisar errores']
+    for i, p in enumerate(pasos):
+        y = 0.35 + i * 0.18
+        d.rectangle([0.15 * W, y * H, (0.15 + 0.7) * W, (y + 0.07) * H], fill=GRIS)
+        prog = min(1.0, (t / dur) * 3 - i)
+        prog = max(0.0, prog)
+        d.rectangle([0.15 * W, y * H, (0.15 + 0.7 * prog) * W, (y + 0.07) * H], fill=AMARILLO)
+        d.text((0.12 * W, (y + 0.035) * H), p, font=fuente(28), fill=BLANCO, anchor='lm')
+    ang = 2 * 3.1416 * (t % 1)
+    cx, cy = 0.92 * W, 0.92 * H
+    r = (0.04 + 0.01 * math.sin(ang)) * W
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=DORADO, width=3)
+
+
+def esc_escena_comparativa(capa, d, esc, t, dur):
+    capa.fondo('azul', patron='diagonales')
+    split = 0.5 + 0.3 * math.sin(2 * 3.1416 * t / dur)
+    d.rectangle([0, 0, split * W, H], fill=SUPERFICIE)
+    d.text((split * W / 2, 0.1 * H), 'ANTES', font=fuente(40), fill=BLANCO, anchor='mm')
+    d.text((split * W / 2, 0.7 * H), 'Tres horas en excel', font=fuente(28), fill=BLANCO, anchor='mm')
+    d.rectangle([split * W, 0, W, H], fill=SUPERFICIE)
+    d.text(((1 + split) / 2 * W, 0.1 * H), 'AHORA', font=fuente(40), fill=AMARILLO, anchor='mm')
+    d.text(((1 + split) / 2 * W, 0.7 * H), 'Cero *errores* con sistema', font=fuente(28), fill=BLANCO, anchor='mm')
+    d.line([(split * W, 0), (split * W, H)], fill=BORDE, width=2)
+
+
+def esc_escena_terminal_auto(capa, d, esc, t, dur):
+    capa.fondo('amarillo', patron='circuito')
+    lineas = [
+        '> conectar bases de datos',
+        '> generar reporte gerencial',
+        'listo en un segundo'
+    ]
+    total_chars = sum(len(l) for l in lineas)
+    written = int((t / dur) * total_chars)
+    y = 0.2
+    for l in lineas:
+        if written >= len(l):
+            d.text((0.1 * W, y * H), l, font=fuente(24), fill=FONDO, anchor='lm')
+            written -= len(l)
+        else:
+            d.text((0.1 * W, y * H), l[:written], font=fuente(24), fill=FONDO, anchor='lm')
+            written = 0
+        y += 0.12
+    if int(t * 2) % 2 == 0:
+        d.rectangle([(0.1 + len(lineas[-1]) * 0.012) * W, 0.44 * H, (0.1 + len(lineas[-1]) * 0.012 + 0.015) * W, (0.44 + 0.025) * H], fill=FONDO)
+
+
+def esc_escena_contador_lunes(capa, d, esc, t, dur):
+    capa.fondo('azul', patron='anillos')
+    d.text((0.5 * W, 0.25 * H), 'Tu lunes libre', font=fuente(44), fill=BLANCO, anchor='mm')
+    radio = 0.25 * W
+    cx, cy = 0.5 * W, 0.6 * H
+    d.arc([cx - radio, cy - radio, cx + radio, cy + radio], 0, 360, fill=BORDE, width=8)
+    progreso = 1 - (t / dur)
+    ang_fin = 360 * progreso
+    d.arc([cx - radio, cy - radio, cx + radio, cy + radio], -90, -90 + ang_fin, fill=AMARILLO, width=8)
+    d.text((cx, cy), f'{int(60 * progreso)} min', font=fuente(36), fill=BLANCO, anchor='mm')
+    pulso = 0.02 + 0.01 * math.sin(6 * 3.1416 * t)
+    d.ellipse([cx - radio * pulso, cy - radio * pulso, cx + radio * pulso, cy + radio * pulso], fill=DORADO)
+
+
 def esc_seguridad_local_candado(capa, d, esc, t, dur):
     import random
     from utilidades import dibujar_icone, dibujar_texto_central, transicion_fade
@@ -1827,7 +1893,11 @@ ESCENAS = {"seguridad_local_candado": esc_seguridad_local_candado, "terminal": e
            'animacion_nodos': esc_animacion_nodos,
            'documento_avion': esc_documento_avion,
            'logo_jdt': esc_logo_jdt,
-           'cta_guardar': esc_cta_guardar}
+           'cta_guardar': esc_cta_guardar,
+           'manual_informe': esc_escena_manual_informe,
+           'comparativa': esc_escena_comparativa,
+           'terminal_auto': esc_escena_terminal_auto,
+           'contador_lunes': esc_escena_contador_lunes}
 
 
 # ---------------------------------------------------------------- render
