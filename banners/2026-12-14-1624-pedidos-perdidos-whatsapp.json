@@ -1,0 +1,14 @@
+{
+  "cta": "Descubre cómo proteger tus datos",
+  "etiqueta": "SEGURIDAD",
+  "icono": "candado",
+  "puntos": [
+    "Exige respaldos locales",
+    "Revisa tu contrato de servicio",
+    "Aprende a *exportar* tus tablas"
+  ],
+  "subtitulo": "Tus archivos atrapados sin opción de salida",
+  "titulo": "¿Quién *controla* los datos de tu negocio en la nube?",
+  "salida": "banners/2026-12-14-1624-pedidos-perdidos-whatsapp.png",
+  "estilo": "terminal-ui"
+}
