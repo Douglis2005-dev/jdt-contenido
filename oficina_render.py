@@ -134,7 +134,7 @@ def validar(p: dict) -> None:
     sin_voz = [i for i, e in enumerate(escenas, 1) if not str(e.get("voz", "")).strip()]
     if sin_voz:
         raise SystemExit(f"Escenas sin \"voz\": {sin_voz}")
-    if not (p.get("banner") or {}).get("titulo"):
+    if not p.get("solo_video") and not (p.get("banner") or {}).get("titulo"):
         raise SystemExit("La propuesta no trae banner.")
 
 
@@ -223,6 +223,15 @@ def renderizar(p: dict, permitir_elevenlabs: bool = True, registrar_estado: bool
     # 3) Video
     r = correr("render_video.py", str(ruta_guion.relative_to(CARPETA)))
     salida_video = json.loads(r.stdout.strip().splitlines()[-1]) if r.stdout.strip() else {}
+
+    # Muestra de escenas nuevas (Lía): sólo el video, antes de que exista el banner.
+    if p.get("solo_video"):
+        return {
+            "base": base, "video": guion["salida"], "guion": f"videos/{base}.json", "banner": None,
+            "audio": json.loads(ruta_guion.read_text(encoding="utf-8")).get("audio"),
+            "voz": voz, "motor_banner": None, "estilo_banner": None,
+            "duracion_s": salida_video.get("duracion_s"), "solo_video": True,
+        }
 
     # 4) Banner (estilo de moda que toque hoy)
     banner = dict(p["banner"])
