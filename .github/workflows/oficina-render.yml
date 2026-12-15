@@ -71,7 +71,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          # Escenas nuevas (Lía): se renderiza la rama del cambio; si no viene, main como siempre.
+          ref: ${{ github.event.client_payload.rama || 'main' }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
