@@ -1767,12 +1767,73 @@ def esc_cierre_proyecto_jdt(capa, d, esc, t, dur):
     capa.texto(w/2, 1550, "🚀 Transforma tu operación digital", size=32, color=(0.6, 0.6, 0.7, 1), align="center")
 
 
+def esc_servidor_fallo(capa, d, esc, t, dur):
+    # fondo tipo circuito
+    capa.fondo('circuito', color='fondo')
+    cx, cy = d[0]/2, d[1]/2
+    # servidor pulsante
+    escala = 1 + 0.15*math.sin(t*5)
+    capa.rect(cx-70*escala, cy-45*escala, 140*escala, 90*escala, color='borde', grosor=2)
+    # titulo principal
+    capa.texto('Basta de buscar el error', cx, cy-110, tam='l', color='amarillo', alineacion='centro')
+    # etiquetas flotantes
+    etiquetas = ['servidor lleno','sin reporte','proceso roto']
+    for i, et in enumerate(etiquetas):
+        y = cy+55 + i*28 + 8*math.sin(t*3 + i)
+        capa.texto(et, cx, y, tam='m', color='gris', alineacion='centro')
+    # zoom manejado por transicion externa
+
+
+def esc_procesos_dia(capa, d, esc, t, dur):
+    # look azul con fondo de rejilla
+    capa.fondo('rejilla', color='fondo', look='azul')
+    cx, cy = d[0]/2, d[1]/2
+    # robot icono aparece con pop
+    prog = min(1, t/0.6)
+    size = 32 + 20*prog
+    capa.icono('robot', cx, cy-30, tam=size, color='amarillo', alpha=prog)
+    # linea de escaneo horizontal
+    scan_y = cy-30 + (cy+30 - (cy-30))* (t % 1.2)/1.2
+    capa.linea(cx-100, scan_y, cx+100, scan_y, color='amarillo', grosor=2, alpha=0.6)
+    # texto inferior
+    capa.texto('Cero fallas hoy', cx, cy+70, tam='l', color='blanco', alineacion='centro')
+    # transicion desliza-arriba gestionada fuera
+
+
+def esc_datos_limpios(capa, d, esc, t, dur):
+    # fondo ondas con look azul
+    capa.fondo('ondas', color='fondo', look='azul')
+    cx, cy = d[0]/2, d[1]/2
+    # latido: escala sinusoidal
+    beat = 1 + 0.12*math.sin(t*8)
+    # iconos check y moneda
+    for idx, icono in enumerate(['check','moneda']):
+        x = cx + (idx-0.5)*80*beat
+        capa.icono(icono, x, cy, tam=36*beat, color='amarillo', alpha=0.9)
+    # detalles a los lados
+    detalles = ['A tiempo','Cero errores']
+    for i, det in enumerate(detalles):
+        x = cx + (i-0.5)*160
+        capa.texto(det, x, cy+70, tam='m', color='blanco', alineacion='centro')
+    # etiquetas superiores
+    for i, et in enumerate(['Reporte listo','Datos limpios']):
+        y = cy-90 + i*30
+        capa.texto(et, cx, y, tam='m', color='gris', alineacion='centro')
+    # transicion glitch externa
+
+
 def esc_cierre_proyecto(capa, d, esc, t, dur):
-    capa.text("Hablemos de tu proyecto", pos=(0.5,0.6), size=0.08, align="center", color="white")
-    capa.subtext("@technologicsjdt", pos=(0.5,0.5), size=0.05, color="gray")
-    capa.voice("Hablemos de tu proyecto.")
-    esc.fade_out(dur=1.5)
-    return capa
+    # fondo hexagonos con look azul
+    capa.fondo('hexagonos', color='fondo', look='azul')
+    cx, cy = d[0]/2, d[1]/2
+    # logo JDT simple: circulo dorado con iniciales
+    radio = 40 + 5*math.sin(t*3)
+    capa.circulo(cx, cy-30, radio, color='dorado', grosor=3)
+    capa.texto('JDT', cx, cy-30, tam='xl', color='amarillo', alineacion='centro')
+    # llamada a accion
+    capa.texto('Hablemos de tu proyecto', cx, cy+40, tam='l', color='blanco', alineacion='centro')
+    capa.texto('@technologicsjdt', cx, cy+80, tam='m', color='gris', alineacion='centro')
+    # fundido de salida controlado por transicion externa
 
 
 def esc_seguridad_local_candado(capa, d, esc, t, dur):
@@ -1818,7 +1879,10 @@ ESCENAS = {"seguridad_local_candado": esc_seguridad_local_candado, "terminal": e
            "pasos_marquesina": esc_pasos_marquesina, "contador_sistema_unico": esc_contador_sistema_unico,
            "cierre_invitacion": esc_cierre_invitacion, "pregunta_pedido": esc_pregunta_pedido,
            "chat_caotico": esc_chat_caotico, "contador_alertas": esc_contador_alertas,
-           "terminal_app": esc_terminal_app, "cierre_proyecto": esc_cierre_proyecto,
+           "terminal_app": esc_terminal_app, "servidor_fallo": esc_servidor_fallo,
+           "procesos_dia": esc_procesos_dia,
+           "datos_limpios": esc_datos_limpios,
+           "cierre_proyecto": esc_cierre_proyecto,
            "chats_perdidos_jdt": esc_chats_perdidos_jdt,
            "multiplataforma_amarillo_jdt": esc_multiplataforma_amarillo_jdt,
            "centraliza_sistema_jdt": esc_centraliza_sistema_jdt,
