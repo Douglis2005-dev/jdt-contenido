@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
+- Voz: 17.18 s, 132 palabras/min, 1 pausas (la mayor 0.36 s), tono variacion 2.87 st, mediana 188 Hz.
+- Lo que se oye coincide 68% con el guion. Transcripcion: «alertas frujas y no dando pantalla, cada madrugada, el código antiguo destruye tu negocio, detectas lentitud de extrañas rores mudos accesos extraños, jota de te construyes sistemas que evolucionan siempre, ablemos de tu proyecto o y mismo.»
+- Escenas: 1) alertas_caos_simetrico/oscuro 3.78 s — Fondo oscuro con grilla simétrica perfectamente alineada. Bloques rojo; 2) division_antes_caos/oscuro 2.6 s — Pantalla dividida en dos mitades exactas sin solapes. Izquierda muestr; 3) flujo_modular_azul/oscuro 4.07 s — Fondo gris con tarjetas flotantes organizadas en columna vertical. Tre; 4) lista_tarjetas_checks/oscuro 3.47 s — Fondo azul profundo con líneas doradas finas que conectan cubos blanco; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto
+- Aviso: Lo que se oye coincide en un 68% con el guion (puede haber palabras mal pronunciadas).

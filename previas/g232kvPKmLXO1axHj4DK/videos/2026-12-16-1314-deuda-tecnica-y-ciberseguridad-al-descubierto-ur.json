@@ -1,0 +1,54 @@
+{
+  "concepto": "La deuda técnica es una brecha de seguridad que la IA explota; JDT la cierra con sistemas que evolucionan.",
+  "escenas": [
+    {
+      "escena": "Fondo oscuro con grilla simétrica perfectamente alineada. Bloques rojos de advertencia entran de forma ordenada en filas limpias. Silueta central de terminal muestra un contador de errores en aumento.",
+      "texto": "Alertas en pantalla",
+      "tipo": "alertas_caos_simetrico",
+      "voz": "Alertas rojas inundan tu pantalla cada madrugada.",
+      "duracion": 3.735
+    },
+    {
+      "escena": "Pantalla dividida en dos mitades exactas sin solapes. Izquierda muestra código legacy en tono rojo tenue. Derecha muestra un escudo digital estable en tono verde suave. El divisor central permanece estático.",
+      "texto": "Antes Caos",
+      "tipo": "division_antes_caos",
+      "voz": "El codigo antiguo destruye tu negocio.",
+      "duracion": 2.462
+    },
+    {
+      "escena": "Fondo gris con tarjetas flotantes organizadas en columna vertical. Tres bloques independientes muestran iconos de reloj, bug y llave. Cada tarjeta se ilumina en secuencia exacta al ritmo de la voz.",
+      "texto": "Lentitud y errores",
+      "tipo": "flujo_modular_azul",
+      "voz": "Detectas lentitud extrana errores mudos accesos extraños.",
+      "duracion": 4.017
+    },
+    {
+      "escena": "Fondo azul profundo con líneas doradas finas que conectan cubos blancos modulares. El logotipo de JDT Technologics aparece centrado con una expansión limpia y ordenada de luz.",
+      "texto": "Sistemas seguros",
+      "tipo": "lista_tarjetas_checks",
+      "voz": "J D T construye sistemas que evolucionan siempre.",
+      "duracion": 3.425
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "duracion": 3.2
+    }
+  ],
+  "escenas_codigo": {
+    "alertas_caos_simetrico": "def esc_alertas_caos_simetrico(capa, d, esc, t, dur):\n    prog = suave(t/0.8)\n    for i in range(5):\n        y = 200 + i*260\n        x = W/2 - 300 + (i % 2) * 600\n        rad = 60 * prog\n        d.ellipse([x - rad, y - rad, x + rad, y + rad], outline=AMARILLO, width=int(8 * prog) + 1)\n        txt = \"ALERTA\"\n        spr = sprite_texto(txt, 250, 48, color=AMARILLO)\n        pegar(capa, spr, x, y, escala=prog)\n",
+    "division_antes_caos": "def esc_division_antes_caos(capa, d, esc, t, dur):\n    cx = W // 2\n    prog_l = suave(t / 0.8)\n    prog_r = suave((t - 0.2) / 0.8)\n    # panel izquierdo\n    d.rectangle([20, 100, cx - 20, H - 100], fill=con_alfa(DORADO, 0.12), outline=DORADO, width=4)\n    # panel derecho\n    d.rectangle([cx + 20, 100, W - 20, H - 100], fill=con_alfa(AZUL, 0.12), outline=AZUL, width=4)\n    txt_l = \"ANTES: CAOS\"\n    spr_l = sprite_texto(txt_l, 300, 50, color=DORADO)\n    pegar(capa, spr_l, cx // 2, H // 2, escala=prog_l)\n    txt_r = \"ORDEN\"\n    spr_r = sprite_texto(txt_r, 300, 50, color=AZUL)\n    pegar(capa, spr_r, cx + (W - cx) // 2, H // 2, escala=prog_r)\n",
+    "flujo_modular_azul": "def esc_flujo_modular_azul(capa, d, esc, t, dur):\n    total = 3\n    spacing = (W - 200) // (total - 1)\n    prog = suave(t / dur)\n    for i in range(total):\n        # posición horizontal de cada módulo\n        x = 100 + i * spacing\n        y = H // 2\n        # animación de entrada\n        k = suave((t - i * 0.3) / 0.6)\n        rad = 70 * k\n        d.ellipse([x - rad, y - rad, x + rad, y + rad], outline=AZUL, width=int(10 * k) + 1)\n        # conectar a la derecha si no es el último\n        if i < total - 1:\n            nx = 100 + (i + 1) * spacing\n            d.line([x + rad, y, nx - rad, y], fill=AZUL, width=int(5 * k) + 1)\n        # icono representativo\n        icons = [\"reloj\", \"bug\", \"llave\"]\n        ic = icono(icons[i], 120, AZUL)\n        pegar(capa, ic, x, y - 80, escala=k)\n        # texto del módulo\n        txt = f\"MÓDULO {i+1}\"\n        spr = sprite_texto(txt, 200, 44, color=AZUL)\n        pegar(capa, spr, x, y + 100, escala=k)\n",
+    "lista_tarjetas_checks": "def esc_lista_tarjetas_checks(capa, d, esc, t, dur):\n    items = [\"Velocidad\", \"Seguridad\", \"Facilidad\"]\n    for i, item in enumerate(items):\n        prog = suave((t - i * 0.4) / 0.6)\n        y = 250 + i * 460\n        x = W // 2\n        # tarjeta base\n        d.rounded_rectangle([x - 340, y - 120, x + 340, y + 120], radius=28, outline=AMARILLO, width=int(5 * prog) + 1, fill=con_alfa(SUPERFICIE, 0.2))\n        # check icon\n        chk = icono(\"check\", 80, AMARILLO)\n        pegar(capa, chk, x - 260, y, escala=prog)\n        # texto\n        spr = sprite_texto(item, 500, 60, color=AMARILLO)\n        pegar(capa, spr, x + 40, y, escala=0.8 + 0.2 * prog)\n"
+  },
+  "formato": "problema-solucion",
+  "produccion": "Escena 1 look caos fondo oscuro con alertas simétricas. Escena 2 dividida clara sin cruce de textos. Escena 3 lista organizada con tarjetas y checks alineados. Escena 4 flujo azul con bloques modulares limpios. Escena 5 cierre corporativo simétrico.",
+  "salida": "videos/2026-12-16-1314-deuda-tecnica-y-ciberseguridad-al-descubierto-ur.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-16-1314-deuda-tecnica-y-ciberseguridad-al-descubierto-ur.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

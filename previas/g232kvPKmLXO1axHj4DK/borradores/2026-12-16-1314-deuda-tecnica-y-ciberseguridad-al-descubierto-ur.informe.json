@@ -1,0 +1,98 @@
+{
+  "base": "2026-12-16-1314-deuda-tecnica-y-ciberseguridad-al-descubierto-ur",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "alertas_caos_simetrico",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Alertas rojas inundan tu pantalla cada madrugada.",
+      "palabras": 7,
+      "textos": [
+        "Fondo oscuro con grilla simétrica perfectamente alineada. Bloques rojos de advertencia entran de forma ordenada en filas limpias. Silueta central de terminal muestra un contador de errores en aumento.",
+        "Alertas en pantalla"
+      ],
+      "dur_s": 3.78
+    },
+    {
+      "n": 2,
+      "tipo": "division_antes_caos",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "El codigo antiguo destruye tu negocio.",
+      "palabras": 6,
+      "textos": [
+        "Pantalla dividida en dos mitades exactas sin solapes. Izquierda muestra código legacy en tono rojo tenue. Derecha muestra un escudo digital estable en tono verde suave. El divisor central permanece estático.",
+        "Antes Caos"
+      ],
+      "dur_s": 2.6
+    },
+    {
+      "n": 3,
+      "tipo": "flujo_modular_azul",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Detectas lentitud extrana errores mudos accesos extraños.",
+      "palabras": 7,
+      "textos": [
+        "Fondo gris con tarjetas flotantes organizadas en columna vertical. Tres bloques independientes muestran iconos de reloj, bug y llave. Cada tarjeta se ilumina en secuencia exacta al ritmo de la voz.",
+        "Lentitud y errores"
+      ],
+      "dur_s": 4.07
+    },
+    {
+      "n": 4,
+      "tipo": "lista_tarjetas_checks",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "J D T construye sistemas que evolucionan siempre.",
+      "palabras": 8,
+      "textos": [
+        "Fondo azul profundo con líneas doradas finas que conectan cubos blancos modulares. El logotipo de JDT Technologics aparece centrado con una expansión limpia y ordenada de luz.",
+        "Sistemas seguros"
+      ],
+      "dur_s": 3.47
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "palabras": 6,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-16-1314-deuda-tecnica-y-ciberseguridad-al-descubierto-ur.hoja.jpg",
+  "transcripcion": "alertas frujas y no dando pantalla, cada madrugada, el código antiguo destruye tu negocio, detectas lentitud de extrañas rores mudos accesos extraños, jota de te construyes sistemas que evolucionan siempre, ablemos de tu proyecto o y mismo.",
+  "coincide_con_guion": 0.68,
+  "audio": {
+    "duracion_s": 17.18,
+    "habla_s": 15.48,
+    "inicio_habla_s": 0.16,
+    "pausas": 1,
+    "pausa_mas_larga_s": 0.36,
+    "tono": {
+      "mediana_hz": 188,
+      "variacion_st": 2.87,
+      "rango_st": 7.1
+    },
+    "silencio_total": false,
+    "palabras_por_min": 132
+  },
+  "graves": [],
+  "avisos": [
+    "Lo que se oye coincide en un 68% con el guion (puede haber palabras mal pronunciadas)."
+  ],
+  "banner": {
+    "archivo": "banners/2026-12-16-1314-deuda-tecnica-y-ciberseguridad-al-descubierto-ur.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 17.18 s, 132 palabras/min, 1 pausas (la mayor 0.36 s), tono variacion 2.87 st, mediana 188 Hz.\n- Lo que se oye coincide 68% con el guion. Transcripcion: «alertas frujas y no dando pantalla, cada madrugada, el código antiguo destruye tu negocio, detectas lentitud de extrañas rores mudos accesos extraños, jota de te construyes sistemas que evolucionan siempre, ablemos de tu proyecto o y mismo.»\n- Escenas: 1) alertas_caos_simetrico/oscuro 3.78 s — Fondo oscuro con grilla simétrica perfectamente alineada. Bloques rojo; 2) division_antes_caos/oscuro 2.6 s — Pantalla dividida en dos mitades exactas sin solapes. Izquierda muestr; 3) flujo_modular_azul/oscuro 4.07 s — Fondo gris con tarjetas flotantes organizadas en columna vertical. Tre; 4) lista_tarjetas_checks/oscuro 3.47 s — Fondo azul profundo con líneas doradas finas que conectan cubos blanco; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Aviso: Lo que se oye coincide en un 68% con el guion (puede haber palabras mal pronunciadas)."
+}
