@@ -1,0 +1,84 @@
+{
+  "base": "2026-12-16-1511-proteger-pyme-ataques-ia",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "fondo_tarjetas_alerta",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Sabes si tu negocio corre peligro con tantas fallas operativas hoy?",
+      "palabras": 11,
+      "textos": [
+        "Fondo azul oscuro con pulso central. Tres tarjetas con iconos de alerta parpadean en rojo sobre la pantalla y tiemblan de forma coordinada con zoom de camara al frente para mostrar vulnerabilidad.",
+        "Peligro en tu *negocio*"
+      ],
+      "dur_s": 4.43
+    },
+    {
+      "n": 2,
+      "tipo": "division_caos_orden",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Un sistema viejo deja tu valiosa informacion expuesta al fraude constante.",
+      "palabras": 11,
+      "textos": [
+        "Pantalla dividida en dos secciones verticales. El lado izquierdo muestra lineas caoticas rojas y lentas. El lado derecho muestra lineas azules ordenadas que fluyen hacia un nucleo central con movimiento de camara lateral.",
+        "Informacion muy *expuesta*"
+      ],
+      "dur_s": 4.62
+    },
+    {
+      "n": 3,
+      "tipo": "mapa_nodos_conexion",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "El software a medida protege cada proceso vital de tu empresa.",
+      "palabras": 11,
+      "textos": [
+        "Mapa de nodos en fondo oscuro con lineas doradas que conectan puntos clave y orbitan alrededor de un nucleo central con movimiento de camara zoom lento.",
+        "Software a *medida*"
+      ],
+      "dur_s": 4.0
+    },
+    {
+      "n": 4,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto",
+        "barrido"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-16-1511-proteger-pyme-ataques-ia.hoja.jpg",
+  "transcripcion": "¿Sabes si tu negocio corre peligro con tantas fallas operativas hoy? Un sistema viejo de jatubaliosa información expuesta al fraude constante, el software a medida protege cada proceso vital de tu empresa, hablemos de tu proyecto.",
+  "coincide_con_guion": 0.92,
+  "audio": {
+    "duracion_s": 16.31,
+    "habla_s": 14.0,
+    "inicio_habla_s": 0.24,
+    "pausas": 1,
+    "pausa_mas_larga_s": 0.4,
+    "tono": {
+      "mediana_hz": 188,
+      "variacion_st": 2.46,
+      "rango_st": 6.03
+    },
+    "silencio_total": false,
+    "palabras_por_min": 159
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-16-1511-proteger-pyme-ataques-ia.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 16.31 s, 159 palabras/min, 1 pausas (la mayor 0.4 s), tono variacion 2.46 st, mediana 188 Hz.\n- Lo que se oye coincide 92% con el guion. Transcripcion: «¿Sabes si tu negocio corre peligro con tantas fallas operativas hoy? Un sistema viejo de jatubaliosa información expuesta al fraude constante, el software a medida protege cada proceso vital de tu empresa, hablemos de tu proyecto.»\n- Escenas: 1) fondo_tarjetas_alerta/oscuro 4.43 s — Fondo azul oscuro con pulso central. Tres tarjetas con iconos de alert; 2) division_caos_orden/oscuro 4.62 s — Pantalla dividida en dos secciones verticales. El lado izquierdo muest; 3) mapa_nodos_conexion/oscuro 4.0 s — Mapa de nodos en fondo oscuro con lineas doradas que conectan puntos c; 4) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto, barrido\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
