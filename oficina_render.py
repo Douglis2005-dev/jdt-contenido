@@ -154,7 +154,7 @@ def voz_elevenlabs(guion: dict, ruta_json: Path) -> dict | None:
     cuerpo = json.dumps({
         "text": texto,
         "model_id": os.environ.get("ELEVENLABS_MODEL", "eleven_v4"),
-        "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.35},
+        "voice_settings": {"stability": 0.40, "similarity_boost": 0.85, "style": 0.40, "use_speaker_boost": True},
     }).encode()
     peticion = urllib.request.Request(
         f"https://api.elevenlabs.io/v1/text-to-speech/{voz['voice_id']}/with-timestamps?output_format=mp3_44100_128",

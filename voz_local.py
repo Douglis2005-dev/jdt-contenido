@@ -27,7 +27,7 @@ from pathlib import Path
 
 CARPETA = Path(__file__).resolve().parent
 MODELO = CARPETA / "recursos" / "voz" / "es_MX-claude-high.onnx"
-PAUSA, ENTRADA, COLA = 0.15, 0.10, 0.4       # silencios optimizados para mayor fluidez y naturalidad
+PAUSA, ENTRADA, COLA = 0.18, 0.12, 0.45      # silencios ajustados para mayor fluidez, ritmo natural y menor robotización
 PAUSA_EXTRA = {"?": 0.12, "!": 0.08, "…": 0.14}
 # Cadena de audio mejorada para mayor naturalidad y claridad sin eco artificial
 FILTROS_VOZ = ("highpass=f=90,"
@@ -103,7 +103,7 @@ def pausa_tras(texto: str) -> float:
 
 def inferencia_modelo() -> dict:
     """Parámetros ajustados de síntesis para un balance óptimo de expresividad y claridad humana."""
-    base = {"noise_scale": 0.80, "length_scale": 0.91, "noise_w": 0.88}
+    base = {"noise_scale": 0.65, "length_scale": 0.95, "noise_w": 0.80}
     try:
         datos = json.loads(MODELO.with_suffix(".onnx.json").read_text(encoding="utf-8")).get("inference") or {}
         base.update({k: float(v) for k, v in datos.items() if k in base})
