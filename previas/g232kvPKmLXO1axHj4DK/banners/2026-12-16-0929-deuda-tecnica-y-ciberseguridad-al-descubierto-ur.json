@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "CONSEJO",
+  "icono": "codigo",
+  "puntos": [
+    "Refactoriza código obsoleto",
+    "Aplica pruebas unitarias",
+    "Monitorea el rendimiento"
+  ],
+  "subtitulo": "Mejora el rendimiento de tus sistemas hoy",
+  "titulo": "Optimiza tu código y *escala* sin *límites*",
+  "salida": "banners/2026-12-16-0929-deuda-tecnica-y-ciberseguridad-al-descubierto-ur.png",
+  "estilo": "bento"
+}

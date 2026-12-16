@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
+- Voz: 16.97 s, 134 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.84 st, mediana 188 Hz.
+- Lo que se oye coincide 65% con el guion. Transcripcion: «alertas rojas y no un dandupantalla, cada madrugada, el código antiguo destruye tu negocio, detetas lentitud de extrañarores mudos accesos extraños, jota de te construyes sistemas que evolucionan siempre, ablemos de tu proyecto o y mismo.»
+- Escenas: 1) alertas_telefonicas/oscuro 3.82 s — Fondo oscuro 42 52 96 con manchas lavanda 5466B4. Barras rojas tipo ma; 2) division_antes_ahora/oscuro 2.6 s — Pantalla dividida vertical perfecta. Izquierda fondo rojo suave codigo; 3) tarjetas_cascada/oscuro 3.93 s — Fondo gris superficie con marcas de agua amarillas. Tres tarjetas blan; 4) flujo_modular/oscuro 3.37 s — Fondo azul profundo manchas lavanda 5466B4. Bloques modulares blancos ; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto
+- Aviso: Lo que se oye coincide en un 65% con el guion (puede haber palabras mal pronunciadas).
