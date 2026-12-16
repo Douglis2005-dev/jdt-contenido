@@ -1,0 +1,65 @@
+{
+  "concepto": "Control total de datos frente a la dependencia de plataformas externas.",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "etiquetas": [
+        "Cambio de normas",
+        "Plataforma ajena",
+        "Sin respaldo"
+      ],
+      "texto": "Tus datos en *riesgo*",
+      "tipo": "documento",
+      "voz": "¿Quién controla los datos críticos de tu negocio cada día?",
+      "duracion": 3.988
+    },
+    {
+      "etiquetas": [
+        "Depender de terceros",
+        "Controlar tu sistema"
+      ],
+      "fx": [
+        "pulso"
+      ],
+      "iconos": [
+        "candado",
+        "escudo"
+      ],
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "voz": "Las reglas cambian de repente y toda tu valiosa información queda muy expuesta al peligro.",
+      "duracion": 5.955
+    },
+    {
+      "camara": "empuja",
+      "lineas": [
+        "> cifrar base de datos",
+        "datos seguros bajo control"
+      ],
+      "look": "azul",
+      "tipo": "terminal",
+      "titulo": "sistema.local",
+      "voz": "Creamos un software propio para proteger cada registro con absoluto rigor.",
+      "duracion": 4.643
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "transicion": "barrido",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "comparativa",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-16-0002-control-de-tus-datos.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-16-0002-control-de-tus-datos.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
