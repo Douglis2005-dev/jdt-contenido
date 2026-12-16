@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
+- Voz: 18.22 s, 147 palabras/min, 1 pausas (la mayor 0.4 s), tono variacion 3.02 st, mediana 184 Hz.
+- Lo que se oye coincide 80% con el guion. Transcripcion: «Tu aplicación móvil está aspiendo a tus clientes, reviza todos los permisos de tu plataforma digital, un desarrollo amerida bloquear acceso no deseados de forma definitiva, proteger tu negocio con un sistema totalmente blindado, hablemos de tu proyecto o y mismo.»
+- Escenas: 1) caos_espia/oscuro 3.23 s — Un teléfono oscuro con movimiento de cámara muestra una alerta roja de; 2) pasos_lista/oscuro 3.5 s — Una lista vertical con números del uno al tres muestra tarjetas que su; 3) flujo_seguro/oscuro 4.64 s — Un diagrama de flujo conecta tarjetas con líneas brillantes que repres; 4) comparativa_segura/oscuro 3.59 s — Una pantalla dividida muestra una cámara insegura a la izquierda y una; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.
