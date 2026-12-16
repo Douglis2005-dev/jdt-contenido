@@ -44,6 +44,10 @@ azul (azul marino claro), superficie, borde, fondo. Cualquier otro color da erro
 VARIEDAD: el script se detiene si una escena libre repite casi los mismos elementos de otra del
 mismo guion o de los 4 guiones anteriores de la carpeta (hay que disenarla distinta).
 
+ESCENAS DE CODIGO (oficina de agentes, sin plantillas): el guion puede traer "escenas_codigo": {"nombre": "def esc_nombre(capa, d, esc, t, dur): ..."}
+y escenas {"tipo": "nombre", "voz": ...} que las usan. Las escribe el agente animador para ESA pieza y se ejecutan en una caja
+restringida (ver escenas_codigo.py); no se agregan al motor ni quedan como plantillas.
+
 ESCENA LIBRE ("tipo": "libre"): el guionista arma su propia escena con "elementos" (1 a 14).
 Posiciones en porcentaje del lienzo: x de 4 a 96, y de 12 a 90 (con "texto" de titular, de 36 en
 adelante). Cada elemento:
@@ -106,6 +110,7 @@ from pathlib import Path
 import imageio_ffmpeg
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
+import escenas_codigo
 import iconos
 
 CARPETA = Path(__file__).resolve().parent
@@ -156,6 +161,9 @@ FX_TODOS = {"glitch", "vibra", "destello", "pulso", "grano", "escaneo", "vineta"
 LOOKS = {"oscuro", "amarillo", "azul"}
 LOOK_EN = {"libre", "palabras", "contador", "marquesina", "terminal", "notificaciones"}
 TIPOS_NUEVOS = {"terminal", "notificaciones", "contador", "dividida", "marquesina"}
+# Escenas escritas en codigo por el agente animador para UNA pieza (ver escenas_codigo.py): no son plantillas del motor.
+TIPOS_CODIGO: set = set()
+CODIGOS_REGISTRADOS: dict = {}
 ESQUINAS = ["ne-so", "barra", "no-se"]
 AMBIENTES = ["particulas", "lineas", "pulsos"]
 ESTILO = {"n": 0, "fondo": "rejilla", "acento": ACENTOS[0], "entrada": "sube", "transicion": "fundido",
@@ -1904,6 +1912,7 @@ def duracion_audio(ruta: Path) -> float:
 
 
 def validar(guion: dict) -> None:
+    escenas_codigo.registrar(guion, sys.modules[__name__])
     escenas = guion.get("escenas") or []
     if not 2 <= len(escenas) <= 8:
         raise SystemExit("El guion debe tener entre 2 y 8 escenas.")
@@ -1912,7 +1921,7 @@ def validar(guion: dict) -> None:
         if tipo not in TIPOS:
             raise SystemExit(f"Escena {i}: tipo '{tipo}' no existe. Tipos: {sorted(TIPOS)}")
         texto = str(e.get("texto", "")).strip()
-        if not texto and tipo not in ("libre", "palabras", *TIPOS_NUEVOS):
+        if not texto and tipo not in ("libre", "palabras", *TIPOS_NUEVOS, *TIPOS_CODIGO):
             raise SystemExit(f"Escena {i}: falta 'texto'.")
         if texto and len(partir(texto)) > 12:
             raise SystemExit(f"Escena {i}: el texto en pantalla tiene mas de 12 palabras; acortalo.")
@@ -2003,14 +2012,14 @@ def revisar_repeticion(guion: dict, ruta: Path) -> None:
             if len(fa) >= 3 and _parecido(fa, fb) >= 0.7:
                 raise SystemExit(f"Las escenas {i} y {k} (libres) usan casi los mismos elementos. Dale a cada una su propia "
                                  "composicion: otros iconos, otra disposicion.")
-    novedosas = sum(1 for e in escenas if e.get("tipo") in TIPOS_NUEVOS or e.get("look", "oscuro") != "oscuro" or e.get("fx")
+    novedosas = sum(1 for e in escenas if e.get("tipo") in TIPOS_NUEVOS or e.get("tipo") in TIPOS_CODIGO or e.get("look", "oscuro") != "oscuro" or e.get("fx")
                     or e.get("transicion") or e.get("camara"))
     if novedosas < 4:
         raise SystemExit("Este video se ve igual a los anteriores: usa la produccion nueva o variaciones de look y transicion en al menos 4 escenas "
                          "(escenas terminal, notificaciones, contador, dividida o marquesina; 'look' amarillo o azul; 'fx'; 'transicion'; 'camara'). "
                          "Mira el encabezado de render_video.py y videos/prueba-produccion.json.")
     looks = {e.get("look", "oscuro") for e in escenas}
-    if looks == {"oscuro"}:
+    if looks == {"oscuro"} and not any(e.get("tipo") in TIPOS_CODIGO for e in escenas):
         raise SystemExit("Ninguna escena cambia de fondo: pon 'look': 'amarillo' o 'azul' en al menos una (libre, palabras, "
                          "contador, marquesina, terminal o notificaciones).")
     tipos = [e.get("tipo") for e in escenas]

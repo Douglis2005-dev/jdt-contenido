@@ -104,7 +104,8 @@ def normalizar(p: dict) -> dict:
             elif v is not None:
                 e[campo] = str(v).strip().lower()
     # Variedad mínima: si faltan escenas «nuevas», se les pone una transición (no cambia texto ni voz).
-    nuevas = lambda e: (e.get("tipo") in rv.TIPOS_NUEVOS or e.get("look", "oscuro") != "oscuro" or e.get("fx")
+    codigo = set((p.get("guion") or {}).get("escenas_codigo") or {})
+    nuevas = lambda e: (e.get("tipo") in rv.TIPOS_NUEVOS or e.get("tipo") in codigo or e.get("look", "oscuro") != "oscuro" or e.get("fx")
                         or e.get("transicion") or e.get("camara"))
     faltan = 4 - sum(1 for e in escenas if isinstance(e, dict) and nuevas(e))
     rotacion = ["barrido", "desliza-izq", "zoom", "desliza-arriba", "persiana", "circulo"]
@@ -377,7 +378,17 @@ def revisar_propuesta(p: dict) -> list[str]:
         # pasada, cada escena se valida por separado (con un cierre válido de compañía) y se renumera el mensaje.
         if not 2 <= len(escenas) <= 8:
             errores.append("guion: El guion debe tener entre 2 y 8 escenas.")
+        # Escenas de código del animador (sin plantillas): se revisan y se prueban UNA vez; sus errores son del animador.
+        codigo = guion.get("escenas_codigo") or {}
+        errores_codigo = render_video.escenas_codigo.probar(guion, render_video) if codigo else []
+        errores += ["animador: " + e for e in errores_codigo]
+        if codigo:
+            for i, escena in enumerate(escenas[:-1], 1):
+                if escena.get("tipo") not in codigo:
+                    errores.append(f"animador: la escena {i} no tiene código propio (tipo «{escena.get('tipo')}»); cada escena menos el cierre debe ser una escena de código.")
         for i, escena in enumerate(escenas, 1):
+            if errores_codigo:
+                break
             sola = [escena, CIERRE_VALIDO] if escena.get("tipo") != "cierre" else [CIERRE_VALIDO, escena]
             try:
                 render_video.validar({**guion, "escenas": sola})
