@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-16-0314-citas-y-reservas-chat",
+  "video": "videos/2026-12-16-0314-citas-y-reservas-chat.mp4",
+  "guion": "videos/2026-12-16-0314-citas-y-reservas-chat.json",
+  "banner": "banners/2026-12-16-0314-citas-y-reservas-chat.png",
+  "audio": "videos/2026-12-16-0314-citas-y-reservas-chat.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "editorial",
+  "duracion_s": 17.74,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 17.75 s, 147 palabras/min, 1 pausas (la mayor 0.42 s), tono variacion 3.08 st, mediana 195 Hz.\n- Lo que se oye coincide 97% con el guion. Transcripcion: «Cuántas fueras pierdes buscando mensajes de citas perdidas, el caos en el chat destruye tu tiempo valioso, nuestra aplicación móvil organiza cada reserva de forma automática, recupera tu tiempo libre con un sistema propio, hablemos de tu proyecto.»\n- Escenas: 1) reloj_citas_perdidas/oscuro 3.95 s — Fondo oscuro con un reloj central que gira sin control y burbujas de c; 2) desorden_chats_tiempo/oscuro 2.98 s — Vista de panel con lista vertical de chats desordenados tachados en gr; 3) agenda_dividida_reservas/oscuro 4.45 s — Pantalla dividida con transición fluida. Arriba el chat viejo, abajo u; 4) contador_horas_libres/oscuro 3.12 s — Contador grande en dorado que suma horas libres mientras las notificac; 5) cierre/oscuro 3.25 s — @technologicsjdt, Desarrollo a la *medida*\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-16-0314-citas-y-reservas-chat.hoja.jpg",
+    "coincide_con_guion": 0.97,
+    "audio": {
+      "duracion_s": 17.75,
+      "palabras_por_min": 147,
+      "pausas": 1,
+      "pausa_mas_larga_s": 0.42,
+      "tono": {
+        "mediana_hz": 195,
+        "variacion_st": 3.08,
+        "rango_st": 7.02
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-16-0314-citas-y-reservas-chat.caption.txt",
+    "banners/2026-12-16-0314-citas-y-reservas-chat.json",
+    "banners/2026-12-16-0314-citas-y-reservas-chat.png",
+    "borradores/2026-12-16-0314-citas-y-reservas-chat.hoja.jpg",
+    "borradores/2026-12-16-0314-citas-y-reservas-chat.informe.json",
+    "borradores/2026-12-16-0314-citas-y-reservas-chat.informe.md",
+    "borradores/2026-12-16-0314-citas-y-reservas-chat.md",
+    "videos/2026-12-16-0314-citas-y-reservas-chat.caption.txt",
+    "videos/2026-12-16-0314-citas-y-reservas-chat.json",
+    "videos/2026-12-16-0314-citas-y-reservas-chat.mp4",
+    "videos/2026-12-16-0314-citas-y-reservas-chat.wav"
+  ],
+  "propuesta": "aebMUgoYABBPY2Rx2Cpi"
+}
