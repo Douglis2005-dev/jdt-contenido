@@ -1,46 +1,46 @@
 {
-  "base": "2026-12-16-1811-riesgo-apps-moviles",
-  "video": "videos/2026-12-16-1811-riesgo-apps-moviles.mp4",
-  "guion": "videos/2026-12-16-1811-riesgo-apps-moviles.json",
-  "banner": "banners/2026-12-16-1811-riesgo-apps-moviles.png",
-  "audio": "videos/2026-12-16-1811-riesgo-apps-moviles.wav",
+  "base": "2026-12-16-1842-riesgo-apps-moviles",
+  "video": "videos/2026-12-16-1842-riesgo-apps-moviles.mp4",
+  "guion": "videos/2026-12-16-1842-riesgo-apps-moviles.json",
+  "banner": "banners/2026-12-16-1842-riesgo-apps-moviles.png",
+  "audio": "videos/2026-12-16-1842-riesgo-apps-moviles.wav",
   "voz": {
     "motor": "local",
     "voz": "voz local de respaldo"
   },
   "motor_banner": "html",
-  "estilo_banner": "editorial",
-  "duracion_s": 18.22,
+  "estilo_banner": "terminal-ui",
+  "duracion_s": 18.41,
   "informe": {
-    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 18.22 s, 147 palabras/min, 1 pausas (la mayor 0.4 s), tono variacion 3.02 st, mediana 184 Hz.\n- Lo que se oye coincide 80% con el guion. Transcripcion: «Tu aplicación móvil está aspiendo a tus clientes, reviza todos los permisos de tu plataforma digital, un desarrollo amerida bloquear acceso no deseados de forma definitiva, proteger tu negocio con un sistema totalmente blindado, hablemos de tu proyecto o y mismo.»\n- Escenas: 1) caos_espia/oscuro 3.23 s — Un teléfono oscuro con movimiento de cámara muestra una alerta roja de; 2) pasos_lista/oscuro 3.5 s — Una lista vertical con números del uno al tres muestra tarjetas que su; 3) flujo_seguro/oscuro 4.64 s — Un diagrama de flujo conecta tarjetas con líneas brillantes que repres; 4) comparativa_segura/oscuro 3.59 s — Una pantalla dividida muestra una cámara insegura a la izquierda y una; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 18.41 s, 145 palabras/min, 1 pausas (la mayor 0.4 s), tono variacion 3.11 st, mediana 184 Hz.\n- Lo que se oye coincide 85% con el guion. Transcripcion: «Tu aplicación móvil está espiando a tus clientes, reviza todos los permisos de tu plataforma digital, un desarrollo amerida bloquea a acceso no deseados de forma definitiva, proteger tu negocio con un sistema totalmente blindado, ablemos de tu proyecto o in mismo.»\n- Escenas: 1) caos_espia/oscuro 3.36 s — Un teléfono oscuro con movimiento de cámara muestra una alerta roja de; 2) pasos_lista/oscuro 3.5 s — Una lista vertical con números del uno al tres muestra tarjetas que su; 3) flujo_seguro/oscuro 4.68 s — Un diagrama de flujo conecta tarjetas con líneas brillantes que repres; 4) comparativa_segura/oscuro 3.62 s — Una pantalla dividida muestra una cámara insegura a la izquierda y una; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
     "graves": [],
     "avisos": [],
-    "hoja": "borradores/2026-12-16-1811-riesgo-apps-moviles.hoja.jpg",
-    "coincide_con_guion": 0.8,
+    "hoja": "borradores/2026-12-16-1842-riesgo-apps-moviles.hoja.jpg",
+    "coincide_con_guion": 0.85,
     "audio": {
-      "duracion_s": 18.22,
-      "palabras_por_min": 147,
+      "duracion_s": 18.41,
+      "palabras_por_min": 145,
       "pausas": 1,
       "pausa_mas_larga_s": 0.4,
       "tono": {
         "mediana_hz": 184,
-        "variacion_st": 3.02,
-        "rango_st": 7.73
+        "variacion_st": 3.11,
+        "rango_st": 8.25
       }
     }
   },
   "archivos": [
-    "banners/2026-12-16-1811-riesgo-apps-moviles.caption.txt",
-    "banners/2026-12-16-1811-riesgo-apps-moviles.json",
-    "banners/2026-12-16-1811-riesgo-apps-moviles.png",
-    "borradores/2026-12-16-1811-riesgo-apps-moviles.hoja.jpg",
-    "borradores/2026-12-16-1811-riesgo-apps-moviles.informe.json",
-    "borradores/2026-12-16-1811-riesgo-apps-moviles.informe.md",
-    "borradores/2026-12-16-1811-riesgo-apps-moviles.md",
-    "videos/2026-12-16-1811-riesgo-apps-moviles.caption.txt",
-    "videos/2026-12-16-1811-riesgo-apps-moviles.json",
-    "videos/2026-12-16-1811-riesgo-apps-moviles.mp4",
-    "videos/2026-12-16-1811-riesgo-apps-moviles.wav"
+    "banners/2026-12-16-1842-riesgo-apps-moviles.caption.txt",
+    "banners/2026-12-16-1842-riesgo-apps-moviles.json",
+    "banners/2026-12-16-1842-riesgo-apps-moviles.png",
+    "borradores/2026-12-16-1842-riesgo-apps-moviles.hoja.jpg",
+    "borradores/2026-12-16-1842-riesgo-apps-moviles.informe.json",
+    "borradores/2026-12-16-1842-riesgo-apps-moviles.informe.md",
+    "borradores/2026-12-16-1842-riesgo-apps-moviles.md",
+    "videos/2026-12-16-1842-riesgo-apps-moviles.caption.txt",
+    "videos/2026-12-16-1842-riesgo-apps-moviles.json",
+    "videos/2026-12-16-1842-riesgo-apps-moviles.mp4",
+    "videos/2026-12-16-1842-riesgo-apps-moviles.wav"
   ],
   "propuesta": "DLd5SCQwlcJsyvVXdk60"
 }

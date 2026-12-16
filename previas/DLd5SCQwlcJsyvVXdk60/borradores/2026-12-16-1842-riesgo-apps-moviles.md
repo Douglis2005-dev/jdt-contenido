@@ -3,15 +3,15 @@
 - Origen: oficina de agentes (propuesta DLd5SCQwlcJsyvVXdk60), aprobada por el dueño en /admin.
 - Tipo de pieza: util · Nota del revisor: 8/10
 - Fuente: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ · Servicio: Apps móviles (prototipos y MVP)
-- Voz: local (voz local de respaldo) · Banner: motor html, estilo editorial
+- Voz: local (voz local de respaldo) · Banner: motor html, estilo terminal-ui
 - Banner sobre: Tienes la idea de una app: pruébala con un MVP antes de gastar de más
 
 ## Quién hizo qué
-- animador: Lía · gemini:gemini-3.5-flash-lite
+- animador: Lía · groq:openai/gpt-oss-120b
 - disenador: Pablo · gemini:gemini-3.5-flash-lite
 - guionista: Victoria · gemini:gemini-3.5-flash-lite
 - investigador: Andrés · gemini:gemini-3.5-flash-lite
-- jefe: Teno · groq:openai/gpt-oss-120b
+- jefe: Teno · cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast
 - revisor: Tomás · cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast
 
 ## Concepto

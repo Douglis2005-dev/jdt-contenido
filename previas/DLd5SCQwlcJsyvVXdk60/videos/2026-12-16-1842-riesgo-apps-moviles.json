@@ -1,0 +1,54 @@
+{
+  "concepto": "Evitar espionaje de cámara con un desarrollo seguro",
+  "escenas": [
+    {
+      "escena": "Un teléfono oscuro con movimiento de cámara muestra una alerta roja de cámara activa y un icono de candado roto. La pantalla vibra ligeramente para marcar el fallo inicial.",
+      "texto": "¡Tu app espía datos!",
+      "tipo": "caos_espia",
+      "voz": "Tu aplicación móvil está espiando a tus clientes.",
+      "duracion": 3.309
+    },
+    {
+      "escena": "Una lista vertical con números del uno al tres muestra tarjetas que suben con animación suave sobre un fondo azul. La cámara se desliza hacia abajo para seguir el flujo de los pasos.",
+      "texto": "Paso uno: revisa permisos",
+      "tipo": "pasos_lista",
+      "voz": "Revisa todos los permisos de tu plataforma digital.",
+      "duracion": 3.449
+    },
+    {
+      "escena": "Un diagrama de flujo conecta tarjetas con líneas brillantes que representan un desarrollo a medida seguro. La cámara hace un paneo lateral para mostrar el proceso completo.",
+      "texto": "Desarrollo a medida",
+      "tipo": "flujo_seguro",
+      "voz": "Un desarrollo a medida bloquea accesos no deseados de forma definitiva.",
+      "duracion": 4.634
+    },
+    {
+      "escena": "Una pantalla dividida muestra una cámara insegura a la izquierda y una cámara con candado cerrado a la derecha. La transición es fluida y muestra el antes y el después.",
+      "texto": "Datos seguros",
+      "tipo": "comparativa_segura",
+      "voz": "Protege tu negocio con un sistema totalmente blindado.",
+      "duracion": 3.572
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "duracion": 3.2
+    }
+  ],
+  "escenas_codigo": {
+    "caos_espia": "def esc_caos_espia(capa, d, esc, t, dur):\n    d.rectangle([0, 0, 1080, 1920], fill=FONDO)\n    for i in range(0, 1080, 40):\n        d.line([i, 0, i, 1920], fill=con_alfa(GRIS_OSC, 0.02))\n    sombra_y = int(20 * rebote(t/0.6))\n    d.rectangle([140+5, 300+5+sombra_y, 940+5, 750+5+sombra_y], fill=con_alfa(BORDE,0.3))\n    tarjeta(d, [140, 300, 940, 750], radio=30, relleno=SUPERFICIE, borde=BORDE)\n    vib = rebote((t*3) % 1)\n    pegar(capa, icono('alerta', 120, AMARILLO), 540, 420, vib)\n    k = suave(t/0.5)\n    txt = sprite_texto(esc.get('texto',''), 800, 72, 3, BLANCO)\n    pegar(capa, txt, 540, 620, k)\n    for i in range(5):\n        pos = int((t*250 + i*180) % 1920)\n        alpha = max(0.0, 1.0 - t/dur)\n        d.line([0, pos, 1080, pos], fill=con_alfa(AZUL, alpha*0.1), width=2)",
+    "comparativa_segura": "def esc_comparativa_segura(capa, d, esc, t, dur):\n    d.rectangle([0, 0, 1080, 1920], fill=FONDO)\n    split = suave(min(1.0, t/0.6))\n    mid = int(540 + split*0)\n    d.rectangle([0, 0, mid-2, 1920], fill=con_alfa(BORDE, 0.15))\n    d.rectangle([mid+2, 0, 1080, 1920], fill=con_alfa(BORDE, 0.15))\n    x0_izq = 40\n    x1_izq = int(mid - 40)\n    if x1_izq > x0_izq:\n        tarjeta(d, [x0_izq, 300, x1_izq, 800], radio=30, relleno=SUPERFICIE, borde=BORDE)\n    icono_izq = icono('camara', 120, AMARILLO)\n    pegar(capa, icono_izq, mid//2, 500, rebote(t/0.8))\n    txt_izq = sprite_texto('Cámara insegura', 400, 45, 1, GRIS)\n    pegar(capa, txt_izq, mid//2, 680, suave(t/0.8))\n    x0_der = int(mid + 40)\n    x1_der = 1040\n    if x1_der > x0_der:\n        tarjeta(d, [x0_der, 300, x1_der, 800], radio=30, relleno=SUPERFICIE, borde=BORDE)\n    icono_der = icono('candado', 120, AMARILLO)\n    pegar(capa, icono_der, mid + (1080 - mid)//2, 500, rebote(t/0.8))\n    txt_der = sprite_texto('Cámara blindada', 400, 45, 1, BLANCO)\n    pegar(capa, txt_der, mid + (1080 - mid)//2, 680, suave(t/0.8))\n    tit = sprite_texto(esc.get('texto',''), 900, 80, 2, BLANCO)\n    pegar(capa, tit, 540, 120, suave(t/0.5))",
+    "flujo_seguro": "def esc_flujo_seguro(capa, d, esc, t, dur):\n    d.rectangle([0, 0, 1080, 1920], fill=FONDO)\n    step = 80\n    for x in range(0, 1080, step):\n        d.line([x, 0, x, 1920], fill=con_alfa(GRIS,0.04))\n    for y in range(0, 1920, step):\n        d.line([0, y, 1080, y], fill=con_alfa(GRIS,0.04))\n    tit = sprite_texto(esc.get('texto',''), 900, 80, 2, BLANCO)\n    pegar(capa, tit, 540, 150, suave(t/0.6))\n    icons = ['codigo','candado','cohete']\n    labels = ['Análisis','Blindaje','Despliegue']\n    for i in range(3):\n        prog = suave(max(0.0, min(1.0, (t-0.4*i)/0.6)))\n        y_pos = 500 + i*380\n        d.rectangle([180+3, y_pos-120+3, 900+3, y_pos+120+3], fill=con_alfa(BORDE,0.2))\n        tarjeta(d, [180, y_pos-120, 900, y_pos+120], radio=28, relleno=SUPERFICIE, borde=BORDE)\n        angle = rebote((t-0.2*i)/0.8)*5\n        pegar(capa, icono(icons[i], 90, AMARILLO), 300, y_pos, prog, giro=angle)\n        lbl = sprite_texto(labels[i], 500, 60, 1, BLANCO)\n        pegar(capa, lbl, 620, y_pos, prog)\n        if i < 2:\n            conn_alpha = suave(max(0.0, min(1.0, (t-0.5*i)/0.5)))\n            d.line([540, y_pos+120, 540, y_pos+120+180], fill=con_alfa(AZUL, conn_alpha), width=6)",
+    "pasos_lista": "def esc_pasos_lista(capa, d, esc, t, dur):\n    d.rectangle([0, 0, 1080, 1920], fill=FONDO)\n    for y in range(0, 1920, 60):\n        d.line([0, y, 1080, y], fill=con_alfa(AZUL, 0.03))\n    tit = sprite_texto(esc.get('texto',''), 900, 70, 2, BLANCO)\n    pegar(capa, tit, 540, 180, suave(t/0.6))\n    pasos = ['Paso 1: Revisa permisos','Paso 2: Configura acceso','Paso 3: Verifica auditoría']\n    for i in range(3):\n        prog = suave(max(0.0, min(1.0, (t-0.3*i)/0.6)))\n        y_pos = 460 + i*340\n        d.rectangle([100+4, y_pos-110+4, 980+4, y_pos+110+4], fill=con_alfa(BORDE,0.25))\n        tarjeta(d, [100, y_pos-110, 980, y_pos+110], radio=24, relleno=SUPERFICIE, borde=BORDE)\n        icon_x = int(200 + 20*rebote((t-0.2*i)/0.5))\n        pegar(capa, icono('check', 60, AMARILLO), icon_x, y_pos, prog)\n        txt = sprite_texto(pasos[i], 700, 60, 1, BLANCO)\n        pegar(capa, txt, 600, y_pos, prog)\n        if i < 2:\n            line_alpha = suave(max(0.0, min(1.0, (t-0.6*i)/0.4)))\n            d.line([540, y_pos+110, 540, y_pos+110+200], fill=con_alfa(AZUL, line_alpha), width=4)"
+  },
+  "formato": "lista de pasos",
+  "produccion": "look oscuro con acentos de luz azul y transiciones fluidas de cámara",
+  "salida": "videos/2026-12-16-1842-riesgo-apps-moviles.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-16-1842-riesgo-apps-moviles.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}
