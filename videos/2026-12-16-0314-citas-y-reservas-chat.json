@@ -1,0 +1,54 @@
+{
+  "concepto": "Tiempo ganado al centralizar citas y reservas en una aplicación móvil",
+  "escenas": [
+    {
+      "escena": "Fondo oscuro con un reloj central que gira sin control y burbujas de chat rojo cayendo. Texto de alerta parpadeando.",
+      "texto": "*Citas* perdidas en chat",
+      "tipo": "reloj_citas_perdidas",
+      "voz": "Cuantas horas pierdes buscando mensajes de citas perdidas.",
+      "duracion": 3.9
+    },
+    {
+      "escena": "Vista de panel con lista vertical de chats desordenados tachados en gris y un contador de tiempo negativo aumentando.",
+      "texto": "*Caos* en el chat",
+      "tipo": "desorden_chats_tiempo",
+      "voz": "El caos en el chat destruye tu tiempo valioso.",
+      "duracion": 2.928
+    },
+    {
+      "escena": "Pantalla dividida con transición fluida. Arriba el chat viejo, abajo una aplicación limpia con casillas verdes de reservas listas.",
+      "texto": "Agenda *ordenada*",
+      "tipo": "agenda_dividida_reservas",
+      "voz": "Nuestra aplicación móvil organiza cada reserva de forma automática.",
+      "duracion": 4.396
+    },
+    {
+      "escena": "Contador grande en dorado que suma horas libres mientras las notificaciones de confirmación flotan hacia arriba.",
+      "texto": "Más *tiempo* libre",
+      "tipo": "contador_horas_libres",
+      "voz": "Recupera tu tiempo libre con un sistema propio.",
+      "duracion": 3.071
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Desarrollo a la *medida*",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "escenas_codigo": {
+    "agenda_dividida_reservas": "def esc_agenda_dividida_reservas(capa, d, esc, t, dur):\n    tit_y = dibujar_titular(d, esc.get(\"texto\", \"Agenda *ordenada*\"), t, 230, tam_max=84, lineas_max=2, centro=True)\n    k_sup = suave(t / 0.6)\n    tarjeta(d, [90, 480, W - 90, 890], radio=28, relleno=SUPERFICIE, borde=BORDE)\n    pegar(capa, icono(\"chat\", 60, GRIS), 170, 550, escala=k_sup)\n    sp_antes = sprite_texto(\"ANTES: Chat saturado\", 600, 58, lineas_max=1, color=GRIS)\n    pegar(capa, sp_antes, 540, 550, alfa=k_sup)\n    for i in range(2):\n        py = 660 + i * 110\n        tarjeta(d, [140, py - 40, W - 140, py + 40], radio=18, relleno=FONDO, borde=BORDE)\n        d.line([(220, py), (780, py)], fill=GRIS_OSC, width=14)\n        pegar(capa, icono(\"equis\", 40, GRIS), W - 200, py)\n    k_trans = suave((t - 0.4) / 0.6)\n    tarjeta(d, [90, 960, W - 90, 1600], radio=32, relleno=SUPERFICIE, borde=DORADO)\n    pegar(capa, icono(\"calendario\", 68, DORADO), 180, 1050, escala=rebote(k_trans))\n    sp_ahora = sprite_texto(\"AHORA: App de Reservas\", 600, 60, lineas_max=1, color=BLANCO, acento=AMARILLO)\n    pegar(capa, sp_ahora, 560, 1050, alfa=k_trans)\n    citas = [\"09:00 AM • Cita Confirmada\", \"11:30 AM • Reserva VIP\", \"03:00 PM • Consulta Lista\"]\n    for idx in range(3):\n        k_item = suave((t - 0.7 - idx * 0.22) / 0.5)\n        cy = 1170 + idx * 125\n        tarjeta(d, [140, cy - 48, W - 140, cy + 48], radio=22, relleno=FONDO, borde=AMARILLO)\n        pegar(capa, icono(\"check\", 46, AMARILLO), 200, cy, escala=k_item)\n        sp_c = sprite_texto(citas[idx], 620, 54, lineas_max=1, color=BLANCO)\n        pegar(capa, sp_c, 560, cy, alfa=k_item)\n        pegar(capa, icono(\"estrella\", 38, DORADO), W - 200, cy, escala=k_item)",
+    "contador_horas_libres": "def esc_contador_horas_libres(capa, d, esc, t, dur):\n    tit_y = dibujar_titular(d, esc.get(\"texto\", \"Más *tiempo* libre\"), t, 230, tam_max=86, lineas_max=2, centro=True)\n    k_cnt = suave(t / 0.8)\n    horas = int(min(k_cnt * 20.0, 20.0))\n    tarjeta(d, [120, 480, W - 120, 880], radio=36, relleno=SUPERFICIE, borde=AMARILLO)\n    pegar(capa, icono(\"cohete\", 76, DORADO), W / 2, 570, escala=rebote(k_cnt))\n    txt_num = \"+\" + str(horas) + \"h\"\n    sp_horas = sprite_texto(txt_num, 600, 120, lineas_max=1, color=AMARILLO)\n    pegar(capa, sp_horas, W / 2, 690)\n    sp_etq = sprite_texto(\"HORAS LIBRES AL MES\", 680, 54, lineas_max=1, color=BLANCO)\n    pegar(capa, sp_etq, W / 2, 800)\n    notifs = [\"Reserva asignada automáticamente\", \"Recordatorio enviado al cliente\", \"Pago recibido con éxito\", \"Agenda sincronizada 100%\"]\n    for idx in range(4):\n        prog = ((t * 0.55 + idx * 0.3) % 1.6) / 1.6\n        ny = 1580 - prog * 620\n        alfa_n = math.sin(prog * math.pi)\n        if ny > 930 and ny < 1620:\n            tarjeta(d, [140, ny - 46, W - 140, ny + 46], radio=24, relleno=SUPERFICIE, borde=BORDE)\n            pegar(capa, icono(\"campana\", 42, DORADO), 200, ny, alfa=alfa_n)\n            sp_not = sprite_texto(notifs[idx], 620, 54, lineas_max=1, color=BLANCO)\n            pegar(capa, sp_not, 550, ny, alfa=alfa_n)\n            pegar(capa, icono(\"check\", 38, AMARILLO), W - 190, ny, alfa=alfa_n)\n    for p in range(6):\n        ang = p * 1.05 + t * 2.0\n        px = W / 2 + math.cos(ang) * 380\n        py = 680 + math.sin(ang) * 160\n        pegar(capa, icono(\"chispa\", 36, DORADO), px, py, escala=0.8 + 0.3 * math.sin(t * 5 + p))",
+    "desorden_chats_tiempo": "def esc_desorden_chats_tiempo(capa, d, esc, t, dur):\n    tit_y = dibujar_titular(d, esc.get(\"texto\", \"*Caos* en el chat\"), t, 230, tam_max=86, lineas_max=2, centro=True)\n    filas = [\"Cliente Juan: ¿Hay cupo hoy?\", \"Ana: Cancelé mi cita de las 4\", \"Carlos: ¿A qué hora atienden?\", \"Marta: Me confirmas por favor\"]\n    base_y = 520\n    for idx in range(4):\n        k_fila = suave((t - idx * 0.18) / 0.5)\n        fy = base_y + idx * 160\n        x_off = (1.0 - k_fila) * 200\n        tarjeta(d, [100 - x_off, fy - 60, W - 100 - x_off, fy + 60], radio=24, relleno=SUPERFICIE, borde=BORDE)\n        pegar(capa, icono(\"chat\", 50, GRIS), 170 - x_off, fy, escala=k_fila)\n        sp_txt = sprite_texto(filas[idx], 640, 54, lineas_max=1, color=GRIS)\n        pegar(capa, sp_txt, 550 - x_off, fy, escala=k_fila)\n        if t > 0.8 + idx * 0.25:\n            t_tach = suave((t - (0.8 + idx * 0.25)) / 0.35)\n            x_ini = 230 - x_off\n            x_fin = x_ini + 680 * t_tach\n            d.line([(x_ini, fy), (x_fin, fy)], fill=AMARILLO, width=6)\n            pegar(capa, icono(\"equis\", 44, AMARILLO), W - 160 - x_off, fy, escala=t_tach)\n    tarjeta(d, [140, 1260, W - 140, 1560], radio=32, relleno=SUPERFICIE, borde=AMARILLO)\n    pegar(capa, icono(\"reloj\", 80, DORADO), 260, 1410, escala=rebote((t - 0.4) / 0.5))\n    horas_perdidas = int(t * 9.5)\n    txt_contador = \"-\" + str(horas_perdidas) + \" Horas\"\n    sp_num = sprite_texto(txt_contador, 500, 84, lineas_max=1, color=AMARILLO)\n    pegar(capa, sp_num, 620, 1380)\n    sp_sub = sprite_texto(\"Tiempo valioso desperdiciado\", 500, 54, lineas_max=1, color=BLANCO)\n    pegar(capa, sp_sub, 620, 1460)",
+    "reloj_citas_perdidas": "def esc_reloj_citas_perdidas(capa, d, esc, t, dur):\n    k_in = suave(t / 0.6)\n    tit_y = dibujar_titular(d, esc.get(\"texto\", \"*Citas* perdidas en chat\"), t, 230, tam_max=82, lineas_max=2, centro=True)\n    cx, cy = W / 2, 850\n    radio = 220 * k_in\n    d.ellipse([cx - radio, cy - radio, cx + radio, cy + radio], fill=SUPERFICIE, outline=BORDE, width=8)\n    d.ellipse([cx - radio * 0.82, cy - radio * 0.82, cx + radio * 0.82, cy + radio * 0.82], outline=GRIS_OSC, width=4)\n    for i in range(12):\n        ang = i * (math.pi / 6)\n        px1 = cx + math.cos(ang) * (radio * 0.72)\n        py1 = cy + math.sin(ang) * (radio * 0.72)\n        px2 = cx + math.cos(ang) * (radio * 0.82)\n        py2 = cy + math.sin(ang) * (radio * 0.82)\n        d.line([(px1, py1), (px2, py2)], fill=GRIS, width=5)\n    giro_hora = t * 4.5\n    giro_min = t * 14.0\n    d.line([(cx, cy), (cx + math.cos(giro_hora) * 90, cy + math.sin(giro_hora) * 90)], fill=BLANCO, width=9)\n    d.line([(cx, cy), (cx + math.cos(giro_min) * 140, cy + math.sin(giro_min) * 140)], fill=AMARILLO, width=6)\n    d.ellipse([cx - 16, cy - 16, cx + 16, cy + 16], fill=DORADO)\n    pegar(capa, icono(\"reloj\", 80, DORADO), cx, cy - 300, rebote(t / 0.7))\n    for i in range(4):\n        offset = i * 0.8\n        prog = ((t + offset) % 2.5) / 2.5\n        bx = 220 + (i % 2) * 640 + math.sin(t * 3 + i) * 30\n        by = 500 + prog * 1050\n        alfa_b = math.sin(prog * math.pi)\n        tarjeta(d, [bx - 140, by - 60, bx + 140, by + 60], radio=24, relleno=SUPERFICIE, borde=AMARILLO)\n        pegar(capa, icono(\"chat\", 48, AMARILLO), bx - 80, by, escala=1.0, alfa=alfa_b)\n        sp_msg = sprite_texto(\"Cita...?\", 140, 54, lineas_max=1, color=GRIS)\n        pegar(capa, sp_msg, bx + 25, by, alfa=alfa_b)\n    alerta_vis = (int(t * 4) % 2) == 0\n    if alerta_vis and t > 0.4:\n        tarjeta(d, [W/2 - 260, 1420, W/2 + 260, 1540], radio=28, relleno=SUPERFICIE, borde=DORADO)\n        pegar(capa, icono(\"alerta\", 56, DORADO), W/2 - 180, 1480)\n        sp_alerta = sprite_texto(\"MENSAJES PERDIDOS\", 340, 54, lineas_max=1, color=BLANCO, acento=AMARILLO)\n        pegar(capa, sp_alerta, W/2 + 40, 1480)"
+  },
+  "formato": "comparativa",
+  "produccion": "Fondo oscuro con acentos dorados y transiciones rápidas de cámara",
+  "salida": "videos/2026-12-16-0314-citas-y-reservas-chat.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-16-0314-citas-y-reservas-chat.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

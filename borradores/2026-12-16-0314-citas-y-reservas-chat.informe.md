@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
+- Voz: 17.75 s, 147 palabras/min, 1 pausas (la mayor 0.42 s), tono variacion 3.08 st, mediana 195 Hz.
+- Lo que se oye coincide 97% con el guion. Transcripcion: «Cuántas fueras pierdes buscando mensajes de citas perdidas, el caos en el chat destruye tu tiempo valioso, nuestra aplicación móvil organiza cada reserva de forma automática, recupera tu tiempo libre con un sistema propio, hablemos de tu proyecto.»
+- Escenas: 1) reloj_citas_perdidas/oscuro 3.95 s — Fondo oscuro con un reloj central que gira sin control y burbujas de c; 2) desorden_chats_tiempo/oscuro 2.98 s — Vista de panel con lista vertical de chats desordenados tachados en gr; 3) agenda_dividida_reservas/oscuro 4.45 s — Pantalla dividida con transición fluida. Arriba el chat viejo, abajo u; 4) contador_horas_libres/oscuro 3.12 s — Contador grande en dorado que suma horas libres mientras las notificac; 5) cierre/oscuro 3.25 s — @technologicsjdt, Desarrollo a la *medida*
+- Sin alertas: las medidas estan dentro de lo comodo.

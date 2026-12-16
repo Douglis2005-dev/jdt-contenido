@@ -1,0 +1,96 @@
+{
+  "base": "2026-12-16-0314-citas-y-reservas-chat",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "reloj_citas_perdidas",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Cuantas horas pierdes buscando mensajes de citas perdidas.",
+      "palabras": 8,
+      "textos": [
+        "Fondo oscuro con un reloj central que gira sin control y burbujas de chat rojo cayendo. Texto de alerta parpadeando.",
+        "*Citas* perdidas en chat"
+      ],
+      "dur_s": 3.95
+    },
+    {
+      "n": 2,
+      "tipo": "desorden_chats_tiempo",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "El caos en el chat destruye tu tiempo valioso.",
+      "palabras": 9,
+      "textos": [
+        "Vista de panel con lista vertical de chats desordenados tachados en gris y un contador de tiempo negativo aumentando.",
+        "*Caos* en el chat"
+      ],
+      "dur_s": 2.98
+    },
+    {
+      "n": 3,
+      "tipo": "agenda_dividida_reservas",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Nuestra aplicación móvil organiza cada reserva de forma automática.",
+      "palabras": 9,
+      "textos": [
+        "Pantalla dividida con transición fluida. Arriba el chat viejo, abajo una aplicación limpia con casillas verdes de reservas listas.",
+        "Agenda *ordenada*"
+      ],
+      "dur_s": 4.45
+    },
+    {
+      "n": 4,
+      "tipo": "contador_horas_libres",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Recupera tu tiempo libre con un sistema propio.",
+      "palabras": 8,
+      "textos": [
+        "Contador grande en dorado que suma horas libres mientras las notificaciones de confirmación flotan hacia arriba.",
+        "Más *tiempo* libre"
+      ],
+      "dur_s": 3.12
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Desarrollo a la *medida*"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-16-0314-citas-y-reservas-chat.hoja.jpg",
+  "transcripcion": "Cuántas fueras pierdes buscando mensajes de citas perdidas, el caos en el chat destruye tu tiempo valioso, nuestra aplicación móvil organiza cada reserva de forma automática, recupera tu tiempo libre con un sistema propio, hablemos de tu proyecto.",
+  "coincide_con_guion": 0.97,
+  "audio": {
+    "duracion_s": 17.75,
+    "habla_s": 15.46,
+    "inicio_habla_s": 0.14,
+    "pausas": 1,
+    "pausa_mas_larga_s": 0.42,
+    "tono": {
+      "mediana_hz": 195,
+      "variacion_st": 3.08,
+      "rango_st": 7.02
+    },
+    "silencio_total": false,
+    "palabras_por_min": 147
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-16-0314-citas-y-reservas-chat.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 17.75 s, 147 palabras/min, 1 pausas (la mayor 0.42 s), tono variacion 3.08 st, mediana 195 Hz.\n- Lo que se oye coincide 97% con el guion. Transcripcion: «Cuántas fueras pierdes buscando mensajes de citas perdidas, el caos en el chat destruye tu tiempo valioso, nuestra aplicación móvil organiza cada reserva de forma automática, recupera tu tiempo libre con un sistema propio, hablemos de tu proyecto.»\n- Escenas: 1) reloj_citas_perdidas/oscuro 3.95 s — Fondo oscuro con un reloj central que gira sin control y burbujas de c; 2) desorden_chats_tiempo/oscuro 2.98 s — Vista de panel con lista vertical de chats desordenados tachados en gr; 3) agenda_dividida_reservas/oscuro 4.45 s — Pantalla dividida con transición fluida. Arriba el chat viejo, abajo u; 4) contador_horas_libres/oscuro 3.12 s — Contador grande en dorado que suma horas libres mientras las notificac; 5) cierre/oscuro 3.25 s — @technologicsjdt, Desarrollo a la *medida*\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
