@@ -1,0 +1,46 @@
+{
+  "base": "2026-12-16-0739-ia-escribe-codigo-quiere-entender",
+  "video": "videos/2026-12-16-0739-ia-escribe-codigo-quiere-entender.mp4",
+  "guion": "videos/2026-12-16-0739-ia-escribe-codigo-quiere-entender.json",
+  "banner": "banners/2026-12-16-0739-ia-escribe-codigo-quiere-entender.png",
+  "audio": "videos/2026-12-16-0739-ia-escribe-codigo-quiere-entender.wav",
+  "voz": {
+    "motor": "local",
+    "voz": "voz local de respaldo"
+  },
+  "motor_banner": "html",
+  "estilo_banner": "bento",
+  "duracion_s": 18.73,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 18.73 s, 131 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.68 st, mediana 182 Hz.\n- Lo que se oye coincide 92% con el guion. Transcripcion: «¿Quién entiende tu sistema cuando la inteligencia artificial escríbe código confuso, analiza cada proceso, y diseña soluciones claras para tu negocio? Construy aplicaciones robustas que evolucionan contigo y evitando lores de cabeza. Hablemos de tu proyecto.»\n- Escenas: 1) codigo_incomprensible/oscuro 5.39 s — Un mensaje de chat en pantalla parpadea con un error de código incompr; 2) alertas_procesos/oscuro 4.71 s — Una bandeja de notificaciones muestra tres alertas de procesos que ent; 3) tarjetas_flotantes/oscuro 5.38 s — Tarjetas de texto flotan y se acomodan en una lista vertical ordenada ; 4) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto, barrido\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-16-0739-ia-escribe-codigo-quiere-entender.hoja.jpg",
+    "coincide_con_guion": 0.92,
+    "audio": {
+      "duracion_s": 18.73,
+      "palabras_por_min": 131,
+      "pausas": 0,
+      "pausa_mas_larga_s": 0.0,
+      "tono": {
+        "mediana_hz": 182,
+        "variacion_st": 2.68,
+        "rango_st": 7.34
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-16-0739-ia-escribe-codigo-quiere-entender.caption.txt",
+    "banners/2026-12-16-0739-ia-escribe-codigo-quiere-entender.json",
+    "banners/2026-12-16-0739-ia-escribe-codigo-quiere-entender.png",
+    "borradores/2026-12-16-0739-ia-escribe-codigo-quiere-entender.hoja.jpg",
+    "borradores/2026-12-16-0739-ia-escribe-codigo-quiere-entender.informe.json",
+    "borradores/2026-12-16-0739-ia-escribe-codigo-quiere-entender.informe.md",
+    "borradores/2026-12-16-0739-ia-escribe-codigo-quiere-entender.md",
+    "videos/2026-12-16-0739-ia-escribe-codigo-quiere-entender.caption.txt",
+    "videos/2026-12-16-0739-ia-escribe-codigo-quiere-entender.json",
+    "videos/2026-12-16-0739-ia-escribe-codigo-quiere-entender.mp4",
+    "videos/2026-12-16-0739-ia-escribe-codigo-quiere-entender.wav"
+  ],
+  "propuesta": "cambio-APaHAcH0RJx94X1ZNYjY"
+}

@@ -1,0 +1,47 @@
+{
+  "concepto": "Entiende tu sistema a medida con soporte real",
+  "escenas": [
+    {
+      "escena": "Un mensaje de chat en pantalla parpadea con un error de código incomprensible sobre fondo oscuro con cámara en zoom lento.",
+      "texto": "*Código* sin control",
+      "tipo": "codigo_incomprensible",
+      "voz": "¿Quién entiende tu sistema cuando la inteligencia artificial escribe código confuso.",
+      "duracion": 5.336
+    },
+    {
+      "escena": "Una bandeja de notificaciones muestra tres alertas de procesos que entran en secuencia con fondo azul brillante.",
+      "texto": "Paso uno: *Analizar*",
+      "tipo": "alertas_procesos",
+      "voz": "Analiza cada proceso y diseña soluciones claras para tu negocio.",
+      "duracion": 4.658
+    },
+    {
+      "escena": "Tarjetas de texto flotan y se acomodan en una lista vertical ordenada sobre fondo oscuro con movimiento de cámara.",
+      "texto": "Desarrollo a *medida*",
+      "tipo": "tarjetas_flotantes",
+      "voz": "Construye aplicaciones robustas que evolucionan contigo y evitan dolores de cabeza.",
+      "duracion": 5.331
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "transicion": "barrido",
+      "duracion": 3.2
+    }
+  ],
+  "escenas_codigo": {
+    "alertas_procesos": "def esc_alertas_procesos(capa, d, esc, t, dur):\n    # Fondo azul brillante\n    d.rectangle([0,0,1080,1920], fill=con_alfa(AZUL,0.2))\n    # Tres iconos de alerta que aparecen en secuencia\n    for i in range(3):\n        start = i*0.6\n        end = start+0.8\n        if start <= t <= end:\n            prog = suave((t-start)/(end-start))\n            y = 400 + i*250\n            icon = icono('alerta', 180, con_alfa(AMARILLO, prog))\n            pegar(capa, icon, 540, y, escala=0.5+0.3*prog, giro=rebote(prog)*15, alfa=prog)\n    # Texto de paso uno\n    txt = sprite_texto('Paso uno: *Analizar*', 880, 84, lineas_max=2, color=AMARILLO)\n    k = suave(t/dur)\n    pegar(capa, txt, 540, 1200, escala=0.7+0.3*k, alfa=k)\n",
+    "codigo_incomprensible": "def esc_codigo_incomprensible(capa, d, esc, t, dur):\n    # Fondo oscuro\n    d.rectangle([0,0,1080,1920], fill=FONDO)\n    # Texto parpadeante\n    k = suave((t % 0.8) / 0.8)\n    alfa = 0.3 + 0.7 * k\n    sprite = sprite_texto('*Código* sin control', 880, 96, lineas_max=2, color=con_alfa(AMARILLO, alfa))\n    # Zoom lento del mensaje\n    scale = 0.8 + 0.2 * rebote(t/dur)\n    cx = 1080/2\n    cy = 1920/2\n    pegar(capa, sprite, cx, cy, escala=scale, giro=0, alfa=alfa)\n    # Pequeña vibración al inicio\n    if t < 0.5:\n        off = 10 * rebote(t/0.5)\n        pegar(capa, sprite, cx+off, cy, escala=scale, alfa=alfa)\n",
+    "tarjetas_flotantes": "def esc_tarjetas_flotantes(capa, d, esc, t, dur):\n    # Fondo oscuro\n    d.rectangle([0,0,1080,1920], fill=FONDO)\n    # Lista vertical de tarjetas que aparecen una a una\n    items = [\n        'Desarrollo a *medida*',\n        'Construye aplicaciones robustas que evolucionan contigo',\n        'Evita dolores de cabeza'\n    ]\n    spacing = 250\n    base_y = 400\n    for idx, txt in enumerate(items):\n        appear = idx * 0.7\n        if t >= appear:\n            prog = suave(min((t-appear)/0.8,1))\n            y = base_y + idx*spacing - 100*rebote(1-prog)\n            # Dibujar tarjeta\n            x0, y0 = 140, y-80\n            x1, y1 = 940, y+80\n            tarjeta(d, [x0,y0,x1,y1], radio=28, relleno=SUPERFICIE, borde=BORDE)\n            # Texto dentro\n            txt_sprite = sprite_texto(txt, 760, 72, lineas_max=2, color=BLANCO)\n            pegar(capa, txt_sprite, 540, y, escala=0.6+0.4*prog, alfa=prog)\n    # Pequeña cámara simulada con movimiento vertical sutil\n    cam_offset = 20 * rebote(t/dur)\n    capa = capa.transform((1080,1920), Image.AFFINE, (1,0,0,0,1,cam_offset))\n"
+  },
+  "formato": "lista",
+  "produccion": "Fondo oscuro con tarjetas de chat flotando y transiciones fluidas",
+  "salida": "videos/2026-12-16-0739-ia-escribe-codigo-quiere-entender.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-16-0739-ia-escribe-codigo-quiere-entender.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

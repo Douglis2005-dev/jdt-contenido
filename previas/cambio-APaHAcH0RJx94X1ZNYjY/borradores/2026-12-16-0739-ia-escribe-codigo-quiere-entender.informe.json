@@ -1,0 +1,84 @@
+{
+  "base": "2026-12-16-0739-ia-escribe-codigo-quiere-entender",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "codigo_incomprensible",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Quién entiende tu sistema cuando la inteligencia artificial escribe código confuso.",
+      "palabras": 11,
+      "textos": [
+        "Un mensaje de chat en pantalla parpadea con un error de código incomprensible sobre fondo oscuro con cámara en zoom lento.",
+        "*Código* sin control"
+      ],
+      "dur_s": 5.39
+    },
+    {
+      "n": 2,
+      "tipo": "alertas_procesos",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Analiza cada proceso y diseña soluciones claras para tu negocio.",
+      "palabras": 10,
+      "textos": [
+        "Una bandeja de notificaciones muestra tres alertas de procesos que entran en secuencia con fondo azul brillante.",
+        "Paso uno: *Analizar*"
+      ],
+      "dur_s": 4.71
+    },
+    {
+      "n": 3,
+      "tipo": "tarjetas_flotantes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Construye aplicaciones robustas que evolucionan contigo y evitan dolores de cabeza.",
+      "palabras": 11,
+      "textos": [
+        "Tarjetas de texto flotan y se acomodan en una lista vertical ordenada sobre fondo oscuro con movimiento de cámara.",
+        "Desarrollo a *medida*"
+      ],
+      "dur_s": 5.38
+    },
+    {
+      "n": 4,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto",
+        "barrido"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-16-0739-ia-escribe-codigo-quiere-entender.hoja.jpg",
+  "transcripcion": "¿Quién entiende tu sistema cuando la inteligencia artificial escríbe código confuso, analiza cada proceso, y diseña soluciones claras para tu negocio? Construy aplicaciones robustas que evolucionan contigo y evitando lores de cabeza. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.92,
+  "audio": {
+    "duracion_s": 18.73,
+    "habla_s": 16.52,
+    "inicio_habla_s": 0.14,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "tono": {
+      "mediana_hz": 182,
+      "variacion_st": 2.68,
+      "rango_st": 7.34
+    },
+    "silencio_total": false,
+    "palabras_por_min": 131
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-16-0739-ia-escribe-codigo-quiere-entender.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 18.73 s, 131 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.68 st, mediana 182 Hz.\n- Lo que se oye coincide 92% con el guion. Transcripcion: «¿Quién entiende tu sistema cuando la inteligencia artificial escríbe código confuso, analiza cada proceso, y diseña soluciones claras para tu negocio? Construy aplicaciones robustas que evolucionan contigo y evitando lores de cabeza. Hablemos de tu proyecto.»\n- Escenas: 1) codigo_incomprensible/oscuro 5.39 s — Un mensaje de chat en pantalla parpadea con un error de código incompr; 2) alertas_procesos/oscuro 4.71 s — Una bandeja de notificaciones muestra tres alertas de procesos que ent; 3) tarjetas_flotantes/oscuro 5.38 s — Tarjetas de texto flotan y se acomodan en una lista vertical ordenada ; 4) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto, barrido\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
