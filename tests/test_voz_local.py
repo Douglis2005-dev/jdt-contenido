@@ -52,5 +52,42 @@ class NaturalidadTests(unittest.TestCase):
         self.assertIn("loudnorm", voz_local.FILTROS_VOZ)
 
 
+class CadenaDeAudioTests(unittest.TestCase):
+    def test_ffmpeg_acepta_los_filtros(self):
+        """Con 'level=true' en acompressor el MP3 fallaba y la voz salía en WAV crudo, sin filtros (2026-12-17)."""
+        try:
+            import imageio_ffmpeg
+        except ImportError:
+            self.skipTest("imageio-ffmpeg no está instalado")
+        import subprocess
+        r = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-f", "lavfi", "-i",
+                            "sine=frequency=220:duration=1", "-af", voz_local.FILTROS_VOZ, "-f", "null", "-"],
+                           capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stderr[-300:])
+
+
+class MotoresTests(unittest.TestCase):
+    def test_sin_chatterbox_devuelve_none_para_usar_piper(self):
+        import builtins
+        original = builtins.__import__
+
+        def sin_torch(nombre, *a, **k):
+            if nombre.split(".")[0] in ("torch", "chatterbox"):
+                raise ImportError("no instalado")
+            return original(nombre, *a, **k)
+        builtins.__import__ = sin_torch
+        try:
+            self.assertIsNone(voz_local.motor_chatterbox())
+        finally:
+            builtins.__import__ = original
+
+    def test_recortar_quita_silencio_de_las_puntas(self):
+        from array import array
+        datos = array("h", [0] * 2000 + [5000] * 1000 + [0] * 2000)
+        r = voz_local.recortar(datos, 22050)
+        self.assertLess(len(r), len(datos))
+        self.assertGreaterEqual(len(r), 1000)
+
+
 if __name__ == "__main__":
     unittest.main()

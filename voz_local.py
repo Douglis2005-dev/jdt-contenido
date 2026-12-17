@@ -1,15 +1,21 @@
 """Voz en off LOCAL de respaldo para los Reels de JDT TECHNOLOGICS.
 
-Sirve para que NINGUN video salga sin locucion: no usa internet ni creditos. Lee las
-frases "voz" del guion, las dice con una voz en espanol (motor Piper, modelo guardado
-en recursos/voz) y deja el guion listo para render_video.py:
+Sirve para que NINGUN video salga sin locucion: no usa creditos. Lee las frases "voz" del
+guion y las dice con una voz en espanol. Motores, en orden:
+  1. Chatterbox Multilingual (Resemble AI, MIT): voz natural. Si existe
+     recursos/voz/referencia.wav, clona esa voz (la del dueño); si no, usa la del modelo.
+     Necesita torch + chatterbox-tts instalados (los flujos de la oficina los instalan);
+     el modelo (~3 GB) se baja de Hugging Face la primera vez y queda en caché.
+  2. Piper (modelo en recursos/voz): respaldo liviano si Chatterbox no está o falla.
+Deja el guion listo para render_video.py:
   - "audio": ruta del MP3 generado
   - "duracion" de cada escena = lo que dura su frase (sincronia exacta voz-imagen)
-  - "sincronia": "exacta" y "voz_motor": "local"
+  - "sincronia": "exacta", "voz_motor": "local" y "voz_local_motor": "chatterbox" | "piper"
 
 Uso:
     python3 voz_local.py videos/2026-11-16-0300-tema.json
     python3 voz_local.py videos/2026-11-16-0300-tema.json --velocidad 1.0   (por defecto 1.1; 1 = ritmo normal)
+    python3 voz_local.py videos/2026-11-16-0300-tema.json --motor piper     (forzar un motor: chatterbox | piper)
 
 La primera vez instala solo el paquete piper-tts (de PyPI). Si algo falla, el mensaje
 dice que hacer; el script termina con codigo 1.
@@ -27,13 +33,18 @@ from pathlib import Path
 
 CARPETA = Path(__file__).resolve().parent
 MODELO = CARPETA / "recursos" / "voz" / "es_MX-claude-high.onnx"
+# Voz a clonar con Chatterbox (10-20 s, limpia). Hoy NO se usa: el dueño prefirió la voz del modelo (2026-12-17).
+# Su grabación queda guardada en recursos/voz/clon/; para activarla, moverla a recursos/voz/referencia.wav.
+REFERENCIA = CARPETA / "recursos" / "voz" / "referencia.wav"
+# Chatterbox: exaggeration sube la energía (0.5 = neutra); cfg_weight bajo da un ritmo más pausado.
+CHATTERBOX = {"exaggeration": 0.6, "cfg_weight": 0.4}
 PAUSA, ENTRADA, COLA = 0.18, 0.12, 0.45      # silencios ajustados para mayor fluidez, ritmo natural y menor robotización
 PAUSA_EXTRA = {"?": 0.12, "!": 0.08, "…": 0.14}
 # Cadena de audio mejorada para mayor naturalidad y claridad sin eco artificial
 FILTROS_VOZ = ("highpass=f=90,"
                "equalizer=f=160:t=q:w=1.2:g=-1.8,"
-               "equalizer=f=2400:t=q:w=1.1:g=3.2,"
-               "acompressor=threshold=-18dB:ratio=3.5:attack=4:release=90:makeup=2.2:level=true,"
+               "equalizer=f=2400:t=q:w=1.1:g=1.5,"
+               "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=1.5,"
                "loudnorm=I=-16:TP=-1.5:LRA=11")
 MIN_ESCENA, MIN_CIERRE = 2.4, 3.2           # una escena no dura menos que esto
 
@@ -169,18 +180,44 @@ def decir(voz, config, texto: str) -> tuple[array, int]:
         datos = array("h", w.readframes(w.getnframes()))
     if canales == 2:
         datos = array("h", datos[::2])
-    apply_smoothing = True
-    if apply_smoothing and len(datos) > 2:
-        import numpy as np
-        arr_np = np.array(datos, dtype=float)
-        kernel = np.ones(3) / 3.0
-        arr_np = np.convolve(arr_np, kernel, mode='same')
-        datos = array("h", arr_np.astype(int))
+    return recortar(datos, hz), hz
+
+
+def recortar(datos: array, hz: int) -> array:
+    """Quita los silencios largos de las puntas y deja un margen corto."""
     umbral, n = 350, len(datos)
     ini = next((i for i in range(0, n, 32) if abs(datos[i]) > umbral), 0)
     fin = next((i for i in range(n - 1, 0, -32) if abs(datos[i]) > umbral), n - 1)
     margen = int(hz * 0.04)
-    return datos[max(0, ini - margen): min(n, fin + margen)], hz
+    return datos[max(0, ini - margen): min(n, fin + margen)]
+
+
+class Chatterbox:
+    """Chatterbox Multilingual en CPU. Se carga una vez y dice cada frase en español."""
+
+    def __init__(self):
+        import torch
+        from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+        torch.set_num_threads(max(1, __import__("os").cpu_count() or 1))
+        self.modelo = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+        self.referencia = str(REFERENCIA) if REFERENCIA.exists() else None
+        if self.referencia:
+            self.modelo.prepare_conditionals(self.referencia, exaggeration=CHATTERBOX["exaggeration"])
+
+    def decir(self, texto: str) -> tuple[array, int]:
+        import numpy as np
+        w = self.modelo.generate(texto, language_id="es", **CHATTERBOX).squeeze().cpu().numpy()
+        datos = array("h", (np.clip(w, -1, 1) * 32767).astype(np.int16).tobytes())
+        return recortar(datos, self.modelo.sr), self.modelo.sr
+
+
+def motor_chatterbox():
+    """Chatterbox si está instalado y carga; None si no (entonces se usa Piper)."""
+    try:
+        return Chatterbox()
+    except Exception as err:          # sin torch/chatterbox, sin red para bajar el modelo, poca memoria...
+        print(f"AVISO: Chatterbox no disponible ({type(err).__name__}: {str(err)[:200]}); uso Piper.", file=sys.stderr)
+        return None
 
 
 def main() -> None:
@@ -201,13 +238,25 @@ def main() -> None:
     if faltan:
         raise SystemExit(f"Las escenas {faltan} no tienen \"voz\". Cada escena debe traer la frase que dice la locucion.")
 
-    voz, Config = cargar_motor()
-    # Ajuste de longitud y modulación para suavizar el ritmo del motor Piper
-    config = configuracion(Config, velocidad)
+    motor = sys.argv[sys.argv.index("--motor") + 1] if "--motor" in sys.argv else "auto"
+    cb = motor_chatterbox() if motor in ("auto", "chatterbox") else None
+    if motor == "chatterbox" and cb is None:
+        raise SystemExit("Se pidió --motor chatterbox y no está disponible.")
+    if cb is None:
+        voz, Config = cargar_motor()
+        config = configuracion(Config, velocidad)
     hz, pista, duraciones = 22050, array("h"), []
     for i, e in enumerate(escenas):
         frase = normalizar(str(e["voz"]))
-        muestras, hz = decir(voz, config, frase)
+        if cb is not None:
+            try:
+                muestras, hz = cb.decir(frase)
+            except Exception as err:   # una frase rota: se rehace todo con Piper para no mezclar dos voces
+                print(f"AVISO: Chatterbox falló en la escena {i + 1} ({err}); rehago la voz con Piper.", file=sys.stderr)
+                sys.argv = [a for a in sys.argv if a not in ("--motor", "chatterbox")] + ["--motor", "piper"]
+                return main()
+        else:
+            muestras, hz = decir(voz, config, frase)
         ultima = i == len(escenas) - 1
         antes = int(hz * ENTRADA) if i == 0 else 0
         despues = int(hz * (COLA if ultima else pausa_tras(frase)))
@@ -249,10 +298,12 @@ def main() -> None:
     guion["audio"] = relativa
     guion["sincronia"] = "exacta"
     guion["voz_motor"] = "local"
+    guion["voz_local_motor"] = "chatterbox" if cb is not None else "piper"
     for e, dur in zip(escenas, duraciones):
         e["duracion"] = dur
     ruta.write_text(json.dumps(guion, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps({"audio": relativa, "voz": "local (Piper es_MX)", "duracion_s": round(sum(duraciones), 2),
+    nombre = ("Chatterbox, voz clonada" if cb.referencia else "Chatterbox") if cb is not None else "Piper es_MX"
+    print(json.dumps({"audio": relativa, "voz": f"local ({nombre})", "duracion_s": round(sum(duraciones), 2),
                       "escenas_s": duraciones, "guion_actualizado": str(ruta)}, ensure_ascii=False))
 
 

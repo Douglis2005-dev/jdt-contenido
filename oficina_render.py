@@ -7,7 +7,7 @@ pero sin Claude:
 
   1. Guarda el guion en videos/AAAA-MM-DD-HHMM-slug.json y el banner en banners/...json.
   2. Voz en off: ElevenLabs (si hay ELEVENLABS_API_KEY y créditos) con la voz de turno de
-     recolector.py; si algo falla, la voz local de respaldo (voz_local.py). Nunca sale sin voz.
+     recolector.py; si algo falla, la voz local (voz_local.py: Chatterbox y, si no, Piper). Nunca sale sin voz.
   3. Video con el motor Pillow (render_video.py) y banner con render_banner_html.py
      (si Chrome falla, render_banner.py).
   4. Captions, borrador, historial (recolector.py --marcar) y mezcla (mezcla.py --marcar).
@@ -205,7 +205,14 @@ def poner_voz(guion: dict, ruta_json: Path, permitir_elevenlabs: bool) -> dict:
     except Exception as err_local:
         print(f"AVISO: Error en voz local, reintentando respaldo: {err_local}", file=sys.stderr)
         correr("voz_local.py", str(ruta_json.relative_to(CARPETA)))
-    return {"motor": "local", "voz": "voz local de respaldo"}
+    try:
+        guion.update(json.loads(ruta_json.read_text(encoding="utf-8")))   # voz_local.py escribió audio y motor
+    except (OSError, ValueError):
+        pass
+    if guion.get("voz_local_motor") == "chatterbox":
+        clonada = (CARPETA / "recursos" / "voz" / "referencia.wav").exists()
+        return {"motor": "local", "voz": "Chatterbox (tu voz)" if clonada else "Chatterbox"}
+    return {"motor": "local", "voz": "Piper (respaldo)"}
 
 
 # ---------- Principal ----------
