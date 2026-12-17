@@ -741,35 +741,107 @@ def _logo() -> Image.Image | None:
     return img
 
 
+def _expo(x: float) -> float:
+    x = max(0.0, min(1.0, x))
+    return 1.0 if x >= 1 else 1 - 2 ** (-10 * x)
+
+
+def _halo(lado: int, color, fuerza: float = 0.55) -> Image.Image:
+    """Resplandor suave detras de un cuadrado redondeado (se calcula a 1/4 y se escala: barato)."""
+    m = Image.new("RGBA", (lado // 4, lado // 4), (0, 0, 0, 0))
+    q = lado // 4
+    ImageDraw.Draw(m).rounded_rectangle([q * 0.2, q * 0.2, q * 0.8, q * 0.8], radius=q * 0.1, fill=con_alfa(color, fuerza))
+    return m.filter(ImageFilter.GaussianBlur(q * 0.09)).resize((lado, lado), Image.BILINEAR)
+
+
+def _destello_logo(logo: Image.Image, avance: float) -> Image.Image:
+    """Franja de luz diagonal que cruza el logo (avance 0 -> 1); respeta las esquinas redondeadas."""
+    w, h = logo.size
+    luz = Image.new("L", (w, h), 0)
+    x = -w * 0.6 + avance * w * 2.2
+    ImageDraw.Draw(luz).polygon([(x, 0), (x + w * 0.22, 0), (x - w * 0.18, h), (x - w * 0.4, h)], fill=110)
+    luz = luz.filter(ImageFilter.GaussianBlur(10))
+    luz = Image.composite(luz, Image.new("L", (w, h), 0), logo.getchannel("A"))
+    brillo = Image.new("RGBA", (w, h), (*BLANCO, 0))
+    brillo.putalpha(luz)
+    out = logo.copy()
+    out.alpha_composite(brillo)
+    return out
+
+
 def esc_cierre(capa, d, esc, t, dur):
+    """Cierre de marca: el logo aterriza con onda expansiva y halo, un destello lo recorre, el CTA respira.
+    Nada queda quieto: el logo flota, las particulas giran y la pastilla late (pedido 2026-12-16)."""
     logo = esc.setdefault("_logo", _logo())
-    k = rebote(t / 0.6)
-    if logo is not None and k > 0.05:
-        lado = max(2, int(460 * k))
-        capa.alpha_composite(logo.resize((lado, lado), Image.LANCZOS), ((W - lado) // 2, 430 + (460 - lado) // 2))
+    halo = esc.setdefault("_halo", _halo(900, AMARILLO, 0.5))
+    cx, cy0 = W / 2, 660
+    flota = math.sin(t * 1.7) * 7 if t > 0.6 else 0.0
+    cy = cy0 + flota
+    k = _expo(t / 0.55)
+    # 1) halo dorado que crece con el logo y luego respira
+    a_halo = k * (0.75 + 0.25 * math.sin(t * 2.2))
+    if a_halo > 0.02:
+        hz = 0.6 + 0.4 * k
+        hs = halo.resize((int(900 * hz), int(900 * hz)), Image.BILINEAR)
+        if a_halo < 0.99:
+            hs.putalpha(hs.getchannel("A").point(lambda v: int(v * a_halo)))
+        pegar(capa, hs, cx, cy)
     d = ImageDraw.Draw(capa)
-    if variante(esc, 2) == 1 and t > 0.5:      # puntos que orbitan el logo
-        a_ = suave((t - 0.5) / 0.5)
-        d.ellipse([W / 2 - 300, 360, W / 2 + 300, 960], outline=con_alfa(BORDE, a_), width=3)
-        for i in range(3):
-            ang = t * 1.3 + i * 2.094
-            px, py = W / 2 + 300 * math.cos(ang), 660 + 300 * math.sin(ang)
-            r = 16 if i else 22
-            d.ellipse([px - r, py - r, px + r, py + r], fill=con_alfa(AMARILLO if i == 0 else ESTILO["acento"], a_))
+    # 2) onda expansiva al aterrizar (dos anillos desfasados); no pasa de r=320 para no cruzar la marca ni el titular
+    for i, ini in enumerate((0.35, 0.5)):
+        q = (t - ini) / 0.8
+        if 0 < q < 1:
+            r = 240 + _expo(q) * 80
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=con_alfa(AMARILLO if i == 0 else DORADO, (1 - q) ** 2 * 0.8),
+                      width=max(2, int(10 * (1 - q))))
+    # 3) particulas en orbita con profundidad (las de "atras" mas chicas y tenues); variante 1: con anillo guia
+    a_orb = suave((t - 0.55) / 0.6)
+    if a_orb > 0.01:
+        if variante(esc, 2) == 1:
+            d.ellipse([cx - 330, cy - 330, cx + 330, cy + 330], outline=con_alfa(BORDE, a_orb), width=3)
+        for i in range(7):
+            ang = t * (0.55 + 0.12 * (i % 3)) + i * 0.8976
+            rad = 330 + 40 * math.sin(i * 1.7)
+            prof = (math.sin(ang) + 1) / 2                     # 0 = atras, 1 = delante
+            px, py = cx + rad * math.cos(ang), cy + rad * 0.42 * math.sin(ang) + (i - 3) * 6
+            r = 5 + 11 * prof
+            col = AMARILLO if i % 3 == 0 else (DORADO if i % 3 == 1 else BLANCO)
+            d.ellipse([px - r, py - r, px + r, py + r], fill=con_alfa(col, a_orb * (0.35 + 0.65 * prof)))
+    # 4) logo: escala con sobrepaso, giro que se asienta y destello periodico
+    if logo is not None and t > 0.02:
+        kl = rebote(t / 0.6)
+        giro = -10 * (1 - _expo(t / 0.7))
+        ciclo = ((t - 0.7) % 2.6) / 0.75
+        img = _destello_logo(logo, ciclo) if t > 0.7 and ciclo < 1 else logo
+        pegar(capa, img, cx, cy, escala=max(0.04, kl), giro=giro)
+    # 5) titular
     fin = dibujar_titular(d, esc["texto"], t - 0.35, 990, tam_max=104, lineas_max=3, centro=True)
+    # 6) pastilla del CTA: entra con rebote, late cada 1,2 s y un brillo la recorre
     sub = esc.get("subtexto") or "@technologicsjdt"
     a = rebote((t - 0.9) / 0.45)
     if t > 0.9:
         f = fuente(54)
-        ancho = f.getlength(sub) + 110
-        alto = 116 * a
-        cy = fin + 130
-        d.rounded_rectangle([(W - ancho) / 2, cy - alto / 2, (W + ancho) / 2, cy + alto / 2], radius=58, fill=AMARILLO)
-        if a > 0.7:
-            d.text((W / 2, cy - 2), sub, font=f, fill=FONDO, anchor="mm")
+        ancho, alto = int(f.getlength(sub) + 120), 116
+        pil = Image.new("RGBA", (ancho, alto), (0, 0, 0, 0))
+        dp = ImageDraw.Draw(pil)
+        dp.rounded_rectangle([0, 0, ancho - 1, alto - 1], radius=58, fill=AMARILLO)
+        q = ((t - 1.4) % 2.4) / 0.6
+        if t > 1.4 and q < 1:
+            x = -80 + q * (ancho + 160)
+            luz = Image.new("L", (ancho, alto), 0)
+            ImageDraw.Draw(luz).polygon([(x, 0), (x + 70, 0), (x + 20, alto), (x - 50, alto)], fill=95)
+            luz = Image.composite(luz.filter(ImageFilter.GaussianBlur(6)), Image.new("L", (ancho, alto), 0), pil.getchannel("A"))
+            capa_luz = Image.new("RGBA", (ancho, alto), (*BLANCO, 0))
+            capa_luz.putalpha(luz)
+            pil.alpha_composite(capa_luz)
+        dp.text((ancho / 2, alto / 2 - 2), sub, font=f, fill=FONDO, anchor="mm")
+        late = 1 + 0.035 * (abs(math.sin(math.pi * max(0.0, t - 1.4) / 1.2)) ** 6)
+        pegar(capa, pil, W / 2, fin + 130, escala=max(0.05, a) * late, alfa=min(1.0, max(0.0, (t - 0.9) / 0.15)))
+    # 7) pie: sube y aparece
     b = suave((t - 1.3) / 0.5)
-    d.text((W / 2, fin + 260), esc.get("pie") or "Te respondemos en menos de 24 horas",
-           font=fuente(40, False), fill=con_alfa(GRIS, b), anchor="mm")
+    if b > 0.01:
+        d.text((W / 2, fin + 260 + 24 * (1 - b)), esc.get("pie") or "Te respondemos en menos de 24 horas",
+               font=fuente(40, False), fill=con_alfa(GRIS, b), anchor="mm")
 
 
 def esc_chat(capa, d, esc, t, dur):
