@@ -75,8 +75,14 @@ def _color_ok(r: float, g: float, b: float) -> bool:
 
 def colores_fuera(html: str) -> list[str]:
     malos = []
+    # «#d2a» puede ser un id (selector o querySelector), no un color: esos no cuentan.
+    ids = {x.lower() for x in re.findall(r"""(?:\bid\s*=\s*|\.id\s*=\s*)["'`]([\w-]+)""", html)}
     for m in re.finditer(r"#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})\b", html):
         hx = m.group(1)
+        antes, despues = html[max(0, m.start() - 30):m.start()], html[m.end():m.end() + 3]
+        if (hx.lower() in ids or re.match(r"\s*\{", despues) or re.match(r"[-\w]", despues)
+                or re.search(r"""(?:\$\$?|querySelector(?:All)?|getElementById|closest|matches|\.(?:to|from|fromTo|set|create|toArray))\(\s*\[?\s*["'`][^"'`]*$""", antes)):
+            continue
         if len(hx) == 3:
             hx = "".join(c * 2 for c in hx)
         r, g, b = (int(hx[i:i + 2], 16) for i in (0, 2, 4))
@@ -99,6 +105,11 @@ def colores_fuera(html: str) -> list[str]:
 def escenas_de(guion: dict) -> tuple[list[dict], dict]:
     escenas = guion.get("escenas") or []
     return escenas[:-1], (escenas[-1] if escenas else {})
+
+
+def animables(guion: dict) -> int:
+    """Escenas que anima Lia: todas menos la de tipo «cierre» (igual que cuenta el worker)."""
+    return sum(1 for e in (guion.get("escenas") or []) if (e or {}).get("tipo") != "cierre")
 
 
 def revisar(html: str, n_escenas: int) -> list[str]:
@@ -314,8 +325,7 @@ def control_paleta(video: Path, durs: list[float]) -> list[str]:
 def renderizar(guion: dict, salida: Path, audio: Path | None = None, trabajo: Path | None = None) -> dict:
     """Renderiza el Reel y lo deja en `salida` (MP4 H.264, <= ~8 MB para Google Drive)."""
     _, cierre = escenas_de(guion)
-    n = len(guion.get("escenas") or []) - 1
-    errores = revisar(guion.get("hyperframes", ""), n)
+    errores = revisar(guion.get("hyperframes", ""), animables(guion))
     if errores:
         raise SystemExit("animador: HyperFrames: " + " | ".join(errores))
     trabajo = trabajo or Path(tempfile.mkdtemp(prefix="jdt-hf-"))
@@ -343,8 +353,7 @@ def renderizar(guion: dict, salida: Path, audio: Path | None = None, trabajo: Pa
 
 def revisar_guion(guion: dict, con_lint: bool = True) -> list[str]:
     """Errores del HTML de Lia (estáticos y, si hay Node, los de `hyperframes lint`), sin renderizar."""
-    n = len(guion.get("escenas") or []) - 1
-    errores = revisar(guion.get("hyperframes", ""), n)
+    errores = revisar(guion.get("hyperframes", ""), animables(guion))
     if errores or not con_lint:
         return errores
     try:

@@ -84,3 +84,11 @@ def test_lint_de_hyperframes_acepta_el_ejemplo(tmp_path):
     guion = {"escenas": [{"voz": "a" * 40}] * 4 + [{"tipo": "cierre", "texto": "Hablemos de tu proyecto", "voz": "b" * 20}], "hyperframes": EJEMPLO}
     carpeta, _ = hf.proyecto(guion, tmp_path / "p", None)
     assert hf.lint(carpeta) == []
+
+
+def test_ids_con_letras_hex_no_son_colores():
+    html = MINIMO.replace('<div id="a" data-escena="1">', '<div id="d2a" data-escena="1"><style>#d2a { opacity: 1 } #cafe-x{top:0}</style>') \
+                 .replace("tl.to(\"#a\"", "tl.to(\"#d2a\"").replace("</script>", "document.querySelector('#bad').x=1; gsap.set(\"#d2c\", {x:1});</script>")
+    assert hf.colores_fuera(html) == []
+    assert hf.colores_fuera('<div style="color:#ff0000"></div>') == ["#ff0000"]
+    assert hf.colores_fuera("gsap.to(el, {color: '#00ff00'})") == ["#00ff00"]
