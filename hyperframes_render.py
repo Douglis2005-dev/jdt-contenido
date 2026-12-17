@@ -200,6 +200,11 @@ def tiempos(durs: list[float]) -> list[dict]:
     return out
 
 
+# Kits de componentes: primero el base y luego las tandas (jdt-kit-2.js, jdt-kit-3.js...).
+KITS = ["jdt-kit.js"] + sorted((p.name for p in (PLANTILLA / "assets").glob("jdt-kit-*.js")),
+                               key=lambda n: int(re.sub(r"\D", "", n) or 0))
+
+
 def armar(html: str, durs: list[float], cierre: dict, audio: str | None) -> str:
     """Pone en el HTML de Lia los tiempos reales, GSAP local, la marca, el audio y el cierre fijo."""
     t = tiempos(durs)
@@ -211,7 +216,7 @@ def armar(html: str, durs: list[float], cierre: dict, audio: str | None) -> str:
         f"<script>gsap.registerPlugin({', '.join(PLUGINS)});"
         f"window.JDT = {json.dumps({'escenas': t[:-1], 'cierre': t[-1], 'duracion': total})};"
         "window.__timelines = window.__timelines || {};</script>"
-        '<script src="assets/jdt-kit.js"></script>'
+        + "".join(f'<script src="assets/{k}"></script>' for k in KITS) +
         "<style>@font-face{font-family:\"Montserrat\";src:url(\"assets/Montserrat-Bold.ttf\");font-weight:700 900}"
         "@font-face{font-family:\"Montserrat\";src:url(\"assets/Montserrat-Regular.ttf\");font-weight:400}"
         "html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A0E27}"

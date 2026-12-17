@@ -47,5 +47,15 @@ Cada función arma el DOM y agrega sus animaciones a `tl` en el segundo `t`. `n`
 - `KIT.notas(tl, n, ["Debe","¿Pagó?"], t, dur)` · `KIT.anillo(tl, n, t, {lleno, etiqueta})` → `{fin}` · `KIT.carrusel(tl, n, [["Pagos","moneda"]], t, {paso, top})`
 - `KIT.contador(tl, n, t, hasta, {sufijo})` (solo cifras de la voz) · `KIT.profundidad(tl, n, t)` · `KIT.sacudir(tl, el, t)` · `KIT.destello(tl, t)` · `KIT.chispas(tl, x, y, t)`
 - `KIT.icono(nombre, tam, color)` → `<svg>`: moneda, grafica, campana, documento, check, alerta, candado, usuario, chat, rayo, nube, engranaje, escudo, reloj, carrito, calendario, lupa, tabla, telefono, datos, correo.
-Cada escena usa al menos un componente grande (telefono, anillo, buscador, notas, carrusel o contador) y un titular; encima van tus propios elementos.
+### Tanda 1 (assets/jdt-kit-2.js): Neuralink + Google Maps
+Opciones comunes: `entrada` ("sube" "zoom" "mascara" "glitch" "giro" "cae" "desenfoque"; si no la das, rota sola), `estilo` ("vidrio" "solido" "contorno" "oro"), `top`.
+- `KIT.planos(tl, n, t, {texto, ic, objetivo, medidas})` líneas de construcción con cotas · `KIT.despiece(tl, n, t, [["Datos","datos"],["Tu *app*","telefono"]])` capas isométricas que se separan
+- `KIT.rejilla(tl, n, t, {cols, filas, dur})` celdas que se encienden al paso de un cursor · `KIT.teclado(tl, n, t, "texto", {campo, top})` → `{fin}`
+- `KIT.bezier(tl, n, t, {etiqueta})` curva con nodos y manijas · `KIT.seleccion(tl, n, t, "texto *clave*", {top, tam})` caja de selección con medidas
+- `KIT.globo(tl, n, t, {pines, dur})` globo de puntos con pines y arcos · `KIT.mapa(tl, n, t, {destino, detalle, dur})` ciudad isométrica, ruta y pin → `{fin}`
+- `KIT.edificios(tl, n, t, [12,25,41], {etiquetas, sufijo})` barras isométricas · `KIT.segmentos(tl, n, t, ["Pedido","En camino","Entregado"], {dur})`
+- `KIT.eta(tl, n, t, {quien, titulo, desde, hasta})` minutos que bajan · `KIT.pines(tl, n, t, [["Sede Norte","4,9"]])` pines con tarjeta y estrellas · `KIT.descarga(tl, n, t, {etiqueta, listo, boton})` 0→100 % y check
+- `KIT.entrada(tl, el, t, "glitch")` hace entrar cualquier elemento tuyo con una variante.
+
+Cada escena usa al menos un componente grande y un titular; encima van tus propios elementos. No repitas los mismos componentes del video anterior: combina y cambia entradas y estilos.
 Ejemplo completo: `hyperframes/ejemplo-kit.html`. Los textos que no caben se achican solos; si una escena queda casi vacía o un texto se sale, la validación lo devuelve.

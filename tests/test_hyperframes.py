@@ -63,6 +63,7 @@ def test_armar_pone_tiempos_cierre_audio_y_marca():
     assert 'data-composition-src="compositions/cierre.html" data-start="5.0" data-duration="3.2"' in html
     assert '"texto": "Hablemos de tu *proyecto*"' in html and "@otro" not in html   # el cierre es siempre el mismo
     assert 'src="assets/jdt-kit.js"' in html and "KIT.ajustarTodo()" in html
+    assert html.index('assets/jdt-kit.js"') < html.index('assets/jdt-kit-2.js"')
     assert '<audio id="jdt-audio" src="assets/audio.mp3"' in html
     assert "JDT TECHNOLOGICS" in html and "window.JDT = " in html
     jdt = json.loads(re.search(r"window\.JDT = (\{.*?\});", html).group(1))
@@ -112,3 +113,9 @@ def test_ejemplo_con_kit_pasa_y_gsap_suelto_no():
     errores = hf.revisar(MINIMO.replace("tl.to(\"#a\"", "gsap.to(\"#a\""), 2)
     assert any("fuera de la línea de tiempo" in e for e in errores)
     assert (hf.PLANTILLA / "assets" / "jdt-kit.js").exists()
+
+
+def test_kits_en_orden():
+    assert hf.KITS[0] == "jdt-kit.js" and "jdt-kit-2.js" in hf.KITS
+    for k in hf.KITS:
+        assert (hf.PLANTILLA / "assets" / k).exists()
