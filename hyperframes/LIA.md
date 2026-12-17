@@ -57,5 +57,13 @@ Opciones comunes: `entrada` ("sube" "zoom" "mascara" "glitch" "giro" "cae" "dese
 - `KIT.eta(tl, n, t, {quien, titulo, desde, hasta})` minutos que bajan · `KIT.pines(tl, n, t, [["Sede Norte","4,9"]])` pines con tarjeta y estrellas · `KIT.descarga(tl, n, t, {etiqueta, listo, boton})` 0→100 % y check
 - `KIT.entrada(tl, el, t, "glitch")` hace entrar cualquier elemento tuyo con una variante.
 
+### Tanda 2 (assets/jdt-kit-3.js): McDonald's pop-art + Claude dark-tech
+- `KIT.rayos(tl, n, t, {tono:"oro"|"oscuro"})` rayos que giran detrás · `KIT.diana(tl, n, t, {palabra:"TOCA", despues:"LISTO", ic})` aros que cambian al toque de la mano
+- `KIT.tunel(tl, n, t, "A DOMICILIO", {ic})` túnel tipográfico · `KIT.caen(tl, n, t, ["documento","moneda"], {etiqueta})` íconos que caen en la bolsa con el logo
+- `KIT.repartidor(tl, n, t, {texto})` moto con la caja de JDT por la carretera · `KIT.boton(tl, n, t, "DESCÁRGALA", {ic})` botón pop que la mano presiona · `KIT.mano(tl, elemento, t)` mano de caricatura que toca
+- `KIT.vortice(tl, n, t, {dur})` remolino de luz que colapsa · `KIT.eco(tl, n, t, "Construye.")` palabra repetida en contorno · `KIT.pildora(tl, n, t, "a cualquier *escala*")` píldora que se deshace en partículas
+- `KIT.tareas(tl, n, t, "pedido", "Título", ["tarea 1","tarea 2"])` chat + plan que se marca · `KIT.progreso(tl, n, t, "Título", ["tarea"])` barra que tacha tareas
+- `KIT.terminal(tl, n, t, "comando", ["log 1","log 2"], {pruebas:32})` · `KIT.orbitas(tl, n, t, [["imagina","diseña"],["construye","prueba"]])` verbos girando alrededor del logo · `KIT.bombilla(tl, n, t, {texto})` bombilla con el logo de filamento
+
 Cada escena usa al menos un componente grande y un titular; encima van tus propios elementos. No repitas los mismos componentes del video anterior: combina y cambia entradas y estilos.
 Ejemplo completo: `hyperframes/ejemplo-kit.html`. Los textos que no caben se achican solos; si una escena queda casi vacía o un texto se sale, la validación lo devuelve.

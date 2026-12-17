@@ -1,0 +1,33 @@
+<!doctype html><html lang="es"><head><style>
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Montserrat,sans-serif;color:#fff}
+</style></head><body>
+<div id="root" data-composition-id="main">
+<div data-escena="1"></div><div data-escena="2"></div><div data-escena="3"></div><div data-escena="4"></div><div data-escena="5"></div><div data-escena="6"></div>
+<div data-escena="7"></div><div data-escena="8"></div><div data-escena="9"></div><div data-escena="10"></div><div data-escena="11"></div><div data-escena="12"></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+const E = JDT.escenas, I = i => E[i - 1].inicio;
+KIT.fondo(tl);
+KIT.vortice(tl, 1, I(1), { dur: 1.4 });
+KIT.eco(tl, 1, I(1) + 1.4, "Construye.");
+KIT.titular(tl, 2, "Un *toque* y listo", I(2), { top: 240, tam: 110 });
+KIT.diana(tl, 2, I(2) + .1, { palabra: "TOCA", despues: "LISTO", ic: "telefono", cy: 1080, toque: 1.6 });
+KIT.titular(tl, 3, "Tu pedido, *armado*", I(3), { top: 240, tam: 110 });
+KIT.rayos(tl, 3, I(3), { tono: "oscuro" });
+KIT.caen(tl, 3, I(3) + .1, ["documento", "moneda", "carrito"], { etiqueta: "Pedido JDT" });
+KIT.repartidor(tl, 4, I(4), { texto: "A *DOMICILIO*" });
+KIT.tunel(tl, 5, I(5), "ENTREGA RÁPIDA", { ic: "rayo" });
+KIT.tareas(tl, 6, I(6), "Planea el lanzamiento de mi app", "Lanzamiento · *Café Aurora*", ["Estudiar la competencia", "Armar el presupuesto", "Escribir a inversionistas"], { top: 380 });
+KIT.titular(tl, 7, "Código en *vivo*", I(7), { top: 240, tam: 110 });
+KIT.terminal(tl, 7, I(7) + .2, "crea la app web", ["Creando 14 archivos", "rutas/inicio.tsx", "rutas/pedidos.tsx", "Conectando la base de datos"], { top: 560 });
+KIT.titular(tl, 8, "Manos a la *obra*", I(8), { top: 240, tam: 110 });
+KIT.progreso(tl, 8, I(8) + .2, "Proyecto *JDT*", ["Competencia", "Presupuesto", "Correo a inversionistas", "Carpeta del proyecto"], { top: 560, dur: 2.2 });
+KIT.titular(tl, 9, "Todo lo que *imaginas*", I(9), { top: 240, tam: 104 });
+KIT.orbitas(tl, 9, I(9) + .1, [["imagina", "diseña", "construye"], ["analiza", "compara", "ajusta"], ["automatiza", "vende", "crece"]]);
+KIT.pildora(tl, 10, I(10), "a cualquier *escala*", { suelta: 2 });
+KIT.bombilla(tl, 11, I(11), { texto: "De la *idea* a la realidad" });
+KIT.rayos(tl, 12, I(12), { tono: "oro" });
+KIT.boton(tl, 12, I(12) + .2, "DESCÁRGALA", { top: 880, toque: 1.4 });
+window.__timelines["main"] = tl;
+</script></body></html>

@@ -116,6 +116,6 @@ def test_ejemplo_con_kit_pasa_y_gsap_suelto_no():
 
 
 def test_kits_en_orden():
-    assert hf.KITS[0] == "jdt-kit.js" and "jdt-kit-2.js" in hf.KITS
+    assert hf.KITS[:3] == ["jdt-kit.js", "jdt-kit-2.js", "jdt-kit-3.js"]
     for k in hf.KITS:
         assert (hf.PLANTILLA / "assets" / k).exists()
