@@ -37,7 +37,13 @@ MODELO = CARPETA / "recursos" / "voz" / "es_MX-claude-high.onnx"
 # Su grabación queda guardada en recursos/voz/clon/; para activarla, moverla a recursos/voz/referencia.wav.
 REFERENCIA = CARPETA / "recursos" / "voz" / "referencia.wav"
 # Chatterbox: exaggeration sube la energía (0.5 = neutra); cfg_weight bajo da un ritmo más pausado.
-CHATTERBOX = {"exaggeration": 0.6, "cfg_weight": 0.4}
+# 0.6/0.4 hacía que el modelo inventara palabras y no se detuviera en frases cortas (balbuceo tras «Hablemos de
+# tu proyecto», 2026-12-17); 0.5/0.5 son los valores recomendados por Chatterbox.
+CHATTERBOX = {"exaggeration": 0.5, "cfg_weight": 0.5}
+# Cada frase de Chatterbox se revisa antes de aceptarla: si dura demasiado para sus palabras o, con faster-whisper,
+# si dice palabras que no están en el texto, se genera otra vez; tras INTENTOS_CHATTERBOX fallos, la voz sale con Piper.
+INTENTOS_CHATTERBOX = 3
+SEG_BASE, SEG_POR_PALABRA = 1.5, 0.55
 PAUSA, ENTRADA, COLA = 0.18, 0.12, 0.45      # silencios ajustados para mayor fluidez, ritmo natural y menor robotización
 PAUSA_EXTRA = {"?": 0.12, "!": 0.08, "…": 0.14}
 # Cadena de audio mejorada para mayor naturalidad y claridad sin eco artificial
@@ -204,11 +210,50 @@ class Chatterbox:
         if self.referencia:
             self.modelo.prepare_conditionals(self.referencia, exaggeration=CHATTERBOX["exaggeration"])
 
-    def decir(self, texto: str) -> tuple[array, int]:
+    def generar(self, texto: str) -> tuple[array, int]:
         import numpy as np
         w = self.modelo.generate(texto, language_id="es", **CHATTERBOX).squeeze().cpu().numpy()
         datos = array("h", (np.clip(w, -1, 1) * 32767).astype(np.int16).tobytes())
         return recortar(datos, self.modelo.sr), self.modelo.sr
+
+    def decir(self, texto: str, original: str = "") -> tuple[array, int]:
+        """Una frase revisada: se repite si sale larga de más o dice cosas que no están en el texto.
+        Si nunca sale bien, lanza RuntimeError y main() rehace toda la voz con Piper (no mezcla dos voces)."""
+        motivo = ""
+        for intento in range(1, INTENTOS_CHATTERBOX + 1):
+            muestras, hz = self.generar(texto)
+            ok, motivo = revisar_frase(original or texto, texto, muestras, hz)
+            if ok:
+                return muestras, hz
+            print(f"AVISO: Chatterbox, intento {intento} de «{texto[:60]}»: {motivo}; la genero otra vez.", file=sys.stderr)
+        raise RuntimeError(f"no dijo bien «{texto[:60]}» en {INTENTOS_CHATTERBOX} intentos ({motivo})")
+
+
+def revisar_frase(original: str, leida: str, muestras: array, hz: int) -> tuple[bool, str]:
+    """(ok, motivo). `original` = el texto del guion; `leida` = como se le mandó al TTS (con «jota de te», etc.)."""
+    palabras = len(re.findall(r"\w+", leida))
+    dur = len(muestras) / hz
+    maximo = SEG_BASE + SEG_POR_PALABRA * palabras
+    if dur > maximo:
+        return False, f"dura {dur:.1f} s para {palabras} palabras (máximo {maximo:.1f} s): está diciendo de más"
+    try:
+        import numpy as np
+        import inspeccion
+        import faster_whisper  # noqa: F401
+    except Exception:                       # sin faster-whisper solo queda el control de duración
+        return True, ""
+    try:
+        y = np.frombuffer(muestras.tobytes(), dtype=np.int16).astype(np.float32) / 32768
+        if hz != inspeccion.SR:            # Whisper espera 16 kHz
+            n = int(len(y) * inspeccion.SR / hz)
+            y = np.interp(np.linspace(0, len(y) - 1, n), np.arange(len(y)), y).astype(np.float32)
+        oido, motivo = inspeccion.transcribir(y)
+        if oido is None:
+            return True, ""
+        return inspeccion.voz_sana(original, oido, leida)
+    except Exception as err:               # el control nunca debe tumbar la voz
+        print(f"AVISO: no pude revisar la frase con Whisper ({err}).", file=sys.stderr)
+        return True, ""
 
 
 def motor_chatterbox():
@@ -250,7 +295,7 @@ def main() -> None:
         frase = normalizar(str(e["voz"]))
         if cb is not None:
             try:
-                muestras, hz = cb.decir(frase)
+                muestras, hz = cb.decir(frase, str(e["voz"]))
             except Exception as err:   # una frase rota: se rehace todo con Piper para no mezclar dos voces
                 print(f"AVISO: Chatterbox falló en la escena {i + 1} ({err}); rehago la voz con Piper.", file=sys.stderr)
                 sys.argv = [a for a in sys.argv if a not in ("--motor", "chatterbox")] + ["--motor", "piper"]

@@ -89,5 +89,28 @@ class MotoresTests(unittest.TestCase):
         self.assertGreaterEqual(len(r), 1000)
 
 
+class RevisionDeFrasesTests(unittest.TestCase):
+    def test_frase_corta_que_dura_de_mas_se_rechaza(self):
+        from array import array
+        ok, motivo = voz_local.revisar_frase("Hablemos de tu proyecto.", "Hablemos de tu proyecto.", array("h", [1000] * 24000 * 8), 24000)
+        self.assertFalse(ok)
+        self.assertIn("de más", motivo)
+
+    def test_chatterbox_reintenta_y_al_final_falla_para_usar_piper(self):
+        from array import array
+        import inspeccion
+        original = inspeccion.transcribir
+        inspeccion.transcribir = lambda y: ("hablemos de tu proyecto", "")   # Whisper simulado: la frase se oye bien
+        self.addCleanup(setattr, inspeccion, "transcribir", original)
+        cb = voz_local.Chatterbox.__new__(voz_local.Chatterbox)
+        tomas = iter([array("h", [1000] * 24000 * 9), array("h", [1000] * 24000 * 2)])
+        cb.generar = lambda texto: (next(tomas), 24000)
+        muestras, _ = cb.decir("Hablemos de tu proyecto.")      # la 2.a toma tiene un largo normal
+        self.assertEqual(len(muestras), 48000)
+        cb.generar = lambda texto: (array("h", [1000] * 24000 * 9), 24000)
+        with self.assertRaises(RuntimeError):
+            cb.decir("Hablemos de tu proyecto.")
+
+
 if __name__ == "__main__":
     unittest.main()
