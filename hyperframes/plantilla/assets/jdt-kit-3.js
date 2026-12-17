@@ -24,7 +24,7 @@
     const largo = 2 * Math.PI * r, unidad = (palabra.length * .66 + 1.6) * tam, k = Math.max(2, Math.floor(largo / unidad));
     const texto = Array.from({ length: k }, () => palabra).join("  •  ") + "  •  ";
     const el = nuevo(caja, `<svg width="${lado}" height="${lado}" viewBox="0 0 ${lado} ${lado}" style="position:absolute;left:${cx - o}px;top:${cy - o}px;overflow:visible;z-index:${z}">
-      <circle cx="${o}" cy="${o}" r="${r}" fill="none" stroke="${fondoBanda}" stroke-width="${banda}"/>
+      <circle cx="${o}" cy="${o}" r="${r}" fill="none" stroke="${fondoBanda}" stroke-width="${banda}"/>${banda > 20 ? `<circle cx="${o}" cy="${o}" r="${r + banda / 2}" fill="none" stroke="#0A0E27" stroke-width="6"/><circle cx="${o}" cy="${o}" r="${r - banda / 2}" fill="none" stroke="#0A0E27" stroke-width="6"/>` : ""}
       <path id="${id}" d="M${o - r},${o} a${r},${r} 0 1,1 ${2 * r},0 a${r},${r} 0 1,1 ${-2 * r},0" fill="none"/>
       <text font-family="Montserrat,sans-serif" font-weight="900" font-size="${tam}" fill="${colorTexto}" dominant-baseline="central" letter-spacing="2"><textPath href="#${id}" textLength="${(largo * .995).toFixed(0)}" lengthAdjust="spacing">${texto}</textPath></text></svg>`);
     return el;
@@ -112,6 +112,7 @@
       tl.set(a.querySelector("text"), { attr: { fill: i % 2 ? C.fondo : C.amarillo } }, tq);
     });
     tl.set(centro, { background: C.amarillo }, tq);
+    aros.forEach((a, i) => tl.fromTo(a, { scale: 1.14 }, { scale: 1, duration: .7, ease: "elastic.out(1,.45)", immediateRender: false }, tq + i * .04));
     tl.set(centro.querySelector(".k3-a"), { autoAlpha: 0 }, tq); tl.fromTo(centro.querySelector(".k3-b"), { autoAlpha: 1, scale: .3 }, { scale: 1, duration: .35, ease: "back.out(3)", immediateRender: false }, tq);
     K.destello(tl, tq, .35);
     return { centro, aros, toque: tq };
@@ -196,16 +197,17 @@
   /* ---------- Claude (dark-tech premium) ---------- */
 
   /* Vórtice: un punto se abre en un remolino de estelas y colapsa al centro con destello. */
-  function vortice(tl, donde, t, { dur = 2, cy = 960, cuantas = 260 } = {}) {
+  function vortice(tl, donde, t, { dur = 2, cy = 960, cuantas = 620 } = {}) {
     const caja = escena(donde), cv = nuevo(caja, `<canvas width="1080" height="1920" style="position:absolute;left:0;top:0;z-index:2"></canvas>`);
     const g = cv.getContext("2d"), reloj = { s: 0 };
     const ps = Array.from({ length: cuantas }, (_, i) => [rnd(i + 3) * Math.PI * 2, 120 + rnd(i + 9) * 520, .6 + rnd(i + 21) * 1.4, i % 5 ? "255,255,255" : "250,204,21"]);
-    const pos = (p, s) => { const e = Math.sin(Math.min(1, s / dur) * Math.PI), r = p[1] * e, a = p[0] + s * p[2] * 3 + (1 - e) * 2; return [540 + Math.cos(a) * r, cy + Math.sin(a) * r * .9, e]; };
     const dibujar = () => {
-      const s = reloj.s; g.clearRect(0, 0, 1080, 1920); g.lineCap = "round";
-      ps.forEach(p => {
-        const [x0, y0] = pos(p, Math.max(0, s - .12)), [x1, y1, e] = pos(p, s);
-        g.strokeStyle = "rgba(" + p[3] + "," + (.25 + .7 * e).toFixed(2) + ")"; g.lineWidth = 2 + p[2] * 2; g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.stroke();
+      const s = reloj.s, f = Math.min(1, s / dur), e = Math.sin(f * Math.PI), giro = s * 2.6 + f * f * 4;
+      g.clearRect(0, 0, 1080, 1920); g.lineCap = "round";
+      ps.forEach(([a0, R0, v, c], i) => {
+        const r = R0 * e * (1 - .25 * Math.sin(f * Math.PI * 2)), a = a0 + giro * (1.6 - R0 / 700) + R0 / 140, largo = .25 + .5 * (1 - R0 / 700);
+        g.strokeStyle = "rgba(" + c + "," + ((.2 + .75 * e) * (.5 + .5 * (1 - R0 / 700))).toFixed(2) + ")"; g.lineWidth = 1.5 + v * 1.8;
+        g.save(); g.translate(540, cy); g.scale(1, .82); g.beginPath(); g.arc(0, 0, Math.max(1, r), a, a + largo); g.restore(); g.stroke();
       });
       const nuc = Math.max(0, 1 - Math.abs(s - dur) * 4) * 60 + (s < .3 ? (1 - s / .3) * 30 : 0) + 8;
       const gr = g.createRadialGradient(540, cy, 0, 540, cy, nuc * 3); gr.addColorStop(0, "rgba(255,255,255,1)"); gr.addColorStop(.3, "rgba(250,204,21,.6)"); gr.addColorStop(1, "rgba(250,204,21,0)");
@@ -247,6 +249,9 @@
     tl.to(s, { text: pedido, duration: dEsc, ease: "none" }, t + .3);
     const env = barra.querySelector(".k3-env"), te = t + .4 + dEsc;
     tl.to(env, { scale: .85, duration: .08, yoyo: true, repeat: 1 }, te);
+    const pe = posicion(env), ola = nuevo(caja, `<div style="position:absolute;left:${pe.x + pe.w / 2 - 50}px;top:${pe.y + pe.h / 2 - 50}px;width:100px;height:100px;border-radius:50%;background:#FACC15;z-index:7"></div>`);
+    gsap.set(ola, { autoAlpha: 0 });
+    tl.fromTo(ola, { scale: 0, autoAlpha: .9 }, { scale: 26, autoAlpha: 0, duration: .55, ease: "power2.out", immediateRender: false }, te + .05);
     tl.fromTo(tarjeta, { y: 80, autoAlpha: 0, clipPath: "inset(0% 0% 100% 0% round 50px)" }, { y: 0, autoAlpha: 1, clipPath: "inset(0% 0% 0% 0% round 50px)", duration: .6, ease: "expo.out" }, te + .15);
     const filas = tarjeta.querySelectorAll(".k3-it");
     tl.fromTo(filas, { x: 40, autoAlpha: 0 }, { x: 0, autoAlpha: 1, duration: .35, stagger: .06, ease: "expo.out" }, te + .35);

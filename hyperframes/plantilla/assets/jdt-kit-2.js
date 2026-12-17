@@ -98,12 +98,14 @@
   }
 
   /* Rejilla de celdas que se encienden al paso de un cursor luminoso (precisión, control). */
-  function rejilla(tl, donde, t, { top = 640, cols = 7, filas = 8, dur = 2.6, quedan = 5, estilo } = {}) {
+  const FIGURAS = { check: [[0, 4], [1, 5], [2, 6], [3, 5], [4, 4], [5, 3], [6, 2]],
+    corazon: [[1, 2], [2, 1], [3, 2], [4, 1], [5, 2], [5, 3], [4, 4], [3, 5], [2, 4], [1, 3]], flecha: [[1, 4], [2, 4], [3, 4], [4, 4], [5, 4], [4, 3], [3, 2], [4, 5], [3, 6]] };
+  function rejilla(tl, donde, t, { top = 640, cols = 7, filas = 8, dur = 2.6, quedan = 5, estilo, figura = "check" } = {}) {
     const caja = escena(donde), gx = 92, gy = top, paso = 128, gw = cols * paso, gh = filas * paso;
     const base = nuevo(caja, `<div class="${clase(estilo || "solido")}" style="position:absolute;left:${gx - 30}px;top:${gy - 30}px;width:${gw + 42}px;height:${gh + 42}px;border-radius:50px;z-index:1"></div>`);
     tl.fromTo(base, { autoAlpha: 0, scale: .92 }, { autoAlpha: 1, scale: 1, duration: .5, ease: "expo.out" }, t);
     const pos = u => [gx + gw * (.5 + .42 * Math.sin(Math.PI * 2 * u + .3)) - 10, gy + gh * (.5 + .42 * Math.sin(Math.PI * 3 * u))];
-    const celdas = [];
+    const celdas = [], fig = FIGURAS[figura] || [], enFig = new Set(fig.map(([i, j]) => j * cols + i));
     for (let j = 0; j < filas; j++) for (let i = 0; i < cols; i++) {
       const c = nuevo(caja, `<div class="k2-celda" style="left:${gx + i * paso}px;top:${gy + j * paso}px;z-index:2"></div>`);
       celdas.push(c);
@@ -113,7 +115,7 @@
       if (mejor < 90) {
         const at = t + .5 + uMejor * dur, fija = rnd(i * 31 + j * 7) < quedan / (cols * filas) * 4;
         tl.to(c, { backgroundColor: C.amarillo, borderColor: C.amarillo, scale: 1.08, duration: .12 }, at);
-        if (!fija) tl.to(c, { backgroundColor: "rgba(255,255,255,.06)", borderColor: "rgba(255,255,255,.08)", scale: 1, duration: .7, ease: "power2.out" }, at + .25);
+        if (!fija && !enFig.has(j * cols + i)) tl.to(c, { backgroundColor: "rgba(255,255,255,.06)", borderColor: "rgba(255,255,255,.08)", scale: 1, duration: .7, ease: "power2.out" }, at + .25);
         else tl.to(c, { scale: 1, duration: .3 }, at + .25);
       }
     }
@@ -123,6 +125,11 @@
     mover(); tl.fromTo(cur, { autoAlpha: 0 }, { autoAlpha: 1, duration: .2 }, t + .4);
     tl.to(p, { u: 1, duration: dur, ease: "none", onUpdate: mover }, t + .5);
     tl.to(cur, { autoAlpha: 0, scale: 2, duration: .4 }, t + .5 + dur);
+    if (fig.length) tl.to(celdas.filter((_, k) => !enFig.has(k)), { backgroundColor: "rgba(255,255,255,.06)", borderColor: "rgba(255,255,255,.08)", boxShadow: "none", scale: 1, duration: .25 }, t + .5 + dur);
+    (FIGURAS[figura] || []).forEach(([i, j], k) => {                          // al final las celdas forman una figura
+      const c = celdas[j * cols + i]; if (!c) return;
+      tl.to(c, { backgroundColor: C.amarillo, borderColor: C.amarillo, boxShadow: "0 0 30px rgba(250,204,21,.8)", scale: 1.06, duration: .18, ease: "back.out(3)" }, t + .6 + dur + k * .06);
+    });
     return { el: base, celdas, cursor: cur };
   }
 
@@ -137,13 +144,14 @@
     }));
     teclas[" "] = nuevo(tablero, `<div class="k2-tecla" style="left:230px;top:346px;width:500px;font-size:24px;color:#94A3B8">espacio</div>`);
     entrada(tl, fld, t, ent || "sube"); entrada(tl, tablero, t + .1, "sube");
+    tl.fromTo(tablero, { rotationX: 28, transformPerspective: 1400, transformOrigin: "50% 100%" }, { rotationX: 12, duration: 1.2, ease: "expo.out" }, t + .1);
     const s = fld.firstElementChild, paso = Math.min(.09, 2.2 / Math.max(1, texto.length)), t0 = t + .6;
     const plano = texto.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toUpperCase();
     [...texto].forEach((ch, i) => {
       const at = t0 + i * paso;
       tl.set(s, { text: texto.slice(0, i + 1) }, at);
       const tec = teclas[plano[i] === "N" && /ñ/i.test(ch) ? "Ñ" : plano[i]];
-      if (tec) { tl.to(tec, { y: 8, backgroundColor: C.amarillo, color: C.fondo, boxShadow: "0 0 0 #0A0E27", duration: .04 }, at); tl.to(tec, { y: 0, backgroundColor: "#131A3A", color: "#FFFFFF", boxShadow: "0 8px 0 #0A0E27", duration: .18 }, at + .06); }
+      if (tec) { tl.to(tec, { y: 8, backgroundColor: C.amarillo, color: C.fondo, boxShadow: "0 0 34px rgba(250,204,21,.9)", duration: .04 }, at); tl.to(tec, { y: 0, backgroundColor: "#131A3A", color: "#FFFFFF", boxShadow: "0 8px 0 #0A0E27", duration: .18 }, at + .06); }
     });
     return { campo: fld, teclado: tablero, fin: t0 + texto.length * paso };
   }
@@ -202,7 +210,7 @@
   /* Globo de puntos que gira con pines que aparecen y arcos que los unen (alcance, clientes en todas partes). */
   function globo(tl, donde, t, { top = 600, pines = 5, dur = 4, tam = 900 } = {}) {
     const caja = escena(donde), cv = nuevo(caja, `<canvas width="${tam}" height="${tam}" style="position:absolute;left:${(1080 - tam) / 2}px;top:${top}px;z-index:3"></canvas>`);
-    const g = cv.getContext("2d"), R = tam * .42, cx = tam / 2, cy = tam / 2, N = 900, pts = [];
+    const g = cv.getContext("2d"), R = tam * .42, cx = tam / 2, cy = tam / 2, N = 1500, pts = [];
     for (let i = 0; i < N; i++) { const y = 1 - (i + .5) / N * 2, r = Math.sqrt(1 - y * y), a = i * 2.39996; pts.push([Math.cos(a) * r, y, Math.sin(a) * r]); }
     const pp = []; for (let i = 0; i < pines; i++) { const la = (rnd(i + 5) - .5) * 1.6, lo = rnd(i + 17) * 2.2 - 1.1; pp.push([Math.cos(la) * Math.sin(lo), Math.sin(la) * -1, Math.cos(la) * Math.cos(lo) * -1]); }
     const reloj = { s: 0 };
@@ -210,7 +218,13 @@
     const dibujar = () => {
       const s = reloj.s, a = -.5 + s * .18; g.clearRect(0, 0, tam, tam);
       const gr = g.createRadialGradient(cx, cy, R * .2, cx, cy, R * 1.15); gr.addColorStop(0, "rgba(42,52,96,.55)"); gr.addColorStop(1, "rgba(10,14,39,0)"); g.fillStyle = gr; g.fillRect(0, 0, tam, tam);
-      pts.forEach(p => { const [x, y, z] = proy(p, a); if (z < 0) return; g.fillStyle = "rgba(148,163,184," + (.35 + z * .65).toFixed(2) + ")"; g.fillRect(x - 3, y - 3, 6, 6); });
+      const at = g.createRadialGradient(cx, cy, R * .92, cx, cy, R * 1.12); at.addColorStop(0, "rgba(250,204,21,0)"); at.addColorStop(.35, "rgba(250,204,21," + (.32 + .08 * Math.sin(s * 2)).toFixed(2) + ")"); at.addColorStop(1, "rgba(250,204,21,0)");
+      g.fillStyle = at; g.beginPath(); g.arc(cx, cy, R * 1.12, 0, 7); g.fill();
+      g.fillStyle = "#0D1230"; g.beginPath(); g.arc(cx, cy, R, 0, 7); g.fill();
+      pts.forEach(p => { const [x, y, z] = proy(p, a); if (z < 0) return; const k = 2 + z * 2.2; g.fillStyle = "rgba(148,163,184," + (.3 + z * .7).toFixed(2) + ")"; g.beginPath(); g.arc(x, y, k, 0, 7); g.fill(); });
+      const br = g.createLinearGradient(cx - R, cy - R, cx + R, cy + R); br.addColorStop(0, "rgba(255,255,255,.18)"); br.addColorStop(.5, "rgba(255,255,255,0)");
+      g.fillStyle = br; g.beginPath(); g.arc(cx, cy, R, 0, 7); g.fill();
+      g.strokeStyle = "rgba(250,204,21,.75)"; g.lineWidth = 4; g.beginPath(); g.arc(cx, cy, R + 2, 0, 7); g.stroke();
       const vis = pp.map((p, i) => ({ q: proy(p, a), on: s - (.4 + i * .45) }));
       vis.forEach((v, i) => {
         if (i && v.on > 0 && vis[i - 1].on > 0) {
@@ -221,7 +235,8 @@
         }
       });
       vis.forEach(v => {
-        if (v.on <= 0) return; const [x, y, z] = v.q, al = z > -.1 ? 1 : .25, e = Math.min(1, v.on / .25), pul = (v.on % 1.2) / 1.2;
+        if (v.on <= 0) return; const [x, yq, z] = v.q, al = z > -.1 ? 1 : .25, u = Math.min(1, v.on / .45), e = Math.min(1, v.on / .25), pul = (v.on % 1.2) / 1.2;
+        const y = yq - (1 - u) * (1 - u) * 160 + Math.sin(u * Math.PI) * (u > .7 ? 10 : 0);                 // cae y rebota
         g.globalAlpha = al * (1 - pul); g.strokeStyle = "#FACC15"; g.lineWidth = 4; g.beginPath(); g.arc(x, y, 22 + pul * 70, 0, 7); g.stroke();
         g.globalAlpha = al; g.fillStyle = "#FACC15"; g.beginPath(); g.arc(x, y, 22 * e, 0, 7); g.fill(); g.fillStyle = "#FFFFFF"; g.beginPath(); g.arc(x, y, 9 * e, 0, 7); g.fill(); g.globalAlpha = 1;
       });
@@ -248,7 +263,8 @@
   /* Mapa isométrico: la ciudad se levanta, se dibuja la ruta, un punto la recorre y cae el pin del destino. */
   function mapa(tl, donde, t, { top = 600, destino = "Tu *cliente*", detalle = "Llega en 8 min", dur = 2, estilo } = {}) {
     const caja = escena(donde), s = .55, iso = isoDe(540, 140, s);
-    const svg = nuevo(caja, `<svg width="1080" height="1000" viewBox="0 0 1080 1000" style="position:absolute;left:0;top:${top}px;overflow:visible;z-index:3"></svg>`);
+    const cam = nuevo(caja, `<div style="position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:3"></div>`);
+    const svg = nuevo(cam, `<svg width="1080" height="1000" viewBox="0 0 1080 1000" style="position:absolute;left:0;top:${top}px;overflow:visible;z-index:3"></svg>`);
     const suelo = svgEl(svg, "polygon", { points: [[-60, -60], [1000, -60], [1000, 1000], [-60, 1000]].map(p => iso(...p).join(",")).join(" "), fill: "#0D1230", stroke: "#2A3460", "stroke-width": 3 });
     const calles = []; for (let i = 0; i <= 6; i++) { const a = i * 160 - 20; calles.push(svgEl(svg, "line", { x1: iso(a, -60)[0], y1: iso(a, -60)[1], x2: iso(a, 1000)[0], y2: iso(a, 1000)[1], stroke: "#2A3460", "stroke-width": 6 }), svgEl(svg, "line", { x1: iso(-60, a)[0], y1: iso(-60, a)[1], x2: iso(1000, a)[0], y2: iso(1000, a)[1], stroke: "#2A3460", "stroke-width": 6 })); }
     tl.fromTo(svg, { autoAlpha: 0, y: 120 }, { autoAlpha: 1, y: 0, duration: .6, ease: "expo.out" }, t);
@@ -271,7 +287,8 @@
     tl.fromTo(via, { drawSVG: "0%" }, { drawSVG: "100%", duration: dur, ease: "power1.inOut" }, tr);
     tl.fromTo(auto, { autoAlpha: 0 }, { autoAlpha: 1, duration: .2 }, tr);
     tl.to(pr, { u: 1, duration: dur, ease: "power1.inOut", onUpdate: mover }, tr);
-    const pin = nuevo(caja, `<svg width="110" height="150" viewBox="0 0 110 150" style="position:absolute;left:${fin[0] - 55}px;top:${top + fin[1] - 150 - 230 * s}px;z-index:8;filter:drop-shadow(0 18px 20px rgba(0,0,0,.5))"><path d="M55 146C55 146 6 86 6 55a49 49 0 0 1 98 0c0 31-49 91-49 91z" fill="#FACC15"/><circle cx="55" cy="55" r="22" fill="#0A0E27"/></svg>`);
+    tl.fromTo(cam, { scale: .82, rotation: -6, y: 80 }, { scale: 1.18, rotation: 0, y: -60, duration: dur + 1.6, ease: "power2.inOut", transformOrigin: fin[0] + "px " + (top + fin[1]) + "px" }, t);
+    const pin = nuevo(cam, `<svg width="110" height="150" viewBox="0 0 110 150" style="position:absolute;left:${fin[0] - 55}px;top:${top + fin[1] - 150 - 230 * s}px;z-index:8;filter:drop-shadow(0 18px 20px rgba(0,0,0,.5))"><path d="M55 146C55 146 6 86 6 55a49 49 0 0 1 98 0c0 31-49 91-49 91z" fill="#FACC15"/><circle cx="55" cy="55" r="22" fill="#0A0E27"/></svg>`);
     const tarj = nuevo(caja, `<div class="${clase(estilo)}" style="position:absolute;left:90px;top:${top + 760}px;width:900px;height:170px;border-radius:44px;display:flex;align-items:center;gap:30px;padding:0 40px;color:#fff;z-index:9">
       <div style="width:96px;height:96px;border-radius:50%;background:#FACC15;display:flex;align-items:center;justify-content:center;flex:none">${icono("usuario", 56)}</div>
       <div><div style="font-size:46px;font-weight:900">${claves(destino)}</div><div style="font-size:32px;color:#94A3B8;margin-top:4px">${claves(detalle)}</div></div></div>`);

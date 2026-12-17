@@ -176,35 +176,16 @@
     tl.fromTo(barra, { autoAlpha: 0, y: 60, scaleX: .7 }, { autoAlpha: 1, y: 0, scaleX: 1, duration: .5, ease: "expo.out" }, t + .15);
     const dq = Math.min(1.4, .045 * pregunta.length + .2);
     tl.to(barra.querySelector(".k4-q"), { text: pregunta, duration: dq, ease: "none" }, t + .55);
-    const tq = K.toca(tl, barra.querySelector(".k4-env"), t + .5 + dq, { llegada: .6 });
+    const env = barra.querySelector(".k4-env"), tq = K.toca(tl, env, t + .5 + dq, { llegada: .6 });
+    const pe = posicion(env), ola = nuevo(caja, `<div style="position:absolute;left:${pe.x + pe.w / 2 - 50}px;top:${pe.y + pe.h / 2 - 50}px;width:100px;height:100px;border-radius:50%;background:#FFFFFF;z-index:7"></div>`);
+    gsap.set(ola, { autoAlpha: 0 });
+    tl.fromTo(ola, { scale: 0, autoAlpha: 1 }, { scale: 30, duration: .3, ease: "power3.in", immediateRender: false }, tq + .05);
+    tl.to(ola, { autoAlpha: 0, duration: .3, ease: "power2.out" }, tq + .35);
     const ls = resp.querySelectorAll(".k4-l");
     gsap.set(ls, { autoAlpha: 0 });
     ls.forEach((l, i) => tl.fromTo(l, { autoAlpha: 0, y: 24, filter: "blur(8px)" }, { autoAlpha: 1, y: 0, filter: "blur(0px)", duration: .35, ease: "expo.out", immediateRender: false }, tq + .35 + i * .14));
     tl.to(resp, { y: -40, duration: 1.4, ease: "sine.inOut" }, tq + .4);
     return { barra, respuesta: resp, fin: tq + .35 + ls.length * .14 };
-  }
-
-  /* Postal: ventana con borde de luz que se abre en 3D y muestra una ciudad del futuro (capas con parallax). */
-  function postal(tl, donde, t, { top = 600, texto = "" } = {}) {
-    const caja = escena(donde), d = resto(donde, t);
-    const torres = Array.from({ length: 9 }, (_, i) => { const x = 70 + i * 92 + rnd(i) * 20, h = 60 + rnd(i + 4) * 130, w = 34 + rnd(i + 8) * 22;
-      return `<rect x="${x}" y="${470 - h}" width="${w}" height="${h}" rx="${w / 2.2}" fill="${i % 3 ? "#94A3B8" : "#FFFFFF"}"/>` + Array.from({ length: Math.floor(h / 34) }, (_, k) => `<rect x="${x + w / 2 - 4}" y="${470 - h + 20 + k * 34}" width="8" height="12" rx="3" fill="#FACC15"/>`).join(""); }).join("");
-    const card = nuevo(caja, `<div class="k4-neon" style="position:absolute;left:90px;top:${top}px;width:900px;height:620px;border-radius:40px;overflow:hidden;z-index:4">
-      <svg width="900" height="620" viewBox="0 0 900 620"><defs><linearGradient id="${uid("cielo")}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D1230"/><stop offset="1" stop-color="#2A3460"/></linearGradient></defs>
-      <rect width="900" height="620" fill="#131A3A"/><rect width="900" height="620" fill="url(#cielo-k4-${n})"/>
-      <circle class="k4-sol" cx="640" cy="170" r="70" fill="#FACC15" style="filter:drop-shadow(0 0 40px #FACC15)"/>
-      <g class="k4-c1"><path d="M-40 430 L120 250 L220 340 L360 170 L520 380 L640 260 L800 400 L960 300 L960 620 L-40 620Z" fill="#2A3460"/><path d="M320 215 L360 170 L405 225 L380 215 L360 230Z M100 272 L120 250 L145 280Z" fill="#FFFFFF"/></g>
-      <g class="k4-c2">${torres}</g>
-      <g class="k4-c3"><path d="M-40 520 C200 470 380 560 520 520 S820 470 960 520 L960 620 L-40 620Z" fill="#0D1230"/><path class="k4-rio" d="M-40 560 C200 520 380 600 520 565 S820 520 960 560" stroke="#FACC15" stroke-width="14" fill="none" stroke-linecap="round" opacity=".85"/></g></svg></div>`);
-    tl.fromTo(card, { autoAlpha: 0, scale: .35, rotationX: 50, rotationY: -30, transformPerspective: 1800 }, { autoAlpha: 1, scale: 1, rotationX: 14, rotationY: -10, duration: .9, ease: "expo.out" }, t);
-    tl.to(card, { rotationX: 4, rotationY: 6, duration: Math.max(1, d - .9), ease: "sine.inOut" }, t + .9);
-    tl.fromTo(card.querySelector(".k4-c1"), { x: 0 }, { x: -20, duration: d, ease: "sine.inOut" }, t);
-    tl.fromTo(card.querySelector(".k4-c2"), { x: 30, y: 200 }, { x: -40, y: 0, duration: d, ease: "expo.out" }, t + .3);
-    tl.fromTo(card.querySelector(".k4-c3"), { x: 0 }, { x: -70, duration: d, ease: "sine.inOut" }, t);
-    tl.fromTo(card.querySelector(".k4-rio"), { drawSVG: "0%" }, { drawSVG: "100%", duration: 1.2, ease: "power2.inOut" }, t + .6);
-    tl.fromTo(card.querySelector(".k4-sol"), { attr: { cy: 360 } }, { attr: { cy: 170 }, duration: 1.4, ease: "expo.out" }, t + .2);
-    if (texto) { const tx = nuevo(caja, `<div class="k-t" style="top:${top + 680}px;font-size:64px">${claves(texto)}</div>`); K.ajustar(tx, 920); tl.fromTo(tx, { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: .4, ease: "expo.out" }, t + .8); }
-    return { el: card };
   }
 
   /* Texto gigante desenfocado que se desliza detrás y una frase nítida encima. */
@@ -219,49 +200,6 @@
   }
 
   /* ---------- Neuralink, Claude, Maps, McDonald's ---------- */
-
-  const FORMAS = {
-    onda: [[60, 420], [220, 180], [380, 420], [540, 180], [700, 420]],
-    rayo: [[430, 60], [230, 420], [400, 420], [300, 740], [600, 300], [430, 300], [530, 60]],
-    estrella: Array.from({ length: 11 }, (_, i) => { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? 150 : 340; return [380 + Math.cos(a) * r, 400 + Math.sin(a) * r]; }),
-    flecha: [[80, 640], [300, 420], [440, 540], [700, 180], [700, 340], [700, 180], [540, 180]],
-    check: [[120, 420], [320, 620], [680, 200]],
-  };
-  /* Trazo con nodos: una línea luminosa dibuja una forma punto por punto (onda, rayo, estrella, flecha, check) o tus `puntos`. */
-  function trazo(tl, donde, t, { forma = "onda", puntos = null, top = 600, dur = 1.6, texto = "" } = {}) {
-    const caja = escena(donde), P = puntos || FORMAS[forma] || FORMAS.onda, id = uid("tr");
-    const xs = P.map(p => p[0]), ys = P.map(p => p[1]), w = Math.max(...xs) - Math.min(...xs), h = Math.max(...ys) - Math.min(...ys), ox = 540 - (Math.min(...xs) + w / 2), oy = top - Math.min(...ys);
-    const svg = nuevo(caja, `<svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;overflow:visible;z-index:3">
-      <path id="${id}" d="${P.map((p, i) => (i ? "L" : "M") + (p[0] + ox).toFixed(0) + " " + (p[1] + oy).toFixed(0)).join(" ")}" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 0 14px rgba(255,255,255,.8))"/>
-      ${P.map(p => `<circle class="k4-nd" cx="${(p[0] + ox).toFixed(0)}" cy="${(p[1] + oy).toFixed(0)}" r="14" fill="#0A0E27" stroke="#FACC15" stroke-width="6"/>`).join("")}
-      <circle class="k4-pun" r="16" fill="#FACC15" cx="0" cy="0" style="filter:drop-shadow(0 0 20px #FACC15)"/></svg>`);
-    const camino = svg.querySelector("#" + id), L = camino.getTotalLength();
-    tl.fromTo(camino, { drawSVG: "0%" }, { drawSVG: "100%", duration: dur, ease: "power1.inOut" }, t);
-    const pun = svg.querySelector(".k4-pun");
-    tl.fromTo(pun, { motionPath: { path: camino, align: camino, alignOrigin: [.5, .5], start: 0, end: 0 } }, { motionPath: { path: camino, align: camino, alignOrigin: [.5, .5], start: 0, end: 1 }, duration: dur, ease: "power1.inOut", immediateRender: true }, t);
-    let acum = 0;
-    svg.querySelectorAll(".k4-nd").forEach((nd, i) => {
-      if (i) acum += Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]);
-      const f = acum / L, at = t + dur * (f < .5 ? Math.sqrt(f / 2) : 1 - Math.sqrt((1 - f) / 2));     // aprox. del ease power1.inOut
-      tl.fromTo(nd, { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: .25, ease: "back.out(3)" }, at);
-    });
-    tl.to(pun, { scale: 2.5, autoAlpha: 0, transformOrigin: "50% 50%", duration: .4 }, t + dur);
-    if (texto) { const tx = nuevo(caja, `<div class="k-t" style="top:${top + h + 80}px;font-size:80px">${claves(texto)}</div>`); K.ajustar(tx, 920); tl.fromTo(tx, { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: .4, ease: "expo.out" }, t + dur * .7); }
-    return { el: svg, fin: t + dur };
-  }
-
-  /* Cintas diagonales con una palabra repetida que corren en sentidos opuestos (fondo pop con ritmo). */
-  function cintas(tl, donde, t, palabra = "TOCA", { cuantas = 3, angulo = -16, z = 1 } = {}) {
-    const caja = escena(donde), d = resto(donde, t);
-    return Array.from({ length: cuantas }, (_, i) => {
-      const y = 620 + i * (1050 / Math.max(1, cuantas - 1 || 1)), col = [C.amarillo, "#FFFFFF", "#2A3460"][i % 3], tx = i % 3 === 2 ? C.amarillo : C.fondo;
-      const c = nuevo(caja, `<div style="position:absolute;left:-600px;top:${y}px;width:2400px;height:150px;background:${col};transform:rotate(${angulo * (i % 2 ? -1 : 1)}deg);z-index:${z};overflow:hidden;border-top:6px solid #0A0E27;border-bottom:6px solid #0A0E27">
-        <div class="k4-cin" style="position:absolute;left:0;top:0;height:138px;display:flex;align-items:center;white-space:nowrap;font-size:96px;font-weight:900;color:${tx};letter-spacing:.02em">${Array.from({ length: 14 }, () => palabra + "  •  ").join("")}</div></div>`);
-      tl.fromTo(c, { clipPath: "inset(0% 50% 0% 50%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: .5, ease: "expo.out" }, t + i * .1);
-      tl.fromTo(c.querySelector(".k4-cin"), { x: i % 2 ? -800 : 0 }, { x: i % 2 ? 0 : -800, duration: d, ease: "none" }, t);
-      return c;
-    });
-  }
 
   /* Túnel radial de palabras: cada palabra apunta hacia afuera, en anillos que giran alrededor del logo. */
   function radial(tl, donde, t, palabras, { cy = 960 } = {}) {
@@ -324,5 +262,5 @@
     return { telefono: tel, barras, fin: t + 2.2 };
   }
 
-  Object.assign(K, { revelado, hielos, heroe, transicion, arcos, frase, menu3d, chat, postal, gigante, trazo, FORMAS, cintas, radial, galaxia, celular });
+  Object.assign(K, { revelado, hielos, heroe, transicion, arcos, frase, menu3d, chat, gigante, radial, galaxia, celular });
 })();

@@ -50,7 +50,7 @@ Cada función arma el DOM y agrega sus animaciones a `tl` en el segundo `t`. `n`
 ### Tanda 1 (assets/jdt-kit-2.js): Neuralink + Google Maps
 Opciones comunes: `entrada` ("sube" "zoom" "mascara" "glitch" "giro" "cae" "desenfoque"; si no la das, rota sola), `estilo` ("vidrio" "solido" "contorno" "oro"), `top`.
 - `KIT.planos(tl, n, t, {texto, ic, objetivo, medidas})` líneas de construcción con cotas · `KIT.despiece(tl, n, t, [["Datos","datos"],["Tu *app*","telefono"]])` capas isométricas que se separan
-- `KIT.rejilla(tl, n, t, {cols, filas, dur})` celdas que se encienden al paso de un cursor · `KIT.teclado(tl, n, t, "texto", {campo, top})` → `{fin}`
+- `KIT.rejilla(tl, n, t, {dur, figura:"check"|"corazon"|"flecha"})` celdas que se encienden al paso de un cursor y forman una figura · `KIT.teclado(tl, n, t, "texto", {campo, top})` → `{fin}`
 - `KIT.bezier(tl, n, t, {etiqueta})` curva con nodos y manijas · `KIT.seleccion(tl, n, t, "texto *clave*", {top, tam})` caja de selección con medidas
 - `KIT.globo(tl, n, t, {pines, dur})` globo de puntos con pines y arcos · `KIT.mapa(tl, n, t, {destino, detalle, dur})` ciudad isométrica, ruta y pin → `{fin}`
 - `KIT.edificios(tl, n, t, [12,25,41], {etiquetas, sufijo})` barras isométricas · `KIT.segmentos(tl, n, t, ["Pedido","En camino","Entregado"], {dur})`
@@ -69,8 +69,8 @@ Opciones comunes: `entrada` ("sube" "zoom" "mascara" "glitch" "giro" "cae" "dese
 - `KIT.revelado(tl, n, t, {texto, boton, cuenta})` sol de luz + logo que estalla con marcas · `KIT.heroe(tl, n, t, ["TU","APP","A","MEDIDA"], {etiqueta, centro:"telefono"|"logo"})` palabras gigantes con el objeto en medio · `KIT.hielos(tl, n, t, {cuantos, zona})`
 - `KIT.transicion(tl, E[i].inicio, "iris"|"barrido"|"persiana"|"boton", {x, y})` tapa el corte entre escenas
 - `KIT.arcos(tl, n, t)` arcos de neón · `KIT.frase(tl, n, t, "¿Y si pudieras *imaginarlo*?")` la palabra clave entra grande con desenfoque · `KIT.gigante(tl, n, t, "Imagínalo", "nosotros lo *construimos*")`
-- `KIT.menu3d(tl, n, t, [["Pedidos","carrito"]], {titulo, elegir})` · `KIT.chat(tl, n, t, "pregunta", ["línea 1","línea 2"], {saludo})` · `KIT.postal(tl, n, t, {texto})` ventana 3D con ciudad del futuro
-- `KIT.trazo(tl, n, t, {forma:"onda"|"rayo"|"estrella"|"flecha"|"check", texto})` · `KIT.cintas(tl, n, t, "TOCA")` · `KIT.radial(tl, n, t, ["vende","cobra"])` · `KIT.galaxia(tl, n, t)` · `KIT.celular(tl, n, t, {valores, minutos})`
+- `KIT.menu3d(tl, n, t, [["Pedidos","carrito"]], {titulo, elegir})` · `KIT.chat(tl, n, t, "pregunta", ["línea 1","línea 2"], {saludo})`
+- `KIT.radial(tl, n, t, ["vende","cobra"])` · `KIT.galaxia(tl, n, t)` · `KIT.celular(tl, n, t, {valores, minutos})`
 
 Cada escena usa al menos un componente grande y un titular; encima van tus propios elementos. No repitas los mismos componentes del video anterior: combina y cambia entradas y estilos.
 Ejemplo completo: `hyperframes/ejemplo-kit.html`. Los textos que no caben se achican solos; si una escena queda casi vacía o un texto se sale, la validación lo devuelve.

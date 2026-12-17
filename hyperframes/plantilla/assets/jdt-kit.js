@@ -98,6 +98,8 @@
     ajustar(el, 920);
     const sp = SplitText.create(el, { type: "lines,chars", mask: "lines" });
     tl.fromTo(sp.chars, { yPercent: 105 }, { yPercent: 0, duration: .5, stagger: .014, ease: "expo.out" }, t);
+    const clave = sp.chars.filter(c => c.closest("span[style*='FACC15']"));
+    if (clave.length) tl.fromTo(clave, { filter: "blur(14px)", scale: 1.35 }, { filter: "blur(0px)", scale: 1, duration: .55, stagger: .014, ease: "expo.out", immediateRender: false }, t + .05);
     if (sale != null) tl.to(el, { autoAlpha: 0, y: -40, duration: .3, ease: "power2.in" }, sale);
     return el;
   }
