@@ -1,5 +1,5 @@
 {
-  "base": "2026-12-17-0106-redis-brecha-seguridad",
+  "base": "2026-12-17-0127-redis-brecha-seguridad",
   "escenas": [
     {
       "n": 1,
@@ -65,28 +65,28 @@
   "avisos_del_informe": [
     "No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
   ],
-  "transcripcion": "Tune Gosio está a un solo error de perder los datos de tus clientes. Una base de datos frajil deja expuesta toda tu información vital. Las fallas en sistemas de terceros ponen en riesgo tu operación diaria. Un sistema propio proteger tu negocio y de evolución a contigo sin ataduras. Hablemos de tu proyecto.",
-  "coincide_con_guion": 0.9,
+  "transcripcion": "Tu negocio está un solo error de perder los datos de tus clientes. Una base de datos frajil deja expuesta toda tu información vital. Bueno, de las fallas en sistemas de terceros, ponen en riesgo tu operación diaria. Un sistema propio proteger tu negocio y evoluciona contigo sin ataduras. Hablamos de tu proyecto.",
+  "coincide_con_guion": 0.92,
   "audio": {
-    "duracion_s": 21.2,
-    "habla_s": 20.98,
+    "duracion_s": 23.21,
+    "habla_s": 23.0,
     "inicio_habla_s": 0.02,
     "pausas": 0,
     "pausa_mas_larga_s": 0.0,
     "tono": {
-      "mediana_hz": 198,
-      "variacion_st": 4.08,
-      "rango_st": 8.21
+      "mediana_hz": 180,
+      "variacion_st": 7.3,
+      "rango_st": 22.77
     },
     "silencio_total": false,
-    "palabras_por_min": 149
+    "palabras_por_min": 136
   },
   "graves": [],
   "avisos": [],
   "banner": {
-    "archivo": "banners/2026-12-17-0106-redis-brecha-seguridad.png",
+    "archivo": "banners/2026-12-17-0127-redis-brecha-seguridad.png",
     "ancho": 1080,
     "alto": 1350
   },
-  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 21.2 s, 149 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 4.08 st, mediana 198 Hz.\n- Lo que se oye coincide 90% con el guion. Transcripcion: «Tune Gosio está a un solo error de perder los datos de tus clientes. Una base de datos frajil deja expuesta toda tu información vital. Las fallas en sistemas de terceros ponen en riesgo tu operación diaria. Un sistema propio proteger tu negocio y de evolución a contigo sin ataduras. Hablemos de tu p»\n- Escenas: 1) hyperframes/oscuro ? s — Un texto gigante en tipografía cinética roja escala desde cero ocupand; 2) hyperframes/oscuro ? s — Una caja metálica en perspectiva isométrica se abre rápido y los docum; 3) hyperframes/oscuro ? s — Un gran icono de exclamación roja pulsa intensamente en el centro mien; 4) hyperframes/oscuro ? s — La caja metálica gira suavemente, se cierra con un candado dorado bril; 5) cierre/oscuro ? s — @technologicsjdt, JDT Technologics\n- Sin alertas: las medidas estan dentro de lo comodo."
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 23.21 s, 136 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 7.3 st, mediana 180 Hz.\n- Lo que se oye coincide 92% con el guion. Transcripcion: «Tu negocio está un solo error de perder los datos de tus clientes. Una base de datos frajil deja expuesta toda tu información vital. Bueno, de las fallas en sistemas de terceros, ponen en riesgo tu operación diaria. Un sistema propio proteger tu negocio y evoluciona contigo sin ataduras. Hablamos de»\n- Escenas: 1) hyperframes/oscuro ? s — Un texto gigante en tipografía cinética roja escala desde cero ocupand; 2) hyperframes/oscuro ? s — Una caja metálica en perspectiva isométrica se abre rápido y los docum; 3) hyperframes/oscuro ? s — Un gran icono de exclamación roja pulsa intensamente en el centro mien; 4) hyperframes/oscuro ? s — La caja metálica gira suavemente, se cierra con un candado dorado bril; 5) cierre/oscuro ? s — @technologicsjdt, JDT Technologics\n- Sin alertas: las medidas estan dentro de lo comodo."
 }

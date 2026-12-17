@@ -1,5 +1,5 @@
 INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
-- Voz: 21.2 s, 149 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 4.08 st, mediana 198 Hz.
-- Lo que se oye coincide 90% con el guion. Transcripcion: «Tune Gosio está a un solo error de perder los datos de tus clientes. Una base de datos frajil deja expuesta toda tu información vital. Las fallas en sistemas de terceros ponen en riesgo tu operación diaria. Un sistema propio proteger tu negocio y de evolución a contigo sin ataduras. Hablemos de tu p»
+- Voz: 23.21 s, 136 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 7.3 st, mediana 180 Hz.
+- Lo que se oye coincide 92% con el guion. Transcripcion: «Tu negocio está un solo error de perder los datos de tus clientes. Una base de datos frajil deja expuesta toda tu información vital. Bueno, de las fallas en sistemas de terceros, ponen en riesgo tu operación diaria. Un sistema propio proteger tu negocio y evoluciona contigo sin ataduras. Hablamos de»
 - Escenas: 1) hyperframes/oscuro ? s — Un texto gigante en tipografía cinética roja escala desde cero ocupand; 2) hyperframes/oscuro ? s — Una caja metálica en perspectiva isométrica se abre rápido y los docum; 3) hyperframes/oscuro ? s — Un gran icono de exclamación roja pulsa intensamente en el centro mien; 4) hyperframes/oscuro ? s — La caja metálica gira suavemente, se cierra con un candado dorado bril; 5) cierre/oscuro ? s — @technologicsjdt, JDT Technologics
 - Sin alertas: las medidas estan dentro de lo comodo.

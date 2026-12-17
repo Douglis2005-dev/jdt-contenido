@@ -3,11 +3,11 @@
 - Origen: oficina de agentes (propuesta gMhaR4zt3PSw9IVzLdPa), aprobada por el dueño en /admin.
 - Tipo de pieza: util · Nota del revisor: 8/10
 - Fuente: https://redis.io/blog/security-incident-redis-development-systems-122026/ · Servicio: Software a medida (sistemas que evolucionan contigo)
-- Voz: local (voz local de respaldo) · Banner: motor html, estilo terminal-ui
+- Voz: local (Chatterbox) · Banner: motor html, estilo bento
 - Banner sobre: Tu sitio se ve bien, pero no llega ni a un contacto al mes
 
 ## Quién hizo qué
-- animador: Lía · openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+- animador: Lía · groq:openai/gpt-oss-120b
 - disenador: Pablo · gemini:gemini-3.5-flash-lite
 - guionista: Victoria · gemini:gemini-3.5-flash-lite
 - investigador: Andrés · gemini:gemini-3.5-flash-lite

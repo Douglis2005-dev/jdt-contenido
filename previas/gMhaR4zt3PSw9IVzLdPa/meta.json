@@ -1,51 +1,51 @@
 {
-  "base": "2026-12-17-0106-redis-brecha-seguridad",
-  "video": "videos/2026-12-17-0106-redis-brecha-seguridad.mp4",
-  "guion": "videos/2026-12-17-0106-redis-brecha-seguridad.json",
-  "banner": "banners/2026-12-17-0106-redis-brecha-seguridad.png",
-  "audio": "videos/2026-12-17-0106-redis-brecha-seguridad.wav",
+  "base": "2026-12-17-0127-redis-brecha-seguridad",
+  "video": "videos/2026-12-17-0127-redis-brecha-seguridad.mp4",
+  "guion": "videos/2026-12-17-0127-redis-brecha-seguridad.json",
+  "banner": "banners/2026-12-17-0127-redis-brecha-seguridad.png",
+  "audio": "videos/2026-12-17-0127-redis-brecha-seguridad.mp3",
   "voz": {
     "motor": "local",
-    "voz": "voz local de respaldo",
+    "voz": "Chatterbox",
     "musica": {
-      "mezcla": "videos/2026-12-17-0106-redis-brecha-seguridad-mezcla.mp3",
+      "mezcla": "videos/2026-12-17-0127-redis-brecha-seguridad-mezcla.mp3",
       "cortes": 4
     }
   },
   "motor_banner": "html",
-  "estilo_banner": "terminal-ui",
-  "duracion_s": 21.19,
+  "estilo_banner": "bento",
+  "duracion_s": 23.18,
   "informe": {
-    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 21.2 s, 149 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 4.08 st, mediana 198 Hz.\n- Lo que se oye coincide 90% con el guion. Transcripcion: «Tune Gosio está a un solo error de perder los datos de tus clientes. Una base de datos frajil deja expuesta toda tu información vital. Las fallas en sistemas de terceros ponen en riesgo tu operación diaria. Un sistema propio proteger tu negocio y de evolución a contigo sin ataduras. Hablemos de tu p»\n- Escenas: 1) hyperframes/oscuro ? s — Un texto gigante en tipografía cinética roja escala desde cero ocupand; 2) hyperframes/oscuro ? s — Una caja metálica en perspectiva isométrica se abre rápido y los docum; 3) hyperframes/oscuro ? s — Un gran icono de exclamación roja pulsa intensamente en el centro mien; 4) hyperframes/oscuro ? s — La caja metálica gira suavemente, se cierra con un candado dorado bril; 5) cierre/oscuro ? s — @technologicsjdt, JDT Technologics\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 23.21 s, 136 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 7.3 st, mediana 180 Hz.\n- Lo que se oye coincide 92% con el guion. Transcripcion: «Tu negocio está un solo error de perder los datos de tus clientes. Una base de datos frajil deja expuesta toda tu información vital. Bueno, de las fallas en sistemas de terceros, ponen en riesgo tu operación diaria. Un sistema propio proteger tu negocio y evoluciona contigo sin ataduras. Hablamos de»\n- Escenas: 1) hyperframes/oscuro ? s — Un texto gigante en tipografía cinética roja escala desde cero ocupand; 2) hyperframes/oscuro ? s — Una caja metálica en perspectiva isométrica se abre rápido y los docum; 3) hyperframes/oscuro ? s — Un gran icono de exclamación roja pulsa intensamente en el centro mien; 4) hyperframes/oscuro ? s — La caja metálica gira suavemente, se cierra con un candado dorado bril; 5) cierre/oscuro ? s — @technologicsjdt, JDT Technologics\n- Sin alertas: las medidas estan dentro de lo comodo.",
     "graves": [],
     "avisos": [],
     "hoja": null,
-    "coincide_con_guion": 0.9,
+    "coincide_con_guion": 0.92,
     "audio": {
-      "duracion_s": 21.2,
-      "palabras_por_min": 149,
+      "duracion_s": 23.21,
+      "palabras_por_min": 136,
       "pausas": 0,
       "pausa_mas_larga_s": 0.0,
       "tono": {
-        "mediana_hz": 198,
-        "variacion_st": 4.08,
-        "rango_st": 8.21
+        "mediana_hz": 180,
+        "variacion_st": 7.3,
+        "rango_st": 22.77
       }
     }
   },
   "archivos": [
-    "banners/2026-12-17-0106-redis-brecha-seguridad.caption.txt",
-    "banners/2026-12-17-0106-redis-brecha-seguridad.json",
-    "banners/2026-12-17-0106-redis-brecha-seguridad.png",
-    "borradores/2026-12-17-0106-redis-brecha-seguridad.informe.json",
-    "borradores/2026-12-17-0106-redis-brecha-seguridad.informe.md",
-    "borradores/2026-12-17-0106-redis-brecha-seguridad.md",
-    "html/2026-12-17-0106-redis-brecha-seguridad-hyperframes.html",
-    "videos/2026-12-17-0106-redis-brecha-seguridad-mezcla.mp3",
-    "videos/2026-12-17-0106-redis-brecha-seguridad.caption.txt",
-    "videos/2026-12-17-0106-redis-brecha-seguridad.json",
-    "videos/2026-12-17-0106-redis-brecha-seguridad.mp4",
-    "videos/2026-12-17-0106-redis-brecha-seguridad.wav"
+    "banners/2026-12-17-0127-redis-brecha-seguridad.caption.txt",
+    "banners/2026-12-17-0127-redis-brecha-seguridad.json",
+    "banners/2026-12-17-0127-redis-brecha-seguridad.png",
+    "borradores/2026-12-17-0127-redis-brecha-seguridad.informe.json",
+    "borradores/2026-12-17-0127-redis-brecha-seguridad.informe.md",
+    "borradores/2026-12-17-0127-redis-brecha-seguridad.md",
+    "html/2026-12-17-0127-redis-brecha-seguridad-hyperframes.html",
+    "videos/2026-12-17-0127-redis-brecha-seguridad-mezcla.mp3",
+    "videos/2026-12-17-0127-redis-brecha-seguridad.caption.txt",
+    "videos/2026-12-17-0127-redis-brecha-seguridad.json",
+    "videos/2026-12-17-0127-redis-brecha-seguridad.mp3",
+    "videos/2026-12-17-0127-redis-brecha-seguridad.mp4"
   ],
   "propuesta": "gMhaR4zt3PSw9IVzLdPa"
 }
