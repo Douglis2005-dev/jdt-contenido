@@ -1615,6 +1615,7 @@ def esc_reunion_preguntas(capa, d, esc, t, dur):
     import math
     for i, pregunta in enumerate(d.etiquetas):
         if not _verificar_elemento_dom(pregunta):
+            _offset_width(pregunta)
             continue
         offset_x = math.sin(t * 2 + i * 10) * 30
         offset_y = math.cos(t * 1.5 + i * 5) * 20
@@ -2170,9 +2171,18 @@ def fondo_look(nombre: str) -> Image.Image:
     return img
 
 
+def _offset_width(el):
+    if el is None or isinstance(el, (str, int, float)) or not hasattr(el, 'offsetWidth'):
+        return 0
+    try:
+        val = getattr(el, 'offsetWidth', 0)
+        return val if val is not None else 0
+    except Exception:
+        return 0
+
 def _verificar_elemento_dom(el):
     """Verifica de forma estricta que el elemento DOM no sea nulo y posea propiedades de renderizado válidas."""
-    return el is not None and not isinstance(el, (str, int, float)) and hasattr(el, 'offsetWidth')
+    return el is not None and not isinstance(el, (str, int, float)) and hasattr(el, 'offsetWidth') and hasattr(el, 'offsetHeight')
 
 
 def _auto_escena(esc: dict, idx: int, ultima: bool) -> tuple:
