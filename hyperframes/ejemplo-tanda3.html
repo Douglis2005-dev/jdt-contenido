@@ -1,0 +1,31 @@
+<!doctype html><html lang="es"><head><style>#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Montserrat,sans-serif;color:#fff}</style></head><body>
+<div id="root" data-composition-id="main">
+<div data-escena="1"></div><div data-escena="2"></div><div data-escena="3"></div><div data-escena="4"></div><div data-escena="5"></div><div data-escena="6"></div>
+<div data-escena="7"></div><div data-escena="8"></div><div data-escena="9"></div><div data-escena="10"></div><div data-escena="11"></div><div data-escena="12"></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true }); const E = JDT.escenas, I = i => E[i - 1].inicio;
+KIT.fondo(tl);
+KIT.arcos(tl, 1, I(1), { cy: 760, dur: 1.2 });
+KIT.frase(tl, 1, I(1) + 1.2, "¿Y si pudieras *imaginarlo*?", { top: 1250, tam: 66 });
+KIT.transicion(tl, I(2), "barrido");
+KIT.menu3d(tl, 2, I(2) + .1, [["Nuevo pedido", "carrito"], ["Clientes", "usuario"], ["Reportes", "grafica"], ["Pagos", "moneda"]], { titulo: "Tu *App*", top: 600, elegir: 2 });
+KIT.chat(tl, 3, I(3), "Ideas para vender más este mes", ["1. *Promos* por WhatsApp a clientes frecuentes", "2. Catálogo en línea con pedidos", "3. Recordatorios automáticos de pago", "4. Reporte semanal de ventas"], { top: 380 });
+KIT.transicion(tl, I(4), "boton", { x: 916, y: 1006 });
+KIT.postal(tl, 4, I(4) + .1, { top: 560, texto: "Un mundo que *aún no existe*" });
+KIT.gigante(tl, 5, I(5), "Imagínalo", "nosotros lo *construimos*");
+KIT.transicion(tl, I(6), "iris");
+KIT.revelado(tl, 6, I(6) + .1, { texto: "JDT *TECHNOLOGICS*", boton: "Cotiza tu app", cuenta: "@technologicsjdt" });
+KIT.heroe(tl, 7, I(7), ["TU", "APP", "A", "MEDIDA"], { etiqueta: "Software sin límites" });
+KIT.transicion(tl, I(8), "persiana");
+KIT.trazo(tl, 8, I(8) + .2, { forma: "rayo", top: 560, texto: "Rápido de *verdad*" });
+KIT.titular(tl, 9, "Todo lo que *haces*", I(9), { top: 240, tam: 110 });
+KIT.radial(tl, 9, I(9) + .1, ["vende", "cobra", "agenda", "factura", "automatiza", "mide", "crece", "responde"], { cy: 1060 });
+KIT.galaxia(tl, 10, I(10), { cy: 960 });
+KIT.titular(tl, 10, "Tu idea *gira* aquí", I(10) + .6, { top: 1500, tam: 96 });
+KIT.cintas(tl, 11, I(11), "TOCA");
+KIT.titular(tl, 11, "Un *toque*", I(11) + .2, { top: 240, tam: 130 });
+KIT.titular(tl, 12, "Rutas y *resultados*", I(12), { top: 240, tam: 104 });
+KIT.celular(tl, 12, I(12) + .1, { valores: [30, 52, 75, 100] });
+window.__timelines["main"] = tl;
+</script></body></html>

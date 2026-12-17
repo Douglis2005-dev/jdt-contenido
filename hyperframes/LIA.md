@@ -65,5 +65,12 @@ Opciones comunes: `entrada` ("sube" "zoom" "mascara" "glitch" "giro" "cae" "dese
 - `KIT.tareas(tl, n, t, "pedido", "Título", ["tarea 1","tarea 2"])` chat + plan que se marca · `KIT.progreso(tl, n, t, "Título", ["tarea"])` barra que tacha tareas
 - `KIT.terminal(tl, n, t, "comando", ["log 1","log 2"], {pruebas:32})` · `KIT.orbitas(tl, n, t, [["imagina","diseña"],["construye","prueba"]])` verbos girando alrededor del logo · `KIT.bombilla(tl, n, t, {texto})` bombilla con el logo de filamento
 
+### Tanda 3 (assets/jdt-kit-4.js): Red Bull, ChatGPT y más
+- `KIT.revelado(tl, n, t, {texto, boton, cuenta})` sol de luz + logo que estalla con marcas · `KIT.heroe(tl, n, t, ["TU","APP","A","MEDIDA"], {etiqueta, centro:"telefono"|"logo"})` palabras gigantes con el objeto en medio · `KIT.hielos(tl, n, t, {cuantos, zona})`
+- `KIT.transicion(tl, E[i].inicio, "iris"|"barrido"|"persiana"|"boton", {x, y})` tapa el corte entre escenas
+- `KIT.arcos(tl, n, t)` arcos de neón · `KIT.frase(tl, n, t, "¿Y si pudieras *imaginarlo*?")` la palabra clave entra grande con desenfoque · `KIT.gigante(tl, n, t, "Imagínalo", "nosotros lo *construimos*")`
+- `KIT.menu3d(tl, n, t, [["Pedidos","carrito"]], {titulo, elegir})` · `KIT.chat(tl, n, t, "pregunta", ["línea 1","línea 2"], {saludo})` · `KIT.postal(tl, n, t, {texto})` ventana 3D con ciudad del futuro
+- `KIT.trazo(tl, n, t, {forma:"onda"|"rayo"|"estrella"|"flecha"|"check", texto})` · `KIT.cintas(tl, n, t, "TOCA")` · `KIT.radial(tl, n, t, ["vende","cobra"])` · `KIT.galaxia(tl, n, t)` · `KIT.celular(tl, n, t, {valores, minutos})`
+
 Cada escena usa al menos un componente grande y un titular; encima van tus propios elementos. No repitas los mismos componentes del video anterior: combina y cambia entradas y estilos.
 Ejemplo completo: `hyperframes/ejemplo-kit.html`. Los textos que no caben se achican solos; si una escena queda casi vacía o un texto se sale, la validación lo devuelve.
