@@ -1083,5 +1083,15 @@
     "url": "jdt:como-trabaja-jdt",
     "titulo": "Analizamos, desarrollamos, entregamos: así se construye tu sistema",
     "fecha": "2026-12-17T13:41:13.590876+00:00"
+  },
+  {
+    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+    "titulo": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+    "fecha": "2026-12-17T18:43:55.235433+00:00"
+  },
+  {
+    "url": "jdt:cuando-el-cliente-pide-cambios",
+    "titulo": "Cada cambio pequeño se vuelve una semana de espera",
+    "fecha": "2026-12-17T18:43:55.300561+00:00"
   }
 ]

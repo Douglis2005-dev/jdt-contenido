@@ -1,0 +1,104 @@
+{
+  "base": "2026-12-17-1329-suspenden-gcp-por-violacion-gemini",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¡Tu proyecto fue suspendido de forma repentina sin previo aviso!",
+      "palabras": 10,
+      "textos": [
+        "Pantalla dividida con fondo azul marino; izquierda reloj rápido y mensaje de estado crítico en rojo, derecha equipo trabajando con nuestro software. Cámara hace zoom sutil.",
+        "Cuenta *suspendida* en la nube"
+      ]
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Detecta la falla revisando la consola principal del sistema.",
+      "palabras": 9,
+      "textos": [
+        "Documento animado donde una hoja de papel se despliega y se convierte en lista de verificación digital. Cámara desliza lateralmente.",
+        "Paso uno: *detectar* la falla"
+      ]
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Evalúa el impacto calculando horas perdidas y clientes afectados.",
+      "palabras": 9,
+      "textos": [
+        "Lista interactiva con iconos obtenidos vía KIT.obtener_icono, fondo gris y líneas doradas. Cámara recorre la lista verticalmente.",
+        "Paso dos: *evaluar* el impacto"
+      ]
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Activa el respaldo interno y migra datos a tu solucion.",
+      "palabras": 10,
+      "textos": [
+        "Terminal simulada en HTML y CSS mostrando comandos que activan el backup interno. Titular grande en pantalla muestra respaldo activo en amarillo. KIT.telefono ocupando gran parte de la pantalla.",
+        "Paso tres: *migrar* a medida"
+      ]
+    },
+    {
+      "n": 5,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Recupera la operatividad con una plataforma propia que nunca falla.",
+      "palabras": 10,
+      "textos": [
+        "Libre con KIT.telefono ocupando gran parte de la pantalla, datos fluyen desde el dispositivo hacia un panel de control. Cámara realiza movimiento orbital.",
+        "Paso cuatro: *recuperar* control"
+      ]
+    },
+    {
+      "n": 6,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "*Guarda* esta lista y evita que tu negocio se detenga"
+      ]
+    }
+  ],
+  "avisos_del_informe": [
+    "No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
+  ],
+  "transcripcion": "Tu proyecto fue suspendido de forma repentina sin previoviso. Detecta la falla, revisando la consola principal del sistema. Ehhh... Ehh... Ebalua el impacto calculando horas perdidas y clientes afectados. Apectados, activa a respal de interno y migradatos a tu solución. Recupera la operatividad como una plataforma propia que nunca falla. ¡Has hablado de tu proyecto!",
+  "coincide_con_guion": 0.83,
+  "audio": {
+    "duracion_s": 24.34,
+    "habla_s": 24.22,
+    "inicio_habla_s": 0.0,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "tono": {
+      "mediana_hz": 174,
+      "variacion_st": 7.47,
+      "rango_st": 23.56
+    },
+    "silencio_total": false,
+    "palabras_por_min": 129
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-17-1329-suspenden-gcp-por-violacion-gemini.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 24.34 s, 129 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 7.47 st, mediana 174 Hz.\n- Lo que se oye coincide 83% con el guion. Transcripcion: «Tu proyecto fue suspendido de forma repentina sin previoviso. Detecta la falla, revisando la consola principal del sistema. Ehhh... Ehh... Ebalua el impacto calculando horas perdidas y clientes afectados. Apectados, activa a respal de interno y migradatos a tu solución. Recupera la operatividad como»\n- Escenas: 1) hyperframes/oscuro ? s — Pantalla dividida con fondo azul marino; izquierda reloj rápido y mens; 2) hyperframes/oscuro ? s — Documento animado donde una hoja de papel se despliega y se convierte ; 3) hyperframes/oscuro ? s — Lista interactiva con iconos obtenidos vía KIT.obtener_icono, fondo gr; 4) hyperframes/oscuro ? s — Terminal simulada en HTML y CSS mostrando comandos que activan el back; 5) hyperframes/oscuro ? s — Libre con KIT.telefono ocupando gran parte de la pantalla, datos fluye; 6) cierre/oscuro ? s — @technologicsjdt, *Guarda* esta lista y evita que tu negocio se deteng\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
