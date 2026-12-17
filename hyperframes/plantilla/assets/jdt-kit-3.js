@@ -58,16 +58,41 @@
 
   /* ---------- McDonald's (pop-art plano, contorno grueso) ---------- */
 
-  /* Rayos que giran detrás de toda la escena. tono "oro" (amarillo) u "oscuro". */
-  function rayos(tl, donde, t, { tono = "oscuro", cuantos = 24, giro = 40 } = {}) {
-    const caja = escena(donde), lado = 2600, o = lado / 2, d = durEsc(donde, 4);
-    const [a, b] = tono === "oro" ? [C.amarillo, C.dorado] : ["#131A3A", "#0D1230"];
-    const cuñas = Array.from({ length: cuantos }, (_, i) => { const a0 = i / cuantos * Math.PI * 2, a1 = (i + 1) / cuantos * Math.PI * 2;
-      return `<path d="M${o},${o} L${(o + Math.cos(a0) * o).toFixed(0)},${(o + Math.sin(a0) * o).toFixed(0)} L${(o + Math.cos(a1) * o).toFixed(0)},${(o + Math.sin(a1) * o).toFixed(0)}Z" fill="${i % 2 ? a : b}"/>`; }).join("");
-    const el = nuevo(caja, `<svg width="${lado}" height="${lado}" viewBox="0 0 ${lado} ${lado}" style="position:absolute;left:${540 - o}px;top:${960 - o}px;z-index:0">${cuñas}</svg>`);
-    tl.fromTo(el, { scale: .2, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: .5, ease: "expo.out" }, t);
-    tl.fromTo(el, { rotation: 0 }, { rotation: giro, duration: Math.max(.5, d - (t - iniEsc(donde, t))), ease: "none" }, t);
-    return el;
+  /* Rayos psicodélicos vivos detrás de la escena: salen del centro, se curvan en remolino, respiran y giran
+     con velocidad que acelera y frena (nada de giro mecánico). tono "oro" (amarillo) u "oscuro". */
+  function rayos(tl, donde, t, { tono = "oscuro", cuantos = 22, cx = 540, cy = 960, fuerza = 1 } = {}) {
+    const caja = escena(donde), d = Math.max(1, durEsc(donde, 4) - (t - iniEsc(donde, t)));
+    const cv = nuevo(caja, `<canvas width="1080" height="1920" style="position:absolute;left:0;top:0;z-index:0"></canvas>`);
+    caja.prepend(cv);                                                         // siempre detrás de todo lo de la escena
+    const g = cv.getContext("2d"), reloj = { s: 0 }, Rmax = 1500, PASOS = 14;
+    const [ca, cb, luz] = tono === "oro" ? [C.amarillo, C.dorado, "255,255,255"] : ["#131A3A", "#0D1230", "250,204,21"];
+    const sal = x => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 4);           // expo-ish out
+    const dibujar = () => {
+      const s = reloj.s;
+      g.fillStyle = cb; g.fillRect(0, 0, 1080, 1920);
+      const giro = s * .42 * fuerza + .22 * Math.sin(s * 1.6) + .35 * (1 - sal(s / .9)) * -1;   // acelera, frena y se mece
+      const remolino = (.55 + .35 * Math.sin(s * 1.1)) * fuerza;                                 // curvatura que respira
+      const pulso = 1 + .04 * Math.sin(s * 5.2) + .1 * Math.max(0, 1 - Math.abs(s - .55) * 4);  // golpe al entrar y latido
+      const bordes = Array.from({ length: cuantos + 1 }, (_, k) => k / cuantos * Math.PI * 2 + .07 * Math.sin(s * 2.1 + k * 1.7));
+      g.fillStyle = ca;
+      for (let i = 0; i < cuantos; i += 2) {
+        const R = Rmax * sal((s - i * .012) / .7) * pulso;
+        if (R < 2) continue;
+        g.beginPath(); g.moveTo(cx, cy);
+        for (let k = 1; k <= PASOS; k++) { const r = R * k / PASOS, a = bordes[i] + giro + remolino * Math.pow(r / Rmax, 1.25); g.lineTo(cx + Math.cos(a) * r, cy + Math.sin(a) * r); }
+        for (let k = PASOS; k >= 1; k--) { const r = R * k / PASOS, a = bordes[i + 1] + giro + remolino * Math.pow(r / Rmax, 1.25); g.lineTo(cx + Math.cos(a) * r, cy + Math.sin(a) * r); }
+        g.closePath(); g.fill();
+      }
+      const brillo = .22 + .1 * Math.sin(s * 3.1);
+      const gr = g.createRadialGradient(cx, cy, 0, cx, cy, 620); gr.addColorStop(0, "rgba(" + luz + "," + brillo.toFixed(2) + ")"); gr.addColorStop(1, "rgba(" + luz + ",0)");
+      g.fillStyle = gr; g.fillRect(0, 0, 1080, 1920);
+      const vi = g.createRadialGradient(cx, cy, 500, cx, cy, 1400); vi.addColorStop(0, "rgba(10,14,39,0)"); vi.addColorStop(1, "rgba(10,14,39,.55)");
+      g.fillStyle = vi; g.fillRect(0, 0, 1080, 1920);
+    };
+    dibujar();
+    tl.fromTo(cv, { autoAlpha: 0 }, { autoAlpha: 1, duration: .15 }, t);
+    tl.to(reloj, { s: d, duration: d, ease: "none", onUpdate: dibujar }, t);
+    return cv;
   }
 
   /* Diana: aros con una palabra (p. ej. "TOCA"); la mano toca el centro y todo cambia a `despues` (p. ej. "LISTO"). */
