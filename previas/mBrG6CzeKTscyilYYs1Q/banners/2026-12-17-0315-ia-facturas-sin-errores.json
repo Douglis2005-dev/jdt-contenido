@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "PROCESO",
+  "icono": "codigo",
+  "puntos": [
+    "1. Define tu flujo operativo",
+    "2. Valida prototipos funcionales",
+    "3. Prueba antes de desplegar"
+  ],
+  "subtitulo": "Las 3 etapas esenciales para desarrollar un sistema funcional.",
+  "titulo": "Cómo *construir tu software* sin perder tiempo ni dinero",
+  "salida": "banners/2026-12-17-0315-ia-facturas-sin-errores.png",
+  "estilo": "terminal-ui"
+}

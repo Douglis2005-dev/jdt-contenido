@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
+- Voz: 21.12 s, 109 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 7.02 st, mediana 208 Hz.
+- Lo que se oye coincide 84% con el guion. Transcripcion: «Han salido de perder dinero, pagando errores en facturas, primero deja que el sistema le ha quedado comento con precisión. Segundo valida el resultado con una rápida repisión humana. El sero sincroniza todo tu inventario en automático. Un parta, un mata hays, hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro ? s — camara rotando sobre una pila de facturas de papel con datos mal copia; 2) hyperframes/oscuro ? s — chat flotante con burbujas de diálogo que muestran alertas de montos e; 3) hyperframes/oscuro ? s — notificaciones en pantalla dividida que aprueban cada registro contabl; 4) hyperframes/oscuro ? s — palabras clave flotantes con un contador que se estabiliza con destell; 5) cierre/oscuro ? s — @technologicsjdt, JDT *Technologics*
+- Sin alertas: las medidas estan dentro de lo comodo.

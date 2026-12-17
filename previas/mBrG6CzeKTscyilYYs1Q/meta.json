@@ -1,0 +1,51 @@
+{
+  "base": "2026-12-17-0315-ia-facturas-sin-errores",
+  "video": "videos/2026-12-17-0315-ia-facturas-sin-errores.mp4",
+  "guion": "videos/2026-12-17-0315-ia-facturas-sin-errores.json",
+  "banner": "banners/2026-12-17-0315-ia-facturas-sin-errores.png",
+  "audio": "videos/2026-12-17-0315-ia-facturas-sin-errores.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-17-0315-ia-facturas-sin-errores-mezcla.mp3",
+      "cortes": 4
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "terminal-ui",
+  "duracion_s": 21.1,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 21.12 s, 109 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 7.02 st, mediana 208 Hz.\n- Lo que se oye coincide 84% con el guion. Transcripcion: «Han salido de perder dinero, pagando errores en facturas, primero deja que el sistema le ha quedado comento con precisión. Segundo valida el resultado con una rápida repisión humana. El sero sincroniza todo tu inventario en automático. Un parta, un mata hays, hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro ? s — camara rotando sobre una pila de facturas de papel con datos mal copia; 2) hyperframes/oscuro ? s — chat flotante con burbujas de diálogo que muestran alertas de montos e; 3) hyperframes/oscuro ? s — notificaciones en pantalla dividida que aprueban cada registro contabl; 4) hyperframes/oscuro ? s — palabras clave flotantes con un contador que se estabiliza con destell; 5) cierre/oscuro ? s — @technologicsjdt, JDT *Technologics*\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": null,
+    "coincide_con_guion": 0.84,
+    "audio": {
+      "duracion_s": 21.12,
+      "palabras_por_min": 109,
+      "pausas": 0,
+      "pausa_mas_larga_s": 0.0,
+      "tono": {
+        "mediana_hz": 208,
+        "variacion_st": 7.02,
+        "rango_st": 21.54
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-17-0315-ia-facturas-sin-errores.caption.txt",
+    "banners/2026-12-17-0315-ia-facturas-sin-errores.json",
+    "banners/2026-12-17-0315-ia-facturas-sin-errores.png",
+    "borradores/2026-12-17-0315-ia-facturas-sin-errores.informe.json",
+    "borradores/2026-12-17-0315-ia-facturas-sin-errores.informe.md",
+    "borradores/2026-12-17-0315-ia-facturas-sin-errores.md",
+    "html/2026-12-17-0315-ia-facturas-sin-errores-hyperframes.html",
+    "videos/2026-12-17-0315-ia-facturas-sin-errores-mezcla.mp3",
+    "videos/2026-12-17-0315-ia-facturas-sin-errores.caption.txt",
+    "videos/2026-12-17-0315-ia-facturas-sin-errores.json",
+    "videos/2026-12-17-0315-ia-facturas-sin-errores.mp3",
+    "videos/2026-12-17-0315-ia-facturas-sin-errores.mp4"
+  ],
+  "propuesta": "mBrG6CzeKTscyilYYs1Q"
+}

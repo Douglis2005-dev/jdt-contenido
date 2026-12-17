@@ -1,0 +1,92 @@
+{
+  "base": "2026-12-17-0315-ia-facturas-sin-errores",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¡Cansado de perder dinero pagando errores en facturas!",
+      "palabras": 8,
+      "textos": [
+        "camara rotando sobre una pila de facturas de papel con datos mal copiados en tinta roja brillante",
+        "Facturas *mal copiadas*"
+      ]
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Primero deja que el sistema lea cada documento con precisión.",
+      "palabras": 10,
+      "textos": [
+        "chat flotante con burbujas de diálogo que muestran alertas de montos erróneos corregidos al instante",
+        "Lectura por *inteligencia*"
+      ]
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Segundo valida el resultado con una rápida revisión humana.",
+      "palabras": 9,
+      "textos": [
+        "notificaciones en pantalla dividida que aprueban cada registro contable sin errores",
+        "Revisión *humana*"
+      ]
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Tercero sincroniza todo tu inventario en automático.",
+      "palabras": 7,
+      "textos": [
+        "palabras clave flotantes con un contador que se estabiliza con destellos dorados",
+        "Cero *errores*"
+      ]
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "JDT *Technologics*"
+      ]
+    }
+  ],
+  "avisos_del_informe": [
+    "No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
+  ],
+  "transcripcion": "Han salido de perder dinero, pagando errores en facturas, primero deja que el sistema le ha quedado comento con precisión. Segundo valida el resultado con una rápida repisión humana. El sero sincroniza todo tu inventario en automático. Un parta, un mata hays, hablemos de tu proyecto.",
+  "coincide_con_guion": 0.84,
+  "audio": {
+    "duracion_s": 21.12,
+    "habla_s": 20.94,
+    "inicio_habla_s": 0.0,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "tono": {
+      "mediana_hz": 208,
+      "variacion_st": 7.02,
+      "rango_st": 21.54
+    },
+    "silencio_total": false,
+    "palabras_por_min": 109
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-17-0315-ia-facturas-sin-errores.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 21.12 s, 109 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 7.02 st, mediana 208 Hz.\n- Lo que se oye coincide 84% con el guion. Transcripcion: «Han salido de perder dinero, pagando errores en facturas, primero deja que el sistema le ha quedado comento con precisión. Segundo valida el resultado con una rápida repisión humana. El sero sincroniza todo tu inventario en automático. Un parta, un mata hays, hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro ? s — camara rotando sobre una pila de facturas de papel con datos mal copia; 2) hyperframes/oscuro ? s — chat flotante con burbujas de diálogo que muestran alertas de montos e; 3) hyperframes/oscuro ? s — notificaciones en pantalla dividida que aprueban cada registro contabl; 4) hyperframes/oscuro ? s — palabras clave flotantes con un contador que se estabiliza con destell; 5) cierre/oscuro ? s — @technologicsjdt, JDT *Technologics*\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
