@@ -35,13 +35,13 @@
     objetivo = elDe(objetivo);
     const r = posicion(objetivo), x = r.x + r.w * .5, y = r.y + r.h * .5;
     const m = nuevo(raiz(), `<svg width="200" height="280" viewBox="0 0 160 224" style="position:absolute;left:0;top:0;z-index:${z};filter:drop-shadow(0 14px 0 rgba(10,14,39,.55))">
-      <g stroke="#0A0E27" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
-      <rect x="56" y="8" width="40" height="120" rx="20" fill="#FFFFFF"/>
-      <ellipse cx="34" cy="138" rx="22" ry="36" fill="#FFFFFF" transform="rotate(-25 34 138)"/>
-      <rect x="30" y="96" width="112" height="100" rx="38" fill="#FFFFFF"/>
-      <path d="M96 112v26M118 112v26" fill="none"/>
-      <rect x="40" y="188" width="92" height="34" rx="10" fill="#FACC15"/></g></svg>`);
-    const tx = x - 94, ty = y - 10;                                    // punta del dedo
+      <g stroke="#0A0E27" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M40 150 C18 138 12 116 22 104 C30 96 42 100 50 112 L58 124" fill="#FFFFFF"/>
+      <rect x="62" y="6" width="30" height="122" rx="15" fill="#FFFFFF"/>
+      <path d="M44 118 C44 102 56 96 62 100 L92 100 C100 96 112 96 118 104 C126 98 138 100 140 112 C148 110 156 118 154 132 L152 168 C150 186 136 196 116 196 L66 196 C48 196 38 182 40 164 Z" fill="#FFFFFF"/>
+      <path d="M94 104 C94 118 96 126 98 132 M118 106 C118 118 120 126 122 132 M140 114 C140 122 141 128 142 134" fill="none"/>
+      <rect x="58" y="192" width="86" height="30" rx="9" fill="#FACC15"/></g></svg>`);
+    const tx = x - 96, ty = y - 8;                                    // punta del dedo
     gsap.set(m, { x: desde[0], y: desde[1], autoAlpha: 0, rotation: -14, transformOrigin: "50% 100%" });
     const toque = t + llegada;
     tl.set(m, { autoAlpha: 1 }, t);
