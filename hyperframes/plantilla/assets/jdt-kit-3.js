@@ -33,16 +33,10 @@
   /* Mano de caricatura (contorno grueso) que llega, toca `objetivo` y se va. Devuelve el segundo del toque. */
   function mano(tl, objetivo, t, { llegada = .6, desde = [900, 2100], z = 40 } = {}) {
     objetivo = elDe(objetivo);
-    const r = posicion(objetivo), x = r.x + r.w * .5, y = r.y + r.h * .5;
-    const m = nuevo(raiz(), `<svg width="200" height="280" viewBox="0 0 160 224" style="position:absolute;left:0;top:0;z-index:${z};filter:drop-shadow(0 14px 0 rgba(10,14,39,.55))">
-      <g stroke="#0A0E27" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
-      <path d="M40 150 C18 138 12 116 22 104 C30 96 42 100 50 112 L58 124" fill="#FFFFFF"/>
-      <rect x="62" y="6" width="30" height="122" rx="15" fill="#FFFFFF"/>
-      <path d="M44 118 C44 102 56 96 62 100 L92 100 C100 96 112 96 118 104 C126 98 138 100 140 112 C148 110 156 118 154 132 L152 168 C150 186 136 196 116 196 L66 196 C48 196 38 182 40 164 Z" fill="#FFFFFF"/>
-      <path d="M94 104 C94 118 96 126 98 132 M118 106 C118 118 120 126 122 132 M140 114 C140 122 141 128 142 134" fill="none"/>
-      <rect x="58" y="192" width="86" height="30" rx="9" fill="#FACC15"/></g></svg>`);
-    const tx = x - 96, ty = y - 8;                                    // punta del dedo
-    gsap.set(m, { x: desde[0], y: desde[1], autoAlpha: 0, rotation: -14, transformOrigin: "50% 100%" });
+    const r = posicion(objetivo), cx0 = /translateX\(-50%\)/.test(objetivo.getAttribute("style") || "") ? r.w / 2 : 0, x = r.x - cx0 + r.w * .5, y = r.y + r.h * .5;
+    const m = nuevo(raiz(), K.CURSOR.mano(240)); m.style.zIndex = z;
+    const tx = x - 87.5, ty = y - 52.5;                                    // punta del dedo
+    gsap.set(m, { x: desde[0], y: desde[1], autoAlpha: 0, rotation: -14, transformOrigin: "87.5px 52.5px" });
     const toque = t + llegada;
     tl.set(m, { autoAlpha: 1 }, t);
     tl.to(m, { x: tx, y: ty + 40, rotation: 0, duration: llegada - .12, ease: "back.out(1.4)" }, t);
