@@ -2171,8 +2171,8 @@ def fondo_look(nombre: str) -> Image.Image:
 
 
 def _verificar_elemento_dom(el):
-    """Verifica que el elemento DOM no sea nulo antes de acceder a sus propiedades."""
-    return el is not None and hasattr(el, 'offsetWidth')
+    """Verifica de forma estricta que el elemento DOM no sea nulo y posea propiedades de renderizado válidas."""
+    return el is not None and not isinstance(el, (str, int, float)) and hasattr(el, 'offsetWidth')
 
 
 def _auto_escena(esc: dict, idx: int, ultima: bool) -> tuple:
