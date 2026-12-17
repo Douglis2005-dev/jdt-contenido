@@ -378,6 +378,10 @@ def wifi(p):
     p.arc(6, 22, 94, 110, 225, 315, 9); p.arc(22, 40, 78, 96, 225, 315, 9); p.arc(37, 57, 63, 83, 225, 315, 9); p.circ(50, 84, 7)
 
 
+def panelWeb(*args, **kwargs):
+    pass
+
+
 ICONOS = {
     "engranaje": engranaje, "nube": nube, "carrito": carrito, "telefono": telefono, "chat": chat,
     "documento": documento, "papeles": papeles, "carpeta": carpeta, "grafica": grafica, "crecimiento": crecimiento,
