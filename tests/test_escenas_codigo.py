@@ -97,3 +97,24 @@ def test_color_fuera_de_la_paleta_se_rechaza():
     assert any("paleta" in e for e in ec.revisar(rojo, "x"))
     bien = "def esc_x(capa, d, esc, t, dur):\n    d.rectangle([0, 0, 100, 100], fill=con_alfa(AMARILLO, 0.5))\n"
     assert ec.revisar(bien, "x") == []
+
+
+def test_limpiar_arregla_lo_mecanico_sin_tocar_lo_creativo():
+    escenas = [{"tipo": "esc_alerta"}, {"tipo": "Pantalla-Final"}, {"tipo": "cubo"}, {"tipo": "cierre"}]
+    codigos = {
+        "esc_alerta": "def esc_alerta(capa, d, esc, t, dur):\n    pass\n",
+        "Pantalla-Final": "def esc_otro_nombre(capa, d, esc, t, dur):\n    pass\n",
+        "cubo": "import math\nfrom PIL import Image, ImageDraw\nimport numpy as np\ndef esc_cubo(capa, d, esc, t, dur):\n    pass\n",
+    }
+    nuevos = ec.limpiar(codigos, escenas)
+    assert [e["tipo"] for e in escenas] == ["alerta", "pantalla_final", "cubo", "cierre"]
+    assert ec.revisar(nuevos["alerta"], "alerta") == []
+    assert ec.revisar(nuevos["pantalla_final"], "pantalla_final") == []
+    assert "import math" not in nuevos["cubo"] and "from PIL" not in nuevos["cubo"]
+    assert "numpy" in nuevos["cubo"] and ec.revisar(nuevos["cubo"], "cubo")      # un import de verdad sigue avisando
+
+
+def test_logo_disponible_en_la_caja():
+    codigo = "def esc_con_logo(capa, d, esc, t, dur):\n    pegar(capa, logo(240), W / 2, H / 2)\n"
+    assert ec.revisar(codigo, "con_logo") == []
+    assert ec.probar(guion({"con_logo": codigo}, [{"tipo": "con_logo", "voz": "a"}, {"tipo": "cierre", "texto": "x", "voz": "b"}]), rv) == []

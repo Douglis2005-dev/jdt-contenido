@@ -78,6 +78,11 @@ def normalizar(p: dict) -> dict:
     import render_video as rv
     p = copy.deepcopy(p)
     escenas = (p.get("guion") or {}).get("escenas") or []
+    # Código del animador: nombres con "esc_" de más, función con otro nombre e "import math"/PIL se arreglan solos.
+    guion_p = p.get("guion") or {}
+    if isinstance(guion_p.get("escenas_codigo"), dict):
+        import escenas_codigo
+        guion_p["escenas_codigo"] = escenas_codigo.limpiar(guion_p["escenas_codigo"], escenas)
     for e in escenas:
         if not isinstance(e, dict):
             continue
@@ -202,6 +207,41 @@ def poner_voz(guion: dict, ruta_json: Path, permitir_elevenlabs: bool) -> dict:
 
 
 # ---------- Principal ----------
+def poner_musica(guion: dict, ruta_json: Path) -> dict | None:
+    """Música de fondo, whoosh en cada cambio de escena e impacto cuando aterriza el logo del cierre (musica.py).
+
+    Los Reels de referencia del dueño (2026-12-16) llevan todos música y efectos pegados a los cortes; la oficina
+    sacaba solo la voz. La mezcla queda en guion["audio_mezcla"] y guion["audio"] sigue siendo la voz sola
+    (la usan la sincronía y la inspección). Si algo falla, el video sale con la voz sola: nunca rompe el render.
+    """
+    if guion.get("sincronia") != "exacta" or not guion.get("audio"):
+        return None
+    try:
+        sys.path.insert(0, str(CARPETA))
+        import render_video
+        voz = CARPETA / guion["audio"]
+        durs = render_video.repartir(guion, voz)
+        inicios, acum = [], 0.0
+        for d in durs:
+            inicios.append(acum)
+            acum += d
+        cortes = ",".join(f"{x:.2f}" for x in inicios[1:])
+        logo = inicios[-1] + 0.45                          # el logo del cierre aterriza ~0,45 s después de entrar
+        ritmo = f"{inicios[1]:.2f},{inicios[-1]:.2f}" if len(inicios) > 2 else None
+        mezcla = voz.with_name(voz.stem + "-mezcla.mp3")
+        args = ["musica.py", "--voz", str(voz.relative_to(CARPETA)), "--salida", str(mezcla.relative_to(CARPETA)),
+                "--cortes", cortes, "--logo", f"{logo:.2f}", "--duracion", f"{acum:.2f}", "--retardo", "0"]
+        if ritmo:
+            args += ["--ritmo", ritmo]
+        correr(*args)
+        guion["audio_mezcla"] = mezcla.relative_to(CARPETA).as_posix()
+        ruta_json.write_text(json.dumps(guion, ensure_ascii=False, indent=2), encoding="utf-8")
+        return {"mezcla": guion["audio_mezcla"], "cortes": len(inicios) - 1}
+    except Exception as err:                               # noqa: BLE001 - sin música, pero con video
+        print(f"AVISO: no pude mezclar la música ({err}); el video sale con la voz sola.", file=sys.stderr)
+        return None
+
+
 def renderizar(p: dict, permitir_elevenlabs: bool = True, registrar_estado: bool = True) -> dict:
     p = normalizar(p)
     validar(p)
@@ -220,6 +260,10 @@ def renderizar(p: dict, permitir_elevenlabs: bool = True, registrar_estado: bool
 
     # 2) Voz
     voz = poner_voz(guion, ruta_guion, permitir_elevenlabs)
+    guion = json.loads(ruta_guion.read_text(encoding="utf-8"))   # trae audio y duraciones que dejó la voz
+    musica = poner_musica(guion, ruta_guion)
+    if musica:
+        voz["musica"] = musica
 
     # 3) Video
     r = correr("render_video.py", str(ruta_guion.relative_to(CARPETA)))

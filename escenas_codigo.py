@@ -122,6 +122,61 @@ def _ejecutar_con_tope(fn: Callable, *args):
         signal.signal(signal.SIGALRM, previo)
 
 
+def _logo_jdt(rv) -> Callable:
+    """logo(lado) -> sprite RGBA del logo de JDT TECHNOLOGICS (cuadrado redondeado), para usarlo en cualquier escena."""
+    cache: dict = {}
+
+    def logo(lado=300):
+        lado = max(16, min(1200, int(lado)))
+        if "base" not in cache:
+            cache["base"] = rv._logo()
+        base = cache["base"]
+        if base is None:                                  # sin recursos/logo.jpeg: un sello amarillo con "jdt"
+            img = rv.Image.new("RGBA", (lado, lado), (0, 0, 0, 0))
+            g = rv.ImageDraw.Draw(img)
+            g.rounded_rectangle([0, 0, lado - 1, lado - 1], radius=lado * 0.15, fill=rv.FONDO, outline=rv.AMARILLO, width=max(2, lado // 30))
+            g.text((lado / 2, lado / 2), "jdt", font=rv.fuente(int(lado * 0.4)), fill=rv.BLANCO, anchor="mm")
+            return img
+        if lado not in cache:
+            cache[lado] = base.resize((lado, lado), rv.Image.LANCZOS)
+        return cache[lado]
+    return logo
+
+
+IMPORTS_INOFENSIVOS = re.compile(
+    r"^[ \t]*(import[ \t]+math|from[ \t]+math[ \t]+import[ \t]+[\w \t,*()]+|import[ \t]+PIL(\.\w+)?|from[ \t]+PIL(\.\w+)?[ \t]+import[ \t]+[\w \t,*()]+)[ \t]*(#.*)?$",
+    re.MULTILINE)
+
+
+def limpiar(codigos: dict, escenas: list) -> dict:
+    """Arregla lo mecanico del codigo del animador sin tocar lo creativo (pedido del dueno, 2026-12-16):
+      - nombre con "esc_" de mas («esc_alerta» -> «alerta») o con mayusculas/guiones;
+      - funcion principal con otro nombre (si hay una sola def esc_..., se renombra);
+      - import de math o de PIL (ya vienen en la caja): se quitan esas lineas.
+    Cambia los "tipo" de las escenas que usaban el nombre viejo. Devuelve el nuevo {nombre: codigo}."""
+    nuevos, cambios = {}, {}
+    for nombre, codigo in (codigos or {}).items():
+        limpio = re.sub(r"[^a-z0-9_]+", "_", str(nombre).strip().lower()).strip("_")
+        while limpio.startswith("esc_"):
+            limpio = limpio[4:]
+        if not re.match(r"^[a-z]", limpio):
+            limpio = "e_" + limpio
+        limpio = limpio[:41] or "escena"
+        codigo = IMPORTS_INOFENSIVOS.sub("", str(codigo)) if isinstance(codigo, str) else codigo
+        if isinstance(codigo, str) and not re.search(rf"^def\s+esc_{limpio}\s*\(", codigo, re.MULTILINE):
+            principales = re.findall(r"^def\s+(esc_\w+)\s*\(", codigo, re.MULTILINE)
+            if len(principales) == 1:
+                codigo = re.sub(rf"^def\s+{principales[0]}\s*\(", f"def esc_{limpio}(", codigo, count=1, flags=re.MULTILINE)
+        nuevos[limpio] = codigo
+        cambios[str(nombre)] = limpio
+    for e in escenas or []:
+        if isinstance(e, dict) and str(e.get("tipo")) in cambios:
+            e["tipo"] = cambios[str(e["tipo"])]
+        elif isinstance(e, dict) and isinstance(e.get("tipo"), str) and e["tipo"].startswith("esc_") and e["tipo"][4:] in nuevos:
+            e["tipo"] = e["tipo"][4:]
+    return nuevos
+
+
 def _globales(rv) -> dict:
     """Lo unico que ve el codigo de una escena."""
     Image, ImageDraw, ImageFilter = rv.Image, rv.ImageDraw, rv.ImageFilter
@@ -140,6 +195,7 @@ def _globales(rv) -> dict:
         "ImageDraw": types.SimpleNamespace(Draw=ImageDraw.Draw),
         "ImageFilter": types.SimpleNamespace(GaussianBlur=ImageFilter.GaussianBlur, BoxBlur=ImageFilter.BoxBlur),
         "icono": rv._ic,
+        "logo": _logo_jdt(rv),
     }
     for n in ("W", "H", "FPS", "PALETA", "AMARILLO", "BLANCO", "GRIS", "GRIS_OSC", "DORADO", "AZUL", "BORDE", "FONDO", "SUPERFICIE",
               "suave", "rebote", "fuente", "ajustar", "sprite_texto", "pegar", "partir", "componer", "dibujar_titular", "texto_en_caja",

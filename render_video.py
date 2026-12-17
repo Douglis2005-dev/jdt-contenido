@@ -44,7 +44,7 @@ azul (azul marino claro), superficie, borde, fondo. Cualquier otro color da erro
 VARIEDAD: el script se detiene si una escena libre repite casi los mismos elementos de otra del
 mismo guion o de los 4 guiones anteriores de la carpeta (hay que disenarla distinta).
 
-ESCENAS DE CODIGO (oficina de agentes, sin plantillas): el guion puede traer "escenas_codigo": {"nombre": "def esc_nombre(capa, d, esc, t, dur): ..."}
+ESCENAS DE CODIGO (oficina de agentes, sin plantillas; tienen ademas logo(lado) con el logo de JDT): el guion puede traer "escenas_codigo": {"nombre": "def esc_nombre(capa, d, esc, t, dur): ..."}
 y escenas {"tipo": "nombre", "voz": ...} que las usan. Las escribe el agente animador para ESA pieza y se ejecutan en una caja
 restringida (ver escenas_codigo.py); no se agregan al motor ni quedan como plantillas.
 
@@ -2078,6 +2078,10 @@ def revisar_repeticion(guion: dict, ruta: Path) -> None:
         # compararla con los videos anteriores siempre la rechazaba por "ser igual" a si misma.
         return
     escenas = guion["escenas"]
+    if guion.get("escenas_codigo"):
+        # Las escenas de codigo las escribe el animador para ESTA pieza: ya son unicas. La regla de variedad era
+        # para las plantillas; aplicada aqui solo frenaba la libertad creativa (pedido del dueno, 2026-12-16).
+        return
     libres = [(i, _firma(e)) for i, e in enumerate(escenas, 1) if e.get("tipo") == "libre"]
     for n, (i, fa) in enumerate(libres):
         for k, fb in libres[n + 1:]:
@@ -2337,7 +2341,11 @@ def main() -> None:
     salida.parent.mkdir(parents=True, exist_ok=True)
     cmd = [imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
-    if audio:
+    mezcla = resolver(guion["audio_mezcla"]) if audio and guion.get("audio_mezcla") else None
+    if mezcla and mezcla.exists():
+        # Voz + musica + efectos (musica.py, ver oficina_render.poner_musica): ya viene sincronizada, sin retardo.
+        cmd += ["-i", str(mezcla), "-af", "apad", "-c:a", "aac", "-b:a", "192k"]
+    elif audio:
         retardo = 0 if guion.get("sincronia") == "exacta" else 300
         cmd += ["-i", str(audio), "-af", f"adelay={retardo}|{retardo},apad", "-c:a", "aac", "-b:a", "192k"]
     cmd += ["-c:v", "libx264", "-preset", "medium", "-crf", "23", "-maxrate", "2600k", "-bufsize", "5200k", "-pix_fmt", "yuv420p",
