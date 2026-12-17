@@ -1,0 +1,54 @@
+{
+  "concepto": "Resolver el fallo de pantallas planas con diseño dinámico en capas",
+  "escenas": [
+    {
+      "escena": "Un teléfono inclinado hacia la derecha muestra una alarma roja intermitente. La alarma gira tres grados al ritmo del audio mientras tres tarjetas de datos caen al fondo con efecto de gravedad.",
+      "texto": "¡Falla crítica de datos!",
+      "tipo": "panel_proceso",
+      "voz": "Tu aplicación móvil pierde clientes por fallos graves.",
+      "duracion": 3.7
+    },
+    {
+      "escena": "Un panel deslizante en diagonal cruza la pantalla de izquierda a derecha. Limpia el caos anterior y despliega cuatro barras de proceso blancas que crecen de manera secuencial.",
+      "texto": "Proceso interno ordenado",
+      "tipo": "linea_escudo",
+      "voz": "Revisa todos los procesos de tu negocio.",
+      "duracion": 2.774
+    },
+    {
+      "escena": "Un cubo flotante en perspectiva isométrica rota sobre su propio eje. El cubo revela una interfaz limpia de color azul brillante sin elementos sobrepuestos.",
+      "texto": "Desarrollo seguro",
+      "tipo": "alerta_movil",
+      "voz": "Un desarrollo a medida elimina cualquier riesgo digital.",
+      "duracion": 3.576
+    },
+    {
+      "escena": "Una línea divisoria vertical se desplaza con velocidad desde el centro hacia el borde izquierdo. Deja ver un panel verde con un icono de escudo grande y estático.",
+      "texto": "Sistema blindado",
+      "tipo": "cubo_interactivo",
+      "voz": "Protege tu empresa con un sistema totalmente blindado.",
+      "duracion": 3.572
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "duracion": 3.2
+    }
+  ],
+  "escenas_codigo": {
+    "alerta_movil": "def esc_alerta_movil(capa, d, esc, t, dur):\n    w, h = capa.size\n    d.rectangle([0, 0, w, h], fill=FONDO)\n    # teléfono inclinado a la derecha\n    phone = icono(\"telefono\", 320, BLANCO)\n    tilt = 12 + rebote((t - 0.1) / 0.6) * 4\n    pegar(capa, phone, w/2, h/2, giro=tilt, escala=1.0, alfa=suave(t/0.5))\n    # alarma roja intermitente girando ligeramente\n    alarm_alpha = 0.5 + 0.5 * math.sin(2 * math.pi * t * 3)\n    alarm = icono(\"alerta\", 140, con_alfa(AMARILLO, alarm_alpha))\n    rot = rebote((t - 0.2) / 0.5) * 3\n    pegar(capa, alarm, w/2, h/2 - 220, giro=rot, escala=1.0, alfa=1.0)\n    # tres tarjetas de datos caen con gravedad\n    for i in range(3):\n        delay = i * 0.25\n        prog = max(0, min(1, (t - delay) / 0.9))\n        start_y = -200\n        end_y = h/2 + 120 + i * 130\n        y = start_y + (end_y - start_y) * prog ** 0.6\n        card = sprite_texto(f\"Dato {i+1}\", 260, 44, lineas_max=1, color=BLANCO)\n        x = w/2 - 200 + i * 200\n        opacity = suave(prog)\n        pegar(capa, card, x, y, escala=1.0, alfa=opacity)\n    # texto principal\n    txt = sprite_texto(esc.get(\"texto\"), w - 120, 60, color=BLANCO)\n    pegar(capa, txt, w/2, h - 300, escala=1.0, alfa=suave(t/0.6))",
+    "cubo_interactivo": "def esc_cubo_interactivo(capa, d, esc, t, dur):\n    w, h = capa.size\n    d.rectangle([0, 0, w, h], fill=FONDO)\n    # cubo isométrico girando\n    size = 260\n    cx, cy = w/2, h/2 - 120\n    angle = rebote(t / 2.0) * 360\n    rad = math.radians(angle)\n    cos_a, sin_a = math.cos(rad), math.sin(rad)\n    pts = []\n    for vx, vy in [(-1, -1), (1, -1), (1, 1), (-1, 1)]:\n        x = cx + (vx * size/2) * cos_a - (vy * size/2) * sin_a\n        y = cy + (vx * size/2) * sin_a + (vy * size/2) * cos_a\n        pts.append((x, y))\n    d.polygon(pts, outline=con_alfa(AZUL, 0.7), fill=con_alfa(AZUL, 0.2))\n    # revelación de interfaz limpia\n    emerge = max(0, min(1, (t - 1.0) / 0.6))\n    iface = sprite_texto(\"Interfaz limpia\", 340, 52, color=AZUL)\n    pegar(capa, iface, cx, cy + 180, escala=emerge, alfa=suave(emerge))\n    # texto de escena\n    txt = sprite_texto(esc.get(\"texto\"), w - 140, 58, color=BLANCO)\n    pegar(capa, txt, w/2, h - 250, escala=1.0, alfa=suave(t/0.7))",
+    "linea_escudo": "def esc_linea_escudo(capa, d, esc, t, dur):\n    w, h = capa.size\n    d.rectangle([0, 0, w, h], fill=FONDO)\n    prog = max(0, min(1, (t - 0.2) / 0.7))\n    # línea que se desplaza diagonalmente\n    line_x = w * (1 - prog)\n    line_y = h * prog\n    d.line([line_x, 0, w, line_y], fill=con_alfa(BLANCO, 0.8), width=10)\n    # panel que aparece después de la línea\n    if prog > 0.4:\n        p = suave((prog - 0.4) / 0.6)\n        panel_w = w * 0.6\n        panel_h = h * 0.4\n        panel_x = w * 0.2\n        panel_y = h * 0.3\n        d.rectangle([panel_x, panel_y, panel_x + panel_w, panel_y + panel_h], fill=con_alfa(GRIS_OSC, p))\n        # icono escudo estático\n        escudo = icono(\"escudo\", 200, con_alfa(BLANCO, p))\n        pegar(capa, escudo, panel_x + panel_w/2, panel_y + panel_h/2, escala=1.0, alfa=p)\n        # texto descriptivo\n        txt = sprite_texto(esc.get(\"texto\"), panel_w - 40, 48, color=BLANCO)\n        pegar(capa, txt, panel_x + panel_w/2, panel_y + panel_h - 80, escala=1.0, alfa=p)",
+    "panel_proceso": "def esc_panel_proceso(capa, d, esc, t, dur):\n    w, h = capa.size\n    d.rectangle([0, 0, w, h], fill=FONDO)\n    prog = max(0, min(1, (t - 0.1) / 0.8))\n    # tarjeta de datos que cae con gravedad suave\n    start_y = -250\n    end_y = h/2 - 100\n    y = start_y + (end_y - start_y) * suave(prog)\n    tarjeta = Image.new('RGBA', (w - 200, 220), con_alfa(GRIS, 0.3))\n    tx = 100\n    ty = y\n    pegar(capa, tarjeta, tx, ty, escala=1.0, alfa=suave(prog))\n    # tres iconos de alarma rojo intermitente sobre el teléfono\n    for i in range(3):\n        delay = i * 0.2\n        p = max(0, min(1, (t - delay) / 0.6))\n        ang = rebote(p) * 3\n        alarm = icono(\"alerta\", 120, con_alfa(AMARILLO, 0.5 + 0.5 * math.sin(2 * math.pi * (t * 2 + i))))\n        px = w/2 + (i - 1) * 130\n        py = ty - 150\n        pegar(capa, alarm, px, py, giro=ang, escala=1.0, alfa=suave(p))\n    # teléfono inclinado\n    phone = icono(\"telefono\", 300, BLANCO)\n    tilt = -12 + rebote((t - 0.2) / 0.6) * 3\n    pegar(capa, phone, w/2, h/2 + 100, giro=tilt, escala=1.0, alfa=suave(t/0.5))\n    # texto principal\n    txt = sprite_texto(esc.get(\"texto\"), w - 160, 64, color=BLANCO)\n    pegar(capa, txt, w/2, ty - 80, escala=1.0, alfa=suave(prog))"
+  },
+  "formato": "comparativa de caos y orden",
+  "produccion": "look oscuro con acentos de luz azul y vibración de cámara en el punto crítico",
+  "salida": "videos/2026-12-16-2217-riesgo-apps-moviles.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-16-2217-riesgo-apps-moviles.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

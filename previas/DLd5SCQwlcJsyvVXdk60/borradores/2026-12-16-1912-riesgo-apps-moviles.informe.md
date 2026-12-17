@@ -1,5 +1,0 @@
-INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
-- Voz: 16.87 s, 144 palabras/min, 1 pausas (la mayor 0.38 s), tono variacion 2.93 st, mediana 195 Hz.
-- Lo que se oye coincide 86% con el guion. Transcripcion: «Pu aplicación movil pierde clientes por fallos graves, rediza todos los procesos de tu negocio, un desarrollo a medida elimina cualquier ríezco digital, proteger tu empresa con un sistema totalmente blindado, hablemos de tu proyecto o y mismo.»
-- Escenas: 1) panel_proceso/oscuro 3.78 s — Un teléfono inclinado hacia la derecha muestra una alarma roja intermi; 2) linea_escudo/oscuro 2.77 s — Un panel deslizante en diagonal cruza la pantalla de izquierda a derec; 3) alerta_movil/oscuro 3.57 s — Un cubo flotante en perspectiva isométrica rota sobre su propio eje. E; 4) cubo_interactivo/oscuro 3.51 s — Una línea divisoria vertical se desplaza con velocidad desde el centro; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto
-- Sin alertas: las medidas estan dentro de lo comodo.

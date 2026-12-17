@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
+- Voz: 17.07 s, 143 palabras/min, 2 pausas (la mayor 0.44 s), tono variacion 2.97 st, mediana 198 Hz.
+- Lo que se oye coincide 81% con el guion. Transcripcion: «Puámpicación móvil pierde clientes por fallos graves, se visa todos los procesos de tu negocio, un desarrollo a medida elimina cualquier riesgo digital, proteger tu empresa con un sistema totalmente blindado, ablemos de tu proyecto o inismo.»
+- Escenas: 1) panel_proceso/oscuro 3.75 s — Un teléfono inclinado hacia la derecha muestra una alarma roja intermi; 2) linea_escudo/oscuro 2.82 s — Un panel deslizante en diagonal cruza la pantalla de izquierda a derec; 3) alerta_movil/oscuro 3.63 s — Un cubo flotante en perspectiva isométrica rota sobre su propio eje. E; 4) cubo_interactivo/oscuro 3.62 s — Una línea divisoria vertical se desplaza con velocidad desde el centro; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.

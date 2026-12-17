@@ -1,46 +1,46 @@
 {
-  "base": "2026-12-16-1912-riesgo-apps-moviles",
-  "video": "videos/2026-12-16-1912-riesgo-apps-moviles.mp4",
-  "guion": "videos/2026-12-16-1912-riesgo-apps-moviles.json",
-  "banner": "banners/2026-12-16-1912-riesgo-apps-moviles.png",
-  "audio": "videos/2026-12-16-1912-riesgo-apps-moviles.wav",
+  "base": "2026-12-16-2217-riesgo-apps-moviles",
+  "video": "videos/2026-12-16-2217-riesgo-apps-moviles.mp4",
+  "guion": "videos/2026-12-16-2217-riesgo-apps-moviles.json",
+  "banner": "banners/2026-12-16-2217-riesgo-apps-moviles.png",
+  "audio": "videos/2026-12-16-2217-riesgo-apps-moviles.wav",
   "voz": {
     "motor": "local",
     "voz": "voz local de respaldo"
   },
   "motor_banner": "html",
-  "estilo_banner": "terminal-ui",
-  "duracion_s": 16.87,
+  "estilo_banner": "amarillo-total",
+  "duracion_s": 17.07,
   "informe": {
-    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 16.87 s, 144 palabras/min, 1 pausas (la mayor 0.38 s), tono variacion 2.93 st, mediana 195 Hz.\n- Lo que se oye coincide 86% con el guion. Transcripcion: «Pu aplicación movil pierde clientes por fallos graves, rediza todos los procesos de tu negocio, un desarrollo a medida elimina cualquier ríezco digital, proteger tu empresa con un sistema totalmente blindado, hablemos de tu proyecto o y mismo.»\n- Escenas: 1) panel_proceso/oscuro 3.78 s — Un teléfono inclinado hacia la derecha muestra una alarma roja intermi; 2) linea_escudo/oscuro 2.77 s — Un panel deslizante en diagonal cruza la pantalla de izquierda a derec; 3) alerta_movil/oscuro 3.57 s — Un cubo flotante en perspectiva isométrica rota sobre su propio eje. E; 4) cubo_interactivo/oscuro 3.51 s — Una línea divisoria vertical se desplaza con velocidad desde el centro; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 17.07 s, 143 palabras/min, 2 pausas (la mayor 0.44 s), tono variacion 2.97 st, mediana 198 Hz.\n- Lo que se oye coincide 81% con el guion. Transcripcion: «Puámpicación móvil pierde clientes por fallos graves, se visa todos los procesos de tu negocio, un desarrollo a medida elimina cualquier riesgo digital, proteger tu empresa con un sistema totalmente blindado, ablemos de tu proyecto o inismo.»\n- Escenas: 1) panel_proceso/oscuro 3.75 s — Un teléfono inclinado hacia la derecha muestra una alarma roja intermi; 2) linea_escudo/oscuro 2.82 s — Un panel deslizante en diagonal cruza la pantalla de izquierda a derec; 3) alerta_movil/oscuro 3.63 s — Un cubo flotante en perspectiva isométrica rota sobre su propio eje. E; 4) cubo_interactivo/oscuro 3.62 s — Una línea divisoria vertical se desplaza con velocidad desde el centro; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
     "graves": [],
     "avisos": [],
-    "hoja": "borradores/2026-12-16-1912-riesgo-apps-moviles.hoja.jpg",
-    "coincide_con_guion": 0.86,
+    "hoja": "borradores/2026-12-16-2217-riesgo-apps-moviles.hoja.jpg",
+    "coincide_con_guion": 0.81,
     "audio": {
-      "duracion_s": 16.87,
-      "palabras_por_min": 144,
-      "pausas": 1,
-      "pausa_mas_larga_s": 0.38,
+      "duracion_s": 17.07,
+      "palabras_por_min": 143,
+      "pausas": 2,
+      "pausa_mas_larga_s": 0.44,
       "tono": {
-        "mediana_hz": 195,
-        "variacion_st": 2.93,
-        "rango_st": 7.66
+        "mediana_hz": 198,
+        "variacion_st": 2.97,
+        "rango_st": 7.87
       }
     }
   },
   "archivos": [
-    "banners/2026-12-16-1912-riesgo-apps-moviles.caption.txt",
-    "banners/2026-12-16-1912-riesgo-apps-moviles.json",
-    "banners/2026-12-16-1912-riesgo-apps-moviles.png",
-    "borradores/2026-12-16-1912-riesgo-apps-moviles.hoja.jpg",
-    "borradores/2026-12-16-1912-riesgo-apps-moviles.informe.json",
-    "borradores/2026-12-16-1912-riesgo-apps-moviles.informe.md",
-    "borradores/2026-12-16-1912-riesgo-apps-moviles.md",
-    "videos/2026-12-16-1912-riesgo-apps-moviles.caption.txt",
-    "videos/2026-12-16-1912-riesgo-apps-moviles.json",
-    "videos/2026-12-16-1912-riesgo-apps-moviles.mp4",
-    "videos/2026-12-16-1912-riesgo-apps-moviles.wav"
+    "banners/2026-12-16-2217-riesgo-apps-moviles.caption.txt",
+    "banners/2026-12-16-2217-riesgo-apps-moviles.json",
+    "banners/2026-12-16-2217-riesgo-apps-moviles.png",
+    "borradores/2026-12-16-2217-riesgo-apps-moviles.hoja.jpg",
+    "borradores/2026-12-16-2217-riesgo-apps-moviles.informe.json",
+    "borradores/2026-12-16-2217-riesgo-apps-moviles.informe.md",
+    "borradores/2026-12-16-2217-riesgo-apps-moviles.md",
+    "videos/2026-12-16-2217-riesgo-apps-moviles.caption.txt",
+    "videos/2026-12-16-2217-riesgo-apps-moviles.json",
+    "videos/2026-12-16-2217-riesgo-apps-moviles.mp4",
+    "videos/2026-12-16-2217-riesgo-apps-moviles.wav"
   ],
   "propuesta": "DLd5SCQwlcJsyvVXdk60"
 }

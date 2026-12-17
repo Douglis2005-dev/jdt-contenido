@@ -1,5 +1,5 @@
 {
-  "base": "2026-12-16-1912-riesgo-apps-moviles",
+  "base": "2026-12-16-2217-riesgo-apps-moviles",
   "escenas": [
     {
       "n": 1,
@@ -12,7 +12,7 @@
         "Un teléfono inclinado hacia la derecha muestra una alarma roja intermitente. La alarma gira tres grados al ritmo del audio mientras tres tarjetas de datos caen al fondo con efecto de gravedad.",
         "¡Falla crítica de datos!"
       ],
-      "dur_s": 3.78
+      "dur_s": 3.75
     },
     {
       "n": 2,
@@ -25,7 +25,7 @@
         "Un panel deslizante en diagonal cruza la pantalla de izquierda a derecha. Limpia el caos anterior y despliega cuatro barras de proceso blancas que crecen de manera secuencial.",
         "Proceso interno ordenado"
       ],
-      "dur_s": 2.77
+      "dur_s": 2.82
     },
     {
       "n": 3,
@@ -38,7 +38,7 @@
         "Un cubo flotante en perspectiva isométrica rota sobre su propio eje. El cubo revela una interfaz limpia de color azul brillante sin elementos sobrepuestos.",
         "Desarrollo seguro"
       ],
-      "dur_s": 3.57
+      "dur_s": 3.63
     },
     {
       "n": 4,
@@ -51,7 +51,7 @@
         "Una línea divisoria vertical se desplaza con velocidad desde el centro hacia el borde izquierdo. Deja ver un panel verde con un icono de escudo grande y estático.",
         "Sistema blindado"
       ],
-      "dur_s": 3.51
+      "dur_s": 3.62
     },
     {
       "n": 5,
@@ -68,29 +68,29 @@
     }
   ],
   "avisos_del_informe": [],
-  "hoja": "borradores/2026-12-16-1912-riesgo-apps-moviles.hoja.jpg",
-  "transcripcion": "Pu aplicación movil pierde clientes por fallos graves, rediza todos los procesos de tu negocio, un desarrollo a medida elimina cualquier ríezco digital, proteger tu empresa con un sistema totalmente blindado, hablemos de tu proyecto o y mismo.",
-  "coincide_con_guion": 0.86,
+  "hoja": "borradores/2026-12-16-2217-riesgo-apps-moviles.hoja.jpg",
+  "transcripcion": "Puámpicación móvil pierde clientes por fallos graves, se visa todos los procesos de tu negocio, un desarrollo a medida elimina cualquier riesgo digital, proteger tu empresa con un sistema totalmente blindado, ablemos de tu proyecto o inismo.",
+  "coincide_con_guion": 0.81,
   "audio": {
-    "duracion_s": 16.87,
-    "habla_s": 15.4,
-    "inicio_habla_s": 0.16,
-    "pausas": 1,
-    "pausa_mas_larga_s": 0.38,
+    "duracion_s": 17.07,
+    "habla_s": 15.56,
+    "inicio_habla_s": 0.14,
+    "pausas": 2,
+    "pausa_mas_larga_s": 0.44,
     "tono": {
-      "mediana_hz": 195,
-      "variacion_st": 2.93,
-      "rango_st": 7.66
+      "mediana_hz": 198,
+      "variacion_st": 2.97,
+      "rango_st": 7.87
     },
     "silencio_total": false,
-    "palabras_por_min": 144
+    "palabras_por_min": 143
   },
   "graves": [],
   "avisos": [],
   "banner": {
-    "archivo": "banners/2026-12-16-1912-riesgo-apps-moviles.png",
+    "archivo": "banners/2026-12-16-2217-riesgo-apps-moviles.png",
     "ancho": 1080,
     "alto": 1350
   },
-  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 16.87 s, 144 palabras/min, 1 pausas (la mayor 0.38 s), tono variacion 2.93 st, mediana 195 Hz.\n- Lo que se oye coincide 86% con el guion. Transcripcion: «Pu aplicación movil pierde clientes por fallos graves, rediza todos los procesos de tu negocio, un desarrollo a medida elimina cualquier ríezco digital, proteger tu empresa con un sistema totalmente blindado, hablemos de tu proyecto o y mismo.»\n- Escenas: 1) panel_proceso/oscuro 3.78 s — Un teléfono inclinado hacia la derecha muestra una alarma roja intermi; 2) linea_escudo/oscuro 2.77 s — Un panel deslizante en diagonal cruza la pantalla de izquierda a derec; 3) alerta_movil/oscuro 3.57 s — Un cubo flotante en perspectiva isométrica rota sobre su propio eje. E; 4) cubo_interactivo/oscuro 3.51 s — Una línea divisoria vertical se desplaza con velocidad desde el centro; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 17.07 s, 143 palabras/min, 2 pausas (la mayor 0.44 s), tono variacion 2.97 st, mediana 198 Hz.\n- Lo que se oye coincide 81% con el guion. Transcripcion: «Puámpicación móvil pierde clientes por fallos graves, se visa todos los procesos de tu negocio, un desarrollo a medida elimina cualquier riesgo digital, proteger tu empresa con un sistema totalmente blindado, ablemos de tu proyecto o inismo.»\n- Escenas: 1) panel_proceso/oscuro 3.75 s — Un teléfono inclinado hacia la derecha muestra una alarma roja intermi; 2) linea_escudo/oscuro 2.82 s — Un panel deslizante en diagonal cruza la pantalla de izquierda a derec; 3) alerta_movil/oscuro 3.63 s — Un cubo flotante en perspectiva isométrica rota sobre su propio eje. E; 4) cubo_interactivo/oscuro 3.62 s — Una línea divisoria vertical se desplaza con velocidad desde el centro; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
 }
