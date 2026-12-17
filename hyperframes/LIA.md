@@ -1,0 +1,39 @@
+# Motor 3 · HyperFrames + GSAP (lo que escribe Lia)
+
+Lia manda en el guion de la propuesta, junto a `escenas`, un campo `"hyperframes"` con **un documento HTML completo**.
+`hyperframes_render.py` lo revisa, le pone tiempos, audio, marca y cierre, y lo renderiza con HyperFrames.
+Ejemplo completo y probado: `hyperframes/ejemplo-lia.html` (guion "cobros en cuaderno").
+
+## Contrato
+1. Documento completo: `<!doctype html><html lang="es"><head><style>…</style></head><body>…</body></html>`.
+2. Un elemento raíz `<div id="root" data-composition-id="main">` (1080 x 1920). Sin `data-start` ni `data-duration`.
+3. Un contenedor por escena del guion **menos el cierre**, marcado `data-escena="1"`, `"2"`, …
+   El sistema le pone `class="clip"`, `data-start` y `data-duration` con lo que dura cada frase de la voz.
+4. Una línea de tiempo GSAP en pausa, registrada:
+   `const tl = gsap.timeline({ paused: true }); … window.__timelines["main"] = tl;`
+5. Tiempos: usa `JDT.escenas[i].inicio` y `JDT.escenas[i].duracion` (i desde 0), `JDT.cierre.inicio` y `JDT.duracion`.
+   Ejemplo: `tl.from("#titulo", { y: 80, duration: .5 }, JDT.escenas[1].inicio + .2)`.
+   Todo debe terminar antes de `inicio + duracion - .3` de su escena.
+
+## Ya viene cargado (no lo cargues tú)
+GSAP 3.15 y los plugins SplitText, DrawSVGPlugin, MorphSVGPlugin, MotionPathPlugin, Physics2DPlugin, TextPlugin,
+ScrambleTextPlugin, CustomEase, CustomWiggle, CustomBounce y Flip (ya registrados); la fuente Montserrat (700–900 y 400);
+`assets/logo.jpeg` (logo de JDT); la marca "JDT TECHNOLOGICS" arriba a la izquierda; la voz + música; y el **cierre fijo**
+(logo, "Hablemos de tu proyecto", @technologicsjdt) en la última escena.
+
+## Prohibido (la revisión lo rechaza)
+- Red: `http://`, `https://`, `//…`, `fetch`, `XMLHttpRequest`, `WebSocket`, `<iframe>`, `<link>`, `<script src>`, `import()`.
+- Azar y relojes: `Math.random`, `Date`, `performance.now`, `setTimeout`, `setInterval`, `requestAnimationFrame`, `repeat: -1`.
+  Para "aleatorio" usa una semilla: `const rnd = s => { const x = Math.sin(s * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };`
+- `<audio>` / `<video>`, `eval`, `localStorage`, imágenes fuera de `assets/`.
+- Colores fuera de la marca: solo azul marino (#0A0E27, #0D1230, #131A3A, #2A3460), amarillo/dorado (#FACC15, #EAB308),
+  blanco y grises azulados (#94A3B8). Se revisa en el código y en el video ya renderizado.
+
+## Trucos que funcionan
+- Canvas de fondo animado: un tween "reloj" `tl.to({t:0}, { t: JDT.duracion, duration: JDT.duracion, ease: "none", onUpdate })`
+  que redibuja el canvas con el tiempo; HyperFrames lo respeta al buscar cada cuadro.
+- `SplitText.create(el, { type: "lines,chars", mask: "lines" })` para revelar titulares; `drawSVG` para trazos y checks;
+  `morphSVG` para transformar una forma en otra entre escenas (un elemento fuera de los `data-escena`, controlado con autoAlpha);
+  `motionPath` para cursores; `physics2D` con valores por función `(i) => …` (nunca `"random(...)"`).
+- Elementos persistentes (fondos, puentes entre escenas): déjalos fuera de los `data-escena` y anímalos con `autoAlpha`.
+- `immediateRender: false` en un `fromTo` que empieza tarde y toca algo ya visible (si no, se aplica desde el segundo 0).

@@ -1,0 +1,64 @@
+<!doctype html>
+<!-- Cierre de marca de JDT TECHNOLOGICS para los Reels HyperFrames (motor 3).
+     Es FIJO: hyperframes_render.py lo monta solo en la última escena; Lia no lo escribe.
+     Variables: texto (las *palabras entre asteriscos* van en amarillo), subtexto (la pastilla) y pie. -->
+<html lang="es" data-composition-variables='[
+  {"id":"texto","type":"string","label":"Titular","default":"Hablemos de tu *proyecto*"},
+  {"id":"subtexto","type":"string","label":"Pastilla","default":"@technologicsjdt"},
+  {"id":"pie","type":"string","label":"Pie","default":"Te respondemos en menos de 24 horas"}
+]'>
+<head>
+<meta charset="UTF-8" />
+<script src="../assets/gsap.min.js"></script>
+<script src="../assets/SplitText.min.js"></script>
+<style>
+  @font-face { font-family: "Montserrat"; src: url("../assets/Montserrat-Bold.ttf"); font-weight: 700 900; }
+  @font-face { font-family: "Montserrat"; src: url("../assets/Montserrat-Regular.ttf"); font-weight: 400; }
+  #root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:"Montserrat", sans-serif; color:#fff; }
+  #c-velo { position:absolute; inset:0; background:radial-gradient(circle at 50% 40%, #131A3A 0, #0A0E27 70%); }
+  #c-rayos { position:absolute; left:-460px; top:-290px; width:2000px; height:2000px; border-radius:50%;
+             background:repeating-conic-gradient(from 0deg, rgba(250,204,21,.16) 0deg 6deg, rgba(250,204,21,0) 6deg 18deg);
+             -webkit-mask:radial-gradient(circle, #000 0, #000 18%, transparent 55%); mask:radial-gradient(circle, #000 0, #000 18%, transparent 55%); }
+  #c-logo { position:absolute; left:300px; top:470px; width:480px; height:480px; border-radius:100px; overflow:hidden;
+            box-shadow:0 0 120px rgba(250,204,21,.55), 0 40px 90px rgba(0,0,0,.6); }
+  #c-logo img { width:100%; height:100%; display:block; }
+  #c-brillo { position:absolute; inset:0; background:linear-gradient(105deg, transparent 30%, rgba(255,255,255,.75) 48%, transparent 66%); }
+  #c-texto { position:absolute; left:60px; right:60px; top:1010px; text-align:center; font-weight:900; font-size:118px; line-height:1.05; letter-spacing:-.035em; }
+  #c-texto .clave { color:#FACC15; }
+  #c-cta { position:absolute; left:0; right:0; top:1300px; text-align:center; }
+  #c-cta span { display:inline-block; padding:22px 56px; border-radius:999px; background:#FACC15; color:#0A0E27; font-weight:900; font-size:52px; box-shadow:0 0 60px rgba(250,204,21,.5); }
+  #c-pie { position:absolute; left:0; right:0; top:1450px; text-align:center; font-size:38px; color:#94A3B8; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="cierre" data-width="1080" data-height="1920" data-duration="3.2">
+  <div id="c-velo"></div>
+  <div id="c-rayos"></div>
+  <div id="c-logo"><img src="../assets/logo.jpeg" alt="JDT TECHNOLOGICS"><div id="c-brillo"></div></div>
+  <div id="c-texto"></div>
+  <div id="c-cta"><span id="c-sub"></span></div>
+  <div id="c-pie"></div>
+  <script>
+    gsap.registerPlugin(SplitText);
+    const v = (window.__hyperframes && window.__hyperframes.getVariables) ? window.__hyperframes.getVariables() : {};
+    const esc = s => String(s || "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    document.getElementById("c-texto").innerHTML = esc(v.texto || "Hablemos de tu *proyecto*").replace(/\*([^*]+)\*/g, '<span class="clave">$1</span>');
+    document.getElementById("c-sub").textContent = v.subtexto || "@technologicsjdt";
+    document.getElementById("c-pie").textContent = v.pie || "Te respondemos en menos de 24 horas";
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c-velo", { autoAlpha: 0 }, { autoAlpha: 1, duration: .25 }, 0);
+    tl.fromTo("#c-rayos", { scale: .4, autoAlpha: 0, rotation: 0 }, { scale: 1, autoAlpha: 1, rotation: 50, duration: 3.2, ease: "power1.out" }, 0);
+    tl.fromTo("#c-logo", { scale: 0, rotation: -18 }, { scale: 1, rotation: 0, duration: .7, ease: "back.out(1.8)" }, .05);
+    tl.to("#c-logo", { y: -10, duration: 1, yoyo: true, repeat: 1, ease: "sine.inOut" }, .8);
+    tl.fromTo("#c-brillo", { xPercent: -110 }, { xPercent: 110, duration: .7, ease: "power2.inOut" }, .8);
+    const letras = SplitText.create("#c-texto", { type: "words,chars" });
+    tl.from(letras.chars, { y: 90, autoAlpha: 0, duration: .45, stagger: .02, ease: "back.out(2)" }, .55);
+    tl.fromTo("#c-cta", { scale: 0 }, { scale: 1, duration: .45, ease: "back.out(2.2)" }, 1.15);
+    tl.to("#c-cta", { scale: 1.04, duration: .35, yoyo: true, repeat: 3, ease: "sine.inOut" }, 1.7);
+    tl.fromTo("#c-pie", { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, duration: .4 }, 1.5);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["cierre"] = tl;
+  </script>
+</div>
+</body>
+</html>

@@ -108,6 +108,8 @@ def normalizar(p: dict) -> dict:
                 e.pop(campo, None)
             elif v is not None:
                 e[campo] = str(v).strip().lower()
+    if (p.get("guion") or {}).get("hyperframes"):
+        return p                                   # motor 3: transiciones, looks y variedad los decide Lia en su HTML
     # Variedad mínima: si faltan escenas «nuevas», se les pone una transición (no cambia texto ni voz).
     codigo = set((p.get("guion") or {}).get("escenas_codigo") or {})
     nuevas = lambda e: (e.get("tipo") in rv.TIPOS_NUEVOS or e.get("tipo") in codigo or e.get("look", "oscuro") != "oscuro" or e.get("fx")
@@ -265,9 +267,16 @@ def renderizar(p: dict, permitir_elevenlabs: bool = True, registrar_estado: bool
     if musica:
         voz["musica"] = musica
 
-    # 3) Video
-    r = correr("render_video.py", str(ruta_guion.relative_to(CARPETA)))
-    salida_video = json.loads(r.stdout.strip().splitlines()[-1]) if r.stdout.strip() else {}
+    # 3) Video: motor 3 (HyperFrames + GSAP) si Lia mandó HTML; si no, el motor Pillow con sus escenas de código.
+    if guion.get("hyperframes"):
+        import hyperframes_render
+        (CARPETA / "html").mkdir(exist_ok=True)
+        (CARPETA / "html" / f"{base}-hyperframes.html").write_text(guion["hyperframes"], encoding="utf-8")   # la fuente queda en el repo
+        pista = guion.get("audio_mezcla") or guion.get("audio")
+        salida_video = hyperframes_render.renderizar(guion, CARPETA / guion["salida"], CARPETA / pista if pista else None)
+    else:
+        r = correr("render_video.py", str(ruta_guion.relative_to(CARPETA)))
+        salida_video = json.loads(r.stdout.strip().splitlines()[-1]) if r.stdout.strip() else {}
 
     # Muestra de escenas nuevas (Lía): sólo el video, antes de que exista el banner.
     if p.get("solo_video"):
@@ -422,8 +431,14 @@ def revisar_propuesta(p: dict) -> list[str]:
         # pasada, cada escena se valida por separado (con un cierre válido de compañía) y se renumera el mensaje.
         if not 2 <= len(escenas) <= 8:
             errores.append("guion: El guion debe tener entre 2 y 8 escenas.")
+        hf = bool(guion.get("hyperframes"))
+        if hf:
+            # Motor 3 (HyperFrames + GSAP): Lia manda un HTML; se revisa (red, determinismo, paleta, escenas) y con
+            # `hyperframes lint` si hay Node. Sus errores son del animador. El cierre lo pone el sistema.
+            import hyperframes_render
+            errores += ["animador: " + e for e in hyperframes_render.revisar_guion(guion)]
         # Escenas de código del animador (sin plantillas): se revisan y se prueban UNA vez; sus errores son del animador.
-        codigo = guion.get("escenas_codigo") or {}
+        codigo = {} if hf else (guion.get("escenas_codigo") or {})
         errores_codigo = render_video.escenas_codigo.probar(guion, render_video) if codigo else []
         errores += ["animador: " + e for e in errores_codigo]
         if codigo:
@@ -431,8 +446,8 @@ def revisar_propuesta(p: dict) -> list[str]:
                 if escena.get("tipo") not in codigo:
                     errores.append(f"animador: la escena {i} no tiene código propio (tipo «{escena.get('tipo')}»); cada escena menos el cierre debe ser una escena de código.")
         for i, escena in enumerate(escenas, 1):
-            if errores_codigo:
-                break
+            if errores_codigo or (hf and escena.get("tipo") != "cierre"):
+                continue                                    # en HyperFrames solo el cierre usa las reglas del motor Pillow
             sola = [escena, CIERRE_VALIDO] if escena.get("tipo") != "cierre" else [CIERRE_VALIDO, escena]
             try:
                 render_video.validar({**guion, "escenas": sola})
@@ -441,7 +456,8 @@ def revisar_propuesta(p: dict) -> list[str]:
             except Exception as err:                  # noqa: BLE001 — se informa tal cual al modelo
                 errores.append(f"guion: Escena {i}: {type(err).__name__}: {err}")
         base = f"{datetime.now(BOGOTA):%Y-%m-%d-%H%M}-{slug_limpio(p.get('slug') or p.get('tema', {}).get('titulo', 'x'))}"
-        intentar("guion (variedad)", render_video.revisar_repeticion, guion, CARPETA / "videos" / f"{base}.json")
+        if not hf:                                          # cada HTML de Lia ya es único: la regla de variedad era de las plantillas
+            intentar("guion (variedad)", render_video.revisar_repeticion, guion, CARPETA / "videos" / f"{base}.json")
         voz = " ".join(str(e.get("voz", "")) for e in escenas)
         palabras = {sincronia.norm(w) for w in voz.split()}
         marcas = sorted(m for m in sincronia.MARCAS if sincronia.norm(m) in palabras or ("." in m and m in voz.lower()))

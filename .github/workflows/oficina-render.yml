@@ -36,7 +36,7 @@ jobs:
   validar:
     if: github.event.action == 'oficina-validar'
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
@@ -47,6 +47,13 @@ jobs:
           cache: pip
           cache-dependency-path: oficina/requirements.txt
       - run: python -m pip install --quiet pillow numpy scipy imageio-ffmpeg   # validar no necesita Chrome ni voz
+      # Motor 3 (HyperFrames + GSAP): `hyperframes lint` revisa el HTML de Lia antes de aprobar
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: hyperframes/plantilla/package-lock.json
+      - run: npm ci --prefix hyperframes/plantilla --no-audit --no-fund
       - name: Validar y avisar a la oficina
         run: |
           python - <<'PY'
@@ -65,7 +72,7 @@ jobs:
   previa:
     if: github.event.action == 'oficina-previa'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 35
     env:
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
     steps:
@@ -79,6 +86,16 @@ jobs:
           cache-dependency-path: oficina/requirements.txt
       - name: Dependencias
         run: python -m pip install --quiet -r oficina/requirements.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: hyperframes/plantilla/package-lock.json
+      - name: Motor 3 · HyperFrames + GSAP (Node, ffmpeg y Chrome del runner)
+        run: |
+          npm ci --prefix hyperframes/plantilla --no-audit --no-fund
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          echo "PUPPETEER_EXECUTABLE_PATH=$(command -v google-chrome || command -v google-chrome-stable)" >> "$GITHUB_ENV"
       - name: Transcriptor para el informe de inspección (opcional)
         run: python -m pip install --quiet faster-whisper || echo "Sin faster-whisper; el informe irá sin transcripción."
       - name: Render de la vista previa

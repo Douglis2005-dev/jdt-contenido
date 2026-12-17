@@ -1,0 +1,86 @@
+"""Motor 3 (HyperFrames + GSAP): revisión del HTML de Lia y armado del proyecto (sin renderizar)."""
+import json
+import re
+import sys
+from pathlib import Path
+
+import pytest
+
+CARPETA = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(CARPETA))
+import hyperframes_render as hf  # noqa: E402
+
+EJEMPLO = (CARPETA / "hyperframes" / "ejemplo-lia.html").read_text(encoding="utf-8")
+MINIMO = """<!doctype html><html><head></head><body>
+<div id="root" data-composition-id="main"><div id="a" data-escena="1">Hola</div><div data-escena="2" class="caja">Chao</div></div>
+<script>const tl = gsap.timeline({ paused: true }); function f(x) { return x; }
+tl.to("#a", { x: 100, duration: 1 }, JDT.escenas[0].inicio); window.__timelines["main"] = tl;</script></body></html>"""
+
+
+def test_el_ejemplo_pasa_la_revision():
+    assert hf.revisar(EJEMPLO, 4) == []
+
+
+def test_minimo_pasa_y_function_minuscula_no_es_eval():
+    assert hf.revisar(MINIMO, 2) == []
+
+
+@pytest.mark.parametrize("trozo, motivo", [
+    ('<script src="https://cdn.x.com/gsap.js"></script>', "internet"),
+    ("<script>fetch('/x')</script>", "fetch"),
+    ("<iframe></iframe>", "iframe"),
+    ("<script>Math.random()</script>", "Math.random"),
+    ("<script>Date.now()</script>", "relojes"),
+    ("<script>setTimeout(()=>1, 9)</script>", "temporizadores"),
+    ('<link rel="stylesheet" href="x.css">', "link"),
+    ("<audio src='assets/a.mp3'></audio>", "audio"),
+    ('<div style="color:#ff0000"></div>', "colores"),
+    ('<img src="../secretos.png">', "assets/"),
+])
+def test_lo_prohibido_se_rechaza(trozo, motivo):
+    errores = hf.revisar(MINIMO.replace("</body>", trozo + "</body>"), 2)
+    assert any(motivo.lower() in e.lower() for e in errores), errores
+
+
+def test_escenas_faltantes_o_de_mas():
+    errores = hf.revisar(MINIMO, 3)
+    assert any("falta la escena 3" in e for e in errores)
+    errores = hf.revisar(MINIMO, 1)
+    assert any("sobran escenas 2" in e for e in errores)
+
+
+def test_linea_de_tiempo_en_pausa_y_registrada():
+    errores = hf.revisar(MINIMO.replace("{ paused: true }", "").replace('window.__timelines["main"] = tl;', ""), 2)
+    assert any("pausa" in e for e in errores) and any("registrar" in e for e in errores)
+
+
+def test_armar_pone_tiempos_cierre_audio_y_marca():
+    html = hf.armar("<!-- comentario -->\n" + MINIMO, [2.0, 3.0, 3.2], {"texto": "Hablemos de tu proyecto", "subtexto": "@technologicsjdt"}, "assets/audio.mp3")
+    assert html.lower().startswith("<!doctype html>")
+    assert re.search(r'data-escena="1"[^>]*data-start="0\.0"[^>]*data-duration="2\.0"', html)
+    assert re.search(r'data-escena="2"[^>]*data-start="2\.0"[^>]*data-duration="3\.0"', html)
+    assert 'class="caja clip"' in html
+    assert 'data-composition-src="compositions/cierre.html" data-start="5.0" data-duration="3.2"' in html
+    assert '"texto": "Hablemos de tu *proyecto*"' in html            # la última palabra va en amarillo
+    assert '<audio id="jdt-audio" src="assets/audio.mp3"' in html
+    assert "JDT TECHNOLOGICS" in html and "window.JDT = " in html
+    jdt = json.loads(re.search(r"window\.JDT = (\{.*?\});", html).group(1))
+    assert jdt["duracion"] == 8.2 and jdt["cierre"] == {"inicio": 5.0, "duracion": 3.2} and len(jdt["escenas"]) == 2
+
+
+def test_proyecto_trae_gsap_local_y_cierre(tmp_path):
+    guion = {"escenas": [{"voz": "Uno dos tres cuatro cinco"}, {"voz": "seis siete"}, {"tipo": "cierre", "texto": "Hablemos", "voz": "x"}],
+             "hyperframes": MINIMO}
+    carpeta, durs = hf.proyecto(guion, tmp_path / "p", None)
+    assert len(durs) == 3 and durs[-1] >= 3.2
+    for f in ("gsap.min.js", "SplitText.min.js", "MorphSVGPlugin.min.js", "logo.jpeg", "Montserrat-Bold.ttf"):
+        assert (carpeta / "assets" / f).exists(), f
+    assert (carpeta / "compositions" / "cierre.html").exists()
+    assert "https://" not in (carpeta / "index.html").read_text(encoding="utf-8")
+
+
+@pytest.mark.skipif(not (hf.PLANTILLA / "node_modules" / ".bin" / "hyperframes").exists(), reason="sin npm ci en hyperframes/plantilla")
+def test_lint_de_hyperframes_acepta_el_ejemplo(tmp_path):
+    guion = {"escenas": [{"voz": "a" * 40}] * 4 + [{"tipo": "cierre", "texto": "Hablemos de tu proyecto", "voz": "b" * 20}], "hyperframes": EJEMPLO}
+    carpeta, _ = hf.proyecto(guion, tmp_path / "p", None)
+    assert hf.lint(carpeta) == []

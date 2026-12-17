@@ -1,3 +1,4 @@
 .sincronizados.txt
 __pycache__/
 *.pyc
+hyperframes/plantilla/node_modules/
