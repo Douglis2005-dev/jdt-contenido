@@ -31,7 +31,7 @@ guion.json:
     {"tipo": "pasos",     "texto": "...", "etiquetas": ["Analizamos", "Desarrollamos", "Entregamos"]},
     {"tipo": "palabras",  "frases": ["Copiar.", "Pegar.", "*Repetir.*", "¿Hasta cuándo?"]},
     {"tipo": "libre",     "texto": "(opcional)", "elementos": [ ... ]},      (ver ESCENA LIBRE abajo)
-    {"tipo": "cierre",   "texto": "Hablemos de tu proyecto", "subtexto": "@technologicsjdt"}
+    {"tipo": "cierre",   "texto": "Hablemos de tu proyecto", "subtexto": "JDT TECHNOLOGICS y su servicio @technologicsjdt"}
   ]
 }
 VOZ: todo video lleva locucion. Sin "audio" el script se detiene (para pruebas: --sin-audio).
@@ -243,7 +243,7 @@ def crear_fondo() -> Image.Image:
     for y in range(H):
         k = y / H
         d.line([(0, y), (W, y)], fill=tuple(int(FONDO[i] + (FONDO_ALT[i] - FONDO[i]) * k) for i in range(3)))
-    trama, tipo, rng = (16, 22, 54), ESTILO["fondo"], random.Random(ESTILO["semilla"])
+    trama, tipo, rng = (16, 22, 54), ESTILO["fondo"], random.Random((math.sin(ESTILO["semilla"] * 12.9898) * 43758.5) % 1)
     if tipo == "puntos":
         for x in range(45, W, 60):
             for y in range(45, H, 60):
@@ -318,7 +318,7 @@ def dibujar_ambiente(img: Image.Image, t: float) -> None:
     if tipo == "ninguno":
         return
     d = ImageDraw.Draw(img, "RGBA")
-    rng = random.Random(ESTILO["semilla"] + 5)
+    rng = random.Random((math.sin((ESTILO["semilla"] + 5) * 12.9898) * 43758.5) % 1)
     if tipo == "particulas":
         for i in range(34):
             x, y0, v, r = rng.uniform(0, W), rng.uniform(0, H), rng.uniform(18, 70), rng.uniform(2, 6)
@@ -2171,7 +2171,7 @@ def fondo_look(nombre: str) -> Image.Image:
 def _auto_escena(esc: dict, idx: int, ultima: bool) -> tuple:
     """Transicion y efectos de la escena: los que pide el guion o, si no pide, unos suaves que cambian de video a video."""
     n = ESTILO["n"]
-    rng = random.Random(ESTILO["semilla"] + idx * 31)
+    rng = random.Random((math.sin((ESTILO["semilla"] + idx * 31) * 12.9898) * 43758.5) % 1)
     trans = esc.get("transicion") or rng.choice(TRANSICIONES)
     if "fx" in esc:
         fx = [x for x in esc["fx"] if x in FX_TODOS]
