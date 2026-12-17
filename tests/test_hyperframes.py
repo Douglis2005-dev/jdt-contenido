@@ -119,3 +119,12 @@ def test_kits_en_orden():
     assert hf.KITS[:4] == ["jdt-kit.js", "jdt-kit-2.js", "jdt-kit-3.js", "jdt-kit-4.js"]
     for k in hf.KITS:
         assert (hf.PLANTILLA / "assets" / k).exists()
+
+
+def test_componente_del_kit_inventado_se_rechaza():
+    validos = hf.componentes_kit()
+    assert {"fondo", "titular", "telefono", "rejilla", "terminal", "celular"} <= validos
+    malo = KIT.replace("KIT.fondo(tl)", "KIT.fondo(tl);KIT.panelWeb(tl,1,0)", 1)
+    errores = hf.revisar(malo, 4)
+    assert any("KIT.panelWeb no existe" in e for e in errores)
+    assert not any("KIT.fondo" in e for e in errores)

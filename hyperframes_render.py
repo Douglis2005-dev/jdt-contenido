@@ -16,7 +16,8 @@ Revisión antes de renderizar (sus errores vuelven a Lia, como los de la caja de
   - nada de red (http/https, fetch, XMLHttpRequest, WebSocket, iframes, <link>, scripts de fuera);
   - determinista (sin Date, Math.random, setTimeout, requestAnimationFrame);
   - colores de la marca (azul marino, amarillo/dorado, blancos y grises);
-  - estructura (raíz, escenas, línea de tiempo registrada), y luego `hyperframes lint`.
+  - estructura (raíz, escenas, línea de tiempo registrada), y luego `hyperframes lint`;
+  - que cada KIT.algo exista en el KIT (uno inventado rompe el script y se cae el video entero, cierre incluido).
 
 Uso:
     python3 hyperframes_render.py guion.json [--salida video.mp4] [--sin-audio]   -> renderiza
@@ -25,6 +26,7 @@ Uso:
 from __future__ import annotations
 
 import colorsys
+import difflib
 import html as html_mod
 import json
 import os
@@ -103,6 +105,28 @@ def colores_fuera(html: str) -> list[str]:
 
 
 # ---------------------------------------------------------------- revisión
+def componentes_kit() -> set[str]:
+    """Nombres que exporta el KIT (window.KIT = {...} en jdt-kit.js y Object.assign(K, {...}) en las tandas)."""
+    nombres: set[str] = set()
+    for k in KITS:
+        texto = (PLANTILLA / "assets" / k).read_text(encoding="utf-8")
+        for bloque in re.findall(r"(?:window\.KIT\s*=|Object\.assign\(\s*K\s*,)\s*\{([^}]*)\}", texto):
+            nombres.update(re.findall(r"[A-Za-z_$][\w$]*", bloque))
+    return nombres
+
+
+def kit_inexistente(codigo: str) -> list[str]:
+    """KIT.algo que Lia usa y no existe: si llega al render, el script revienta y se cae todo el video (cierre incluido)."""
+    validos = componentes_kit()
+    errores = []
+    for nombre in sorted(set(re.findall(r"\bKIT\s*\.\s*([A-Za-z_$][\w$]*)", codigo)) - validos):
+        parecidos = difflib.get_close_matches(nombre, sorted(validos), n=3, cutoff=.5)
+        pista = f"¿quisiste decir {', '.join('KIT.' + p for p in parecidos)}?" if parecidos else \
+            "usa uno de la lista del KIT o arma ese elemento tú misma con HTML y CSS"
+        errores.append(f"KIT.{nombre} no existe en el KIT: {pista}")
+    return errores
+
+
 def escenas_de(guion: dict) -> tuple[list[dict], dict]:
     escenas = guion.get("escenas") or []
     return escenas[:-1], (escenas[-1] if escenas else {})
@@ -150,6 +174,7 @@ def revisar(html: str, n_escenas: int) -> list[str]:
     extra = sorted(set(marcas) - set(esperadas), key=int)
     if extra:
         errores.append(f"sobran escenas {', '.join(extra)}: el guion tiene {n_escenas} escenas antes del cierre (el cierre lo pone el sistema)")
+    errores += kit_inexistente(sin_comentarios)
     fuera = colores_fuera(sin_comentarios)
     if fuera:
         errores.append("colores fuera de la marca: " + ", ".join(fuera[:6]) +
