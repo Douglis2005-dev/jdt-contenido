@@ -37,3 +37,15 @@ ScrambleTextPlugin, CustomEase, CustomWiggle, CustomBounce y Flip (ya registrado
   `motionPath` para cursores; `physics2D` con valores por función `(i) => …` (nunca `"random(...)"`).
 - Elementos persistentes (fondos, puentes entre escenas): déjalos fuera de los `data-escena` y anímalos con `autoAlpha`.
 - `immediateRender: false` en un `fromTo` que empieza tarde y toca algo ya visible (si no, se aplica desde el segundo 0).
+
+## KIT de componentes (assets/jdt-kit.js, ya cargado como `KIT`)
+Cada función arma el DOM y agrega sus animaciones a `tl` en el segundo `t`. `n` = número de escena (1, 2, …).
+- `KIT.fondo(tl)` fondo vivo (llámalo primero) · `KIT.titular(tl, n, "texto *clave*", t, {top, tam, sale})` titular que se ajusta solo
+- `KIT.telefono(tl, n, t, {app, filas: [["Cliente 01","Pendiente"], ["Cliente 02","ok:Pagado"]], top})` → `{el, pantalla, filas}`
+- `KIT.toca(tl, elemento, t, {llegada})` cursor que llega y presiona → segundo del toque · `KIT.estado(tl, fila, t, "Pagado")`
+- `KIT.exito(tl, contenedor, t, "¡Listo!")` · `KIT.notificacion(tl, n, t, {titulo, texto})` · `KIT.buscador(tl, n, t, "consulta", {resultado})`
+- `KIT.notas(tl, n, ["Debe","¿Pagó?"], t, dur)` · `KIT.anillo(tl, n, t, {lleno, etiqueta})` → `{fin}` · `KIT.carrusel(tl, n, [["Pagos","moneda"]], t, {paso, top})`
+- `KIT.contador(tl, n, t, hasta, {sufijo})` (solo cifras de la voz) · `KIT.profundidad(tl, n, t)` · `KIT.sacudir(tl, el, t)` · `KIT.destello(tl, t)` · `KIT.chispas(tl, x, y, t)`
+- `KIT.icono(nombre, tam, color)` → `<svg>`: moneda, grafica, campana, documento, check, alerta, candado, usuario, chat, rayo, nube, engranaje, escudo, reloj, carrito, calendario, lupa, tabla, telefono, datos, correo.
+Cada escena usa al menos un componente grande (telefono, anillo, buscador, notas, carrusel o contador) y un titular; encima van tus propios elementos.
+Ejemplo completo: `hyperframes/ejemplo-kit.html`. Los textos que no caben se achican solos; si una escena queda casi vacía o un texto se sale, la validación lo devuelve.

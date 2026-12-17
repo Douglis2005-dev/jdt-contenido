@@ -60,6 +60,7 @@ PROHIBIDO = [
     (r"Math\.random", "nada de Math.random: usa una semilla fija (por ejemplo Math.sin(i * 12.9898) * 43758.5 % 1)"),
     (r"\bsetTimeout\b|\bsetInterval\b|requestAnimationFrame", "nada de temporizadores: todo se anima con la línea de tiempo GSAP"),
     (r"""\b(?:gsap|tl)\s*\.\s*(?:to|from|fromTo)\s*\([^;]*\brepeat\s*:\s*-1""", "repeat: -1 (infinito) no está permitido: usa un número de repeticiones"),
+    (r"\bgsap\s*\.\s*(?:to|from|fromTo)\s*\(", "gsap.to/from/fromTo fuera de la línea de tiempo NO se mueve en el video: usa tl.to(...) / tl.from(...) con su segundo"),
 ]
 
 
@@ -210,6 +211,7 @@ def armar(html: str, durs: list[float], cierre: dict, audio: str | None) -> str:
         f"<script>gsap.registerPlugin({', '.join(PLUGINS)});"
         f"window.JDT = {json.dumps({'escenas': t[:-1], 'cierre': t[-1], 'duracion': total})};"
         "window.__timelines = window.__timelines || {};</script>"
+        '<script src="assets/jdt-kit.js"></script>'
         "<style>@font-face{font-family:\"Montserrat\";src:url(\"assets/Montserrat-Bold.ttf\");font-weight:700 900}"
         "@font-face{font-family:\"Montserrat\";src:url(\"assets/Montserrat-Regular.ttf\");font-weight:400}"
         "html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A0E27}"
@@ -233,12 +235,8 @@ def armar(html: str, durs: list[float], cierre: dict, audio: str | None) -> str:
     html = raiz_primero(html)
     raiz = re.search(r"<[a-zA-Z][\w-]*\b[^>]*data-composition-id\s*=\s*[\"']main[\"'][^>]*>", html)
     nueva = _poner_attrs(raiz.group(0), {"data-start": 0, "data-duration": total, "data-width": W, "data-height": H})
-    variables = {"texto": cierre.get("texto") or "Hablemos de tu *proyecto*",
-                 "subtexto": cierre.get("subtexto") or "@technologicsjdt",
-                 "pie": cierre.get("pie") or "Te respondemos en menos de 24 horas"}
-    if "*" not in variables["texto"]:                       # la última palabra en amarillo, como siempre
-        partes = variables["texto"].rsplit(" ", 1)
-        variables["texto"] = partes[0] + (f" *{partes[1]}*" if len(partes) == 2 else "")
+    # El cierre es SIEMPRE el mismo (regla del dueño): no se toma el texto que traiga el guion.
+    variables = {"texto": "Hablemos de tu *proyecto*", "subtexto": "@technologicsjdt", "pie": "Te respondemos en menos de 24 horas"}
     fijo = (f'<div id="jdt-marca"><i></i>JDT TECHNOLOGICS</div>'
             f'<div id="jdt-cierre" class="clip" data-composition-id="cierre" data-composition-src="compositions/cierre.html" '
             f'data-start="{t[-1]["inicio"]}" data-duration="{t[-1]["duracion"]}" data-track-index="8" '
@@ -252,7 +250,15 @@ def armar(html: str, durs: list[float], cierre: dict, audio: str | None) -> str:
         if not 0 <= i < len(t) - 1:
             return m.group(0)
         return _con_clase_clip(_poner_attrs(m.group(0), {"data-start": t[i]["inicio"], "data-duration": t[i]["duracion"], "data-track-index": 1}))
-    return re.sub(r"<[a-zA-Z][\w-]*\b[^>]*data-escena\s*=\s*[\"']\d+[\"'][^>]*>", escena, html)
+    html = re.sub(r"<[a-zA-Z][\w-]*\b[^>]*data-escena\s*=\s*[\"']\d+[\"'][^>]*>", escena, html)
+    # Antes del primer <script> de Lia en el cuerpo: achicar los textos que no caben (con el DOM ya armado).
+    cuerpo = re.search(r"<body[^>]*>", html, flags=re.I)
+    if cuerpo:
+        m = re.search(r"<script\b", html[cuerpo.end():], flags=re.I)
+        if m:
+            pos = cuerpo.end() + m.start()
+            html = html[:pos] + "<script>KIT.ajustarTodo();</script>" + html[pos:]
+    return html
 
 
 def duraciones(guion: dict, audio: Path | None) -> list[float]:
@@ -320,6 +326,56 @@ def lint(carpeta: Path) -> list[str]:
             for f in datos.get("findings", []) if f.get("severity") == "error"][:8]
 
 
+CODIGOS_GRAVES = {"text_box_overflow", "canvas_overflow"}
+
+
+def revisar_visual(carpeta: Path, durs: list[float]) -> list[str]:
+    """Con Chrome: textos que se salen (hyperframes check) y escenas casi vacías (se mira un cuadro a la mitad de cada una)."""
+    errores: list[str] = []
+    r = subprocess.run(binario() + ["check", "--json"], cwd=carpeta, capture_output=True, text=True, errors="replace", env=_entorno(), timeout=300)
+    try:
+        datos = json.loads(r.stdout[r.stdout.index("{"):])
+    except Exception:
+        datos = {}
+    vistos = set()
+    def recorrer(o):
+        if isinstance(o, dict):
+            sobra = max([float(v) for v in (o.get("overflow") or {}).values() if isinstance(v, (int, float))] or [99])
+            texto = re.sub(r"\s+", " ", str(o.get("text") or ""))[:60]
+            if (o.get("code") in CODIGOS_GRAVES and o.get("severity") in ("error", "warning")
+                    and len(texto.strip()) > 2 and sobra > 12):          # letras sueltas de SplitText o rasantes de 6 px no cuentan
+                clave = (o["code"], texto)
+                if clave not in vistos and "JDT TECHNOLOGICS" not in texto:
+                    vistos.add(clave)
+                    errores.append(f"un texto se sale del cuadro{f' («{texto}»)' if texto else ''}: hazlo más pequeño o en varias líneas (máx. 920 px de ancho)")
+            for v in o.values():
+                recorrer(v)
+        elif isinstance(o, list):
+            for v in o:
+                recorrer(v)
+    recorrer({k: v for k, v in datos.items() if k in ("layout", "craft", "runtime")})
+    # Escenas casi vacías: porcentaje de la pantalla con algo dibujado (sin contar el fondo ni la marca).
+    t, momentos = 0.0, []
+    for d in durs[:-1]:
+        momentos.append(round(t + d * .6, 2))
+        t += d
+    if momentos:
+        r = subprocess.run(binario() + ["snapshot", "--at", ",".join(str(x) for x in momentos)], cwd=carpeta,
+                           capture_output=True, text=True, errors="replace", env=_entorno(), timeout=300)
+        fotos = sorted((carpeta / ".hyperframes" / "artifacts" / "snapshots").glob("*/frame-*-at-*.png"),
+                       key=lambda f: float(re.search(r"-at-([\d.]+)s", f.name).group(1)))
+        from PIL import Image
+        import numpy as np
+        for i, f in enumerate(fotos[:len(momentos)], 1):
+            a = np.asarray(Image.open(f).convert("RGB").resize((270, 480)), dtype=np.int16)[50:420]
+            dif = np.abs(a - np.array([10, 14, 39])).sum(axis=2)
+            lleno = float((dif > 90).mean())
+            if lleno < 0.07:
+                errores.append(f"la escena {i} se ve casi vacía (solo el {lleno * 100:.0f} % de la pantalla tiene algo): llénala con el producto en uso "
+                               "(KIT.telefono, KIT.anillo, KIT.buscador, KIT.notas...) y un titular grande")
+    return errores[:8]
+
+
 def _ffmpeg() -> str:
     return shutil.which("ffmpeg") or __import__("imageio_ffmpeg").get_ffmpeg_exe()
 
@@ -348,9 +404,9 @@ def renderizar(guion: dict, salida: Path, audio: Path | None = None, trabajo: Pa
         raise SystemExit("animador: HyperFrames: " + " | ".join(errores))
     trabajo = trabajo or Path(tempfile.mkdtemp(prefix="jdt-hf-"))
     carpeta, durs = proyecto(guion, trabajo / "proyecto", audio)
-    errores = lint(carpeta)
+    errores = lint(carpeta) or revisar_visual(carpeta, durs)
     if errores:
-        raise SystemExit("animador: HyperFrames lint: " + " | ".join(errores))
+        raise SystemExit("animador: HyperFrames: " + " | ".join(errores))
     crudo = trabajo / "crudo.mp4"
     r = subprocess.run(binario() + ["render", "-o", str(crudo), "--quality", "looks", "--quiet"], cwd=carpeta,
                        capture_output=True, text=True, errors="replace", env=_entorno(), timeout=1500)
@@ -376,8 +432,8 @@ def revisar_guion(guion: dict, con_lint: bool = True) -> list[str]:
         return errores
     try:
         with tempfile.TemporaryDirectory() as tmp:
-            carpeta, _ = proyecto(guion, Path(tmp) / "proyecto", None)
-            return lint(carpeta)
+            carpeta, durs = proyecto(guion, Path(tmp) / "proyecto", None)
+            return lint(carpeta) or revisar_visual(carpeta, durs)
     except RuntimeError as err:                       # sin Node en este entorno: solo la revisión estática
         print(f"AVISO: {err}", file=sys.stderr)
         return []

@@ -1,0 +1,50 @@
+<!doctype html><html lang="es"><head><style>
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Montserrat,sans-serif;color:#fff}
+.caja{position:absolute;left:290px;top:760px;width:500px;height:500px;transform-style:preserve-3d}
+.cara{position:absolute;inset:0;border-radius:40px;background:linear-gradient(160deg,#2A3460,#131A3A);border:3px solid #2A3460;box-shadow:0 60px 140px rgba(0,0,0,.6)}
+.grieta{position:absolute;left:0;top:0}
+</style></head><body>
+<div id="root" data-composition-id="main">
+  <div data-escena="1" id="e1"></div>
+  <div data-escena="2" id="e2"><div class="caja" id="caja"><div class="cara"></div>
+    <svg class="grieta" width="500" height="500" viewBox="0 0 500 500"><path id="raja" d="M250 40 L210 160 L290 230 L200 330 L270 420 L240 470" fill="none" stroke="#FACC15" stroke-width="10" stroke-linecap="round" style="filter:drop-shadow(0 0 14px rgba(250,204,21,.9))"/></svg>
+    <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center" id="ic-datos"></div></div></div>
+  <div data-escena="3" id="e3"></div>
+  <div data-escena="4" id="e4"></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+const E = JDT.escenas;
+KIT.fondo(tl);
+
+// 1 · gancho: el titular cae con golpe y la pantalla de clientes se llena de alertas
+KIT.titular(tl, 1, "*Peligro* en tus datos", E[0].inicio, { top: 250, tam: 130 });
+const tel1 = KIT.telefono(tl, 1, E[0].inicio, { app: "Clientes", top: 620, filas: [["Ana · cédula", "Expuesto"], ["Tienda 2 · pagos", "Expuesto"], ["Carlos · correo", "Expuesto"], ["Proveedor 4", "Expuesto"], ["Nómina", "Expuesto"]] });
+KIT.sacudir(tl, "#e1", E[0].inicio + .9);
+KIT.destello(tl, E[0].inicio + .9, .35);
+tel1.filas.forEach((f, i) => tl.to(f, { borderColor: "#EAB308", background: "rgba(234,179,8,.18)", duration: .2 }, E[0].inicio + 1.1 + i * .12));
+
+// 2 · base de datos frágil: la caja se agrieta y los documentos escapan
+document.getElementById("ic-datos").innerHTML = KIT.icono("datos", 200, "#FACC15", 1.6);
+KIT.titular(tl, 2, "Base de datos *vulnerable*", E[1].inicio, { top: 250, tam: 110 });
+tl.fromTo("#caja", { rotationY: -40, rotationX: 20, scale: .5, autoAlpha: 0, transformPerspective: 1600 }, { rotationY: -15, rotationX: 10, scale: 1, autoAlpha: 1, duration: .8, ease: "back.out(1.6)" }, E[1].inicio + .1);
+tl.fromTo("#raja", { drawSVG: "0%" }, { drawSVG: "100%", duration: .5, ease: "power3.in" }, E[1].inicio + 1);
+KIT.sacudir(tl, "#caja", E[1].inicio + 1.5, 24);
+KIT.notas(tl, 2, ["Cédulas", "Facturas", "Contraseñas", "Correos", "Pagos", "Contratos", "Clientes", "Nómina"], E[1].inicio + 1.5, E[1].duracion - 1.6);
+
+// 3 · la brecha: buscador que encuentra el error y la alerta en el panel
+KIT.titular(tl, 3, "Alerta de *brecha*", E[2].inicio, { top: 250, tam: 120 });
+KIT.buscador(tl, 3, E[2].inicio + .2, "¿Quién tiene acceso a mis datos?", { resultado: "Acceso de terceros: *abierto*", top: 520 });
+KIT.profundidad(tl, 3, E[2].inicio);
+KIT.carrusel(tl, 3, [["Fallas de terceros", "alerta"], ["Datos expuestos", "datos"], ["Operación en riesgo", "reloj"]], E[2].inicio + 1.6, { paso: .7, top: 1050 });
+
+// 4 · seguridad real: tu sistema propio cierra la brecha
+KIT.titular(tl, 4, "*Seguridad* real", E[3].inicio, { top: 250, tam: 130 });
+const tel4 = KIT.telefono(tl, 4, E[3].inicio, { app: "Tu sistema", top: 560, filas: [["Clientes", "Protegido"], ["Pagos", "Protegido"], ["Facturas", "Protegido"], ["Accesos", "Revisar"]] });
+const toque = KIT.toca(tl, tel4.filas[3], E[3].inicio + .7, { llegada: .8 });
+KIT.estado(tl, tel4.filas[3], toque + .1, "Protegido");
+KIT.exito(tl, tel4.pantalla, toque + .3, "Datos bajo tu control");
+KIT.notificacion(tl, 4, toque + 1.1, { titulo: "Software a medida · *JDT*", texto: "Tu sistema, tus reglas" });
+
+window.__timelines["main"] = tl;
+</script></body></html>

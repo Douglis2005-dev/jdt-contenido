@@ -55,13 +55,14 @@ def test_linea_de_tiempo_en_pausa_y_registrada():
 
 
 def test_armar_pone_tiempos_cierre_audio_y_marca():
-    html = hf.armar("<!-- comentario -->\n" + MINIMO, [2.0, 3.0, 3.2], {"texto": "Hablemos de tu proyecto", "subtexto": "@technologicsjdt"}, "assets/audio.mp3")
+    html = hf.armar("<!-- comentario -->\n" + MINIMO, [2.0, 3.0, 3.2], {"texto": "JDT Technologics", "subtexto": "@otro"}, "assets/audio.mp3")
     assert html.lower().startswith("<!doctype html>")
     assert re.search(r'data-escena="1"[^>]*data-start="0\.0"[^>]*data-duration="2\.0"', html)
     assert re.search(r'data-escena="2"[^>]*data-start="2\.0"[^>]*data-duration="3\.0"', html)
     assert 'class="caja clip"' in html
     assert 'data-composition-src="compositions/cierre.html" data-start="5.0" data-duration="3.2"' in html
-    assert '"texto": "Hablemos de tu *proyecto*"' in html            # la última palabra va en amarillo
+    assert '"texto": "Hablemos de tu *proyecto*"' in html and "@otro" not in html   # el cierre es siempre el mismo
+    assert 'src="assets/jdt-kit.js"' in html and "KIT.ajustarTodo()" in html
     assert '<audio id="jdt-audio" src="assets/audio.mp3"' in html
     assert "JDT TECHNOLOGICS" in html and "window.JDT = " in html
     jdt = json.loads(re.search(r"window\.JDT = (\{.*?\});", html).group(1))
@@ -101,3 +102,13 @@ def test_raiz_que_no_va_primero_se_envuelve():
     assert cuerpo.startswith('<div id="jdt-raiz" data-composition-id="main"')
     assert armado.count('data-composition-id="main"') == 1 and 'data-jdt-raiz-de-lia="1"' in armado
     assert hf.armar(MINIMO, [2.0, 3.0, 3.2], {}, None).count("jdt-raiz") == 0          # si ya va primero, no se toca
+
+
+KIT = (CARPETA / "hyperframes" / "ejemplo-kit.html").read_text(encoding="utf-8")
+
+
+def test_ejemplo_con_kit_pasa_y_gsap_suelto_no():
+    assert hf.revisar(KIT, 4) == []
+    errores = hf.revisar(MINIMO.replace("tl.to(\"#a\"", "gsap.to(\"#a\""), 2)
+    assert any("fuera de la línea de tiempo" in e for e in errores)
+    assert (hf.PLANTILLA / "assets" / "jdt-kit.js").exists()
