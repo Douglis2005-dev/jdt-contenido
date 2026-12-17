@@ -174,6 +174,23 @@ def _con_clase_clip(etiqueta: str) -> str:
     return etiqueta[:m.start(2)] + m.group(2) + " clip" + etiqueta[m.end(2):]
 
 
+def raiz_primero(html: str) -> str:
+    """HyperFrames toma como composición raíz el PRIMER elemento del <body>. Si Lia puso algo antes (un canvas, un
+    contenedor que envuelve todo...), se envuelve todo el cuerpo en un raíz propio y su elemento queda como un div normal."""
+    cuerpo = re.search(r"<body[^>]*>", html, flags=re.I)
+    if not cuerpo:
+        return html
+    resto = html[cuerpo.end():]
+    sin_ruido = re.sub(r"^(?:\s+|<!--.*?-->|<script\b.*?</script>|<style\b.*?</style>)*", "", resto, flags=re.S | re.I)
+    if re.match(r"<[a-zA-Z][\w-]*\b[^>]*data-composition-id\s*=\s*[\"']main[\"']", sin_ruido):
+        return html
+    fin = re.search(r"</body\s*>", html, flags=re.I)
+    adentro = html[cuerpo.end():fin.start() if fin else len(html)]
+    adentro = re.sub(r"""\sdata-composition-id\s*=\s*["']main["']""", ' data-jdt-raiz-de-lia="1"', adentro, count=1)
+    envoltura = '<div id="jdt-raiz" data-composition-id="main" style="position:relative;width:1080px;height:1920px;overflow:hidden">'
+    return html[:cuerpo.end()] + envoltura + adentro + "</div>" + (html[fin.start():] if fin else "")
+
+
 def tiempos(durs: list[float]) -> list[dict]:
     out, t = [], 0.0
     for d in durs:
@@ -213,6 +230,7 @@ def armar(html: str, durs: list[float], cierre: dict, audio: str | None) -> str:
         html = "<!doctype html><html lang=\"es\"><head>" + cabeza + "</head><body>" + html + "</body></html>"
     html = re.sub(r"<html(?![^>]*data-resolution)", '<html data-resolution="portrait"', html, count=1, flags=re.I)
 
+    html = raiz_primero(html)
     raiz = re.search(r"<[a-zA-Z][\w-]*\b[^>]*data-composition-id\s*=\s*[\"']main[\"'][^>]*>", html)
     nueva = _poner_attrs(raiz.group(0), {"data-start": 0, "data-duration": total, "data-width": W, "data-height": H})
     variables = {"texto": cierre.get("texto") or "Hablemos de tu *proyecto*",

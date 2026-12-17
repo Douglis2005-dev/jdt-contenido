@@ -92,3 +92,12 @@ def test_ids_con_letras_hex_no_son_colores():
     assert hf.colores_fuera(html) == []
     assert hf.colores_fuera('<div style="color:#ff0000"></div>') == ["#ff0000"]
     assert hf.colores_fuera("gsap.to(el, {color: '#00ff00'})") == ["#00ff00"]
+
+
+def test_raiz_que_no_va_primero_se_envuelve():
+    html = MINIMO.replace('<div id="root" data-composition-id="main">', '<canvas id="fondo"></canvas><div id="root" data-composition-id="main">')
+    armado = hf.armar(html, [2.0, 3.0, 3.2], {"texto": "Hablemos"}, None)
+    cuerpo = armado.split("<body>", 1)[1].lstrip()
+    assert cuerpo.startswith('<div id="jdt-raiz" data-composition-id="main"')
+    assert armado.count('data-composition-id="main"') == 1 and 'data-jdt-raiz-de-lia="1"' in armado
+    assert hf.armar(MINIMO, [2.0, 3.0, 3.2], {}, None).count("jdt-raiz") == 0          # si ya va primero, no se toca
