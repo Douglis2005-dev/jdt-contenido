@@ -1614,6 +1614,8 @@ def esc_reunion_preguntas(capa, d, esc, t, dur):
     capa.text((px, 100), d.texto, font=d.fuente_grande, fill='yellow', anchor='mm')
     import math
     for i, pregunta in enumerate(d.etiquetas):
+        if not _verificar_elemento_dom(pregunta):
+            continue
         offset_x = math.sin(t * 2 + i * 10) * 30
         offset_y = math.cos(t * 1.5 + i * 5) * 20
         x = px + offset_x + (i - 1) * 150
@@ -2166,6 +2168,11 @@ def fondo_look(nombre: str) -> Image.Image:
             d.ellipse([W * 0.2 - r, H * 0.28 - r, W * 0.2 + r, H * 0.28 + r], outline=(255, 255, 255, 26), width=3)
     _FONDOS_LOOK[nombre] = img
     return img
+
+
+def _verificar_elemento_dom(el):
+    """Verifica que el elemento DOM no sea nulo antes de acceder a sus propiedades."""
+    return el is not None and hasattr(el, 'offsetWidth')
 
 
 def _auto_escena(esc: dict, idx: int, ultima: bool) -> tuple:
