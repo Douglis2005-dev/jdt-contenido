@@ -1,0 +1,51 @@
+{
+  "base": "2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra",
+  "video": "videos/2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra.mp4",
+  "guion": "videos/2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra.json",
+  "banner": "banners/2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra.png",
+  "audio": "videos/2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra-mezcla.mp3",
+      "cortes": 4
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "bento",
+  "duracion_s": 27.58,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 27.61 s, 107 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 7.68 st, mediana 163 Hz.\n- Lo que se oye coincide 92% con el guion. Transcripcion: «tus aprobaciones se quedan atascadas en cadenas interminables de correos. En de el Bucle de Rente, y la falta de avisos frenan tu operación diaria. Veicha, el Bucle de Veicha, revisan los registros de actividad y detecta fallas antes de perder dinero, centraliza los permisos y eliminan las demoras e»\n- Escenas: 1) hyperframes/oscuro ? s — caos con tarjetas de papel volando en un plano tres de inclinado que m; 2) hyperframes/oscuro ? s — divida con dos columnas donde el panel izquierdo muestra alertas de er; 3) hyperframes/oscuro ? s — marquesina de izquierda a derecha con tres pasos de automatizacion en ; 4) hyperframes/oscuro ? s — libre con un telefono central flotante que recibe un aviso verde de ap; 5) cierre/oscuro ? s — @technologicsjdt, automatiza tus *aprobaciones*\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": null,
+    "coincide_con_guion": 0.92,
+    "audio": {
+      "duracion_s": 27.61,
+      "palabras_por_min": 107,
+      "pausas": 0,
+      "pausa_mas_larga_s": 0.0,
+      "tono": {
+        "mediana_hz": 163,
+        "variacion_st": 7.68,
+        "rango_st": 21.81
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra.caption.txt",
+    "banners/2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra.json",
+    "banners/2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra.png",
+    "borradores/2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra.informe.json",
+    "borradores/2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra.informe.md",
+    "borradores/2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra.md",
+    "html/2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra-hyperframes.html",
+    "videos/2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra-mezcla.mp3",
+    "videos/2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra.caption.txt",
+    "videos/2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra.json",
+    "videos/2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra.mp3",
+    "videos/2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra.mp4"
+  ],
+  "propuesta": "V9h1LcwJ2xgVrqwIv0BF"
+}

@@ -1,0 +1,92 @@
+{
+  "base": "2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Tus aprobaciones se quedan atascadas en cadenas interminables de correos.",
+      "palabras": 10,
+      "textos": [
+        "caos con tarjetas de papel volando en un plano tres de inclinado que muestran correos acumulados y notificaciones en rojo",
+        "correos *atascados* sin control"
+      ]
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "El bucle de reintentos y la falta de avisos frenan tu operacion diaria.",
+      "palabras": 13,
+      "textos": [
+        "divida con dos columnas donde el panel izquierdo muestra alertas de error y el derecho se limpia con un movimiento fluido de camara",
+        "bucle de *reintentos* ocultos"
+      ]
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Revisa los registros de actividad y detecta fallas antes de perder dinero.",
+      "palabras": 12,
+      "textos": [
+        "marquesina de izquierda a derecha con tres pasos de automatizacion en tarjetas doradas sobre fondo oscuro",
+        "paso uno: revisar *registros*"
+      ]
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Centraliza los permisos y elimina las demoras en tu negocio.",
+      "palabras": 10,
+      "textos": [
+        "libre con un telefono central flotante que recibe un aviso verde de aprobado mientras la camara hace un acercamiento suave",
+        "paso dos: centralizar *permisos*"
+      ]
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "automatiza tus *aprobaciones*"
+      ]
+    }
+  ],
+  "avisos_del_informe": [
+    "No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
+  ],
+  "transcripcion": "tus aprobaciones se quedan atascadas en cadenas interminables de correos. En de el Bucle de Rente, y la falta de avisos frenan tu operación diaria. Veicha, el Bucle de Veicha, revisan los registros de actividad y detecta fallas antes de perder dinero, centraliza los permisos y eliminan las demoras en tu negocio. Hablemos de proyecto y mos campaíres. De capasos y mos campaíres. De la acero y mos campaíres. Al aminista y mos.",
+  "coincide_con_guion": 0.92,
+  "audio": {
+    "duracion_s": 27.61,
+    "habla_s": 27.44,
+    "inicio_habla_s": 0.0,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "tono": {
+      "mediana_hz": 163,
+      "variacion_st": 7.68,
+      "rango_st": 21.81
+    },
+    "silencio_total": false,
+    "palabras_por_min": 107
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-17-1516-debugging-the-on-call-agent-how-sentry-agent-tra.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 27.61 s, 107 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 7.68 st, mediana 163 Hz.\n- Lo que se oye coincide 92% con el guion. Transcripcion: «tus aprobaciones se quedan atascadas en cadenas interminables de correos. En de el Bucle de Rente, y la falta de avisos frenan tu operación diaria. Veicha, el Bucle de Veicha, revisan los registros de actividad y detecta fallas antes de perder dinero, centraliza los permisos y eliminan las demoras e»\n- Escenas: 1) hyperframes/oscuro ? s — caos con tarjetas de papel volando en un plano tres de inclinado que m; 2) hyperframes/oscuro ? s — divida con dos columnas donde el panel izquierdo muestra alertas de er; 3) hyperframes/oscuro ? s — marquesina de izquierda a derecha con tres pasos de automatizacion en ; 4) hyperframes/oscuro ? s — libre con un telefono central flotante que recibe un aviso verde de ap; 5) cierre/oscuro ? s — @technologicsjdt, automatiza tus *aprobaciones*\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
