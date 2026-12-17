@@ -39,7 +39,7 @@ CARPETA = Path(__file__).resolve().parent
 PLANTILLA = CARPETA / "hyperframes" / "plantilla"
 VERSION = "0.10.46"
 W, H, FPS = 1080, 1920, 30
-MAX_HTML = 150_000
+MAX_HTML = 32_000          # el HTML viaja en el client_payload de GitHub (tope ~60 000 en total)
 PLUGINS = ["SplitText", "DrawSVGPlugin", "MorphSVGPlugin", "MotionPathPlugin", "Physics2DPlugin", "TextPlugin",
            "ScrambleTextPlugin", "CustomEase", "CustomWiggle", "CustomBounce", "Flip"]
 
@@ -317,17 +317,17 @@ def renderizar(guion: dict, salida: Path, audio: Path | None = None, trabajo: Pa
     n = len(guion.get("escenas") or []) - 1
     errores = revisar(guion.get("hyperframes", ""), n)
     if errores:
-        raise SystemExit("animador (HyperFrames): " + " | ".join(errores))
+        raise SystemExit("animador: HyperFrames: " + " | ".join(errores))
     trabajo = trabajo or Path(tempfile.mkdtemp(prefix="jdt-hf-"))
     carpeta, durs = proyecto(guion, trabajo / "proyecto", audio)
     errores = lint(carpeta)
     if errores:
-        raise SystemExit("animador (HyperFrames lint): " + " | ".join(errores))
+        raise SystemExit("animador: HyperFrames lint: " + " | ".join(errores))
     crudo = trabajo / "crudo.mp4"
     r = subprocess.run(binario() + ["render", "-o", str(crudo), "--quality", "looks", "--quiet"], cwd=carpeta,
                        capture_output=True, text=True, errors="replace", env=_entorno(), timeout=1500)
     if r.returncode != 0 or not crudo.exists():
-        raise SystemExit("animador (HyperFrames render): " + (r.stderr or r.stdout)[-700:])
+        raise SystemExit("animador: HyperFrames render: " + (r.stderr or r.stdout)[-700:])
     total = sum(durs)
     kbps = int(min(4200, 6.8 * 8 * 1024 / max(total, 1)))
     salida.parent.mkdir(parents=True, exist_ok=True)
@@ -336,7 +336,7 @@ def renderizar(guion: dict, salida: Path, audio: Path | None = None, trabajo: Pa
                     "-movflags", "+faststart", str(salida)], check=True)
     malos = control_paleta(salida, durs)
     if malos:
-        raise SystemExit("animador (HyperFrames paleta): " + " | ".join(malos))
+        raise SystemExit("animador: HyperFrames paleta: " + " | ".join(malos))
     return {"video": str(salida), "duracion_s": round(total, 2), "cuadros": int(total * FPS), "con_audio": bool(audio),
             "motor": "hyperframes", "peso_mb": round(salida.stat().st_size / 1e6, 2), "escenas_s": [round(d, 2) for d in durs]}
 

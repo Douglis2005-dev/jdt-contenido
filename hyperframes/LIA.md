@@ -5,7 +5,7 @@ Lia manda en el guion de la propuesta, junto a `escenas`, un campo `"hyperframes
 Ejemplo completo y probado: `hyperframes/ejemplo-lia.html` (guion "cobros en cuaderno").
 
 ## Contrato
-1. Documento completo: `<!doctype html><html lang="es"><head><style>…</style></head><body>…</body></html>`.
+1. Documento completo: `<!doctype html><html lang="es"><head><style>…</style></head><body>…</body></html>`, máximo 32.000 caracteres (viaja dentro del aviso a GitHub).
 2. Un elemento raíz `<div id="root" data-composition-id="main">` (1080 x 1920). Sin `data-start` ni `data-duration`.
 3. Un contenedor por escena del guion **menos el cierre**, marcado `data-escena="1"`, `"2"`, …
    El sistema le pone `class="clip"`, `data-start` y `data-duration` con lo que dura cada frase de la voz.
