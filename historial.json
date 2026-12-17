@@ -1063,5 +1063,15 @@
     "url": "jdt:reportes-a-mano-gerencia",
     "titulo": "El informe para gerencia que alguien arma a mano cada lunes",
     "fecha": "2026-12-16T12:18:23.026180+00:00"
+  },
+  {
+    "url": "jdt:la-pagina-que-no-convierte",
+    "titulo": "Tu sitio se ve bien, pero no trae contactos",
+    "fecha": "2026-12-17T10:11:53.880569+00:00"
+  },
+  {
+    "url": "jdt:mvp-para-validar",
+    "titulo": "3 preguntas antes de pagar por una app",
+    "fecha": "2026-12-17T10:11:53.953099+00:00"
   }
 ]

@@ -1,14 +1,6 @@
 {
   "historial": [
     {
-      "fecha": "2026-11-22T18:09:26",
-      "video": "editorial-zine",
-      "apoyo": "dorado-3d",
-      "gancho": "tres-senales",
-      "ritmo": "rapido",
-      "banner": "vidrio-liquido"
-    },
-    {
       "fecha": "2026-11-23T03:07:44",
       "video": "mascota-con-actitud",
       "apoyo": "pantalla-dividida-dinamica",
@@ -319,6 +311,14 @@
       "gancho": "afirmacion-absurda",
       "ritmo": "rapido",
       "banner": "collage-recorte"
+    },
+    {
+      "fecha": "2026-12-17T05:07:04",
+      "video": "minimalismo-audaz",
+      "apoyo": "datos-que-se-arman",
+      "gancho": "tres-senales",
+      "ritmo": "mixto",
+      "banner": "terminal-ui"
     }
   ]
 }
