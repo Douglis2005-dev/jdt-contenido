@@ -1,0 +1,33 @@
+<!doctype html><html lang="es"><head><style>body,html{margin:0;padding:0;overflow:hidden;background:#0A0E27;font-family:sans-serif;}#root{position:relative;width:1080px;height:1920px;overflow:hidden;}</style></head><body><div id="root" data-composition-id="main"><div data-escena="1" id="e1"></div><div data-escena="2" id="e2"></div><div data-escena="3" id="e3"></div><div data-escena="4" id="e4"></div><div data-escena="5" id="e5"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);KIT.transicion(tl,E[0].inicio,"iris");
+KIT.titular(tl,1,"Cuenta *suspendida* en la nube",E[0].inicio,{top:240,tam:100});
+const p1=KIT.telefono(tl,1,E[0].inicio+0.3,{app:"CloudServer",filas:[["Servidor","Error 503"],["Estado","Suspendido"]],top:560});
+KIT.toca(tl,p1.filas[1],E[0].inicio+0.8,{llegada:0.6});
+KIT.estado(tl,p1.filas[1],E[0].inicio+1.2,"Alerta");
+KIT.notificacion(tl,1,E[0].inicio+1.5,{titulo:"Falla Crítica",texto:"Sin previo aviso"});
+
+KIT.titular(tl,2,"Paso uno: *detectar* la falla",E[1].inicio,{top:240,tam:100});
+const p2=KIT.buscador(tl,2,E[1].inicio+0.3,"Revisando consola",{resultado:"Consola OK",top:560});
+const t2=KIT.telefono(tl,2,E[1].inicio+0.6,{app:"Consola",filas:[["Logs","Analizando"],["Falla","Detectada"]],top:880});
+KIT.toca(tl,t2.filas[1],E[1].inicio+1.1,{llegada:0.6});
+KIT.estado(tl,t2.filas[1],E[1].inicio+1.4,"Detectada");
+
+KIT.transicion(tl,E[2].inicio,"barrido");
+KIT.titular(tl,3,"Paso dos: *evaluar* el impacto",E[2].inicio,{top:240,tam:100});
+const an3=KIT.anillo(tl,3,E[2].inicio+0.3,{lleno:2.2,etiqueta:"Horas perdidas"});
+const p3=KIT.telefono(tl,3,E[2].inicio+0.6,{app:"Impacto",filas:[["Horas","5 hrs"],["Clientes","Afectados"]],top:950});
+KIT.toca(tl,p3.filas[0],E[2].inicio+1.1,{llegada:0.6});
+KIT.estado(tl,p3.filas[0],E[2].inicio+1.4,"5 hrs");
+
+KIT.titular(tl,4,"Paso tres: *migrar* a medida",E[3].inicio,{top:240,tam:100});
+const term=KIT.terminal(tl,4,E[3].inicio+0.3,"activando backup...",["backup interno iniciado","migrando datos"],{pruebas:12});
+const p4=KIT.telefono(tl,4,E[3].inicio+0.7,{app:"JDT Cloud",filas:[["Respaldo","Activo"],["Migración","100%"]],top:1100});
+KIT.exito(tl,term.el,E[3].inicio+1.3,"¡Respaldo activo!");
+KIT.notificacion(tl,4,E[3].inicio+1.6,{titulo:"Software a medida · JDT",texto:"Datos seguros"});
+
+KIT.transicion(tl,E[4].inicio,"persiana");
+KIT.titular(tl,5,"Paso cuatro: *recuperar* control",E[4].inicio,{top:240,tam:100});
+const p5=KIT.telefono(tl,5,E[4].inicio+0.3,{app:"Panel JDT",filas:[["Sistema","Operativo"],["Operatividad","100%"]],top:560});
+KIT.toca(tl,p5.filas[0],E[4].inicio+0.8,{llegada:0.6});
+KIT.estado(tl,p5.filas[0],E[4].inicio+1.1,"Operativo");
+KIT.notificacion(tl,5,E[4].inicio+1.4,{titulo:"Plataforma Propia",texto:"Nunca falla"});
+window.__timelines["main"]=tl;</script></body></html>
