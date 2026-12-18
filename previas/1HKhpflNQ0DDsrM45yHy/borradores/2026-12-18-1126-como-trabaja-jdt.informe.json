@@ -1,5 +1,5 @@
 {
-  "base": "2026-12-18-0807-como-trabaja-jdt",
+  "base": "2026-12-18-1126-como-trabaja-jdt",
   "escenas": [
     {
       "n": 1,
@@ -12,8 +12,8 @@
         "Una hoja de papel arrugada y sucia aparece en el centro de la pantalla sobre un fondo azul oscuro, y al agitarse se convierte de golpe en filas de datos digitales ordenados con un movimiento rápido de cámara tres de.",
         "*Papel a datos*"
       ],
-      "dur_s": 2.72,
-      "oido": "Cintas sueltas en tu oficina que roban tiempo. En"
+      "dur_s": 3.66,
+      "oido": "¿Sintas sueltas en tu oficina que roban tiempo? En"
     },
     {
       "n": 2,
@@ -26,8 +26,8 @@
         "Una lista vertical de preguntas clave desciende lentamente en una interfaz minimalista de color gris claro, donde cada elemento se ilumina con un trazo blanco.",
         "*Primera cita*"
       ],
-      "dur_s": 5.18,
-      "oido": "la primera cita, revisamos cada proceso y medimos resultados."
+      "dur_s": 4.23,
+      "oido": "la primera cita, revisamos cada proceso y medimos resultados. Y elegimos"
     },
     {
       "n": 3,
@@ -40,8 +40,8 @@
         "Tres tarjetas flotantes con bordes brillantes se desplazan de izquierda a derecha en un entorno limpio, mostrando esquemas de aplicación y web.",
         "*Mejor método*"
       ],
-      "dur_s": 5.0,
-      "oido": "Elegimos el mejor método para tu negocio y lo adaptamos."
+      "dur_s": 3.1,
+      "oido": "el mejor método para tu negocio y lo adaptamos."
     },
     {
       "n": 4,
@@ -54,8 +54,8 @@
         "Una terminal de código oscura muestra líneas verdes que se desplazan a gran velocidad mientras un contador numérico sube hasta cien con un zoom sutil de cámara.",
         "*Sistema seguro*"
       ],
-      "dur_s": 4.66,
-      "oido": "Construimos un sistema veloz y seguro que proteger atos. Hablemos"
+      "dur_s": 4.88,
+      "oido": "Construimos un sistema veloz y seguro que protege datos."
     },
     {
       "n": 5,
@@ -68,38 +68,38 @@
         "@technologicsjdt",
         "Hablemos de tu proyecto"
       ],
-      "dur_s": 3.2,
-      "oido": "de tu proyecto."
+      "dur_s": 4.05,
+      "oido": "Hablemos de tu proyecto."
     }
   ],
   "avisos_del_informe": [
     "No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
   ],
   "audio_medido": "voz sola",
-  "transcripcion": "Cintas sueltas en tu oficina que roban tiempo. En la primera cita, revisamos cada proceso y medimos resultados. Elegimos el mejor método para tu negocio y lo adaptamos. Construimos un sistema veloz y seguro que proteger atos. Hablemos de tu proyecto.",
+  "transcripcion": "¿Sintas sueltas en tu oficina que roban tiempo? En la primera cita, revisamos cada proceso y medimos resultados. Y elegimos el mejor método para tu negocio y lo adaptamos. Construimos un sistema veloz y seguro que protege datos. Hablemos de tu proyecto.",
   "coincide_con_guion": 1.0,
   "sobra_en_la_voz": [],
   "audio": {
-    "duracion_s": 20.75,
-    "habla_s": 18.54,
+    "duracion_s": 19.92,
+    "habla_s": 19.34,
     "inicio_habla_s": 0.14,
-    "pausas": 6,
-    "pausa_mas_larga_s": 1.2,
-    "respiros": 10,
+    "pausas": 3,
+    "pausa_mas_larga_s": 0.82,
+    "respiros": 8,
     "tono": {
-      "mediana_hz": 149,
-      "variacion_st": 6.53,
-      "rango_st": 15.56
+      "mediana_hz": 152,
+      "variacion_st": 6.13,
+      "rango_st": 15.3
     },
     "silencio_total": false,
-    "palabras_por_min": 133
+    "palabras_por_min": 127
   },
   "graves": [],
   "avisos": [],
   "banner": {
-    "archivo": "banners/2026-12-18-0807-como-trabaja-jdt.png",
+    "archivo": "banners/2026-12-18-1126-como-trabaja-jdt.png",
     "ancho": 1080,
     "alto": 1350
   },
-  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 20.75 s, 133 palabras/min, 6 pausas (la mayor 1.2 s), tono variacion 6.53 st, mediana 149 Hz.\n- Lo que se oye coincide 100% con el guion. Transcripcion: «Cintas sueltas en tu oficina que roban tiempo. En la primera cita, revisamos cada proceso y medimos resultados. Elegimos el mejor método para tu negocio y lo adaptamos. Construimos un sistema veloz y seguro que proteger atos. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 2.72 s — Una hoja de papel arrugada y sucia aparece en el centro de la pantalla; 2) hyperframes/oscuro 5.18 s — Una lista vertical de preguntas clave desciende lentamente en una inte; 3) hyperframes/oscuro 5.0 s — Tres tarjetas flotantes con bordes brillantes se desplazan de izquierd; 4) hyperframes/oscuro 4.66 s — Una terminal de código oscura muestra líneas verdes que se desplazan a; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Ojo, el informe esta incompleto: No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 19.92 s, 127 palabras/min, 3 pausas (la mayor 0.82 s), tono variacion 6.13 st, mediana 152 Hz.\n- Lo que se oye coincide 100% con el guion. Transcripcion: «¿Sintas sueltas en tu oficina que roban tiempo? En la primera cita, revisamos cada proceso y medimos resultados. Y elegimos el mejor método para tu negocio y lo adaptamos. Construimos un sistema veloz y seguro que protege datos. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.66 s — Una hoja de papel arrugada y sucia aparece en el centro de la pantalla; 2) hyperframes/oscuro 4.23 s — Una lista vertical de preguntas clave desciende lentamente en una inte; 3) hyperframes/oscuro 3.1 s — Tres tarjetas flotantes con bordes brillantes se desplazan de izquierd; 4) hyperframes/oscuro 4.88 s — Una terminal de código oscura muestra líneas verdes que se desplazan a; 5) cierre/oscuro 4.05 s — @technologicsjdt, Hablemos de tu proyecto\n- Ojo, el informe esta incompleto: No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
 }
