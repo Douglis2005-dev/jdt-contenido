@@ -1,5 +1,0 @@
-INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
-- Voz: 27.61 s, 107 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 7.68 st, mediana 163 Hz.
-- Lo que se oye coincide 92% con el guion. Transcripcion: «tus aprobaciones se quedan atascadas en cadenas interminables de correos. En de el Bucle de Rente, y la falta de avisos frenan tu operación diaria. Veicha, el Bucle de Veicha, revisan los registros de actividad y detecta fallas antes de perder dinero, centraliza los permisos y eliminan las demoras e»
-- Escenas: 1) hyperframes/oscuro ? s — caos con tarjetas de papel volando en un plano tres de inclinado que m; 2) hyperframes/oscuro ? s — divida con dos columnas donde el panel izquierdo muestra alertas de er; 3) hyperframes/oscuro ? s — marquesina de izquierda a derecha con tres pasos de automatizacion en ; 4) hyperframes/oscuro ? s — libre con un telefono central flotante que recibe un aviso verde de ap; 5) cierre/oscuro ? s — @technologicsjdt, automatiza tus *aprobaciones*
-- Sin alertas: las medidas estan dentro de lo comodo.

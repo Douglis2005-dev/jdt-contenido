@@ -1,0 +1,105 @@
+{
+  "base": "2026-12-17-2240-debugging-the-on-call-agent-how-sentry-agent-tra",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Tus aprobaciones quedan atrapadas en largas cadenas de correos.",
+      "palabras": 9,
+      "textos": [
+        "caos con tarjetas de papel volando en un plano tres de inclinado que muestran correos acumulados y notificaciones en rojo",
+        "correos atascados sin control"
+      ],
+      "dur_s": 5.42,
+      "oido": "Tus aprobaciones quedan atrapadas en largas cadenas de correos. Cada"
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Cada retraso operativo frena el crecimiento de tu negocio.",
+      "palabras": 9,
+      "textos": [
+        "divida con dos columnas donde el panel izquierdo muestra alertas de error y el derecho se limpia con un movimiento fluido de camara",
+        "frena la operacion diaria"
+      ],
+      "dur_s": 3.69,
+      "oido": "retraso operativo frena el crecimiento de tu negocio."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Revisa cada registro de actividad y protege tu dinero.",
+      "palabras": 9,
+      "textos": [
+        "marquesina de izquierda a derecha con tres pasos de automatizacion en tarjetas doradas sobre fondo oscuro",
+        "detecta fallas a tiempo"
+      ],
+      "dur_s": 5.36,
+      "oido": "Previsa cada registro de actividad y protege tu dinero. Centraliza"
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Centraliza tus permisos y elimina las demoras del proceso.",
+      "palabras": 9,
+      "textos": [
+        "libre con un telefono central flotante que recibe un aviso verde de aprobado mientras la camara hace un acercamiento suave",
+        "centraliza permisos clave"
+      ],
+      "dur_s": 3.84,
+      "oido": "tus permisos y elimina las demoras del proceso. Hablemos"
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "palabras": 6,
+      "textos": [
+        "@technologicsjdt",
+        "automatiza tus *aprobaciones*"
+      ],
+      "dur_s": 3.35,
+      "oido": "de tu proyecto hoy mismo."
+    }
+  ],
+  "avisos_del_informe": [
+    "No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
+  ],
+  "audio_medido": "voz sola",
+  "transcripcion": "Tus aprobaciones quedan atrapadas en largas cadenas de correos. Cada retraso operativo frena el crecimiento de tu negocio. Previsa cada registro de actividad y protege tu dinero. Centraliza tus permisos y elimina las demoras del proceso. Hablemos de tu proyecto hoy mismo.",
+  "coincide_con_guion": 1.0,
+  "sobra_en_la_voz": [],
+  "audio": {
+    "duracion_s": 21.65,
+    "habla_s": 21.04,
+    "inicio_habla_s": 0.14,
+    "pausas": 4,
+    "pausa_mas_larga_s": 0.98,
+    "respiros": 10,
+    "tono": {
+      "mediana_hz": 163,
+      "variacion_st": 6.01,
+      "rango_st": 15.16
+    },
+    "silencio_total": false,
+    "palabras_por_min": 120
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-17-2240-debugging-the-on-call-agent-how-sentry-agent-tra.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 21.65 s, 120 palabras/min, 4 pausas (la mayor 0.98 s), tono variacion 6.01 st, mediana 163 Hz.\n- Lo que se oye coincide 100% con el guion. Transcripcion: «Tus aprobaciones quedan atrapadas en largas cadenas de correos. Cada retraso operativo frena el crecimiento de tu negocio. Previsa cada registro de actividad y protege tu dinero. Centraliza tus permisos y elimina las demoras del proceso. Hablemos de tu proyecto hoy mismo.»\n- Escenas: 1) hyperframes/oscuro 5.42 s — caos con tarjetas de papel volando en un plano tres de inclinado que m; 2) hyperframes/oscuro 3.69 s — divida con dos columnas donde el panel izquierdo muestra alertas de er; 3) hyperframes/oscuro 5.36 s — marquesina de izquierda a derecha con tres pasos de automatizacion en ; 4) hyperframes/oscuro 3.84 s — libre con un telefono central flotante que recibe un aviso verde de ap; 5) cierre/oscuro 3.35 s — @technologicsjdt, automatiza tus *aprobaciones*\n- Ojo, el informe esta incompleto: No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
+}

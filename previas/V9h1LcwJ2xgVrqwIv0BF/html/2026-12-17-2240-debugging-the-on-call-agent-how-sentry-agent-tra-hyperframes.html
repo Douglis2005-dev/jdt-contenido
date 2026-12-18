@@ -1,0 +1,24 @@
+<!doctype html><html lang="es"><head><meta charset="UTF-8"><style>body,html{margin:0;padding:0;overflow:hidden;background:#0A0E27;height:100%;width:100%;font-family:sans-serif}#root{position:relative;width:1080px;height:1920px;margin:auto;overflow:hidden}</style></head><body><div id="root" data-composition-id="main"><div data-escena="1" id="e1"></div><div data-escena="2" id="e2"></div><div data-escena="3" id="e3"></div><div data-escena="4" id="e4"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);
+// Escena 1
+KIT.titular(tl,1,"correos *atascados* sin control",E[0].inicio,{top:200,tam:110});
+KIT.notas(tl,1,["Correo 1","Correo 2","Correo 3","Correo 4","Correo 5","Correo 6"],E[0].inicio+0.3,E[0].duracion-0.6);
+KIT.profundidad(tl,1,E[0].inicio+0.2);
+KIT.transicion(tl,E[1].inicio,"iris");
+// Escena 2
+KIT.titular(tl,2,"bucle de *reintentos* ocultos",E[1].inicio,{top:200,tam:110});
+KIT.rejilla(tl,2,E[1].inicio+0.3,{dur:E[1].duracion-0.6,figura:"check"});
+KIT.profundidad(tl,2,E[1].inicio+0.2);
+KIT.transicion(tl,E[2].inicio,"barrido");
+// Escena 3
+KIT.titular(tl,3,"paso uno: revisar *registros*",E[2].inicio,{top:180,tam:110});
+KIT.carrusel(tl,3,E[2].inicio+0.4,[["Paso 1","documento"],["Paso 2","engranaje"],["Paso 3","check"]],{paso:0.5,top:900});
+KIT.profundidad(tl,3,E[2].inicio+0.2);
+KIT.transicion(tl,E[3].inicio,"persiana");
+// Escena 4
+KIT.titular(tl,4,"paso dos: centralizar *permisos*",E[3].inicio,{top:180,tam:110});
+const tel=KIT.telefono(tl,4,E[3].inicio,{app:"Aprobaciones",filas:[["Permiso","Pendiente"]],top:560});
+const toque=KIT.toca(tl,tel.filas[0],E[3].inicio+0.7,{llegada:0.8});
+KIT.estado(tl,tel.filas[0],toque+0.1,"Aprobado");
+KIT.notificacion(tl,4,toque+0.8,{titulo:"Aprobado",texto:"Permiso actualizado"});
+KIT.profundidad(tl,4,E[3].inicio+0.2);
+window.__timelines["main"]=tl;</script></body></html>
