@@ -367,7 +367,12 @@ def partir(texto: str):
 
 
 def componer(texto: str, ancho: int, tam_max: int, lineas_max: int):
-    palabras = partir(texto)
+    items = partir(texto)
+    if items is None:
+        items = []
+    elif not isinstance(items, list):
+        items = list(items)
+    palabras = items
     for tam in range(tam_max, 40, -4):
         f = fuente(tam)
         espacio = f.getlength(" ")
