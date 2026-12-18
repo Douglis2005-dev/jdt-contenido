@@ -1,0 +1,63 @@
+{
+  "concepto": "Automatizar reportes manuales para evitar errores",
+  "duracion_ideal": 25,
+  "escenas": [
+    {
+      "lineas": [
+        "> copiar datos",
+        "> pegar filas",
+        "error de calculo"
+      ],
+      "look": "azul",
+      "tipo": "terminal",
+      "titulo": "informe@manual",
+      "transicion": "desliza-izq",
+      "voz": "¿Sigues perdiendo tiempo valioso copiando datos para crear un informe?",
+      "duracion": 4.621
+    },
+    {
+      "detalles": [
+        "Base sincronizada",
+        "Proceso exitoso"
+      ],
+      "etiquetas": [
+        "Informe listo",
+        "Cero errores"
+      ],
+      "iconos": [
+        "documento",
+        "check"
+      ],
+      "look": "amarillo",
+      "tipo": "notificaciones",
+      "transicion": "zoom",
+      "voz": "Podemos conectar tu base de datos para generar todo de forma automática.",
+      "duracion": 4.872
+    },
+    {
+      "etiqueta": "Todo sale bien",
+      "look": "azul",
+      "tipo": "contador",
+      "transicion": "fundido",
+      "unidad": "clic",
+      "valor": "uno",
+      "voz": "Ganas tiempo libre y precisión en cada proceso de tu negocio.",
+      "duracion": 4.108
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "transicion": "destello",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "terminal",
+  "salida": "videos/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

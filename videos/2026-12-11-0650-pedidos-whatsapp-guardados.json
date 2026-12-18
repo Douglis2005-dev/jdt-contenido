@@ -1,0 +1,113 @@
+{
+  "concepto": "Paso a paso: Tu tienda online funciona",
+  "escenas": [
+    {
+      "camara": "paneo",
+      "elementos": [
+        {
+          "color": "dorado",
+          "el": "icono",
+          "nombre": "caja",
+          "tam": 30,
+          "x": 30,
+          "y": 50
+        },
+        {
+          "a": [
+            80,
+            70
+          ],
+          "el": "linea",
+          "estilo": "solida",
+          "pulso": true,
+          "x": 20,
+          "y": 70
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Estructura tu flujo",
+          "x": 50,
+          "y": 80
+        }
+      ],
+      "texto": "1. Esqueleto del flujo",
+      "tipo": "pasos",
+      "transicion": "zoom",
+      "voz": "¡Olvida el caos! Armamos el esqueleto de tu proceso.",
+      "duracion": 3.526
+    },
+    {
+      "camara": "empuja",
+      "elementos": [
+        {
+          "color": "azul",
+          "el": "icono",
+          "nombre": "tienda",
+          "tam": 30,
+          "x": 40,
+          "y": 60
+        },
+        {
+          "color": "azul",
+          "el": "icono",
+          "nombre": "caja",
+          "tam": 30,
+          "x": 70,
+          "y": 60
+        },
+        {
+          "a": [
+            100,
+            70
+          ],
+          "el": "linea",
+          "estilo": "punteada",
+          "pulso": true,
+          "x": 30,
+          "y": 70
+        }
+      ],
+      "texto": "2. Conexión en tiempo real",
+      "tipo": "flujo",
+      "transicion": "desliza-arriba",
+      "voz": "Conectamos ventas e inventario al toque.",
+      "duracion": 2.739
+    },
+    {
+      "lineas": [
+        "> abrir pedido",
+        "pedido abierto"
+      ],
+      "tipo": "terminal",
+      "titulo": "ventas@tienda",
+      "voz": "Terminal listo para abrir pedidos al instante.",
+      "duracion": 2.9
+    },
+    {
+      "camara": "acerca",
+      "etiqueta": "Sin que *nadie* se desvele",
+      "look": "azul",
+      "tipo": "contador",
+      "unidad": "atención",
+      "valor": "24/7",
+      "voz": "Atención permanente sin que nadie se desvele.",
+      "duracion": 2.86
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto. ¡Diseñamos tu solución!",
+      "duracion": 3.48
+    }
+  ],
+  "formato": "Reel",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-11-0650-pedidos-whatsapp-guardados.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-11-0650-pedidos-whatsapp-guardados.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

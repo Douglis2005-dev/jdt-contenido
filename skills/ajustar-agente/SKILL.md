@@ -34,7 +34,9 @@ Esta skill la usan Claude y ChatGPT. Sirve para UNA cosa: cuando el dueño dice 
 | Efectos, transiciones, sobriedad, escenas | `INSTRUCCIONES.md` (punto 4 y paso 6), `html/jdt.js`, `html/jdt.css` |
 | Voz en off | paso 5 de `INSTRUCCIONES.md` y `recolector.py` (rotación de voces) |
 | Música y mezcla | `musica.py` |
-| Caption y hashtags | paso 8 de `INSTRUCCIONES.md` |
+| Caption y hashtags | paso 8 de `INSTRUCCIONES.md` y `caption.py` (límite de 5, genéricos prohibidos) |
+| Proporción útil / detrás de cámaras / venta | `mezcla.py` (`TIPOS` y sus metas) y punto 11 de `INSTRUCCIONES.md` |
+| Qué métricas cuentan como evidencia | `metricas_utiles.py` (`ALCANCE_MINIMO`, `FACTOR_PAUTA`) y paso 1C de `INSTRUCCIONES.md` |
 | Temas que elige | `recolector.py` y paso 3 de `INSTRUCCIONES.md` |
 | Tono, servicios, identidad | `marca.md` |
 | Sistema de notas (umbral, meta, cuántas versiones, qué aprende) | `calidad.py` (constantes `META`, `UMBRAL_BAJO`, `MAX_VERSION`) y el paso 1B de `INSTRUCCIONES.md`. `calificaciones.md` es del revisor: no se toca |

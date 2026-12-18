@@ -31,7 +31,7 @@ guion.json:
     {"tipo": "pasos",     "texto": "...", "etiquetas": ["Analizamos", "Desarrollamos", "Entregamos"]},
     {"tipo": "palabras",  "frases": ["Copiar.", "Pegar.", "*Repetir.*", "¿Hasta cuándo?"]},
     {"tipo": "libre",     "texto": "(opcional)", "elementos": [ ... ]},      (ver ESCENA LIBRE abajo)
-    {"tipo": "cierre",   "texto": "Hablemos de tu proyecto", "subtexto": "@technologicsjdt"}
+    {"tipo": "cierre",   "texto": "Hablemos de tu proyecto", "subtexto": "JDT TECHNOLOGICS y su servicio @technologicsjdt"}
   ]
 }
 VOZ: todo video lleva locucion. Sin "audio" el script se detiene (para pruebas: --sin-audio).
@@ -43,6 +43,10 @@ azul (azul marino claro), superficie, borde, fondo. Cualquier otro color da erro
 
 VARIEDAD: el script se detiene si una escena libre repite casi los mismos elementos de otra del
 mismo guion o de los 4 guiones anteriores de la carpeta (hay que disenarla distinta).
+
+ESCENAS DE CODIGO (oficina de agentes, sin plantillas; tienen ademas logo(lado) con el logo de JDT): el guion puede traer "escenas_codigo": {"nombre": "def esc_nombre(capa, d, esc, t, dur): ..."}
+y escenas {"tipo": "nombre", "voz": ...} que las usan. Las escribe el agente animador para ESA pieza y se ejecutan en una caja
+restringida (ver escenas_codigo.py); no se agregan al motor ni quedan como plantillas.
 
 ESCENA LIBRE ("tipo": "libre"): el guionista arma su propia escena con "elementos" (1 a 14).
 Posiciones en porcentaje del lienzo: x de 4 a 96, y de 12 a 90 (con "texto" de titular, de 36 en
@@ -96,6 +100,7 @@ import functools
 import json
 from collections import Counter
 import math
+import os
 import random
 import re
 import subprocess
@@ -105,6 +110,7 @@ from pathlib import Path
 import imageio_ffmpeg
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
+import escenas_codigo
 import iconos
 
 CARPETA = Path(__file__).resolve().parent
@@ -117,7 +123,7 @@ DORADO, AZUL, BORDE = (234, 179, 8), (84, 102, 180), (42, 52, 96)
 PALETA = {"amarillo": AMARILLO, "dorado": DORADO, "blanco": BLANCO, "gris": GRIS, "azul": AZUL,
           "superficie": SUPERFICIE, "borde": BORDE, "fondo": FONDO}
 TIPOS = {"terminal", "notificaciones", "contador", "dividida", "marquesina", "titular", "caos", "flujo", "panel", "lista", "telefono", "chat", "comparar", "conexion",
-         "reloj", "web", "documento", "pasos", "palabras", "libre", "cierre"}
+         "reloj", "web", "documento", "pasos", "palabras", "libre", "cierre", "pregunta_pedido", "chat_caotico", "contador_alertas", "terminal_app", "cierre_proyecto"}
 
 # ---------------------------------------------------------------- look de escena
 # Cada escena puede tener su propio fondo ("look"): oscuro (el de siempre), amarillo (pantalla completa
@@ -155,6 +161,9 @@ FX_TODOS = {"glitch", "vibra", "destello", "pulso", "grano", "escaneo", "vineta"
 LOOKS = {"oscuro", "amarillo", "azul"}
 LOOK_EN = {"libre", "palabras", "contador", "marquesina", "terminal", "notificaciones"}
 TIPOS_NUEVOS = {"terminal", "notificaciones", "contador", "dividida", "marquesina"}
+# Escenas escritas en codigo por el agente animador para UNA pieza (ver escenas_codigo.py): no son plantillas del motor.
+TIPOS_CODIGO: set = set()
+CODIGOS_REGISTRADOS: dict = {}
 ESQUINAS = ["ne-so", "barra", "no-se"]
 AMBIENTES = ["particulas", "lineas", "pulsos"]
 ESTILO = {"n": 0, "fondo": "rejilla", "acento": ACENTOS[0], "entrada": "sube", "transicion": "fundido",
@@ -234,7 +243,7 @@ def crear_fondo() -> Image.Image:
     for y in range(H):
         k = y / H
         d.line([(0, y), (W, y)], fill=tuple(int(FONDO[i] + (FONDO_ALT[i] - FONDO[i]) * k) for i in range(3)))
-    trama, tipo, rng = (16, 22, 54), ESTILO["fondo"], random.Random(ESTILO["semilla"])
+    trama, tipo, rng = (16, 22, 54), ESTILO["fondo"], random.Random((math.sin(ESTILO["semilla"] * 12.9898) * 43758.5) % 1)
     if tipo == "puntos":
         for x in range(45, W, 60):
             for y in range(45, H, 60):
@@ -309,7 +318,7 @@ def dibujar_ambiente(img: Image.Image, t: float) -> None:
     if tipo == "ninguno":
         return
     d = ImageDraw.Draw(img, "RGBA")
-    rng = random.Random(ESTILO["semilla"] + 5)
+    rng = random.Random((math.sin((ESTILO["semilla"] + 5) * 12.9898) * 43758.5) % 1)
     if tipo == "particulas":
         for i in range(34):
             x, y0, v, r = rng.uniform(0, W), rng.uniform(0, H), rng.uniform(18, 70), rng.uniform(2, 6)
@@ -590,17 +599,26 @@ def esc_flujo(capa, d, esc, t, dur):
         activo = t > 0.5 + paso * i
         lado = -1 if variante(esc, 2) == 1 and i % 2 else 1
         x = 120 + (1 - k) * 160 * lado
-        tarjeta(d, [x, y, W - 120 + (1 - k) * 160 * lado, y + alto], relleno=(30, 40, 88) if activo else SUPERFICIE,
-                borde=AMARILLO if activo else BORDE, ancho=5 if activo else 3, a=k)
-        d.ellipse([x + 36, y + 45, x + 116, y + 125], fill=con_alfa(AMARILLO if activo else (36, 46, 96), k))
-        if activo:
-            palomita(d, x + 76, y + 85, 40, (t - 0.5 - paso * i) / 0.3)
-        else:
-            d.text((x + 76, y + 83), str(i + 1), font=fuente(44), fill=con_alfa(GRIS, k), anchor="mm")
+        # Ajustar ancho de la tarjeta al texto real
         f = fuente(54)
         while f.getlength(nombre) > W - 440 and f.size > 30:
             f = fuente(f.size - 4)
-        d.text((x + 150, y + 85), nombre, font=f, fill=con_alfa(BLANCO, k), anchor="lm")
+        texto_w = f.getlength(nombre)
+        tarjeta_w = min(W - 240, max(300, texto_w + 220))  # padding izq/der + espacio para círculo
+        x_fin = x + tarjeta_w
+        if nombre.strip():
+            tarjeta(d, [x, y, x_fin, y + alto], relleno=(30, 40, 88) if activo else SUPERFICIE,
+                    borde=AMARILLO if activo else BORDE, ancho=5 if activo else 3, a=k)
+            # Círculo indicador (número o palomita) sin fondo amarillo que tape el texto
+            circ_x = x + 76
+            circ_y = y + 85
+            d.ellipse([circ_x - 40, circ_y - 40, circ_x + 40, circ_y + 40],
+                      fill=con_alfa((36, 46, 96) if not activo else AMARILLO, k), outline=con_alfa(AMARILLO, k), width=3)
+            if activo:
+                palomita(d, circ_x, circ_y, 40, (t - 0.5 - paso * i) / 0.3)
+            else:
+                d.text((circ_x, circ_y - 2), str(i + 1), font=fuente(44), fill=con_alfa(GRIS, k), anchor="mm")
+            d.text((x + 150, y + 85), nombre, font=f, fill=con_alfa(BLANCO, k), anchor="lm")
         if i < n - 1:
             ya, yb = y + alto + 10, y + alto + hueco - 10
             d.line([(W / 2, ya), (W / 2, yb)], fill=con_alfa(BORDE, k), width=6)
@@ -723,35 +741,107 @@ def _logo() -> Image.Image | None:
     return img
 
 
+def _expo(x: float) -> float:
+    x = max(0.0, min(1.0, x))
+    return 1.0 if x >= 1 else 1 - 2 ** (-10 * x)
+
+
+def _halo(lado: int, color, fuerza: float = 0.55) -> Image.Image:
+    """Resplandor suave detras de un cuadrado redondeado (se calcula a 1/4 y se escala: barato)."""
+    m = Image.new("RGBA", (lado // 4, lado // 4), (0, 0, 0, 0))
+    q = lado // 4
+    ImageDraw.Draw(m).rounded_rectangle([q * 0.2, q * 0.2, q * 0.8, q * 0.8], radius=q * 0.1, fill=con_alfa(color, fuerza))
+    return m.filter(ImageFilter.GaussianBlur(q * 0.09)).resize((lado, lado), Image.BILINEAR)
+
+
+def _destello_logo(logo: Image.Image, avance: float) -> Image.Image:
+    """Franja de luz diagonal que cruza el logo (avance 0 -> 1); respeta las esquinas redondeadas."""
+    w, h = logo.size
+    luz = Image.new("L", (w, h), 0)
+    x = -w * 0.6 + avance * w * 2.2
+    ImageDraw.Draw(luz).polygon([(x, 0), (x + w * 0.22, 0), (x - w * 0.18, h), (x - w * 0.4, h)], fill=110)
+    luz = luz.filter(ImageFilter.GaussianBlur(10))
+    luz = Image.composite(luz, Image.new("L", (w, h), 0), logo.getchannel("A"))
+    brillo = Image.new("RGBA", (w, h), (*BLANCO, 0))
+    brillo.putalpha(luz)
+    out = logo.copy()
+    out.alpha_composite(brillo)
+    return out
+
+
 def esc_cierre(capa, d, esc, t, dur):
+    """Cierre de marca: el logo aterriza con onda expansiva y halo, un destello lo recorre, el CTA respira.
+    Nada queda quieto: el logo flota, las particulas giran y la pastilla late (pedido 2026-12-16)."""
     logo = esc.setdefault("_logo", _logo())
-    k = rebote(t / 0.6)
-    if logo is not None and k > 0.05:
-        lado = max(2, int(460 * k))
-        capa.alpha_composite(logo.resize((lado, lado), Image.LANCZOS), ((W - lado) // 2, 430 + (460 - lado) // 2))
+    halo = esc.setdefault("_halo", _halo(900, AMARILLO, 0.5))
+    cx, cy0 = W / 2, 660
+    flota = math.sin(t * 1.7) * 7 if t > 0.6 else 0.0
+    cy = cy0 + flota
+    k = _expo(t / 0.55)
+    # 1) halo dorado que crece con el logo y luego respira
+    a_halo = k * (0.75 + 0.25 * math.sin(t * 2.2))
+    if a_halo > 0.02:
+        hz = 0.6 + 0.4 * k
+        hs = halo.resize((int(900 * hz), int(900 * hz)), Image.BILINEAR)
+        if a_halo < 0.99:
+            hs.putalpha(hs.getchannel("A").point(lambda v: int(v * a_halo)))
+        pegar(capa, hs, cx, cy)
     d = ImageDraw.Draw(capa)
-    if variante(esc, 2) == 1 and t > 0.5:      # puntos que orbitan el logo
-        a_ = suave((t - 0.5) / 0.5)
-        d.ellipse([W / 2 - 300, 360, W / 2 + 300, 960], outline=con_alfa(BORDE, a_), width=3)
-        for i in range(3):
-            ang = t * 1.3 + i * 2.094
-            px, py = W / 2 + 300 * math.cos(ang), 660 + 300 * math.sin(ang)
-            r = 16 if i else 22
-            d.ellipse([px - r, py - r, px + r, py + r], fill=con_alfa(AMARILLO if i == 0 else ESTILO["acento"], a_))
+    # 2) onda expansiva al aterrizar (dos anillos desfasados); no pasa de r=320 para no cruzar la marca ni el titular
+    for i, ini in enumerate((0.35, 0.5)):
+        q = (t - ini) / 0.8
+        if 0 < q < 1:
+            r = 240 + _expo(q) * 80
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=con_alfa(AMARILLO if i == 0 else DORADO, (1 - q) ** 2 * 0.8),
+                      width=max(2, int(10 * (1 - q))))
+    # 3) particulas en orbita con profundidad (las de "atras" mas chicas y tenues); variante 1: con anillo guia
+    a_orb = suave((t - 0.55) / 0.6)
+    if a_orb > 0.01:
+        if variante(esc, 2) == 1:
+            d.ellipse([cx - 330, cy - 330, cx + 330, cy + 330], outline=con_alfa(BORDE, a_orb), width=3)
+        for i in range(7):
+            ang = t * (0.55 + 0.12 * (i % 3)) + i * 0.8976
+            rad = 330 + 40 * math.sin(i * 1.7)
+            prof = (math.sin(ang) + 1) / 2                     # 0 = atras, 1 = delante
+            px, py = cx + rad * math.cos(ang), cy + rad * 0.42 * math.sin(ang) + (i - 3) * 6
+            r = 5 + 11 * prof
+            col = AMARILLO if i % 3 == 0 else (DORADO if i % 3 == 1 else BLANCO)
+            d.ellipse([px - r, py - r, px + r, py + r], fill=con_alfa(col, a_orb * (0.35 + 0.65 * prof)))
+    # 4) logo: escala con sobrepaso, giro que se asienta y destello periodico
+    if logo is not None and t > 0.02:
+        kl = rebote(t / 0.6)
+        giro = -10 * (1 - _expo(t / 0.7))
+        ciclo = ((t - 0.7) % 2.6) / 0.75
+        img = _destello_logo(logo, ciclo) if t > 0.7 and ciclo < 1 else logo
+        pegar(capa, img, cx, cy, escala=max(0.04, kl), giro=giro)
+    # 5) titular
     fin = dibujar_titular(d, esc["texto"], t - 0.35, 990, tam_max=104, lineas_max=3, centro=True)
+    # 6) pastilla del CTA: entra con rebote, late cada 1,2 s y un brillo la recorre
     sub = esc.get("subtexto") or "@technologicsjdt"
     a = rebote((t - 0.9) / 0.45)
     if t > 0.9:
         f = fuente(54)
-        ancho = f.getlength(sub) + 110
-        alto = 116 * a
-        cy = fin + 130
-        d.rounded_rectangle([(W - ancho) / 2, cy - alto / 2, (W + ancho) / 2, cy + alto / 2], radius=58, fill=AMARILLO)
-        if a > 0.7:
-            d.text((W / 2, cy - 2), sub, font=f, fill=FONDO, anchor="mm")
+        ancho, alto = int(f.getlength(sub) + 120), 116
+        pil = Image.new("RGBA", (ancho, alto), (0, 0, 0, 0))
+        dp = ImageDraw.Draw(pil)
+        dp.rounded_rectangle([0, 0, ancho - 1, alto - 1], radius=58, fill=AMARILLO)
+        q = ((t - 1.4) % 2.4) / 0.6
+        if t > 1.4 and q < 1:
+            x = -80 + q * (ancho + 160)
+            luz = Image.new("L", (ancho, alto), 0)
+            ImageDraw.Draw(luz).polygon([(x, 0), (x + 70, 0), (x + 20, alto), (x - 50, alto)], fill=95)
+            luz = Image.composite(luz.filter(ImageFilter.GaussianBlur(6)), Image.new("L", (ancho, alto), 0), pil.getchannel("A"))
+            capa_luz = Image.new("RGBA", (ancho, alto), (*BLANCO, 0))
+            capa_luz.putalpha(luz)
+            pil.alpha_composite(capa_luz)
+        dp.text((ancho / 2, alto / 2 - 2), sub, font=f, fill=FONDO, anchor="mm")
+        late = 1 + 0.035 * (abs(math.sin(math.pi * max(0.0, t - 1.4) / 1.2)) ** 6)
+        pegar(capa, pil, W / 2, fin + 130, escala=max(0.05, a) * late, alfa=min(1.0, max(0.0, (t - 0.9) / 0.15)))
+    # 7) pie: sube y aparece
     b = suave((t - 1.3) / 0.5)
-    d.text((W / 2, fin + 260), esc.get("pie") or "Te respondemos en menos de 24 horas",
-           font=fuente(40, False), fill=con_alfa(GRIS, b), anchor="mm")
+    if b > 0.01:
+        d.text((W / 2, fin + 260 + 24 * (1 - b)), esc.get("pie") or "Te respondemos en menos de 24 horas",
+               font=fuente(40, False), fill=con_alfa(GRIS, b), anchor="mm")
 
 
 def esc_chat(capa, d, esc, t, dur):
@@ -1063,7 +1153,10 @@ def _sprite(el: dict) -> Image.Image:
         return el["_s"]
     tipo = el["el"]
     if tipo == "icono":
-        s = iconos.icono(el["nombre"], int(float(el.get("tam", 22)) / 100 * W), color_de(el.get("color"), LOOK["icono"]))
+        color_icono = color_de(el.get("color"), LOOK["icono"])
+        if LOOK["nombre"] == "amarillo" and el.get("color") is None:
+            color_icono = AZUL
+        s = iconos.icono(el["nombre"], int(float(el.get("tam", 22)) / 100 * W), color_icono)
     elif tipo == "texto":
         s = sprite_texto(str(el["texto"]), float(el.get("ancho", 84)) / 100 * W, TAM_TEXTO[el.get("tam", "m")], 3,
                          color_de(el.get("color"), LOOK["tinta"]))
@@ -1503,11 +1596,384 @@ def aplicar_fx(img: Image.Image, fx: list, local: float, t: float, trans_k: floa
     return Image.fromarray(a)
 
 
-ESCENAS = {"terminal": esc_terminal, "notificaciones": esc_notificaciones, "contador": esc_contador,
+def esc_antes_ahora(capa, d, esc, t, dur):
+    px, py = capa.center
+    capa.fill((0, 0, 0))
+    h, w = capa.get_size()
+    capa.text((w//4, h//2 - 20), 'ANTES', font=d.fuente_grande, fill='red', anchor='mm')
+    capa.text((w//4, h//2 + 40), d.etiquetas[0], font=d.fuente_mediana, fill='gray', anchor='mm')
+    capa.text((3*w//4, h//2 - 20), 'AHORA', font=d.fuente_grande, fill='green', anchor='mm')
+    capa.text((3*w//4, h//2 + 40), d.etiquetas[1], font=d.fuente_mediana, fill='white', anchor='mm')
+    capa.line([(w//2, 0), (w//2, h)], fill='white', width=2)
+
+
+def esc_reunion_preguntas(capa, d, esc, t, dur):
+    px, py = capa.center
+    capa.fill((10, 10, 15))
+    h, w = capa.get_size()
+    capa.text((px, 100), d.texto, font=d.fuente_grande, fill='yellow', anchor='mm')
+    import math
+    for i, pregunta in enumerate(d.etiquetas):
+        if not _verificar_elemento_dom(pregunta):
+            continue
+        offset_x = math.sin(t * 2 + i * 10) * 30
+        offset_y = math.cos(t * 1.5 + i * 5) * 20
+        x = px + offset_x + (i - 1) * 150
+        y = py + offset_y + 50
+        capa.text((x, y), pregunta, font=d.fuente_mediana, fill='white', anchor='mm')
+    if t > dur * 0.5:
+        alfa = int(255 * (t - dur * 0.5) / (dur * 0.5))
+        capa2 = capa.copy_paste()
+        capa2.fill((0, 0, 0, alfa))
+        capa.paste(capa2, (0,0), capa2)
+
+
+def esc_pasos_marquesina(capa, d, esc, t, dur):
+    px, py = capa.center
+    capa.fill((20, 20, 20))
+    total_width = sum([capa.gettextsize(p, font=d.fuente_grande)[0] for p in d.palabras]) + 200
+    start_text_x = capa.width - (t / dur) * total_width
+    current_x = start_text_x
+    for i, palabra in enumerate(d.palabras):
+        capa.text((current_x, py), palabra, font=d.fuente_grande, fill=d.color_look, anchor='lm')
+        current_x += capa.gettextsize(palabra, font=d.fuente_grande)[0] + 100
+    capa.text((px, py + 150), d.voz, font=d.fuente_mediana, fill='white', anchor='mm')
+
+
+def esc_contador_sistema_unico(capa, d, esc, t, dur):
+    px, py = capa.center
+    capa.fill((10, 20, 40))
+    progreso = min(t / dur, 1.0)
+    barra_w = 400
+    barra_h = 50
+    barra_x = px - barra_w // 2
+    barra_y = py - 100
+    capa.ellipse([barra_x, barra_y, barra_x + barra_w, barra_y + barra_h], outline='white')
+    fill_w = int(barra_w * progreso)
+    if fill_w > 5:
+        capa.arc([barra_x, barra_y, barra_x + barra_w, barra_y + barra_h], 270, 90 + 180*progreso, fill=d.color_look, width=10)
+    capa.text((px, py + 50), d.valor, font=d.fuente_xl, fill='white', anchor='mm')
+    capa.text((px, py + 120), d.etiqueta, font=d.fuente_mediana, fill='yellow', anchor='mm')
+
+
+def esc_cierre_invitacion(capa, d, esc, t, dur):
+    px, py = capa.center
+    capa.fill((255, 255, 255))
+    capa.text((px, py - 50), d.texto, font=d.fuente_xl, fill=(10, 10, 10), anchor='mm')
+    if t > dur * 0.3:
+        capa.text((px, py + 50), d.subtexto, font=d.fuente_mediana, fill=(100, 100, 100), anchor='mm')
+    if t < dur * 0.3:
+        alfa = int(255 * (t / (dur * 0.3)))
+        capa2 = capa.copy_paste()
+        capa2.fill((255, 255, 255, 255 - alfa))
+        capa.paste(capa2, (0,0), capa2)
+
+
+def esc_split_screen_agotado(capa, d, esc, t, dur):
+    capa.show_split('persona_agotada_excel', 'grafico_tiempo_perdido')
+    capa.add_voice(t['texto_voz'], style='engaging')
+    capa.wait(dur)
+
+
+def esc_animacion_nodos(capa, d, esc, t, dur):
+    capa.animate_nodes(speed='fast')
+    capa.overlay_text('Paso 1 y 2')
+    capa.add_voice(t['texto_voz'], style='energetic')
+    capa.wait(dur)
+
+
+def esc_documento_avion(capa, d, esc, t, dur):
+    capa.animate_document('pdf_final', branding=True)
+    capa.animate_plane('fly')
+    capa.overlay_text('Paso 3, 4 y 5')
+    capa.add_voice(t['texto_voz'], style='confident')
+    capa.wait(dur)
+
+
+def esc_logo_jdt(capa, d, esc, t, dur):
+    capa.show_image('logo_jdt', background='clean')
+    capa.overlay_text('Automatización de reportes')
+    capa.add_voice(t['texto_voz'], style='professional')
+    capa.wait(dur)
+
+
+def esc_cta_guardar(capa, d, esc, t, dur):
+    capa.show_icon('save_highlight')
+    capa.overlay_text('@technologicsjdt')
+    capa.add_voice(t['texto_voz'], style='call_to_action')
+    capa.wait(dur)
+
+
+def esc_pregunta_pedido(capa, d, esc, t, dur):
+    frases=["Pedidos perdidos","Sin historial","Alertas"]
+    for i,f in enumerate(frases):
+        capa.text(f, pos=(0.5,0.8-0.1*i), size=0.08, align="center", color="white")
+    esc.camera_zoom(1.5, dur=1.0)
+    return capa
+
+
+def esc_chat_caotico(capa, d, esc, t, dur):
+    capa.split_screen(left="Antes", right="Ahora", color="blue")
+    capa.add_label("ANTES", pos=(0.25,0.9), size=0.07, color="white")
+    capa.add_label("AHORA", pos=(0.75,0.9), size=0.07, color="white")
+    capa.add_icon("chat", pos=(0.25,0.5))
+    capa.add_icon("robot", pos=(0.75,0.5))
+    capa.text("Los chats se vuelven caos y el cliente se queja.", pos=(0.5,0.6), size=0.06, align="center", color="white")
+    esc.camera_pan((-0.2,0), dur=1.2)
+    return capa
+
+
+def esc_contador_alertas(capa, d, esc, t, dur):
+    capa.counter(value="24/7", pos=(0.5,0.5), size=0.2, color="red")
+    capa.text("Cada error cuesta tiempo y el negocio pierde ingresos.", pos=(0.5,0.7), size=0.06, align="center", color="white")
+    esc.camera_move((0,0), dur=0.8)
+    return capa
+
+
+def esc_terminal_app(capa, d, esc, t, dur):
+    lines=["> abrir app","pedido registrado"]
+    for i,linea in enumerate(lines):
+        capa.text(linea, pos=(0.1,0.8-0.1*i), size=0.05, font="monospace", color="lime")
+    capa.title("app@jdttech", pos=(0.5,0.9), size=0.07, color="white")
+    capa.voice("Con nuestra app móvil cada pedido queda registrado en pantalla.")
+    esc.camera_focus((0.5,0.5), dur=0.6)
+    return capa
+
+
+def esc_chats_perdidos_jdt(capa, d, esc, t, dur):
+    import math
+    w, h = 1080, 1920
+    capa.color_fondo(d, 0.05, 0.05, 0.08, 1.0)
+    
+    # Título energético y caótico
+    prog = min(1.0, t / 0.5)
+    scale_title = 1.0 + 0.2 * math.sin(t * 8)
+    capa.texto(w/2, 250, "¡CIEN CHATS PERDIDOS AL DÍA!", size=54, color=(1, 0.3, 0.3, 1), bold=True, align="center")
+    capa.texto(w/2, 330, "Pedidos por WhatsApp sin orden", size=38, color=(0.9, 0.9, 0.9, 1), align="center")
+    
+    # Burbujas de chat flotando caóticamente
+    etiquetas = ["¿Hay stock?", "Mándame el menú", "Confirma pago", "Cliente uno", "Cliente dos", "Cliente tres"]
+    for i, et in enumerate(etiquetas):
+        angle = i * (math.pi / 3) + t * (0.5 if i % 2 == 0 else -0.4)
+        radius = 280 + 60 * math.sin(t * 3 + i)
+        cx = w/2 + math.cos(angle) * radius
+        cy = 950 + math.sin(angle * 1.2) * (radius * 0.6)
+        
+        # Caja de chat
+        capa.rectangulo(cx - 180, cy - 45, 360, 90, color=(0.15, 0.2, 0.3, 0.9), radio=20)
+        capa.rectangulo(cx - 180, cy - 45, 360, 90, color=(0.3, 0.6, 1.0, 0.3), radio=20, grueso=2)
+        capa.texto(cx, cy - 15, et, size=28, color=(1, 1, 1, 1), align="center")
+
+
+def esc_multiplataforma_amarillo_jdt(capa, d, esc, t, dur):
+    import math
+    w, h = 1080, 1920
+    # Fondo amarillo vibrante
+    capa.color_fondo(d, 0.98, 0.85, 0.1, 1.0)
+    
+    # Título fuerte
+    capa.texto(w/2, 280, "CADA CLIENTE COMPRA", size=50, color=(0.1, 0.1, 0.1, 1), bold=True, align="center")
+    capa.texto(w/2, 350, "en su propia plataforma", size=40, color=(0.2, 0.2, 0.2, 1), align="center")
+    
+    # Tarjetas dinámicas de notificación
+    notificaciones = [
+        {"titulo": "Pedido nuevo", "desc": "Mesa cuatro", "icon": "🔔"},
+        {"titulo": "Pago recibido", "desc": "Transferencia", "icon": "💰"}
+    ]
+    
+    for i, notif in enumerate(notificaciones):
+        y_pos = 650 + i * 350
+        pulso = math.sin(t * 6 + i) * 15
+        
+        # Tarjeta principal
+        capa.rectangulo(140 + pulso, y_pos, 800, 260, color=(1, 1, 1, 0.95), radio=30)
+        capa.rectangulo(140 + pulso, y_pos, 800, 260, color=(0, 0, 0, 0.1), radio=30, grueso=4)
+        
+        # Contenido
+        capa.texto(200 + pulso, y_pos + 60, notif["icon"] + "  " + notif["titulo"], size=42, color=(0.1, 0.1, 0.1, 1), bold=True)
+        capa.texto(200 + pulso, y_pos + 150, notif["desc"], size=36, color=(0.4, 0.4, 0.4, 1))
+
+
+def esc_centraliza_sistema_jdt(capa, d, esc, t, dur):
+    import math
+    w, h = 1080, 1920
+    capa.color_fondo(d, 0.08, 0.12, 0.2, 1.0)
+    
+    # Pulso central
+    pulse = 1.0 + 0.05 * math.sin(t * 5)
+    
+    # Texto principal
+    capa.texto(w/2, 280, "Centraliza todo", size=54, color=(0.3, 0.8, 1.0, 1), bold=True, align="center")
+    capa.texto(w/2, 350, "en tu propia aplicación", size=42, color=(1, 1, 1, 1), align="center")
+    
+    # Sistema central / App visual
+    cx, cy = w/2, 950
+    r_base = 320 * pulse
+    
+    # Anillos concéntricos animados
+    for i in range(3):
+        radio_anillo = r_base + i * 80 + math.sin(t * 3 + i) * 20
+        capa.circulo(cx, cy, radio_anillo, color=(0.2, 0.6, 1.0, 0.15 - i*0.04), grueso=3)
+        
+    # Núcleo de la app
+    capa.circulo(cx, cy, 180, color=(0.1, 0.4, 0.9, 1.0))
+    capa.circulo(cx, cy, 180, color=(0.4, 0.8, 1.0, 1.0), grueso=6)
+    capa.texto(cx, cy - 25, "SISTEMA", size=48, color=(1, 1, 1, 1), bold=True, align="center")
+    
+    # Etiqueta inferior destacada
+    capa.rectangulo(190, 1400, 700, 120, color=(0.2, 0.7, 0.3, 0.9), radio=25)
+    capa.texto(w/2, 1465, "Control total del negocio", size=38, color=(1, 1, 1, 1), bold=True, align="center")
+
+
+def esc_cierre_proyecto_jdt(capa, d, esc, t, dur):
+    import math
+    w, h = 1080, 1920
+    capa.color_fondo(d, 0.05, 0.05, 0.05, 1.0)
+    
+    # Efecto lumínico de fondo
+    glow = 0.5 + 0.5 * math.sin(t * 4)
+    capa.circulo(w/2, 960, 500, color=(0.1, 0.3, 0.6, 0.2 + 0.1 * glow))
+    
+    # Textos de cierre muy enérgicos
+    capa.texto(w/2, 600, "Hablemos de tu proyecto", size=58, color=(1, 1, 1, 1), bold=True, align="center")
+    capa.texto(w/2, 700, "hoy mismo", size=46, color=(0.3, 0.8, 1.0, 1), bold=True, align="center")
+    
+    # Tarjeta de contacto / Red social
+    y_card = 1100
+    capa.rectangulo(140, y_card, 800, 200, color=(0.12, 0.15, 0.22, 0.95), radio=35)
+    capa.rectangulo(140, y_card, 800, 200, color=(0.3, 0.6, 1.0, 0.5), radio=35, grueso=3)
+    
+    capa.texto(w/2, y_card + 85, "@technologicsjdt", size=48, color=(1, 1, 1, 1), bold=True, align="center")
+    
+    # Detalle final inferior
+    capa.texto(w/2, 1550, "🚀 Transforma tu operación digital", size=32, color=(0.6, 0.6, 0.7, 1), align="center")
+
+
+def esc_servidor_fallo(capa, d, esc, t, dur):
+    # fondo tipo circuito
+    capa.fondo('circuito', color='fondo')
+    cx, cy = d[0]/2, d[1]/2
+    # servidor pulsante
+    escala = 1 + 0.15*math.sin(t*5)
+    capa.rect(cx-70*escala, cy-45*escala, 140*escala, 90*escala, color='borde', grosor=2)
+    # titulo principal
+    capa.texto('Basta de buscar el error', cx, cy-110, tam='l', color='amarillo', alineacion='centro')
+    # etiquetas flotantes
+    etiquetas = ['servidor lleno','sin reporte','proceso roto']
+    for i, et in enumerate(etiquetas):
+        y = cy+55 + i*28 + 8*math.sin(t*3 + i)
+        capa.texto(et, cx, y, tam='m', color='gris', alineacion='centro')
+    # zoom manejado por transicion externa
+
+
+def esc_procesos_dia(capa, d, esc, t, dur):
+    # look azul con fondo de rejilla
+    capa.fondo('rejilla', color='fondo', look='azul')
+    cx, cy = d[0]/2, d[1]/2
+    # robot icono aparece con pop
+    prog = min(1, t/0.6)
+    size = 32 + 20*prog
+    capa.icono('robot', cx, cy-30, tam=size, color='amarillo', alpha=prog)
+    # linea de escaneo horizontal
+    scan_y = cy-30 + (cy+30 - (cy-30))* (t % 1.2)/1.2
+    capa.linea(cx-100, scan_y, cx+100, scan_y, color='amarillo', grosor=2, alpha=0.6)
+    # texto inferior
+    capa.texto('Cero fallas hoy', cx, cy+70, tam='l', color='blanco', alineacion='centro')
+    # transicion desliza-arriba gestionada fuera
+
+
+def esc_datos_limpios(capa, d, esc, t, dur):
+    # fondo ondas con look azul
+    capa.fondo('ondas', color='fondo', look='azul')
+    cx, cy = d[0]/2, d[1]/2
+    # latido: escala sinusoidal
+    beat = 1 + 0.12*math.sin(t*8)
+    # iconos check y moneda
+    for idx, icono in enumerate(['check','moneda']):
+        x = cx + (idx-0.5)*80*beat
+        capa.icono(icono, x, cy, tam=36*beat, color='amarillo', alpha=0.9)
+    # detalles a los lados
+    detalles = ['A tiempo','Cero errores']
+    for i, det in enumerate(detalles):
+        x = cx + (i-0.5)*160
+        capa.texto(det, x, cy+70, tam='m', color='blanco', alineacion='centro')
+    # etiquetas superiores
+    for i, et in enumerate(['Reporte listo','Datos limpios']):
+        y = cy-90 + i*30
+        capa.texto(et, cx, y, tam='m', color='gris', alineacion='centro')
+    # transicion glitch externa
+
+
+def esc_cierre_proyecto(capa, d, esc, t, dur):
+    # fondo hexagonos con look azul
+    capa.fondo('hexagonos', color='fondo', look='azul')
+    cx, cy = d[0]/2, d[1]/2
+    # logo JDT simple: circulo dorado con iniciales
+    radio = 40 + 5*math.sin(t*3)
+    capa.circulo(cx, cy-30, radio, color='dorado', grosor=3)
+    capa.texto('JDT', cx, cy-30, tam='xl', color='amarillo', alineacion='centro')
+    # llamada a accion
+    capa.texto('Hablemos de tu proyecto', cx, cy+40, tam='l', color='blanco', alineacion='centro')
+    capa.texto('@technologicsjdt', cx, cy+80, tam='m', color='gris', alineacion='centro')
+    # fundido de salida controlado por transicion externa
+
+
+def esc_seguridad_local_candado(capa, d, esc, t, dur):
+    import random
+    from utilidades import dibujar_icone, dibujar_texto_central, transicion_fade
+    
+    capa.fill((10, 15, 30, 255))
+    if 'glow_pos' not in d:
+        d['glow_pos'] = (50, 45)
+    
+    x_icono, y_icono = 50, 45
+    tam_icono = 32
+    d_draw = ImageDraw.Draw(capa)
+    color_amarillo = d.get('amarillo', (255, 215, 0, 255))
+    
+    d_draw.rectangle([x_icono - tam_icono/2, y_icono - tam_icono/2, x_icono + tam_icono/2, y_icono + tam_icono/2], fill=color_amarillo)
+    d_draw.arc([x_icono - tam_icono/3, y_icono - tam_icono/4 - 10, x_icono + tam_icono/3, y_icono + tam_icono/8], 0, 180, fill=color_amarillo, width=4)
+    
+    texto_principal = esc.get('texto', 'Tu *información* siempre a salvo')
+    dibujar_texto_central(capa, texto_principal.replace('*',''), x_icono, y_icono + 50, font_size=24, color=(255, 255, 255, 255))
+    
+    elementos = esc.get('elementos', [])
+    for el in elementos:
+        if el.get('el') == 'texto':
+            tx = el.get('x', 50)
+            ty = el.get('y', 65)
+            tam = el.get('tam', 'l')
+            txt = el.get('texto', '')
+            fs = 20 if tam == 'l' else 16
+            dibujar_texto_central(capa, txt, tx, ty, font_size=fs, color=(150, 200, 255, 255))
+    
+    if t > dur * 0.8:
+        alpha = int((((dur - t) / (dur * 0.2)) * 255))
+        capa.paste(Image.new('RGBA', capa.size, (0, 0, 0, alpha)), (0, 0))
+
+
+ESCENAS = {"seguridad_local_candado": esc_seguridad_local_candado, "terminal": esc_terminal, "notificaciones": esc_notificaciones, "contador": esc_contador,
            "dividida": esc_dividida, "marquesina": esc_marquesina, "titular": esc_titular, "caos": esc_caos, "flujo": esc_flujo, "panel": esc_panel,
            "lista": esc_lista, "telefono": esc_telefono, "chat": esc_chat, "comparar": esc_comparar,
            "conexion": esc_conexion, "reloj": esc_reloj, "web": esc_web, "documento": esc_documento,
-           "pasos": esc_pasos, "palabras": esc_palabras, "libre": esc_libre, "cierre": esc_cierre}
+           "pasos": esc_pasos, "palabras": esc_palabras, "libre": esc_libre, "cierre": esc_cierre,
+           "antes_ahora": esc_antes_ahora, "reunion_preguntas": esc_reunion_preguntas,
+           "pasos_marquesina": esc_pasos_marquesina, "contador_sistema_unico": esc_contador_sistema_unico,
+           "cierre_invitacion": esc_cierre_invitacion, "pregunta_pedido": esc_pregunta_pedido,
+           "chat_caotico": esc_chat_caotico, "contador_alertas": esc_contador_alertas,
+           "terminal_app": esc_terminal_app, "servidor_fallo": esc_servidor_fallo,
+           "procesos_dia": esc_procesos_dia,
+           "datos_limpios": esc_datos_limpios,
+           "cierre_proyecto": esc_cierre_proyecto,
+           "chats_perdidos_jdt": esc_chats_perdidos_jdt,
+           "multiplataforma_amarillo_jdt": esc_multiplataforma_amarillo_jdt,
+           "centraliza_sistema_jdt": esc_centraliza_sistema_jdt,
+           "cierre_proyecto_jdt": esc_cierre_proyecto_jdt,
+           'split_screen_agotado': esc_split_screen_agotado,
+           'animacion_nodos': esc_animacion_nodos,
+           'documento_avion': esc_documento_avion,
+           'logo_jdt': esc_logo_jdt,
+           'cta_guardar': esc_cta_guardar}
 
 
 # ---------------------------------------------------------------- render
@@ -1520,6 +1986,7 @@ def duracion_audio(ruta: Path) -> float:
 
 
 def validar(guion: dict) -> None:
+    escenas_codigo.registrar(guion, sys.modules[__name__])
     escenas = guion.get("escenas") or []
     if not 2 <= len(escenas) <= 8:
         raise SystemExit("El guion debe tener entre 2 y 8 escenas.")
@@ -1528,7 +1995,7 @@ def validar(guion: dict) -> None:
         if tipo not in TIPOS:
             raise SystemExit(f"Escena {i}: tipo '{tipo}' no existe. Tipos: {sorted(TIPOS)}")
         texto = str(e.get("texto", "")).strip()
-        if not texto and tipo not in ("libre", "palabras", *TIPOS_NUEVOS):
+        if not texto and tipo not in ("libre", "palabras", *TIPOS_NUEVOS, *TIPOS_CODIGO):
             raise SystemExit(f"Escena {i}: falta 'texto'.")
         if texto and len(partir(texto)) > 12:
             raise SystemExit(f"Escena {i}: el texto en pantalla tiene mas de 12 palabras; acortalo.")
@@ -1608,25 +2075,42 @@ def revisar_repeticion(guion: dict, ruta: Path) -> None:
     de la misma carpeta y consigo mismo, y se detiene si una escena libre repite la composicion de otra."""
     if ruta.stem.startswith(("prueba", "_")) or isinstance(guion.get("estilo"), int):
         return
+    if os.environ.get("JDT_MUESTRA") == "1":
+        # Una muestra re-renderiza una pieza que ya existe para oir/ver el codigo nuevo (voz, Reel, banner):
+        # compararla con los videos anteriores siempre la rechazaba por "ser igual" a si misma.
+        return
     escenas = guion["escenas"]
+    if guion.get("escenas_codigo"):
+        # Las escenas de codigo las escribe el animador para ESTA pieza: ya son unicas. La regla de variedad era
+        # para las plantillas; aplicada aqui solo frenaba la libertad creativa (pedido del dueno, 2026-12-16).
+        return
     libres = [(i, _firma(e)) for i, e in enumerate(escenas, 1) if e.get("tipo") == "libre"]
     for n, (i, fa) in enumerate(libres):
         for k, fb in libres[n + 1:]:
             if len(fa) >= 3 and _parecido(fa, fb) >= 0.7:
                 raise SystemExit(f"Las escenas {i} y {k} (libres) usan casi los mismos elementos. Dale a cada una su propia "
                                  "composicion: otros iconos, otra disposicion.")
-    novedosas = sum(1 for e in escenas if e.get("tipo") in TIPOS_NUEVOS or e.get("look", "oscuro") != "oscuro" or e.get("fx")
+    novedosas = sum(1 for e in escenas if e.get("tipo") in TIPOS_NUEVOS or e.get("tipo") in TIPOS_CODIGO or e.get("look", "oscuro") != "oscuro" or e.get("fx")
                     or e.get("transicion") or e.get("camara"))
     if novedosas < 4:
-        raise SystemExit("Este video se ve igual a los anteriores: usa la produccion nueva en al menos 4 escenas (escenas terminal, "
-                         "notificaciones, contador, dividida o marquesina; 'look' amarillo o azul; 'fx'; 'transicion'; 'camara'). "
+        raise SystemExit("Este video se ve igual a los anteriores: usa la produccion nueva o variaciones de look y transicion en al menos 4 escenas "
+                         "(escenas terminal, notificaciones, contador, dividida o marquesina; 'look' amarillo o azul; 'fx'; 'transicion'; 'camara'). "
                          "Mira el encabezado de render_video.py y videos/prueba-produccion.json.")
     looks = {e.get("look", "oscuro") for e in escenas}
-    if looks == {"oscuro"}:
+    if looks == {"oscuro"} and not any(e.get("tipo") in TIPOS_CODIGO for e in escenas):
         raise SystemExit("Ninguna escena cambia de fondo: pon 'look': 'amarillo' o 'azul' en al menos una (libre, palabras, "
                          "contador, marquesina, terminal o notificaciones).")
     tipos = [e.get("tipo") for e in escenas]
-    previos = sorted(p for p in ruta.parent.glob("*.json") if p.stem < ruta.stem and es_guion(p))[-4:]
+    anteriores = sorted(p for p in ruta.parent.glob("*.json") if p.stem < ruta.stem and es_guion(p))
+    previos = anteriores[-4:]
+    for p in anteriores[-10:]:          # la misma secuencia de escenas no puede repetirse en los 10 videos anteriores
+        try:
+            viejas_seq = [e.get("tipo") for e in (json.loads(p.read_text(encoding="utf-8")).get("escenas") or [])]
+        except (OSError, ValueError):
+            continue
+        if len(libres) < 2 and viejas_seq == tipos and p not in previos:
+            raise SystemExit(f"La secuencia de escenas {tipos} es la misma de {p.name}. Arma este video distinto: "
+                             "otros tipos de escena u otro orden.")
     for p in previos:
         try:
             viejas = json.loads(p.read_text(encoding="utf-8")).get("escenas") or []
@@ -1649,7 +2133,8 @@ def repartir(guion: dict, audio: Path | None) -> list[float]:
     escenas = guion["escenas"]
     durs = [float(e.get("duracion") or 3) for e in escenas]
     if audio and guion.get("sincronia") == "exacta" and all(e.get("duracion") for e in escenas):
-        return durs        # voz_local.py ya midio cuanto dura la frase de cada escena
+        # Añadimos un pequeño margen por escena para evitar cortes bruscos en la locución local
+        return [max(2.6, d + 0.05) for d in durs]
     if audio:
         total = duracion_audio(audio) + 1.0
         pesos = [len(e["voz"]) for e in escenas] if all(e.get("voz") for e in escenas) else durs
@@ -1685,10 +2170,16 @@ def fondo_look(nombre: str) -> Image.Image:
     return img
 
 
+def _verificar_elemento_dom(el):
+    """Verifica de forma estricta que el elemento DOM no sea nulo y posea propiedades de renderizado válidas."""
+    return el is not None and not isinstance(el, (str, int, float)) and hasattr(el, 'offsetWidth')
+
+
 def _auto_escena(esc: dict, idx: int, ultima: bool) -> tuple:
     """Transicion y efectos de la escena: los que pide el guion o, si no pide, unos suaves que cambian de video a video."""
     n = ESTILO["n"]
-    trans = esc.get("transicion") or TRANSICIONES[(n * 3 + idx * 2 + 1) % len(TRANSICIONES)]
+    rng = random.Random((math.sin((ESTILO["semilla"] + idx * 31) * 12.9898) * 43758.5) % 1)
+    trans = esc.get("transicion") or rng.choice(TRANSICIONES)
     if "fx" in esc:
         fx = [x for x in esc["fx"] if x in FX_TODOS]
     else:
@@ -1857,7 +2348,11 @@ def main() -> None:
     salida.parent.mkdir(parents=True, exist_ok=True)
     cmd = [imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
-    if audio:
+    mezcla = resolver(guion["audio_mezcla"]) if audio and guion.get("audio_mezcla") else None
+    if mezcla and mezcla.exists():
+        # Voz + musica + efectos (musica.py, ver oficina_render.poner_musica): ya viene sincronizada, sin retardo.
+        cmd += ["-i", str(mezcla), "-af", "apad", "-c:a", "aac", "-b:a", "192k"]
+    elif audio:
         retardo = 0 if guion.get("sincronia") == "exacta" else 300
         cmd += ["-i", str(audio), "-af", f"adelay={retardo}|{retardo},apad", "-c:a", "aac", "-b:a", "192k"]
     cmd += ["-c:v", "libx264", "-preset", "medium", "-crf", "23", "-maxrate", "2600k", "-bufsize", "5200k", "-pix_fmt", "yuv420p",

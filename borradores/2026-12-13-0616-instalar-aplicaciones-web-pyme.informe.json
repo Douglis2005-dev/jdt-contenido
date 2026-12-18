@@ -1,0 +1,110 @@
+{
+  "base": "2026-12-13-0616-instalar-aplicaciones-web-pyme",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "documento",
+      "look": "oscuro",
+      "camara": "latido",
+      "voz": "¡Cansado de perder dinero con tanto papel acumulado cada semana!",
+      "palabras": 10,
+      "textos": [
+        "Facturas en hojas",
+        "Archivos perdidos",
+        "Cuentas mal",
+        "Papel y más *papel*",
+        "glitch"
+      ],
+      "dur_s": 4.45
+    },
+    {
+      "n": 2,
+      "tipo": "dividida",
+      "look": "oscuro",
+      "camara": "paneo",
+      "voz": "Transforma el desorden manual en un sistema digital rápido y seguro.",
+      "palabras": 11,
+      "textos": [
+        "Archivos lentos de antes",
+        "Datos en la nube ahora",
+        "papeles",
+        "nube",
+        "ANTES",
+        "AHORA"
+      ],
+      "dur_s": 4.86
+    },
+    {
+      "n": 3,
+      "tipo": "libre",
+      "look": "amarillo",
+      "camara": "empuja",
+      "voz": "Centraliza la operación de tu negocio con una plataforma propia.",
+      "palabras": 10,
+      "textos": [
+        "icono",
+        "engranaje",
+        "tarjeta",
+        "Plataforma a medida",
+        "Todo en *un lugar*",
+        "zoom"
+      ],
+      "dur_s": 4.3
+    },
+    {
+      "n": 4,
+      "tipo": "contador",
+      "look": "oscuro",
+      "camara": "giro-lento",
+      "voz": "Disfruta de control total y cero errores en cada proceso.",
+      "palabras": 10,
+      "textos": [
+        "Control total sin *pausas*",
+        "persiana",
+        "horas",
+        "24/7"
+      ],
+      "dur_s": 3.62
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "palabras": 6,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto",
+        "fundido"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-13-0616-instalar-aplicaciones-web-pyme.hoja.jpg",
+  "transcripcion": "cansado de perder dinero con tanto papel acumulado cada semana. Transformar el desorden manual en un sistema digital rápido, y seguro. Centraliza la operación de tonegocio con una plataforma propia, disfruta de control total y cero errores en cada proceso, hablemos de tu proyecto o emismo.",
+  "coincide_con_guion": 0.89,
+  "audio": {
+    "duracion_s": 20.48,
+    "habla_s": 18.94,
+    "inicio_habla_s": 0.12,
+    "pausas": 2,
+    "pausa_mas_larga_s": 0.38,
+    "tono": {
+      "mediana_hz": 188,
+      "variacion_st": 2.79,
+      "rango_st": 7.24
+    },
+    "silencio_total": false,
+    "palabras_por_min": 149
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-13-0616-instalar-aplicaciones-web-pyme.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 20.48 s, 149 palabras/min, 2 pausas (la mayor 0.38 s), tono variacion 2.79 st, mediana 188 Hz.\n- Lo que se oye coincide 89% con el guion. Transcripcion: «cansado de perder dinero con tanto papel acumulado cada semana. Transformar el desorden manual en un sistema digital rápido, y seguro. Centraliza la operación de tonegocio con una plataforma propia, disfruta de control total y cero errores en cada proceso, hablemos de tu proyecto o emismo.»\n- Escenas: 1) documento/oscuro/latido 4.45 s — Facturas en hojas, Archivos perdidos, Cuentas mal, Papel y más *papel*; 2) dividida/oscuro/paneo 4.86 s — Archivos lentos de antes, Datos en la nube ahora, papeles, nube, ANTES; 3) libre/amarillo/empuja 4.3 s — icono, engranaje, tarjeta, Plataforma a medida, Todo en *un lugar*, zo; 4) contador/oscuro/giro-lento 3.62 s — Control total sin *pausas*, persiana, horas, 24/7; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto, fundido\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

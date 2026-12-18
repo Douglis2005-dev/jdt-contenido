@@ -1,0 +1,82 @@
+{
+  "concepto": "Aprobaciones atrapadas en cadenas de correo: automatiza tu flujo de trabajo",
+  "escenas": [
+    {
+      "detalles": [
+        "Muchos sin leer",
+        "Bloqueado hoy"
+      ],
+      "etiquetas": [
+        "Bandeja saturada",
+        "Espera larga"
+      ],
+      "iconos": [
+        "correo",
+        "alerta"
+      ],
+      "tipo": "notificaciones",
+      "voz": "¿Cien correos para aprobar un pedido? Así se frena tu negocio.",
+      "look": "amarillo",
+      "duracion": 4.338
+    },
+    {
+      "etiquetas": [
+        "Correos y demoras",
+        "Flujo *automatizado*"
+      ],
+      "iconos": [
+        "papeles",
+        "rayo"
+      ],
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "voz": "Deja de perseguir hilos interminables. Automatiza el flujo hoy.",
+      "duracion": 4.287
+    },
+    {
+      "detalles": [
+        "Define pasos",
+        "Asigna responsables"
+      ],
+      "etiquetas": [
+        "Configura",
+        "Rutina clara"
+      ],
+      "iconos": [
+        "engranaje",
+        "usuario"
+      ],
+      "texto": "Define pasos y asigna roles",
+      "tipo": "lista",
+      "voz": "Organiza permisos en tres pasos clave. Sin retrasos ni caos.",
+      "transicion": "barrido",
+      "duracion": 4.364
+    },
+    {
+      "etiqueta": "Aprueba sin *fricción*",
+      "tipo": "contador",
+      "unidad": "clic",
+      "valor": "1 solo",
+      "voz": "Aprueba con un toque desde donde estés. Rápido y sin excusas.",
+      "duracion": 4.437
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Digitaliza tus procesos. Hablemos de tu proyecto. @technologicsjdt.",
+      "duracion": 5.63
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-04-1515-automatiza-flujo-trabajo.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-04-1515-automatiza-flujo-trabajo.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

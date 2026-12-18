@@ -1,0 +1,104 @@
+{
+  "base": "2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "documento",
+      "look": "oscuro",
+      "camara": "acerca",
+      "voz": "¿Tu equipo todavía pasa facturas a mano en pleno dos mil veinticinco?",
+      "palabras": 12,
+      "textos": [
+        "Basta de *papel* y lápiz",
+        "desliza-izq"
+      ],
+      "dur_s": 5.2
+    },
+    {
+      "n": 2,
+      "tipo": "terminal",
+      "look": "azul",
+      "camara": "",
+      "voz": "Nuestra inteligencia artificial lee el documento y extrae los datos al instante.",
+      "palabras": 12,
+      "textos": [
+        "> leyendo documento",
+        "datos listos",
+        "extraccion@ia",
+        "zoom"
+      ],
+      "dur_s": 5.12
+    },
+    {
+      "n": 3,
+      "tipo": "notificaciones",
+      "look": "oscuro",
+      "camara": "latido",
+      "voz": "Una persona de tu equipo solo revisa y aprueba con un clic.",
+      "palabras": 12,
+      "textos": [
+        "Revisión humana",
+        "Directo a base",
+        "Factura validada",
+        "Aprobado en sistema",
+        "check",
+        "ojo"
+      ],
+      "dur_s": 4.35
+    },
+    {
+      "n": 4,
+      "tipo": "contador",
+      "look": "amarillo",
+      "camara": "",
+      "voz": "¡Adiós al tedioso trabajo de copiar y pegar todo el santo día!",
+      "palabras": 12,
+      "textos": [
+        "Cero *copiar y pegar*",
+        "barrido",
+        "clic",
+        "1 solo"
+      ],
+      "dur_s": 3.99
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Escríbenos y automaticemos tu operación hoy mismo.",
+      "palabras": 7,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.54
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.hoja.jpg",
+  "transcripcion": "Pues equipo todavía pasa facturas a mano, en pleno 2025. Nuestra inteligencia artificial le, el documento y extrae los datos al instante, una persona de tu equipo solo revisa y, aprobaba con un clic, adiós al tedioso trabajo de copiaje y pegar todo el santo dila. Escrídenos y la automatisemos tu operación no inismo.",
+  "coincide_con_guion": 0.78,
+  "audio": {
+    "duracion_s": 22.21,
+    "habla_s": 21.34,
+    "inicio_habla_s": 0.12,
+    "pausas": 1,
+    "pausa_mas_larga_s": 0.36,
+    "tono": {
+      "mediana_hz": 186,
+      "variacion_st": 2.8,
+      "rango_st": 7.02
+    },
+    "silencio_total": false,
+    "palabras_por_min": 155
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 22.21 s, 155 palabras/min, 1 pausas (la mayor 0.36 s), tono variacion 2.8 st, mediana 186 Hz.\n- Lo que se oye coincide 78% con el guion. Transcripcion: «Pues equipo todavía pasa facturas a mano, en pleno 2025. Nuestra inteligencia artificial le, el documento y extrae los datos al instante, una persona de tu equipo solo revisa y, aprobaba con un clic, adiós al tedioso trabajo de copiaje y pegar todo el santo dila. Escrídenos y la automatisemos tu ope»\n- Escenas: 1) documento/oscuro/acerca 5.2 s — Basta de *papel* y lápiz, desliza-izq; 2) terminal/azul 5.12 s — > leyendo documento, datos listos, extraccion@ia, zoom; 3) notificaciones/oscuro/latido 4.35 s — Revisión humana, Directo a base, Factura validada, Aprobado en sistema; 4) contador/amarillo 3.99 s — Cero *copiar y pegar*, barrido, clic, 1 solo; 5) cierre/oscuro 3.54 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

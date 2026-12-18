@@ -1,0 +1,105 @@
+{
+  "concepto": "Transforma la frustración del bot en interacción humana con un portal a medida",
+  "escenas": [
+    {
+      "frases": [
+        "¡Basta de bots!",
+        "Minutos perdidos",
+        "*¡Actúa ya!*"
+      ],
+      "tipo": "palabras",
+      "voz": "¿Cansado de bots que solo hacen perder tiempo?",
+      "duracion": 3.227
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "persona-pensando",
+          "tam": 30,
+          "x": 20,
+          "y": 58
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Cliente solicita info",
+          "x": 50,
+          "y": 68
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "robot",
+          "tam": 30,
+          "x": 80,
+          "y": 58
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Bot responde genérico",
+          "x": 50,
+          "y": 84
+        }
+      ],
+      "tipo": "libre",
+      "voz": "El cliente pide info y el bot da respuestas genéricas.",
+      "transicion": "barrido",
+      "duracion": 4.071
+    },
+    {
+      "etiqueta": "Sin que *nadie* atienda",
+      "look": "amarillo",
+      "tipo": "contador",
+      "unidad": "espera",
+      "valor": "24/7",
+      "voz": "Tu portal muestra el estado real y dirige a un agente.",
+      "duracion": 3.723
+    },
+    {
+      "etiquetas": [
+        "Antes *caos*",
+        "Después *claridad*"
+      ],
+      "iconos": [
+        "chat",
+        "caja"
+      ],
+      "rotulos": [
+        "BOT",
+        "PORTAL"
+      ],
+      "tipo": "dividida",
+      "voz": "Ahorra minutos y recupera control total.",
+      "duracion": 2.87
+    },
+    {
+      "frases": [
+        "Control total",
+        "*Atención real*",
+        "Sin esperas"
+      ],
+      "tipo": "palabras",
+      "voz": "Centraliza la comunicación, elimina confusión.",
+      "transicion": "desliza-izq",
+      "duracion": 3.495
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Contáctanos y crea tu portal a medida ahora.",
+      "duracion": 3.611
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look:amarillo, transicion:desliza-izq, fx:glitch",
+  "salida": "videos/2026-12-05-1214-cliente-habla-humano.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-05-1214-cliente-habla-humano.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

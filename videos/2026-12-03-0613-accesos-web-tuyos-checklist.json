@@ -1,0 +1,77 @@
+{
+  "concepto": "Checklist para que el dueño tenga todos los accesos de su web",
+  "escenas": [
+    {
+      "texto": "Tu web, tus llaves",
+      "tipo": "titular",
+      "voz": "¿Me pasas el acceso al hosting? Sin las claves, tu web está a ciegas.",
+      "duracion": 4.698
+    },
+    {
+      "frases": [
+        "Acceso hosting.",
+        "Backup automático.",
+        "Responsable documentado."
+      ],
+      "tipo": "palabras",
+      "voz": "Tres básicos: acceso al hosting, backup automático y responsable claro.",
+      "transicion": "barrido",
+      "duracion": 5.83
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "engranaje",
+          "tam": 30,
+          "x": 20,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "*Acceso* hosting/CMS",
+          "x": 50,
+          "y": 45
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "check",
+          "tam": 30,
+          "x": 80,
+          "y": 60
+        }
+      ],
+      "look": "amarillo",
+      "tipo": "libre",
+      "voz": "Chequea esos ítems y controla todo al instante.",
+      "duracion": 3.309
+    },
+    {
+      "etiqueta": "Sin que *nadie* se desvele",
+      "tipo": "contador",
+      "unidad": "mes",
+      "valor": "1",
+      "voz": "Una revisión mensual evita sorpresas y mantiene la web al día.",
+      "duracion": 4.31
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "En JDT te damos accesos claros y respaldo seguro. ¡Contáctanos!",
+      "transicion": "desliza-izq",
+      "duracion": 5.156
+    }
+  ],
+  "formato": "narrativa",
+  "produccion": "look:\"amarillo\" en escena 3, transicion:\"zoom\" entre escenas 2 y 3",
+  "salida": "videos/2026-12-03-0613-accesos-web-tuyos-checklist.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-03-0613-accesos-web-tuyos-checklist.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

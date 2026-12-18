@@ -1,0 +1,110 @@
+{
+  "base": "2026-12-12-2013-clientes-que-llaman-pedido",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "palabras",
+      "look": "azul",
+      "camara": "empuja",
+      "voz": "Tus clientes llaman cada hora sin certeza sobre su pedido.",
+      "palabras": 10,
+      "textos": [
+        "¿Llamadas.",
+        "Sin.",
+        "*Pausar*.",
+        "desliza-izq"
+      ],
+      "dur_s": 3.87
+    },
+    {
+      "n": 2,
+      "tipo": "terminal",
+      "look": "oscuro",
+      "camara": "paneo",
+      "voz": "Pierdes tiempo respondiendo lo mismo por cada canal.",
+      "palabras": 8,
+      "textos": [
+        "> ¿ya salió mi pedido?",
+        "revisando sistema...",
+        "> estado: en ruta",
+        "soporte@negocio",
+        "zoom"
+      ],
+      "dur_s": 3.42
+    },
+    {
+      "n": 3,
+      "tipo": "libre",
+      "look": "amarillo",
+      "camara": "latido",
+      "voz": "Un sistema a la medida muestra estados al instante.",
+      "palabras": 9,
+      "textos": [
+        "tarjeta",
+        "Pedido en ruta",
+        "texto",
+        "l",
+        "Acceso total sin esperar",
+        "Tu cliente revisa en un *lugar*"
+      ],
+      "dur_s": 3.2
+    },
+    {
+      "n": 4,
+      "tipo": "notificaciones",
+      "look": "oscuro",
+      "camara": "aleja",
+      "voz": "Ellos ven el avance real desde cualquier pantalla.",
+      "palabras": 8,
+      "textos": [
+        "Mesa cuatro",
+        "Actualizado",
+        "Pedido en línea",
+        "Consulta web",
+        "pantalla",
+        "check"
+      ],
+      "dur_s": 3.21
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto",
+        "fundido"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-12-2013-clientes-que-llaman-pedido.hoja.jpg",
+  "transcripcion": "Tus clientes llaman cada horas sin certeza sobre su pedido, pierdes tiempo respondiendo lo mismo por cada canal, un sistema a la medida muestra estados al instante, ellos ven en la bán se real desde cualquier pantalla, ablemos de tu proyecto.",
+  "coincide_con_guion": 0.9,
+  "audio": {
+    "duracion_s": 16.95,
+    "habla_s": 14.64,
+    "inicio_habla_s": 0.14,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "tono": {
+      "mediana_hz": 186,
+      "variacion_st": 3.16,
+      "rango_st": 8.17
+    },
+    "silencio_total": false,
+    "palabras_por_min": 160
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-12-2013-clientes-que-llaman-pedido.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 16.95 s, 160 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 3.16 st, mediana 186 Hz.\n- Lo que se oye coincide 90% con el guion. Transcripcion: «Tus clientes llaman cada horas sin certeza sobre su pedido, pierdes tiempo respondiendo lo mismo por cada canal, un sistema a la medida muestra estados al instante, ellos ven en la bán se real desde cualquier pantalla, ablemos de tu proyecto.»\n- Escenas: 1) palabras/azul/empuja 3.87 s — ¿Llamadas., Sin., *Pausar*., desliza-izq; 2) terminal/oscuro/paneo 3.42 s — > ¿ya salió mi pedido?, revisando sistema..., > estado: en ruta, sopor; 3) libre/amarillo/latido 3.2 s — tarjeta, Pedido en ruta, texto, l, Acceso total sin esperar, Tu client; 4) notificaciones/oscuro/aleja 3.21 s — Mesa cuatro, Actualizado, Pedido en línea, Consulta web, pantalla, che; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto, fundido\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

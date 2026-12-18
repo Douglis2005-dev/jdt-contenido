@@ -1,0 +1,105 @@
+{
+  "concepto": "IA rápida, pero siempre bajo revisión humana",
+  "escenas": [
+    {
+      "frases": [
+        "IA dispara errores",
+        "Yo reviso todo",
+        "*Control total.*"
+      ],
+      "look": "azul",
+      "tipo": "palabras",
+      "transicion": "desliza-izq",
+      "voz": "¿Y si tu IA manda una cotización equivocada?",
+      "duracion": 3.2
+    },
+    {
+      "etiqueta": "Sin que *nadie* se desvele",
+      "fx": [
+        "glitch"
+      ],
+      "look": "amarillo",
+      "tipo": "contador",
+      "unidad": "revisión",
+      "valor": "24/7",
+      "voz": "Yo también temía ese caos, pero ahora reviso todo sin parar.",
+      "duracion": 4.56
+    },
+    {
+      "camara": "paneo-der",
+      "detalles": [
+        "Cliente X",
+        "IA vs humano"
+      ],
+      "etiquetas": [
+        "Cotización enviada",
+        "Error detectado"
+      ],
+      "iconos": [
+        "correo",
+        "alerta"
+      ],
+      "tipo": "notificaciones",
+      "voz": "Con JDT la IA procesa al instante y una mano humana verifica cada dato.",
+      "duracion": 5.36
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "robot",
+          "tam": 30,
+          "x": 30,
+          "y": 40
+        },
+        {
+          "color": "blanco",
+          "el": "icono",
+          "nombre": "persona-feliz",
+          "tam": 30,
+          "x": 70,
+          "y": 40
+        },
+        {
+          "a": [
+            70,
+            55
+          ],
+          "el": "linea",
+          "estilo": "flecha",
+          "pulso": true,
+          "x": 30,
+          "y": 55
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Velocidad + control",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "look": "amarillo",
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Así evitas errores y ganas velocidad sin perder el control.",
+      "duracion": 3.84
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "La cinta automática solo avanza con nuestro sensor de control. Automatiza sin perder el control.",
+      "duracion": 7.28
+    }
+  ],
+  "formato": "narrativa",
+  "produccion": "cinta automatizada con sensor humano",
+  "salida": "videos/2026-11-30-2115-ia-revision-humana.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-11-30-2115-ia-revision-humana.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "elevenlabs"
+}

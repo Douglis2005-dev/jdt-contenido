@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
+- Voz: 20.27 s, 153 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.89 st, mediana 188 Hz.
+- Lo que se oye coincide 81% con el guion. Transcripcion: «¿Cuánta plata pierdes en sistemas que nadie usa en puenpresa? Comparacastos y ahora dinero con una plataforma, hecha a tu medida, presidas cobros mensuales y noves utilidad real en pantalla, pagas únicamente por las funciones necesarias para tu negocio, hablemos de tu proyecto o y mismo.»
+- Escenas: 1) chat/oscuro/acerca 4.02 s — Factura cobrada, Nadie usa el sistema, Cancelar el servicio, Sistema, ; 2) dividida/oscuro/paneo 4.37 s — Pagar funciones que sobran, Tu sistema exacto a la medida, tarjeta, co; 3) notificaciones/amarillo/latido 4.43 s — Cobro recurrente, Sin retorno, Cobro mensual, Cero uso real, moneda, a; 4) palabras/oscuro/aleja 4.22 s — Pagas, solo, lo, que, *usas.*, fundido; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.

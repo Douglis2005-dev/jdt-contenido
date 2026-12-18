@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "GESTIÓN",
+  "icono": "chat",
+  "puntos": [
+    "Revisa facturas antes de enviar",
+    "Almacena pagos en base de datos",
+    "Consulta saldos en tiempo real"
+  ],
+  "subtitulo": "Centraliza, ordena y controla cada transacción con app a medida",
+  "titulo": "Pedidos y pagos que se pierden *entre mensajes*",
+  "salida": "banners/2026-12-06-2119-equipo-campo-app.png",
+  "estilo": "editorial"
+}

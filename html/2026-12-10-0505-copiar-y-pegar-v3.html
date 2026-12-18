@@ -1,0 +1,174 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="jdt.css"><script src="jdt.js"></script>
+<style>
+  .abs{position:absolute}
+  .mono{font-family:"DejaVu Sans Mono",monospace;letter-spacing:.1em}
+  #sub{position:absolute;left:40px;right:40px;top:1230px;height:290px;text-align:center;font-weight:900;letter-spacing:-.03em;line-height:1.0;z-index:8;display:flex;align-items:center;justify-content:center}
+  .g{position:absolute;border-radius:36px;background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.04));border:2px solid rgba(255,255,255,.24);box-shadow:0 40px 100px rgba(0,0,0,.5),inset 0 2px 0 rgba(255,255,255,.26);opacity:0}
+  .g.o{background:linear-gradient(145deg,rgba(250,204,21,.22),rgba(250,204,21,.05));border-color:rgba(250,204,21,.5)}
+  .lab{position:absolute;left:0;right:0;text-align:center;font-size:28px;color:#94A3B8}
+  .chip{position:absolute;height:52px;line-height:52px;padding:0 22px;text-align:center;border-radius:26px;background:#FFFFFF;color:#0A0E27;font-weight:900;font-size:26px;white-space:nowrap;opacity:0}
+  .chip.y{background:#FACC15}
+  .row{position:absolute;left:40px;width:780px;height:76px;border-radius:22px;background:rgba(10,14,39,.55);border:2px solid rgba(255,255,255,.2)}
+  .row span{position:absolute;left:22px;top:18px;font-size:34px;font-weight:700;color:#94A3B8}
+  .row em{position:absolute;right:10px;top:10px;height:50px;width:0;border-radius:14px;background:#FACC15;overflow:hidden;white-space:nowrap;color:#0A0E27;font-weight:900;font-size:26px;line-height:50px;padding:0 0 0 16px;box-sizing:border-box;font-style:normal}
+  .sg{position:absolute;left:50px;width:980px;height:200px;border-radius:30px;background:rgba(10,14,39,.55);border:3px solid rgba(255,255,255,.2);opacity:0}
+  .sg .n{position:absolute;left:28px;top:53px;width:94px;height:94px;border-radius:50%;background:#FACC15;color:#0A0E27;font-weight:900;font-size:58px;text-align:center;line-height:94px}
+  .sg .t{position:absolute;left:150px;top:36px;font-weight:900;font-size:52px;letter-spacing:-.02em;line-height:1.08;width:520px}
+  .sg .gl{position:absolute;right:26px;top:20px;width:260px;height:160px}
+  .pl{position:absolute;padding:14px 30px;border-radius:999px;background:#FACC15;color:#0A0E27;font-weight:900;font-size:40px;white-space:nowrap}
+  .src{position:absolute;top:400px;width:300px;height:160px;opacity:0}
+  .src i{position:absolute;left:30px;height:12px;border-radius:6px;background:rgba(255,255,255,.35)}
+  #bob{position:absolute;z-index:4;transform-origin:50% 0}
+</style></head>
+<body>
+<div id="cb" class="capa" style="z-index:0"></div>
+
+<!-- escena A: cuadros HOJA / SISTEMA -->
+<div id="a" style="position:absolute;inset:0;z-index:2;opacity:0">
+  <div class="g" id="aA" style="left:28px;top:560px;width:270px;height:340px;opacity:1"><div class="lab mono" style="top:20px;font-size:26px">HOJA</div></div>
+  <div class="g o" id="aB" style="left:782px;top:560px;width:270px;height:340px;opacity:1"><div class="lab mono" style="top:20px;font-size:26px;color:#FACC15">SISTEMA</div></div>
+  <div id="aC"></div>
+</div>
+
+<!-- personaje -->
+<div id="bob"><svg id="bsv" viewBox="0 0 400 500" width="400" height="500" xmlns="http://www.w3.org/2000/svg">
+  <rect x="30" y="405" width="340" height="34" rx="12" fill="#131A3A" stroke="#FACC15" stroke-width="4"/>
+  <rect x="105" y="215" width="190" height="200" rx="64" fill="#94A3B8" stroke="#0A0E27" stroke-width="6"/>
+  <path d="M188 222 L212 222 L222 292 L200 312 L178 292 Z" fill="#FACC15"/>
+  <g id="armW"><path d="M118 270 Q60 330 110 392" stroke="#94A3B8" stroke-width="40" fill="none" stroke-linecap="round"/><path d="M282 270 Q340 330 290 392" stroke="#94A3B8" stroke-width="40" fill="none" stroke-linecap="round"/><circle cx="110" cy="396" r="24" fill="#FFFFFF"/><circle cx="290" cy="396" r="24" fill="#FFFFFF"/></g>
+  <g id="armR" opacity="0"><path d="M118 270 Q40 250 110 150" stroke="#94A3B8" stroke-width="40" fill="none" stroke-linecap="round"/><path d="M282 270 Q360 250 290 150" stroke="#94A3B8" stroke-width="40" fill="none" stroke-linecap="round"/><circle cx="112" cy="140" r="24" fill="#FFFFFF"/><circle cx="288" cy="140" r="24" fill="#FFFFFF"/></g>
+  <circle cx="200" cy="130" r="92" fill="#FFFFFF" stroke="#0A0E27" stroke-width="6"/>
+  <path d="M112 112 Q120 40 200 38 Q282 40 290 112 Q250 70 200 74 Q150 70 112 112Z" fill="#131A3A"/>
+  <g id="eyes"><circle cx="165" cy="135" r="11" fill="#0A0E27"/><circle cx="235" cy="135" r="11" fill="#0A0E27"/></g>
+  <g id="eyesR" opacity="0"><path d="M150 138 Q165 120 180 138" stroke="#0A0E27" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M220 138 Q235 120 250 138" stroke="#0A0E27" stroke-width="8" fill="none" stroke-linecap="round"/></g>
+  <g id="browW"><path d="M145 108 L185 96" stroke="#0A0E27" stroke-width="8" stroke-linecap="round"/><path d="M255 108 L215 96" stroke="#0A0E27" stroke-width="8" stroke-linecap="round"/></g>
+  <path id="mW" d="M165 190 Q200 164 235 190" stroke="#0A0E27" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path id="mR" d="M160 168 Q200 218 240 168 Z" fill="#0A0E27" opacity="0"/>
+  <path id="sweat" d="M290 90 Q304 118 290 128 Q276 118 290 90Z" fill="#94A3B8"/>
+</svg></div>
+
+<!-- escena B -->
+<div id="b" style="position:absolute;inset:0;z-index:3;opacity:0">
+  <div id="r1" class="sg" style="top:440px"><div class="n">1</div><div class="t">Repites<br>datos</div>
+    <div class="gl"><div class="chip" id="g1a" style="left:0;top:20px;opacity:1;font-size:24px;padding:0 14px">Ana P.</div><div class="chip" id="g1b" style="left:140px;top:20px;opacity:1;font-size:24px;padding:0 14px">Ana P.</div><div class="abs" id="g1e" style="left:0;right:0;top:86px;text-align:center;font-size:64px;font-weight:900;color:#FACC15">=</div></div></div>
+  <div id="r2" class="sg" style="top:670px"><div class="n">2</div><div class="t">Reportes<br>a mano</div>
+    <div class="gl"><div class="abs" style="left:0;top:24px;width:260px;height:44px;border-radius:14px;background:rgba(255,255,255,.14)"><i id="g2a" style="display:block;height:100%;width:0;border-radius:14px;background:#FACC15"></i></div><div class="abs" style="left:0;top:92px;width:260px;height:44px;border-radius:14px;background:rgba(255,255,255,.14)"><i id="g2b" style="display:block;height:100%;width:0;border-radius:14px;background:#FACC15"></i></div></div></div>
+  <div id="r3" class="sg" style="top:900px"><div class="n">3</div><div class="t" style="font-size:46px">Cifras que<br>no cuadran</div>
+    <div class="gl"><div class="abs" id="g3a" style="left:0;top:40px;width:90px;height:70px;border-radius:14px;background:#FFFFFF"></div><div class="abs" id="g3n" style="left:100px;top:16px;width:60px;text-align:center;font-size:80px;font-weight:900;color:#FACC15">≠</div><div class="abs" id="g3b" style="left:170px;top:40px;width:90px;height:70px;border-radius:14px;background:#94A3B8"></div></div></div>
+</div>
+
+<!-- escena C: demo del flujo -->
+<div id="c" style="position:absolute;inset:0;z-index:3;opacity:0">
+  <div class="g src" id="s0" style="left:40px"><div class="lab mono" style="top:18px;font-size:26px">CORREO</div><i style="top:78px;width:200px"></i><i style="top:104px;width:140px"></i></div>
+  <div class="g src" id="s1" style="left:390px"><div class="lab mono" style="top:18px;font-size:26px">HOJA</div><i style="top:78px;width:220px"></i><i style="top:104px;width:170px"></i></div>
+  <div class="g src" id="s2" style="left:740px"><div class="lab mono" style="top:18px;font-size:26px">FACTURAS</div><i style="top:78px;width:180px"></i><i style="top:104px;width:210px"></i></div>
+  <svg class="abs" style="left:0;top:0;z-index:1" width="1080" height="1920" viewBox="0 0 1080 1920">
+    <path id="L0" d="M190 560 C190 610 500 590 520 630" stroke="#FACC15" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="1 1" pathLength="1"/>
+    <path id="L1" d="M540 560 L540 625" stroke="#FACC15" stroke-width="5" fill="none" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1"/>
+    <path id="L2" d="M890 560 C890 610 580 590 560 630" stroke="#FACC15" stroke-width="5" fill="none" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1"/>
+    <path id="L3" d="M540 760 L540 800" stroke="#FACC15" stroke-width="5" fill="none" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1"/>
+  </svg>
+  <div id="eng" class="abs" style="z-index:3;left:470px;top:620px;width:140px;height:140px;border-radius:50%;background:#FACC15;color:#0A0E27;text-align:center;line-height:140px;font-size:96px;box-shadow:0 0 80px rgba(250,204,21,.5)">⚙</div>
+  <div id="flow"></div>
+  <div class="g" id="rep" style="left:110px;top:800px;width:860px;height:400px;z-index:2">
+    <div class="lab mono" style="top:14px;font-size:24px">REPORTE · SE ARMA SOLO</div>
+    <div class="row" style="top:62px;left:20px;width:820px"><span>Ventas</span><em id="rb0">✓ al día</em></div>
+    <div class="row" style="top:152px;left:20px;width:820px"><span>Inventario</span><em id="rb1">✓ actualizado</em></div>
+    <div class="row" style="top:242px;left:20px;width:820px"><span>Clientes</span><em id="rb2">✓ sin duplicados</em></div>
+    <div id="ok" class="pl" style="left:150px;top:330px;font-size:30px;padding:8px 26px;opacity:0">✓ SIN COPIAR NI PEGAR</div>
+  </div>
+</div>
+
+<!-- escena D: JDT -->
+<div id="d" class="g o" style="left:90px;top:760px;width:900px;height:400px;z-index:3">
+  <div class="abs" style="left:0;right:0;top:30px;text-align:center;font-weight:900;font-size:170px;letter-spacing:-.04em;line-height:1">JDT</div>
+  <div class="abs" style="left:0;right:0;top:215px;text-align:center;font-weight:900;font-size:78px;letter-spacing:-.02em;color:#FFFFFF">TECHNOLOGICS</div>
+  <div class="abs" style="left:0;right:0;top:318px;text-align:center"><span class="pl" id="p3" style="position:relative;font-size:36px">Automatización de procesos</span></div>
+</div>
+
+<div id="sub"></div>
+
+<div id="cierre" class="capa" style="z-index:6;opacity:0;background:#0A0E27">
+  <img id="logo" src="../recursos/logo.jpeg" style="position:absolute;left:340px;top:280px;width:400px;border-radius:84px">
+  <div id="c0" class="abs" style="left:0;right:0;top:740px;text-align:center;font-weight:900;font-size:40px;letter-spacing:0;white-space:nowrap;color:#94A3B8;letter-spacing:.02em">GUÁRDALO PARA TU PRÓXIMO <span style="color:#FACC15">REPORTE</span></div>
+  <div id="c1" class="abs" style="left:0;right:0;top:860px;text-align:center;font-weight:900;font-size:116px;letter-spacing:-.03em;line-height:1.02">Hablemos<br>de tu <span class="oro">proyecto</span></div>
+  <div id="c2" class="abs" style="left:0;right:0;top:1180px;text-align:center"><span class="pl" style="position:relative;font-size:46px">@technologicsjdt</span></div>
+  <div id="c3" class="abs" style="left:0;right:0;top:1320px;text-align:center;font-size:34px;color:#94A3B8;font-weight:700;line-height:1.5">Automatización de procesos<br>technologicsjdt@gmail.com · +57 322 438 2800<br>Te respondemos en menos de 24 horas</div>
+</div>
+<div id="fl" class="capa" style="background:#fff;opacity:0;z-index:9"></div>
+
+<script>
+const {seg,E,clamp,lerp}=JDT; const $=id=>document.getElementById(id);
+window.DURACION=23.9;
+const cB=JDT.lienzo(0); $("cb").remove();
+function fondo(t){cB.fillStyle="#0A0E27";cB.fillRect(0,0,JDT.W,JDT.H);
+ [[.15,.2,800,"42,52,96",.55],[.9,.65,900,"250,204,21",.06],[.4,1,900,"42,52,96",.5]].forEach(([x,y,r,c,a],i)=>{const cx=JDT.W*x+Math.sin(t*.25+i*2)*60,cy=JDT.H*y+Math.cos(t*.2+i)*70,g=cB.createRadialGradient(cx,cy,0,cx,cy,r);g.addColorStop(0,`rgba(${c},${a})`);g.addColorStop(1,`rgba(${c},0)`);cB.fillStyle=g;cB.fillRect(0,0,JDT.W,JDT.H);});
+ cB.fillStyle="rgba(255,255,255,.05)";for(let x=30;x<JDT.W;x+=60)for(let y=30;y<JDT.H;y+=60)cB.fillRect(x,y,3,3);}
+const vis=(t,a,b,fi=.35,fo=.3)=>clamp((t-a)/fi)*clamp((b-t)/fo);
+const put=(el,k,dy=40,extra="")=>{el.style.opacity=k;el.style.transform=`translateY(${(1-E.outExpo(k))*dy}px) ${extra}`;};
+const html=s=>s.replace(/\*([^*]+)\*/g,'<span class="clave">$1</span>');
+/* chips escena A (copiar de HOJA a SISTEMA, siempre el mismo dato) */
+const CA=[]; for(let i=0;i<4;i++){const c=document.createElement("div");c.className="chip";c.textContent="Ana P.";c.style.fontSize="24px";c.style.padding="0 12px";c.style.zIndex=5;$("aC").appendChild(c);CA.push(c);}
+/* paquetes escena C */
+const PK=[["L0","Ana P."],["L1","Pedido"],["L2","Total"],["L0","Cliente"],["L1","Stock"],["L2","Factura"]];
+const CC=PK.map(([l,tx])=>{const c=document.createElement("div");c.className="chip y";c.textContent=tx;c.style.cssText+=";height:44px;line-height:44px;font-size:22px;padding:0 14px;z-index:4";$("flow").appendChild(c);return c;});
+const CH=[[0,3.25,"¿CUÁNTAS VECES<br>COPIASTE *LO MISMO*?",98],[3.3,8.7,"*3 SEÑALES*<br>DE AUTOMATIZAR",104],[8.8,12.2,"TODO LLEGA<br>*SOLO*",118],[12.3,15.2,"EL REPORTE<br>*SE ARMA SOLO*",112],[15.3,19.4,"TU PROCESO,<br>*SIN COPIAR*",112]];
+let chA=-1;
+function pos(el,x,y,w,h,s=1){el.style.left=x+"px";el.style.top=y+"px";el.style.width=w+"px";el.style.height=h+"px";el.style.transform=`scale(${s})`;}
+function render(t){
+ fondo(t);
+ /* --- personaje: grande al centro (A), esquina (B,C), grande de nuevo (D) --- */
+ const bob=$("bob"), sv=$("bsv");
+ let L,T,S;
+ const toCorner=E.inOutCubic(clamp((t-3.3)/.6)), toBig=E.inOutCubic(clamp((t-15.25)/.6)), fromBig=1-toCorner;
+ // A: centro  (left 310, top 460, escala 1.15) ; esquina: left 790,top 90, escala .55 ; D: left 340 top 300 escala 1.0
+ const ax=310,ay=470,as=1.15, cx=700,cy=90,cs=.7, dx=340,dy=290,ds=1.0;
+ let x=lerp(ax,cx,toCorner), y=lerp(ay,cy,toCorner), s=lerp(as,cs,toCorner);
+ x=lerp(x,dx,toBig); y=lerp(y,dy,toBig); s=lerp(s,ds,toBig);
+ const b=Math.sin(t*3)*(t<8.7?4:2);
+ bob.style.left=x+"px"; bob.style.top=(y+b)+"px"; bob.style.transform=`scale(${s})`;
+ const vb=(t<19.4)?1:clamp((19.7-t)/.3); bob.style.opacity=vb*clamp(1-(t-19.4)/.25);
+ const rel=clamp((t-12.6)/.5); // aliviado desde 12.6
+ $("browW").style.opacity=1-rel; $("mW").style.opacity=1-rel; $("eyes").style.opacity=1-rel; $("sweat").style.opacity=(1-rel)*(.6+.4*Math.sin(t*6));
+ $("eyesR").style.opacity=rel; $("mR").style.opacity=rel; $("armR").style.opacity=rel; $("armW").style.opacity=1-rel;
+ $("sweat").style.transform=`translateY(${(t*60)%30}px)`;
+ /* --- A --- */
+ const ka=vis(t,0,3.3,.001,.3); $("a").style.opacity=ka;
+ CA.forEach((c,i)=>{const p=((t*.9+i/4)%1),xx=lerp(120,860,E.inOutCubic(p)),yy=660+i*50-Math.sin(Math.PI*p)*26;c.style.left=xx+"px";c.style.top=yy+"px";c.style.opacity=ka*Math.min(1,p*8)*Math.min(1,(1-p)*8);});
+ /* --- B --- */
+ const kb=vis(t,3.3,8.75,.4,.35); $("b").style.opacity=kb;
+ [["r1",4.0,5.8],["r2",5.8,7.2],["r3",7.2,8.75]].forEach(([id,a,e])=>{const el=$(id),k=clamp((t-a)/.45),act=(t>=a&&t<e)?1:0;
+  el.style.opacity=E.outExpo(k)*(act?1:.6); el.style.transform=`translateX(${(1-E.outBack(k))*80}px) scale(${act?1.03:.98})`;el.style.borderColor=act?"#FACC15":"rgba(255,255,255,.2)";});
+ const a1=E.outBack(clamp((t-4.05)/.5)); $("g1a").style.transform=`translateX(${(1-a1)*-60}px)`;$("g1b").style.transform=`translateX(${(1-a1)*60}px)`;$("g1e").style.opacity=clamp((t-4.5)/.3);
+ $("g2a").style.width=(seg(t,5.9,6.6,"inOutCubic")*100)+"%"; $("g2b").style.width=(seg(t,6.5,7.2,"inOutCubic")*55)+"%";
+ const a3=E.outBack(clamp((t-7.25)/.5)); $("g3n").style.transform=`scale(${a3}) rotate(${(1-a3)*40}deg)`;$("g3a").style.transform=`scaleX(${a3})`;$("g3b").style.transform=`scaleX(${a3})`;
+ /* --- C: demo --- */
+ const kc=vis(t,8.75,15.25,.4,.4); $("c").style.opacity=kc;
+ [0,1,2].forEach(i=>{const k=clamp((t-(8.9+i*.25))/.45);const el=$("s"+i);el.style.opacity=k;el.style.transform=`translateY(${(1-E.outExpo(k))*-40}px)`;});
+ ["L0","L1","L2"].forEach((id,i)=>{$(id).style.strokeDashoffset=1-seg(t,9.5+i*.15,10.2+i*.15,"inOutCubic");});
+ $("L3").style.strokeDashoffset=1-seg(t,10.6,11.0,"inOutCubic");
+ const kg=E.outBack(clamp((t-9.9)/.5)); $("eng").style.transform=`scale(${kg}) rotate(${t*120}deg)`;
+ CC.forEach((c,i)=>{const t0=10.1+i*.42,p=clamp((t-t0)/.95);const path=$(PK[i][0]);let px,py;
+  if(p<=0){c.style.opacity=0;return;}
+  const len=path.getTotalLength(),pt=path.getPointAtLength(len*E.inOutCubic(Math.min(1,p)));
+  px=pt.x-60;py=pt.y-22; c.style.left=px+"px";c.style.top=py+"px";c.style.opacity=kc*Math.min(1,p*6)*clamp((.78-p)*8);});
+ put($("rep"),clamp((t-10.4)/.5)*kc>0?clamp((t-10.4)/.5)*kc:0,40);
+ [0,1,2].forEach(i=>{$("rb"+i).style.width=(seg(t,11.4+i*.65,11.4+i*.65+.9,"inOutCubic")*560)+"px";});
+ put($("ok"),clamp((t-13.6)/.4),16);
+ /* --- D: JDT --- */
+ const kd=vis(t,15.25,19.45,.4,.3); const d=$("d"); d.style.opacity=kd; JDT.camara(d,{ry:(1-E.outExpo(clamp((t-15.25)/.9)))*-40+Math.sin(t)*2,y:0,s:1});
+ $("p3").style.opacity=clamp((t-15.8)/.4);
+ $("fl").style.opacity=(t>15.2&&t<15.6)?(1-(t-15.2)/.4)*.8:0;
+ /* --- subtitulos --- */
+ const i=CH.findIndex(([a,b])=>t>=a&&t<b),el=$("sub");
+ if(i<0){el.style.opacity=0;chA=-1;}else{const [a,b,tx,fs]=CH[i];if(i!==chA){el.innerHTML="<div>"+html(tx)+"</div>";el.style.fontSize=fs+"px";chA=i;}
+  el.style.opacity=(a===0?1:clamp((t-a)/.25))*clamp((b-t)/.2);el.style.transform=`translateY(${(1-E.outExpo(clamp((t-a)/.4)))*24}px)`;
+  if(i===0&&t>1.0&&t<1.35){const q=JDT.rnd(Math.floor(t*30));el.style.transform=`translateX(${(q-.5)*40}px)`;el.style.filter="drop-shadow(8px 0 0 rgba(250,204,21,.8)) drop-shadow(-8px 0 0 rgba(255,255,255,.6))";}else el.style.filter="none";}
+ /* --- cierre --- */
+ $("cierre").style.opacity=clamp((t-19.45)/.5);
+ put($("c0"),clamp((t-19.7)/.4),24); put($("c1"),clamp((t-19.95)/.45),30); put($("c2"),clamp((t-20.4)/.4),20); put($("c3"),clamp((t-20.6)/.4),16);
+ $("logo").style.transform=`scale(${.92+.08*E.outExpo(clamp((t-19.45)/.8))})`;
+}
+window.render=render;
+</script></body></html>

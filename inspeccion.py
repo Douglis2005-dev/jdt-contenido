@@ -1,0 +1,283 @@
+"""Informe de inspeccion: lo que un agente no puede ver ni oir, convertido en datos y texto.
+
+Para cada pieza renderizada (video + voz + banner) mide la voz (velocidad, pausas, variacion de tono, que no se corte),
+revisa que cada escena alcance a decir su texto, saca una hoja de contacto con dos cuadros por escena y, si esta
+disponible faster-whisper, transcribe la voz para compararla con el guion. Nunca rompe el render: si algo falla, el
+informe lo dice y sigue.
+
+    python inspeccion.py <base>            # base = nombre sin extension, con videos/<base>.mp4 ya generado
+"""
+from __future__ import annotations
+
+import json
+import re
+import subprocess
+import sys
+import tempfile
+import unicodedata
+from pathlib import Path
+
+CARPETA = Path(__file__).resolve().parent
+SR = 16000
+
+# Umbrales (palabras por minuto, semitonos, segundos). Se ven en el informe para que el agente sepa contra que se mide.
+WPM_RAPIDA, WPM_LENTA = 190, 105
+TONO_PLANO_ST = 1.5
+PAUSA_LARGA_S = 1.5
+PALABRAS_POR_S_ESCENA = 3.6
+
+
+def _ffmpeg() -> str:
+    import imageio_ffmpeg
+    return imageio_ffmpeg.get_ffmpeg_exe()
+
+
+def decodificar(ruta: Path, sr: int = SR):
+    """Audio de un mp4/mp3/wav como array float32 mono; None si no tiene pista de audio."""
+    import numpy as np
+    r = subprocess.run([_ffmpeg(), "-v", "error", "-i", str(ruta), "-vn", "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
+                       capture_output=True)
+    if r.returncode != 0 or not r.stdout:
+        return None
+    return np.frombuffer(r.stdout, dtype=np.float32)
+
+
+def metricas_audio(y, sr: int = SR) -> dict:
+    """Velocidad de habla (sin contar el aire inicial y final), pausas y variacion de tono de una señal mono."""
+    import numpy as np
+    y = np.asarray(y, dtype=np.float32)
+    dur = len(y) / sr
+    if dur < 0.3 or not np.isfinite(y).all() or float(np.max(np.abs(y))) < 1e-4:
+        return {"duracion_s": round(dur, 2), "silencio_total": True}
+    paso = int(sr * 0.02)
+    n = len(y) // paso
+    rms = np.sqrt(np.mean(y[: n * paso].reshape(n, paso) ** 2, axis=1) + 1e-12)
+    umbral = max(float(rms.max()) * 0.03, 1e-4)
+    voz = rms > umbral
+    idx = np.flatnonzero(voz)
+    habla_ini, habla_fin = (idx[0] * 0.02, (idx[-1] + 1) * 0.02) if len(idx) else (0.0, dur)
+    # pausas internas: tramos silenciosos de 0.35 s o mas entre el principio y el final del habla
+    pausas, tramo = [], 0
+    for i in range(int(habla_ini / 0.02), int(habla_fin / 0.02)):
+        if not voz[i]:
+            tramo += 1
+        else:
+            if tramo * 0.02 >= 0.35:
+                pausas.append(tramo * 0.02)
+            tramo = 0
+    # tono por autocorrelacion en tramos con voz
+    ventana, salto = int(sr * 0.04), int(sr * 0.02)
+    lmin, lmax = int(sr / 400), int(sr / 70)
+    f0 = []
+    for ini in range(0, len(y) - ventana, salto):
+        tr = y[ini: ini + ventana]
+        if float(np.sqrt(np.mean(tr ** 2))) < umbral * 1.5:
+            continue
+        tr = tr - tr.mean()
+        ac = np.fft.irfft(np.abs(np.fft.rfft(tr, 2 * ventana)) ** 2)[:ventana]
+        if ac[0] <= 0:
+            continue
+        ac = ac / ac[0]
+        lag = lmin + int(np.argmax(ac[lmin:lmax]))
+        if ac[lag] > 0.45:
+            f0.append(sr / lag)
+    tono = {}
+    if len(f0) >= 20:
+        st = 12 * np.log2(np.array(f0) / float(np.median(f0)))
+        tono = {"mediana_hz": round(float(np.median(f0))), "variacion_st": round(float(np.std(st)), 2),
+                "rango_st": round(float(np.percentile(st, 90) - np.percentile(st, 10)), 2)}
+    return {"duracion_s": round(dur, 2), "habla_s": round(habla_fin - habla_ini, 2), "inicio_habla_s": round(habla_ini, 2),
+            "pausas": len(pausas), "pausa_mas_larga_s": round(max(pausas), 2) if pausas else 0.0, "tono": tono,
+            "silencio_total": False}
+
+
+def _norm(t: str) -> list[str]:
+    t = unicodedata.normalize("NFD", str(t).lower())
+    t = "".join(c for c in t if unicodedata.category(c) != "Mn")
+    return re.findall(r"[a-z0-9ñ]+", t)
+
+
+def transcribir(y) -> tuple[str | None, str]:
+    """(texto, motivo_si_no). Usa faster-whisper si esta instalado; nunca es obligatorio."""
+    try:
+        from faster_whisper import WhisperModel
+    except Exception:                                   # noqa: BLE001
+        return None, "faster-whisper no esta instalado"
+    try:
+        modelo = WhisperModel("tiny", device="cpu", compute_type="int8")
+        segs, _ = modelo.transcribe(y, language="es", beam_size=1)
+        return " ".join(s.text.strip() for s in segs).strip(), ""
+    except Exception as err:                            # noqa: BLE001
+        return None, f"no se pudo transcribir: {str(err)[:120]}"
+
+
+def parecido_palabras(esperado: str, oido: str) -> float:
+    a, b = _norm(esperado), _norm(oido)
+    if not a:
+        return 1.0
+    pool = {}
+    for w in b:
+        pool[w] = pool.get(w, 0) + 1
+    ok = 0
+    for w in a:
+        if pool.get(w, 0) > 0:
+            pool[w] -= 1
+            ok += 1
+    return ok / len(a)
+
+
+def _textos(esc: dict) -> list[str]:
+    """Los textos que se ven en la escena (frases, titulos, items...), no los campos de formato."""
+    omitir = {"tipo", "look", "camara", "voz", "fx", "icono", "color"}
+    salida: list[str] = []
+
+    def recorrer(v):
+        if isinstance(v, str) and v.strip():
+            salida.append(v.strip())
+        elif isinstance(v, (list, tuple)):
+            for x in v:
+                recorrer(x)
+        elif isinstance(v, dict):
+            for k, x in v.items():
+                if k not in omitir:
+                    recorrer(x)
+
+    for k, v in esc.items():
+        if k not in omitir:
+            recorrer(v)
+    return salida[:6]
+
+
+def alertas_de(escenas: list[dict], audio: dict, dur_video: float | None, parecido: float | None) -> tuple[list[str], list[str]]:
+    """(graves, avisos). Graves = fallos objetivos que justifican devolver el cambio; avisos = datos para mejorar."""
+    graves, avisos = [], []
+    if audio.get("sin_pista"):
+        graves.append("El video no tiene pista de audio.")
+        return graves, avisos
+    if audio.get("silencio_total"):
+        graves.append("La voz esta en silencio.")
+        return graves, avisos
+    if dur_video and audio.get("duracion_s", 0) > dur_video + 0.6 and audio.get("habla_s", 0) > dur_video:
+        graves.append(f"La voz dura {audio['duracion_s']} s y el video {dur_video} s: la voz se corta.")
+    if parecido is not None and parecido < 0.35:
+        graves.append(f"Lo que se oye coincide solo en un {round(parecido * 100)}% con el guion: la voz no esta diciendo lo escrito.")
+    wpm = audio.get("palabras_por_min")
+    if wpm and wpm > WPM_RAPIDA:
+        avisos.append(f"La voz va muy rapida: {wpm} palabras por minuto (comodo: {WPM_LENTA}-{WPM_RAPIDA}).")
+    elif wpm and wpm < WPM_LENTA:
+        avisos.append(f"La voz va lenta: {wpm} palabras por minuto (comodo: {WPM_LENTA}-{WPM_RAPIDA}).")
+    st = (audio.get("tono") or {}).get("variacion_st")
+    if st is not None and st < TONO_PLANO_ST:
+        avisos.append(f"El tono es casi plano (variacion {st} semitonos; una voz natural ronda 2 a 4): suena robotica.")
+    if audio.get("pausa_mas_larga_s", 0) > PAUSA_LARGA_S:
+        avisos.append(f"Hay un silencio de {audio['pausa_mas_larga_s']} s en medio de la voz.")
+    for e in escenas:
+        if e.get("palabras") and e.get("dur_s") and e["palabras"] / e["dur_s"] > PALABRAS_POR_S_ESCENA:
+            avisos.append(f"La escena {e['n']} ({e['tipo']}) tiene {e['palabras']} palabras en {e['dur_s']} s: no alcanza a decirse con calma.")
+    if parecido is not None and 0.35 <= parecido < 0.7:
+        avisos.append(f"Lo que se oye coincide en un {round(parecido * 100)}% con el guion (puede haber palabras mal pronunciadas).")
+    return graves, avisos
+
+
+def hoja_de_contacto(base: str, destino_jpg: Path) -> dict:
+    """Hoja con 2 cuadros por escena usando el modo --hoja de render_video; deja solo un JPG liviano."""
+    from PIL import Image
+    with tempfile.TemporaryDirectory() as tmp:
+        hoja = Path(tmp) / "hoja.png"
+        r = subprocess.run([sys.executable, str(CARPETA / "render_video.py"), f"videos/{base}.json", "--hoja", str(hoja)],
+                           capture_output=True, text=True, cwd=CARPETA, errors="replace")
+        if r.returncode != 0 or not hoja.exists():
+            raise RuntimeError((r.stderr or r.stdout or "sin salida")[-300:])
+        datos = json.loads(r.stdout.strip().splitlines()[-1])
+        Image.open(hoja).convert("RGB").save(destino_jpg, "JPEG", quality=78)
+    return datos
+
+
+def inspeccionar(base: str, carpeta: Path = CARPETA, con_hoja: bool = True) -> dict:
+    guion = json.loads((carpeta / "videos" / f"{base}.json").read_text(encoding="utf-8"))
+    mp4 = carpeta / "videos" / f"{base}.mp4"
+    escenas = [{"n": i + 1, "tipo": e.get("tipo"), "look": e.get("look") or "oscuro", "camara": e.get("camara") or "",
+                "voz": str(e.get("voz") or ""), "palabras": len(_norm(e.get("voz") or "")), "textos": _textos(e)}
+               for i, e in enumerate(guion.get("escenas") or [])]
+    informe: dict = {"base": base, "escenas": escenas, "avisos_del_informe": []}
+    dur_video = None
+    if con_hoja:
+        try:
+            (carpeta / "borradores").mkdir(exist_ok=True)
+            datos = hoja_de_contacto(base, carpeta / "borradores" / f"{base}.hoja.jpg")
+            durs = datos.get("escenas_s") or []
+            for e, d in zip(escenas, durs):
+                e["dur_s"] = d
+            dur_video = round(sum(durs), 2) if durs else None
+            informe["hoja"] = f"borradores/{base}.hoja.jpg"
+        except Exception as err:                           # noqa: BLE001
+            informe["avisos_del_informe"].append(f"No se pudo sacar la hoja de contacto: {str(err)[:160]}")
+    y = decodificar(mp4) if mp4.exists() else None
+    if y is None:
+        audio = {"sin_pista": True}
+        oido, motivo = None, "sin audio"
+    else:
+        audio = metricas_audio(y)
+        texto_voz = " ".join(e["voz"] for e in escenas if e["voz"])
+        palabras = len(_norm(texto_voz))
+        if audio.get("habla_s"):
+            audio["palabras_por_min"] = round(palabras / audio["habla_s"] * 60)
+        oido, motivo = transcribir(y) if not audio.get("silencio_total") else (None, "silencio")
+    parecido = parecido_palabras(" ".join(e["voz"] for e in escenas), oido) if oido else None
+    if oido is not None:
+        informe["transcripcion"] = oido[:1500]
+        informe["coincide_con_guion"] = round(parecido, 2)
+    elif motivo:
+        informe["avisos_del_informe"].append(f"Sin transcripcion: {motivo}.")
+    informe["audio"] = audio
+    informe["graves"], informe["avisos"] = alertas_de(escenas, audio, dur_video, parecido)
+    banner = carpeta / "banners" / f"{base}.png"
+    if banner.exists():
+        try:
+            from PIL import Image
+            with Image.open(banner) as im:
+                informe["banner"] = {"archivo": f"banners/{base}.png", "ancho": im.width, "alto": im.height}
+        except Exception:                                  # noqa: BLE001
+            pass
+    informe["resumen"] = resumen_texto(informe)
+    return informe
+
+
+def resumen_texto(inf: dict) -> str:
+    """Texto corto que se le pasa a los agentes (Tomas, Sofi, el desarrollador)."""
+    a = inf.get("audio") or {}
+    t = a.get("tono") or {}
+    lineas = ["INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):"]
+    if a.get("sin_pista"):
+        lineas.append("- Voz: el video NO tiene audio.")
+    elif a.get("silencio_total"):
+        lineas.append("- Voz: silencio total.")
+    else:
+        lineas.append(f"- Voz: {a.get('duracion_s')} s, {a.get('palabras_por_min', '?')} palabras/min, {a.get('pausas', 0)} pausas "
+                      f"(la mayor {a.get('pausa_mas_larga_s', 0)} s), tono {('variacion ' + str(t['variacion_st']) + ' st, mediana ' + str(t['mediana_hz']) + ' Hz') if t else 'no medible'}.")
+    if "coincide_con_guion" in inf:
+        lineas.append(f"- Lo que se oye coincide {round(inf['coincide_con_guion'] * 100)}% con el guion. Transcripcion: «{inf['transcripcion'][:300]}»")
+    lineas.append("- Escenas: " + "; ".join(f"{e['n']}) {e['tipo']}/{e['look']}{('/' + e['camara']) if e['camara'] else ''} {e.get('dur_s', '?')} s"
+                                            + (f" — {', '.join(e['textos'])[:70]}" if e["textos"] else "") for e in inf["escenas"]))
+    for g in inf.get("graves", []):
+        lineas.append(f"- GRAVE: {g}")
+    for av in inf.get("avisos", []):
+        lineas.append(f"- Aviso: {av}")
+    if not inf.get("graves") and not inf.get("avisos"):
+        lineas.append("- Sin alertas: las medidas estan dentro de lo comodo.")
+    return "\n".join(lineas)[:3500]
+
+
+def escribir(base: str, carpeta: Path = CARPETA) -> dict:
+    inf = inspeccionar(base, carpeta)
+    (carpeta / "borradores").mkdir(exist_ok=True)
+    (carpeta / "borradores" / f"{base}.informe.json").write_text(json.dumps(inf, ensure_ascii=False, indent=2), encoding="utf-8")
+    (carpeta / "borradores" / f"{base}.informe.md").write_text(inf["resumen"] + "\n", encoding="utf-8")
+    return inf
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    if len(sys.argv) < 2:
+        raise SystemExit("Uso: python inspeccion.py <base>")
+    print(escribir(sys.argv[1])["resumen"])

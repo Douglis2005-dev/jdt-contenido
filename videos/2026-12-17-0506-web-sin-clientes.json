@@ -1,0 +1,175 @@
+{
+ "salida": "videos/2026-12-17-0506-web-sin-clientes.mp4",
+ "formato": "Reel «util»: 3 señales guardables de que una página web no trae clientes, en minimalismo audaz (pantallas planas amarillo/azul, un objeto gigante por señal).",
+ "concepto": "Tu web puede verse bonita y no traer a nadie: tres señales concretas (nadie te escribe, en el celular se rompe, en el buscador no apareces) que el dueño revisa hoy mismo en 5 minutos, y JDT con desarrollo web como el atajo.",
+ "produccion": "Minimalismo audaz: pantalla completa amarilla con el 3 gigante en el gancho, azul marino con un teléfono mudo (señal 1), amarillo con un teléfono que desborda (señal 2), azul con una barra de búsqueda de buscador donde no aparece el negocio (señal 3); cada señal es UN objeto enorme y UNA frase. Apoyo datos que se arman: la lista 1-2-3 se marca y se arma como checklist al final (3 casillas). Un solo destello (al revelar a JDT).",
+ "fuente": "marca.md",
+ "url": "jdt:la-pagina-que-no-convierte",
+ "titulo": "Tu sitio se ve bien, pero no trae contactos",
+ "tema": "Tema propio de JDT (plan B): ninguna noticia del día encajaba con un negocio; servicio desarrollo web.",
+ "tipo_pieza": "util",
+ "tendencias": {
+  "video": "minimalismo-audaz",
+  "apoyo": "datos-que-se-arman",
+  "gancho": "tres-senales",
+  "ritmo": "mixto",
+  "banner": "terminal-ui",
+  "pulso": "2026-12-17: búsquedas (solo títulos): Reels de marcas 2026 = más Reels, menos hashtags; motion B2B 2026 = UI/producto en acción y texto legible sin sonido. Señal débil.",
+  "fuentes": [
+   "https://metricool.com/es/tendencias-instagram/",
+   "https://marketing4ecommerce.net/que-funciona-en-instagram-en-2026/",
+   "https://advids.co/blog/ui-animation-motion-design-trends"
+  ]
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "texto": "3 señales de que tu web *no vende*",
+   "voz": "¿Tu página web trae clientes o solo adorna? Tres señales.",
+   "duracion": 3.936
+  },
+  {
+   "tipo": "titular",
+   "texto": "1. *Nadie* te escribe",
+   "voz": "Uno: nadie te escribe desde ella.",
+   "duracion": 2.4
+  },
+  {
+   "tipo": "titular",
+   "texto": "2. En el celular *se rompe*",
+   "voz": "Dos: en el celular se ve mal o tarda en abrir.",
+   "duracion": 3.328
+  },
+  {
+   "tipo": "titular",
+   "texto": "3. En el buscador *no apareces*",
+   "voz": "Tres: buscas lo que vendes y tú NO sales.",
+   "duracion": 3.257
+  },
+  {
+   "tipo": "titular",
+   "texto": "JDT: web que *convierte*",
+   "voz": "¿Marcaste alguna? En JDT Technologics hacemos desarrollo web que se encuentra y convierte. Guárdalo.",
+   "duracion": 6.804
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Hablemos de tu proyecto",
+   "subtexto": "@technologicsjdt",
+   "voz": "Hablemos de tu proyecto.",
+   "duracion": 3.2
+  }
+ ],
+ "audio": "videos/2026-12-17-0506-web-sin-clientes.mp3",
+ "sincronia": "exacta",
+ "voz_motor": "local",
+ "voz_local_motor": "piper",
+ "tiempos": {
+  "inicios": [
+   0,
+   4.236,
+   6.636,
+   9.964,
+   13.221,
+   20.025
+  ],
+  "retardo": 0.3,
+  "duracion": 23.4
+ },
+ "direccion": {
+  "hook": "El 3 gigante «señales de que tu web no vende» desde el cuadro 0.",
+  "payoff": "Checklist marcado y JDT con desarrollo web que convierte, más CTA y Guárdalo.",
+  "familias": [
+   "motion-graphics",
+   "vfx-tracking"
+  ],
+  "hipotesis": "Un gancho numerado con una promesa práctica y un objeto enorme por señal (celular, buscador) debería sostener la atención porque cada 2-3 s hay una prueba visual nueva, y el checklist final invita a guardar; contrastar con guardados y % visto cuando haya métricas maduras.",
+  "beats": [
+   {
+    "inicio": 0,
+    "fin": 1.6,
+    "funcion": "hook",
+    "familia": "motion-graphics",
+    "visual": "El 3 gigante amarillo golpea con «señales de que tu web no vende» legible desde el cuadro 0"
+   },
+   {
+    "inicio": 1.6,
+    "fin": 4.236,
+    "funcion": "tension",
+    "familia": "motion-graphics",
+    "visual": "El sello «no vende» se invierte a blanco sobre azul marino y el 3 sube; pregunta abierta: ¿cuáles son?"
+   },
+   {
+    "inicio": 4.236,
+    "fin": 6.636,
+    "funcion": "demostracion",
+    "familia": "vfx-tracking",
+    "visual": "Corte a azul marino: sube un celular enorme con CONTACTO; el 0 amarillo late anclado a la pantalla y entra «Nadie te escribe»"
+   },
+   {
+    "inicio": 6.636,
+    "fin": 8.3,
+    "funcion": "giro",
+    "familia": "motion-graphics",
+    "visual": "Corte a amarillo: celular oscuro y tarjetas que se salen del marco hacia la derecha"
+   },
+   {
+    "inicio": 8.3,
+    "fin": 9.964,
+    "funcion": "tension",
+    "familia": "vfx-tracking",
+    "visual": "El anillo de carga gira anclado a la pantalla mientras el celular tiembla; «se rompe»"
+   },
+   {
+    "inicio": 9.964,
+    "fin": 11.6,
+    "funcion": "contexto",
+    "familia": "motion-graphics",
+    "visual": "Corte a azul: barra de búsqueda escribe «lo que vendes, cerca de ti» y aparecen resultados"
+   },
+   {
+    "inicio": 11.6,
+    "fin": 13.221,
+    "funcion": "demostracion",
+    "familia": "motion-graphics",
+    "visual": "Hueco punteado amarillo «¿Dónde está tu negocio?» entre los resultados y «no apareces»"
+   },
+   {
+    "inicio": 13.221,
+    "fin": 15.4,
+    "funcion": "recompensa",
+    "familia": "motion-graphics",
+    "visual": "Checklist de 3 casillas que se arman y se marcan una por una: ¿Marcaste alguna?"
+   },
+   {
+    "inicio": 15.4,
+    "fin": 18.0,
+    "funcion": "payoff",
+    "familia": "motion-graphics",
+    "visual": "Único destello: JDT TECHNOLOGICS «Desarrollo web que convierte» con la promesa en gris"
+   },
+   {
+    "inicio": 18.0,
+    "fin": 20.025,
+    "funcion": "respiro",
+    "familia": "motion-graphics",
+    "visual": "Marcador amarillo cae y «¡Guárdalo!»; quietud antes del cierre"
+   },
+   {
+    "inicio": 20.025,
+    "fin": 21.8,
+    "funcion": "cierre",
+    "familia": "motion-graphics",
+    "visual": "Logo con fundido, JDT TECHNOLOGICS y Hablemos de tu proyecto"
+   },
+   {
+    "inicio": 21.8,
+    "fin": 23.4,
+    "funcion": "cierre",
+    "familia": "motion-graphics",
+    "visual": "Píldora @technologicsjdt, correo, teléfono y respuesta en 24 horas, quietos"
+   }
+  ]
+ },
+ "validacion": "APROBADO (opus; fable sin créditos): señal 2 con celular más reconocible y señal 3 con resultados antes"
+}

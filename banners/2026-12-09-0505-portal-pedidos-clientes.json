@@ -1,0 +1,14 @@
+{
+  "salida": "banners/2026-12-09-0505-portal-pedidos-clientes.png",
+  "estilo": "neobrutal",
+  "etiqueta": "CONSEJO",
+  "titulo": "¿Tus clientes preguntan *dónde va su pedido*?",
+  "subtitulo": "3 pasos antes de pensar en un portal de pedidos",
+  "puntos": [
+    "Cuenta cuántas veces preguntan",
+    "Define estados claros del pedido",
+    "Avisa en cada cambio de estado"
+  ],
+  "cta": "Hablemos de tu proyecto",
+  "icono": "camion"
+}

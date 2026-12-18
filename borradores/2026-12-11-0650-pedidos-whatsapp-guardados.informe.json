@@ -1,0 +1,106 @@
+{
+  "base": "2026-12-11-0650-pedidos-whatsapp-guardados",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "pasos",
+      "look": "oscuro",
+      "camara": "paneo",
+      "voz": "¡Olvida el caos! Armamos el esqueleto de tu proceso.",
+      "palabras": 9,
+      "textos": [
+        "icono",
+        "caja",
+        "linea",
+        "solida",
+        "texto",
+        "l"
+      ],
+      "dur_s": 3.58
+    },
+    {
+      "n": 2,
+      "tipo": "flujo",
+      "look": "oscuro",
+      "camara": "empuja",
+      "voz": "Conectamos ventas e inventario al toque.",
+      "palabras": 6,
+      "textos": [
+        "icono",
+        "tienda",
+        "icono",
+        "caja",
+        "linea",
+        "punteada"
+      ],
+      "dur_s": 2.79
+    },
+    {
+      "n": 3,
+      "tipo": "terminal",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Terminal listo para abrir pedidos al instante.",
+      "palabras": 7,
+      "textos": [
+        "> abrir pedido",
+        "pedido abierto",
+        "ventas@tienda"
+      ],
+      "dur_s": 2.95
+    },
+    {
+      "n": 4,
+      "tipo": "contador",
+      "look": "azul",
+      "camara": "acerca",
+      "voz": "Atención permanente sin que nadie se desvele.",
+      "palabras": 7,
+      "textos": [
+        "Sin que *nadie* se desvele",
+        "atención",
+        "24/7"
+      ],
+      "dur_s": 2.91
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto. ¡Diseñamos tu solución!",
+      "palabras": 7,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.53
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-11-0650-pedidos-whatsapp-guardados.hoja.jpg",
+  "transcripcion": "Olvida el caos, armamos el esqueleto de tu proceso, conectamos venta a se inventario al toque, terminal listo para abrir pedidos al instante, atención permanentes sin que nadie se desvelé, hablemos de tu proyecto, diseñamos tu solución.",
+  "coincide_con_guion": 0.92,
+  "audio": {
+    "duracion_s": 15.76,
+    "habla_s": 14.92,
+    "inicio_habla_s": 0.14,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "tono": {
+      "mediana_hz": 198,
+      "variacion_st": 3.11,
+      "rango_st": 8.27
+    },
+    "silencio_total": false,
+    "palabras_por_min": 145
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-11-0650-pedidos-whatsapp-guardados.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 15.76 s, 145 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 3.11 st, mediana 198 Hz.\n- Lo que se oye coincide 92% con el guion. Transcripcion: «Olvida el caos, armamos el esqueleto de tu proceso, conectamos venta a se inventario al toque, terminal listo para abrir pedidos al instante, atención permanentes sin que nadie se desvelé, hablemos de tu proyecto, diseñamos tu solución.»\n- Escenas: 1) pasos/oscuro/paneo 3.58 s — icono, caja, linea, solida, texto, l; 2) flujo/oscuro/empuja 2.79 s — icono, tienda, icono, caja, linea, punteada; 3) terminal/oscuro 2.95 s — > abrir pedido, pedido abierto, ventas@tienda; 4) contador/azul/acerca 2.91 s — Sin que *nadie* se desvele, atención, 24/7; 5) cierre/oscuro 3.53 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

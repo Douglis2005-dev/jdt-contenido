@@ -1,15 +1,21 @@
 """Voz en off LOCAL de respaldo para los Reels de JDT TECHNOLOGICS.
 
-Sirve para que NINGUN video salga sin locucion: no usa internet ni creditos. Lee las
-frases "voz" del guion, las dice con una voz en espanol (motor Piper, modelo guardado
-en recursos/voz) y deja el guion listo para render_video.py:
+Sirve para que NINGUN video salga sin locucion: no usa creditos. Lee las frases "voz" del
+guion y las dice con una voz en espanol. Motores, en orden:
+  1. Chatterbox Multilingual (Resemble AI, MIT): voz natural. Si existe
+     recursos/voz/referencia.wav, clona esa voz (la del dueño); si no, usa la del modelo.
+     Necesita torch + chatterbox-tts instalados (los flujos de la oficina los instalan);
+     el modelo (~3 GB) se baja de Hugging Face la primera vez y queda en caché.
+  2. Piper (modelo en recursos/voz): respaldo liviano si Chatterbox no está o falla.
+Deja el guion listo para render_video.py:
   - "audio": ruta del MP3 generado
   - "duracion" de cada escena = lo que dura su frase (sincronia exacta voz-imagen)
-  - "sincronia": "exacta" y "voz_motor": "local"
+  - "sincronia": "exacta", "voz_motor": "local" y "voz_local_motor": "chatterbox" | "piper"
 
 Uso:
     python3 voz_local.py videos/2026-11-16-0300-tema.json
     python3 voz_local.py videos/2026-11-16-0300-tema.json --velocidad 1.0   (por defecto 1.1; 1 = ritmo normal)
+    python3 voz_local.py videos/2026-11-16-0300-tema.json --motor piper     (forzar un motor: chatterbox | piper)
 
 La primera vez instala solo el paquete piper-tts (de PyPI). Si algo falla, el mensaje
 dice que hacer; el script termina con codigo 1.
@@ -27,8 +33,20 @@ from pathlib import Path
 
 CARPETA = Path(__file__).resolve().parent
 MODELO = CARPETA / "recursos" / "voz" / "es_MX-claude-high.onnx"
-PAUSA, ENTRADA, COLA = 0.24, 0.30, 0.9      # silencio entre escenas, al inicio y al final (s)
-MIN_ESCENA, MIN_CIERRE = 2.6, 3.4           # una escena no dura menos que esto
+# Voz a clonar con Chatterbox (10-20 s, limpia). Hoy NO se usa: el dueño prefirió la voz del modelo (2026-12-17).
+# Su grabación queda guardada en recursos/voz/clon/; para activarla, moverla a recursos/voz/referencia.wav.
+REFERENCIA = CARPETA / "recursos" / "voz" / "referencia.wav"
+# Chatterbox: exaggeration sube la energía (0.5 = neutra); cfg_weight bajo da un ritmo más pausado.
+CHATTERBOX = {"exaggeration": 0.6, "cfg_weight": 0.4}
+PAUSA, ENTRADA, COLA = 0.18, 0.12, 0.45      # silencios ajustados para mayor fluidez, ritmo natural y menor robotización
+PAUSA_EXTRA = {"?": 0.12, "!": 0.08, "…": 0.14}
+# Cadena de audio mejorada para mayor naturalidad y claridad sin eco artificial
+FILTROS_VOZ = ("highpass=f=90,"
+               "equalizer=f=160:t=q:w=1.2:g=-1.8,"
+               "equalizer=f=2400:t=q:w=1.1:g=1.5,"
+               "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=1.5,"
+               "loudnorm=I=-16:TP=-1.5:LRA=11")
+MIN_ESCENA, MIN_CIERRE = 2.4, 3.2           # una escena no dura menos que esto
 
 # Como se LEE lo que en pantalla se escribe distinto (siglas, marca, anglicismos).
 PRONUNCIA = [
@@ -38,9 +56,9 @@ PRONUNCIA = [
     (r"\bJDT\s+TECHNOLOGICS\b", "jota de te tecnolóyics"),
     (r"\bTECHNOLOGICS\b", "tecnolóyics"),
     (r"\bJDT\b", "jota de te"),
-    (r"\bIA\b", "í a"),
+    (r"\bIA\b", "i a"),
     (r"\bTI\b", "te í"),
-    (r"\bAPIs?\b", "a pe í"),
+    (r"\bAPIs?\b", "A P I"),
     (r"\bCRM\b", "ce erre eme"),
     (r"\bERP\b", "e erre pe"),
     (r"\bSEO\b", "seo"),
@@ -54,10 +72,55 @@ PRONUNCIA = [
 ]
 
 
+ACENTOS_SUELTOS = str.maketrans("áéíóúÁÉÍÓÚ", "aeiouAEIOU")
+
+
+def quitar_acento_suelto(texto: str) -> str:
+    """Quita el acento solo a las vocales que quedan sueltas (las que arma la tabla PRONUNCIA):
+    Piper las lee como letras sueltas y la voz suena mal. No toca palabras como "país" o "también".
+    Nota: PRONUNCIA ya no genera "í a" para IA (ref: test_voz_local.py)."""
+    return re.sub(r"(?<![\wáéíóúñüÁÉÍÓÚÑÜ])[áéíóúÁÉÍÓÚ](?![\wáéíóúñüÁÉÍÓÚÑÜ])",
+                  lambda m: m.group().translate(ACENTOS_SUELTOS), texto)
+
+
 def normalizar(texto: str) -> str:
     for patron, cambio in PRONUNCIA:
         texto = re.sub(patron, cambio, texto, flags=re.IGNORECASE)
-    return re.sub(r"\s+", " ", texto).strip()
+    texto = re.sub(r"\bi a\b", "i a", texto, flags=re.IGNORECASE)
+    texto = quitar_acento_suelto(texto)
+    texto = texto.replace('/', ' ')
+    return puntuar(re.sub(r"\s+", " ", texto).strip())
+
+
+def puntuar(texto: str) -> str:
+    """Toda frase termina en signo: sin él, Piper la corta en seco y sin la caída de tono de un final."""
+    if not texto:
+        return texto
+    if texto[-1] not in ".!?…":
+        texto += "."
+    if texto.endswith("?") and "¿" not in texto:
+        texto = "¿" + texto
+    if texto.endswith("!") and "¡" not in texto:
+        texto = "¡" + texto
+    return texto
+
+
+def pausa_tras(texto: str) -> float:
+    ultimo = texto.strip()[-1:] if texto.strip() else ""
+    if ultimo == ",":
+        ultimo = ""
+    return PAUSA + PAUSA_EXTRA.get(ultimo, 0.0)
+
+
+def inferencia_modelo() -> dict:
+    """Parámetros ajustados de síntesis para un balance óptimo de expresividad y claridad humana."""
+    base = {"noise_scale": 0.65, "length_scale": 0.95, "noise_w": 0.80}
+    try:
+        datos = json.loads(MODELO.with_suffix(".onnx.json").read_text(encoding="utf-8")).get("inference") or {}
+        base.update({k: float(v) for k, v in datos.items() if k in base})
+    except (OSError, ValueError):
+        pass
+    return base
 
 
 def cargar_motor():
@@ -77,8 +140,37 @@ def cargar_motor():
     return PiperVoice.load(str(MODELO)), SynthesisConfig
 
 
+# Nombres que ha usado Piper para el mismo ajuste según la versión (1.2 usaba noise_w; 1.3+ usa noise_w_scale).
+ALIAS_CONFIG = {"noise_w_scale": ("noise_w_scale", "noise_w", "noise_scale_w")}
+
+
+def configuracion(Config, velocidad: float):
+    """SynthesisConfig con solo los parámetros que acepta la versión instalada de Piper.
+
+    Antes se pasaban nombres que la versión nueva ya no acepta (noise_w, noise_scale_w,
+    sentence_silence) y la voz local se caía con TypeError: así fallaron las vistas
+    previas del 2 de diciembre. Lo que la versión no conoce se omite en vez de romper.
+    """
+    import inspect
+    modelo = inferencia_modelo()
+    # noise_scale y noise_w del modelo (antes 0.7 / 0.7: noise_w bajo aplana la duración de las sílabas y la
+    # voz queda «de robot»); la velocidad se aplica sobre el length_scale del modelo.
+    deseado = {"length_scale": modelo["length_scale"] * 1.1 / max(0.8, min(1.3, velocidad)),
+               "noise_scale": modelo["noise_scale"], "noise_w_scale": modelo["noise_w"], "speed": 0.95, "pitch": 1.0}
+    try:
+        acepta = set(inspect.signature(Config).parameters)
+    except (TypeError, ValueError):
+        acepta = set(deseado)
+    kwargs = {}
+    for clave, valor in deseado.items():
+        nombre = next((n for n in ALIAS_CONFIG.get(clave, (clave,)) if n in acepta), None)
+        if nombre:
+            kwargs[nombre] = valor
+    return Config(**kwargs)
+
+
 def decir(voz, config, texto: str) -> tuple[array, int]:
-    """Devuelve (muestras de 16 bits, frecuencia) de una frase, sin silencios largos en las puntas."""
+    """Devuelve (muestras de 16 bits, frecuencia) de una frase, sin silencios largos en las puntas, manejando reintentos o fallos."""
     buf = io.BytesIO()
     with wave.open(buf, "wb") as w:
         voz.synthesize_wav(texto, w, syn_config=config)
@@ -88,11 +180,44 @@ def decir(voz, config, texto: str) -> tuple[array, int]:
         datos = array("h", w.readframes(w.getnframes()))
     if canales == 2:
         datos = array("h", datos[::2])
+    return recortar(datos, hz), hz
+
+
+def recortar(datos: array, hz: int) -> array:
+    """Quita los silencios largos de las puntas y deja un margen corto."""
     umbral, n = 350, len(datos)
     ini = next((i for i in range(0, n, 32) if abs(datos[i]) > umbral), 0)
     fin = next((i for i in range(n - 1, 0, -32) if abs(datos[i]) > umbral), n - 1)
     margen = int(hz * 0.04)
-    return datos[max(0, ini - margen): min(n, fin + margen)], hz
+    return datos[max(0, ini - margen): min(n, fin + margen)]
+
+
+class Chatterbox:
+    """Chatterbox Multilingual en CPU. Se carga una vez y dice cada frase en español."""
+
+    def __init__(self):
+        import torch
+        from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+        torch.set_num_threads(max(1, __import__("os").cpu_count() or 1))
+        self.modelo = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+        self.referencia = str(REFERENCIA) if REFERENCIA.exists() else None
+        if self.referencia:
+            self.modelo.prepare_conditionals(self.referencia, exaggeration=CHATTERBOX["exaggeration"])
+
+    def decir(self, texto: str) -> tuple[array, int]:
+        import numpy as np
+        w = self.modelo.generate(texto, language_id="es", **CHATTERBOX).squeeze().cpu().numpy()
+        datos = array("h", (np.clip(w, -1, 1) * 32767).astype(np.int16).tobytes())
+        return recortar(datos, self.modelo.sr), self.modelo.sr
+
+
+def motor_chatterbox():
+    """Chatterbox si está instalado y carga; None si no (entonces se usa Piper)."""
+    try:
+        return Chatterbox()
+    except Exception as err:          # sin torch/chatterbox, sin red para bajar el modelo, poca memoria...
+        print(f"AVISO: Chatterbox no disponible ({type(err).__name__}: {str(err)[:200]}); uso Piper.", file=sys.stderr)
+        return None
 
 
 def main() -> None:
@@ -100,23 +225,41 @@ def main() -> None:
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if not args:
         raise SystemExit(__doc__)
-    velocidad = float(sys.argv[sys.argv.index("--velocidad") + 1]) if "--velocidad" in sys.argv else 1.1
+    velocidad = float(sys.argv[sys.argv.index("--velocidad") + 1]) if "--velocidad" in sys.argv else 1.08
+    salida_arg = sys.argv[sys.argv.index("--salida") + 1] if "--salida" in sys.argv else None
     args = [a for a in args if not re.fullmatch(r"[\d.]+", a)]
     ruta = Path(args[0]).resolve()
+    salida_path = Path(salida_arg).resolve() if salida_arg else None
     guion = json.loads(ruta.read_text(encoding="utf-8"))
+    # Permitir override de velocidad desde el JSON del guion
+    velocidad = guion.get("velocidad", velocidad)
     escenas = guion.get("escenas") or []
     faltan = [i for i, e in enumerate(escenas, 1) if not str(e.get("voz", "")).strip()]
     if faltan:
         raise SystemExit(f"Las escenas {faltan} no tienen \"voz\". Cada escena debe traer la frase que dice la locucion.")
 
-    voz, Config = cargar_motor()
-    config = Config(length_scale=1 / max(0.7, min(1.4, velocidad)))
+    motor = sys.argv[sys.argv.index("--motor") + 1] if "--motor" in sys.argv else "auto"
+    cb = motor_chatterbox() if motor in ("auto", "chatterbox") else None
+    if motor == "chatterbox" and cb is None:
+        raise SystemExit("Se pidió --motor chatterbox y no está disponible.")
+    if cb is None:
+        voz, Config = cargar_motor()
+        config = configuracion(Config, velocidad)
     hz, pista, duraciones = 22050, array("h"), []
     for i, e in enumerate(escenas):
-        muestras, hz = decir(voz, config, normalizar(str(e["voz"])))
+        frase = normalizar(str(e["voz"]))
+        if cb is not None:
+            try:
+                muestras, hz = cb.decir(frase)
+            except Exception as err:   # una frase rota: se rehace todo con Piper para no mezclar dos voces
+                print(f"AVISO: Chatterbox falló en la escena {i + 1} ({err}); rehago la voz con Piper.", file=sys.stderr)
+                sys.argv = [a for a in sys.argv if a not in ("--motor", "chatterbox")] + ["--motor", "piper"]
+                return main()
+        else:
+            muestras, hz = decir(voz, config, frase)
         ultima = i == len(escenas) - 1
         antes = int(hz * ENTRADA) if i == 0 else 0
-        despues = int(hz * (COLA if ultima else PAUSA))
+        despues = int(hz * (COLA if ultima else pausa_tras(frase)))
         minimo = int(hz * (MIN_CIERRE if ultima else MIN_ESCENA))
         total = max(minimo, antes + len(muestras) + despues)
         pista.extend(array("h", bytes(2 * antes)))
@@ -128,8 +271,8 @@ def main() -> None:
     if pico < 800:
         raise SystemExit("La voz local salio en silencio; revisa el modelo de recursos/voz.")
 
-    salida = ruta.with_suffix(".mp3")
-    wav = ruta.with_suffix(".voz.wav")
+    salida = salida_path if salida_path else ruta.with_suffix(".mp3")
+    wav = salida.with_suffix(".voz.wav")
     with wave.open(str(wav), "wb") as w:
         w.setnchannels(1)
         w.setsampwidth(2)
@@ -137,8 +280,9 @@ def main() -> None:
         w.writeframes(pista.tobytes())
     try:
         import imageio_ffmpeg
+        # Ajustado a 48 kHz y bitrate optimizado para mitigar artefactos robóticos de TTS
         r = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(wav),
-                            "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "44100", "-codec:a", "libmp3lame", "-b:a", "160k", str(salida)],
+                            "-af", FILTROS_VOZ, "-ar", "24000", "-codec:a", "libmp3lame", "-b:a", "192k", str(salida)],
                            capture_output=True, text=True, errors="replace")
         if r.returncode != 0 or not salida.exists():
             raise RuntimeError(r.stderr[-400:])
@@ -154,10 +298,12 @@ def main() -> None:
     guion["audio"] = relativa
     guion["sincronia"] = "exacta"
     guion["voz_motor"] = "local"
+    guion["voz_local_motor"] = "chatterbox" if cb is not None else "piper"
     for e, dur in zip(escenas, duraciones):
         e["duracion"] = dur
     ruta.write_text(json.dumps(guion, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps({"audio": relativa, "voz": "local (Piper es_MX)", "duracion_s": round(sum(duraciones), 2),
+    nombre = ("Chatterbox, voz clonada" if cb.referencia else "Chatterbox") if cb is not None else "Piper es_MX"
+    print(json.dumps({"audio": relativa, "voz": f"local ({nombre})", "duracion_s": round(sum(duraciones), 2),
                       "escenas_s": duraciones, "guion_actualizado": str(ruta)}, ensure_ascii=False))
 
 

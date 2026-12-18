@@ -1,0 +1,99 @@
+{
+  "concepto": "Alertas para facturas de proveedores",
+  "escenas": [
+    {
+      "frases": [
+        "Facturas perdidas?",
+        "Pagos duplicados?"
+      ],
+      "tipo": "palabras",
+      "voz": "Facturas perdidas? Pagos duplicados?",
+      "duracion": 3.348
+    },
+    {
+      "elementos": [
+        {
+          "color": "azul",
+          "el": "icono",
+          "nombre": "correo",
+          "tam": 30,
+          "x": 50,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "1. Aprobación verbal por chat",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "look": "amarillo",
+      "tipo": "libre",
+      "voz": "Primera señal: apruebas facturas por chat sin registro.",
+      "duracion": 4.03
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "documento",
+          "tam": 30,
+          "x": 50,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "2. Facturas duplicadas en revisión",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "tipo": "libre",
+      "voz": "Segunda señal: la factura se duplica, pagas dos veces.",
+      "transicion": "barrido",
+      "duracion": 4.364
+    },
+    {
+      "elementos": [
+        {
+          "color": "dorado",
+          "el": "icono",
+          "nombre": "engranaje",
+          "tam": 28,
+          "x": 50,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "3. Conciliación manual al cierre",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "tipo": "libre",
+      "voz": "Tercera señal: conciliación manual al cierre, pierdes tiempo.",
+      "transicion": "desliza-izq",
+      "duracion": 4.768
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Implementa un portal a medida y elimina el caos. Hablemos de tu proyecto.",
+      "transicion": "zoom",
+      "duracion": 6.486
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look amarillo en escena 2, transicion fundido entre escenas",
+  "salida": "videos/2026-12-06-0314-facturas-proveedores-sin-portal.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-06-0314-facturas-proveedores-sin-portal.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

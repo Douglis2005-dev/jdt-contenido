@@ -1,0 +1,222 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="jdt.css"><script src="jdt.js"></script>
+<style>
+  .abs { position:absolute; }
+  #sub { position:absolute; left:40px; right:40px; top:1190px; height:330px; text-align:center; font-weight:900; letter-spacing:-0.03em; line-height:1.0; z-index:5; display:flex; align-items:center; justify-content:center; }
+  #ul { position:absolute; left:200px; top:1430px; z-index:5; opacity:0; }
+  #num { position:absolute; left:0; right:0; top:200px; text-align:center; font-weight:900; font-size:330px; line-height:1; color:#FACC15; z-index:2; letter-spacing:-.04em; opacity:0; }
+  #stg { position:absolute; left:50px; top:540px; width:980px; height:620px; z-index:3; }
+  .sc { position:absolute; left:0; top:0; width:980px; height:620px; opacity:0; }
+  .mono { font-family:"DejaVu Sans Mono",monospace; letter-spacing:.08em; }
+  .key { position:absolute; width:340px; height:290px; border-radius:46px; background:#131A3A; border:6px solid #FACC15; top:10px; }
+  .key.v { border-color:#FFFFFF; }
+  .key small { position:absolute; left:0; right:0; top:128px; text-align:center; font-size:34px; color:#94A3B8; letter-spacing:.12em; font-family:"DejaVu Sans Mono",monospace; }
+  .key b { position:absolute; left:0; right:0; top:150px; text-align:center; font-size:130px; font-weight:900; color:#FFFFFF; }
+  .key.c b { color:#FACC15; }
+  .eye { position:absolute; top:34px; width:62px; height:62px; border-radius:50%; background:#FFFFFF; overflow:hidden; }
+  .eye i { position:absolute; width:26px; height:26px; border-radius:50%; background:#0A0E27; left:18px; top:18px; }
+  .eye u { position:absolute; left:0; top:0; width:62px; height:0; background:#131A3A; border-bottom:4px solid #94A3B8; }
+  .box { position:absolute; width:300px; height:120px; border-radius:30px; background:#131A3A; border:4px solid #2A3460; text-align:center; line-height:112px; font-size:40px; font-weight:900; letter-spacing:.04em; }
+  .chip { position:absolute; width:150px; height:62px; line-height:62px; text-align:center; border-radius:31px; background:#FACC15; color:#0A0E27; font-weight:900; font-size:32px; opacity:0; }
+  .note { position:absolute; width:440px; height:230px; border-radius:18px; background:#FACC15; color:#0A0E27; padding:26px 30px; opacity:0; box-shadow:0 18px 40px rgba(0,0,0,.45); }
+  .note i { font-style:normal; font-size:28px; letter-spacing:.14em; font-weight:700; display:block; opacity:.7; font-family:"DejaVu Sans Mono",monospace; }
+  .note b { display:block; margin-top:34px; font-size:60px; font-weight:900; letter-spacing:-.02em; line-height:1.05; }
+  .note.d { background:#131A3A; color:#fff; border:4px solid #FACC15; }
+  .flag { position:absolute; left:50%; width:760px; text-align:center; padding:16px 20px; border-radius:30px; background:#FACC15; color:#0A0E27; font-weight:900; font-size:52px; letter-spacing:.04em; white-space:nowrap; opacity:0; }
+  .card { position:absolute; left:130px; top:10px; width:720px; height:430px; border-radius:36px; background:#131A3A; border:4px solid #2A3460; opacity:0; }
+  .row { position:absolute; left:40px; width:640px; height:78px; border-radius:20px; background:#0A0E27; border:3px solid #2A3460; }
+  .row span { position:absolute; left:24px; top:16px; font-size:34px; font-weight:700; color:#94A3B8; }
+  .row em { position:absolute; right:14px; top:12px; height:46px; width:0; border-radius:12px; background:#FACC15; }
+  .sheet { position:absolute; top:20px; width:430px; height:430px; border-radius:26px; background:#FFFFFF; color:#0A0E27; opacity:0; }
+  .sheet i { position:absolute; left:26px; top:20px; font-style:normal; font-weight:900; font-size:36px; letter-spacing:.08em; }
+  .sheet s { position:absolute; left:26px; height:26px; border-radius:8px; background:#94A3B8; opacity:.55; text-decoration:none; }
+  .sheet .tot { position:absolute; left:26px; right:26px; bottom:26px; height:90px; border-radius:18px; background:#0A0E27; }
+  .sheet .tot b { position:absolute; left:20px; top:24px; font-size:34px; color:#94A3B8; letter-spacing:.1em; }
+  .sheet .tot em { position:absolute; right:20px; top:24px; height:42px; border-radius:10px; background:#FACC15; }
+  .pan { position:absolute; top:0; width:470px; height:620px; border-radius:36px; opacity:0; }
+  .pan h4 { position:absolute; left:0; right:0; top:22px; text-align:center; font-size:40px; font-weight:900; letter-spacing:.08em; }
+  .mini { position:absolute; left:85px; width:300px; height:88px; border-radius:24px; background:#131A3A; border:4px solid #2A3460; text-align:center; line-height:80px; font-size:34px; font-weight:900; letter-spacing:.04em; }
+  #plate { position:absolute; left:0; right:0; top:420px; z-index:4; text-align:center; opacity:0; }
+</style></head>
+<body>
+<div id="e0" class="capa" style="z-index:0"></div>
+<div id="num"></div>
+<div id="stg">
+  <!-- A: confesión -->
+  <div id="sA" class="sc">
+    <div id="kc" class="key c"><div class="eye" style="left:70px"><i id="pc1"></i><u id="lc1"></u></div><div class="eye" style="left:206px"><i id="pc2"></i><u id="lc2"></u></div><small>CTRL</small><b>C</b></div>
+    <div id="kv" class="key v" style="left:640px"><div class="eye" style="left:70px"><i id="pv1"></i><u id="lv1"></u></div><div class="eye" style="left:206px"><i id="pv2"></i><u id="lv2"></u></div><small>CTRL</small><b>V</b></div>
+    <div class="box" style="left:30px;top:470px">HOJA</div>
+    <div class="box" style="left:650px;top:470px">SISTEMA</div>
+    <div id="ch0" class="chip">dato</div><div id="ch1" class="chip">dato</div><div id="ch2" class="chip">dato</div>
+  </div>
+  <!-- B: mismo dato en dos sitios -->
+  <div id="sB" class="sc">
+    <div id="nb0" class="note" style="left:0;top:20px;transform:rotate(-3deg)"><i>HOJA</i><b>Cliente:<br>Ana Pérez</b></div>
+    <div id="nb1" class="note d" style="right:0;top:20px;transform:rotate(3deg)"><i>SISTEMA</i><b>Cliente:<br>Ana Pérez</b></div>
+    <div id="eq" class="abs titulo" style="left:0;right:0;top:60px;text-align:center;font-size:150px;color:#FFFFFF;opacity:0">=</div>
+    <div id="fb" class="flag" style="top:350px;margin-left:-380px">REPETIDO A MANO</div>
+  </div>
+  <!-- C: reporte a mano -->
+  <div id="sC" class="sc">
+    <div id="cc" class="card">
+      <div class="abs mono" style="left:40px;top:26px;font-size:34px;color:#94A3B8">REPORTE · VIERNES 5:00 PM</div>
+      <div class="row" style="top:100px"><span>Ventas</span><em id="r0"></em></div>
+      <div class="row" style="top:200px"><span>Inventario</span><em id="r1"></em></div>
+      <div class="row" style="top:300px"><span>Clientes</span><em id="r2"></em></div>
+      <div id="cur" class="abs" style="left:560px;top:120px;font-size:64px;opacity:0">↖</div>
+    </div>
+    <div id="fc" class="flag" style="top:500px;margin-left:-380px">UNA CELDA A LA VEZ</div>
+  </div>
+  <!-- D: cifras que no cuadran -->
+  <div id="sD" class="sc">
+    <div id="sa" class="sheet" style="left:0;transform:rotate(-2deg)"><i>HOJA A</i><s style="top:90px;width:300px"></s><s style="top:140px;width:360px"></s><s style="top:190px;width:250px"></s><s style="top:240px;width:330px"></s><div class="tot"><b>TOTAL</b><em style="width:110px"></em></div></div>
+    <div id="sb" class="sheet" style="right:0;transform:rotate(2deg)"><i>HOJA B</i><s style="top:90px;width:340px"></s><s style="top:140px;width:280px"></s><s style="top:190px;width:360px"></s><s style="top:240px;width:210px"></s><div class="tot"><b>TOTAL</b><em style="width:190px"></em></div></div>
+    <div id="ne" class="abs titulo" style="left:0;right:0;top:150px;text-align:center;font-size:190px;color:#FACC15;opacity:0;z-index:2;text-shadow:0 8px 30px #0A0E27">≠</div>
+    <div id="fd" class="flag" style="top:510px;margin-left:-380px;font-size:44px">DOS HOJAS, DOS TOTALES</div>
+  </div>
+  <!-- E: a mano contra automático -->
+  <div id="sE" class="sc">
+    <div id="pl" class="pan" style="left:0;border:5px dashed #94A3B8;background:rgba(19,26,58,.6)">
+      <h4 style="color:#94A3B8">A MANO</h4>
+      <div class="mini" style="top:100px">HOJA</div>
+      <div class="abs mono" id="cp" style="left:0;right:0;top:250px;text-align:center;font-size:38px;color:#FFFFFF">CTRL+C → CTRL+V</div>
+      <div class="abs titulo" id="clk" style="left:0;right:0;top:320px;text-align:center;font-size:44px;color:#94A3B8">UNO POR UNO,<br>TODOS LOS DÍAS</div>
+      <div class="mini" style="top:440px">SISTEMA</div>
+    </div>
+    <div id="pr" class="pan" style="right:0;border:5px solid #FACC15;background:rgba(250,204,21,.08)">
+      <h4 style="color:#FACC15">AUTOMÁTICO</h4>
+      <div class="mini" style="top:100px;border-color:#FACC15">HOJA</div>
+      <div class="abs" id="gear" style="left:195px;top:238px;width:80px;height:80px;text-align:center;font-size:76px;line-height:80px;color:#FACC15">⚙</div>
+      <div class="mini" style="top:440px;border-color:#FACC15">SISTEMA</div>
+      <div id="ck" class="abs" style="left:0;right:0;top:545px;text-align:center;font-size:34px;font-weight:900;color:#FACC15;opacity:0">✓ LISTO</div>
+      <div id="f0" class="chip" style="left:160px">dato</div><div id="f1" class="chip" style="left:160px">dato</div>
+    </div>
+  </div>
+</div>
+<svg id="ul" width="680" height="40" viewBox="0 0 680 40"><path id="ulp" d="M6 24 C 120 6, 230 36, 340 18 S 560 8, 674 22" fill="none" stroke="#FACC15" stroke-width="10" stroke-linecap="round"/></svg>
+<div id="plate">
+  <div id="pl1" class="titulo" style="font-size:112px">JDT<br>TECHNOLOGICS</div>
+  <div id="pl2" class="titulo clave" style="margin-top:36px;font-size:62px">Automatización<br>de procesos</div>
+</div>
+<div id="sub"></div>
+<div id="cierre" class="capa" style="z-index:6;opacity:0;background:#0A0E27">
+  <img id="logo" src="../recursos/logo.jpeg" style="position:absolute;left:340px;top:380px;width:400px;border-radius:84px">
+  <div id="c1t" class="abs titulo" style="left:0;right:0;text-align:center;top:890px;font-size:112px">Hablemos<br>de tu <span class="oro">proyecto</span></div>
+  <div id="c2t" class="abs" style="left:0;right:0;text-align:center;top:1270px"><span class="pildora">@technologicsjdt</span></div>
+  <div id="c3t" class="abs titulo" style="left:0;right:0;text-align:center;top:1420px;font-size:44px;color:#94A3B8;opacity:0">GUÁRDALO PARA<br>CUANDO LO NECESITES</div>
+</div>
+<div id="fl" class="capa" style="background:#fff;opacity:0;z-index:9"></div>
+
+<script>
+const {seg, E, clamp, lerp} = JDT; const $ = id => document.getElementById(id);
+window.DURACION = 24.0;
+const bg = JDT.lienzo(0);
+const FOND = (t) => {
+  bg.fillStyle = "#0A0E27"; bg.fillRect(0, 0, JDT.W, JDT.H);
+  [[.15, .2, 800, "42,52,96", .55], [.9, .6, 900, "250,204,21", .06], [.4, 1, 900, "42,52,96", .5]].forEach(([x, y, r, c, a], i) => {
+    const cx = JDT.W * x + Math.sin(t * .25 + i * 2) * 60, cy = JDT.H * y + Math.cos(t * .2 + i) * 70, g = bg.createRadialGradient(cx, cy, 0, cx, cy, r);
+    g.addColorStop(0, `rgba(${c},${a})`); g.addColorStop(1, `rgba(${c},0)`); bg.fillStyle = g; bg.fillRect(0, 0, JDT.W, JDT.H);
+  });
+  bg.fillStyle = "rgba(255,255,255,.05)";
+  for (let x = 30; x < JDT.W; x += 60) for (let y = 30; y < JDT.H; y += 60) bg.fillRect(x, y, 3, 3);
+};
+document.getElementById("e0").remove();
+
+const CH = [
+  [0, 2.4, "CONFIESO:<br>SOY EL<br>*COPIAR Y PEGAR*", 88], [2.4, 4.2, "MI TRABAJO:<br>*PASAR DATOS*", 104], [4.2, 5.82, "AÑOS *A MANO*", 112],
+  [5.82, 7.4, "EL MISMO DATO<br>*EN DOS SITIOS*", 96], [7.4, 8.74, "ESCRIBIR<br>*DOS VECES*", 110],
+  [8.74, 10.4, "EL REPORTE<br>*A MANO*", 120], [10.4, 12.17, "CADA<br>*VIERNES*", 130],
+  [12.17, 13.7, "LAS CIFRAS<br>*NO CUADRAN*", 104], [13.7, 15.22, "DOS HOJAS,<br>*DOS TOTALES*", 108],
+  [17.4, 19.5, "FLUJOS ENTRE<br>*TUS SISTEMAS*", 104], [19.5, 20.95, "EL DATO<br>*VIAJA SOLO*", 120]
+];
+const NUM = [[5.82, 8.74, "1"], [8.74, 12.17, "2"], [12.17, 15.22, "3"]];
+const html = s => s.replace(/\*([^*]+)\*/g, '<span class="clave">$1</span>');
+let chAct = -1, nAct = -1;
+function subs(t) {
+  const i = CH.findIndex(([a, b]) => t >= a && t < b), el = $("sub");
+  if (i < 0) { el.style.opacity = 0; chAct = -1; return; }
+  const [a, b, tx, fs] = CH[i];
+  if (i !== chAct) { el.innerHTML = "<div>" + html(tx) + "</div>"; el.style.fontSize = fs + "px"; chAct = i; }
+  const k = i === 0 ? 1 : seg(t, a, a + .28, "outBack"), sal = 1 - seg(t, b - .1, b, "lineal");
+  el.style.opacity = clamp(k * 1.6) * sal; el.style.transform = `translateY(${lerp(50, 0, k)}px) scale(${lerp(.82, 1, k)})`;
+}
+function numero(t) {
+  const i = NUM.findIndex(([a, b]) => t >= a && t < b), el = $("num");
+  if (i < 0) { el.style.opacity = 0; nAct = -1; return; }
+  const [a, b, tx] = NUM[i];
+  if (i !== nAct) { el.textContent = tx; nAct = i; }
+  const k = seg(t, a, a + .4, "outBack");
+  el.style.opacity = clamp(k * 2) * (1 - seg(t, b - .12, b, "lineal")); el.style.transform = `scale(${lerp(1.5, 1, k)})`;
+}
+const pop = (id, t, a, b, dx = 0, dy = 0, rot) => { const e = $(id), k = seg(t, a, a + .4, "outBack"); const sal = b ? 1 - seg(t, b - .12, b, "lineal") : 1; e.style.opacity = t < a ? 0 : clamp(k * 2) * sal; e.style.transform = `${rot !== undefined ? `rotate(${rot}deg) ` : ""}translate(${lerp(dx, 0, k)}px,${lerp(dy, 0, k)}px) scale(${lerp(.85, 1, k)})`; };
+const scn = (id, t, a, b) => { $(id).style.opacity = t < a ? 0 : clamp((t - a) / .25) * (1 - clamp((t - (b - .2)) / .2)); };
+const part = (s, k) => s.slice(0, Math.floor(clamp(k) * s.length));
+
+const NEW = [0, 5.35, 8.47, 11.84, 14.95, 19.64, 24.0], OLD = [0, 5.82, 8.74, 12.17, 15.22, 20.95, 25.7];
+const warp = t => { for (let i = 0; i < NEW.length - 1; i++) if (t < NEW[i + 1] || i === NEW.length - 2) return lerp(OLD[i], OLD[i + 1], clamp((t - NEW[i]) / (NEW[i + 1] - NEW[i]))); };
+window.render = (t0) => { const t = warp(t0);
+  FOND(t); subs(t); numero(t);
+  /* ---------- A 0–5.82: confesión ---------- */
+  scn("sA", t, -1, 5.82);
+  const nCh = t < 2.4 ? 1 : 3, per = t < 2.4 ? 1.5 : 1.0;
+  for (let i = 0; i < 3; i++) {
+    const p = (((t + .3 + i * per / 3) % per) / per), e = $("ch" + i);
+    e.style.opacity = i < nCh && p > .12 && p < .88 ? 1 : 0;
+    e.style.left = lerp(150, 700, p) - 75 + "px"; e.style.top = (425 - 150 * Math.sin(Math.PI * p)) + "px";
+  }
+  const look = Math.sin(t * 3) * 10 + 4;
+  ["pc1", "pc2", "pv1", "pv2"].forEach(id => $(id).style.left = (18 + look * (id[1] === "c" ? 1 : -1) * .5) + "px");
+  const cans = seg(t, 4.2, 5.0, "inOutCubic") * 34;
+  ["lc1", "lc2", "lv1", "lv2"].forEach(id => $(id).style.height = cans + "px");
+  const kb = Math.sin(t * 2.2) * 6; $("kc").style.transform = `translateY(${kb}px) rotate(-3deg)`; $("kv").style.transform = `translateY(${-kb}px) rotate(3deg)`;
+  const ul = seg(t, 4.5, 5.2, "inOutCubic"); $("ul").style.opacity = t >= 4.5 && t < 5.72 ? 1 : 0;
+  $("ulp").style.strokeDasharray = 720; $("ulp").style.strokeDashoffset = 720 * (1 - ul);
+  /* ---------- B 5.82–8.74: mismo dato en dos sitios ---------- */
+  scn("sB", t, 5.82, 8.74);
+  pop("nb0", t, 5.95, 0, -260, 0, -3); pop("nb1", t, 6.5, 0, 260, 0, 3);
+  $("eq").style.opacity = seg(t, 7.0, 7.3, "outBack");
+  pop("fb", t, 7.45, 0, 0, 50);
+  if (t >= 7.4 && t < 7.8) JDT.glitch($("stg"), 1 - (t - 7.4) / .4, Math.floor(t * 30)); else { $("stg").style.clipPath = ""; $("stg").style.filter = "none"; if (t < 7.4 || t >= 7.8) $("stg").style.transform = ""; }
+  /* ---------- C 8.74–12.17: reporte a mano ---------- */
+  scn("sC", t, 8.74, 12.17);
+  pop("cc", t, 8.85, 0, 0, 60);
+  [0, 1, 2].forEach(i => { const a = 9.7 + i * .75; $("r" + i).style.width = lerp(0, 330, seg(t, a, a + .6, "inOutCubic")) + "px"; });
+  const cy = t < 9.7 ? 0 : t < 10.45 ? 0 : t < 11.2 ? 1 : 2;
+  $("cur").style.opacity = t > 9.6 ? 1 : 0; $("cur").style.top = (118 + cy * 100) + "px"; $("cur").style.left = (540 + (Math.sin(t * 9) * 12)) + "px";
+  pop("fc", t, 10.6, 0, 0, 40);
+  /* ---------- D 12.17–15.22: cifras que no cuadran ---------- */
+  scn("sD", t, 12.17, 15.22);
+  pop("sa", t, 12.3, 0, -260, 0, -2); pop("sb", t, 12.75, 0, 260, 0, 2);
+  $("ne").style.opacity = seg(t, 13.5, 13.8, "outBack"); $("ne").style.transform = `scale(${lerp(1.6, 1, seg(t, 13.5, 13.85, "outBack"))})`;
+  pop("fd", t, 14.1, 0, 0, 40);
+  /* ---------- E 15.22–20.95: JDT y pantalla dividida ---------- */
+  const placa = seg(t, 15.22, 15.7, "outExpo") * (1 - seg(t, 17.2, 17.4, "lineal"));
+  $("plate").style.opacity = placa;
+  if (t >= 15.22 && t < 17.45) {
+    JDT.revelar($("pl1"), seg(t, 15.22, 15.9, "outExpo")); $("pl2").style.opacity = seg(t, 15.9, 16.3, "lineal");
+    const up = seg(t, 16.4, 17.0, "inOutCubic");
+    $("plate").style.transform = `translateY(${lerp(0, -330, up)}px) scale(${lerp(1, .62, up)})`;
+  }
+  scn("sE", t, 17.35, 20.95);
+  const kl = seg(t, 17.4, 17.9, "outExpo"), kr = seg(t, 18.0, 18.6, "outExpo");
+  $("pl").style.opacity = kl; $("pl").style.transform = `translateX(${lerp(-80, 0, kl)}px)`;
+  $("pr").style.opacity = kr; $("pr").style.transform = `translateX(${lerp(80, 0, kr)}px)`;
+  const foco = seg(t, 19.5, 20.1, "inOutCubic");
+  $("pl").style.filter = `grayscale(${foco}) brightness(${lerp(1, .55, foco)})`;
+  $("pr").style.transform = `translateX(${lerp(80, 0, kr)}px) scale(${lerp(1, 1.04, foco)})`;
+   $("cp").style.opacity = Math.floor(t * 2.2) % 2 ? .45 : 1;
+  $("gear").style.transform = `rotate(${(t - 18) * 140}deg)`;
+  [0, 1].forEach(i => { const per = 1.2, p = ((t + i * .6) % per) / per, e = $("f" + i); e.style.opacity = t < 18.4 ? 0 : Math.sin(Math.PI * Math.min(1, p)) > .08 ? 1 : 0; e.style.top = lerp(190, 365, p) + "px"; e.style.left = "160px"; });
+  $("ck").style.opacity = seg(t, 18.9, 19.2, "lineal");
+  /* ---------- cierre ---------- */
+  const c0 = 20.95, ck = seg(t, c0, c0 + .9, "outQuart");
+  $("cierre").style.opacity = ck;
+  $("logo").style.filter = `blur(${lerp(14, 0, ck)}px)`; $("logo").style.transform = `scale(${lerp(.9, 1, ck)})`;
+  $("c1t").style.opacity = seg(t, c0 + .3, c0 + .8, "lineal"); $("c1t").style.transform = `translateY(${lerp(40, 0, seg(t, c0 + .3, c0 + 1))}px)`;
+  $("c2t").style.opacity = seg(t, c0 + .7, c0 + 1.2, "lineal");
+  $("c3t").style.opacity = seg(t, 22.4, 22.9, "lineal");
+  const pulso = t > 23.6 ? 1 + .06 * Math.sin((t - 23.6) * 8) * (1 - seg(t, 23.6, 25.7, "lineal")) : 1; $("c2t").style.transform = `scale(${pulso})`;
+  JDT.flash($("fl"), t > 15.22 && t < 15.47 ? .7 * (1 - (t - 15.22) / .25) : 0);
+};
+</script></body></html>

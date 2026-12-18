@@ -1,0 +1,65 @@
+{
+  "concepto": "Automatiza la transferencia de datos y elimina el copiar‑pegar diario",
+  "escenas": [
+    {
+      "texto": "¡Alerta! Cada semana pierdes horas copiando datos a mano",
+      "tipo": "titular",
+      "voz": "¡Alerta! Cada semana pierdes horas copiando datos a mano.",
+      "duracion": 4.254
+    },
+    {
+      "frases": [
+        "Copiar datos",
+        "Pegar info",
+        "*Repetir*"
+      ],
+      "tipo": "palabras",
+      "voz": "Copiar datos, pegar info y repetir la misma tarea.",
+      "transicion": "barrido",
+      "look": "amarillo",
+      "duracion": 4.096
+    },
+    {
+      "detalles": [
+        "Sistema A",
+        "Sistema B"
+      ],
+      "etiquetas": [
+        "Datos desalineados",
+        "Facturas duplicadas"
+      ],
+      "iconos": [
+        "alerta",
+        "alerta"
+      ],
+      "tipo": "notificaciones",
+      "voz": "Mira las alertas: datos fuera de sitio y facturas repetidas.",
+      "duracion": 4.905
+    },
+    {
+      "etiqueta": "Sin *errores*",
+      "tipo": "contador",
+      "transicion": "desliza-arriba",
+      "unidad": "pasos",
+      "valor": "3",
+      "voz": "Tres pasos simples para limpiar tu flujo.",
+      "duracion": 2.829
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Transforma tu flujo con un dashboard sincronizado en tiempo real. Hablemos de tu proyecto",
+      "transicion": "desliza-izq",
+      "duracion": 6.396
+    }
+  ],
+  "formato": "narrativa",
+  "produccion": "look:amarillo",
+  "salida": "videos/2026-12-03-0913-automatiza-transferencia-datos.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-03-0913-automatiza-transferencia-datos.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

@@ -1,0 +1,82 @@
+{
+  "concepto": "Control total de tus datos: el peligro de depender de SaaS genéricos",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "palabras": [
+        "SIN CONTROL",
+        "DATOS AJENOS"
+      ],
+      "tipo": "marquesina",
+      "transicion": "desliza-izq",
+      "voz": "¿Tus datos en software ajeno? ¡Un riesgo total para tu negocio!",
+      "duracion": 4.298
+    },
+    {
+      "camara": "empuja",
+      "etiquetas": [
+        "1. Suben tarifas",
+        "2. Cierran sin aviso",
+        "3. Cero respaldo"
+      ],
+      "texto": "Riesgos SaaS",
+      "tipo": "pasos",
+      "transicion": "zoom",
+      "voz": "Suben tarifas o cierran sin avisar, dejando tu operación en el aire.",
+      "duracion": 4.5
+    },
+    {
+      "camara": "paneo",
+      "lineas": [
+        "> bloquear acceso",
+        "datos retenidos"
+      ],
+      "look": "amarillo",
+      "tipo": "terminal",
+      "titulo": "tu_info@servidor",
+      "transicion": "glitch",
+      "voz": "Pierdes años de información clave de un día para otro.",
+      "duracion": 3.578
+    },
+    {
+      "camara": "aleja",
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "candado",
+          "tam": 32,
+          "x": 50,
+          "y": 45
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Software a medida",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "texto": "Dueño de *tus datos*",
+      "tipo": "libre",
+      "transicion": "fundido",
+      "voz": "Con software a medida, el control absoluto es tuyo.",
+      "duracion": 3.655
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Protege tu empresa. Hablemos de tu proyecto en @technologicsjdt.",
+      "duracion": 5.202
+    }
+  ],
+  "formato": "problema-solucion",
+  "produccion": "look: azul",
+  "salida": "videos/2026-12-11-0317-control-de-datos.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-11-0317-control-de-datos.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

@@ -1,0 +1,188 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="jdt.css"><script src="jdt.js"></script>
+<style>
+  body { background: #0A0E27; }
+  .fondo { position:absolute; inset:0; overflow:hidden; background:#0A0E27; z-index:0; }
+  .pts { position:absolute; inset:0; background-image: radial-gradient(rgba(255,255,255,.07) 2px, transparent 2.5px); background-size: 60px 60px; background-position: 30px 30px; }
+  .glow1 { position:absolute; width:1400px; height:1400px; left:-420px; top:-360px; background: radial-gradient(circle, rgba(148,163,184,.16), transparent 60%); }
+  .glow2 { position:absolute; width:1200px; height:1200px; right:-440px; top:760px; background: radial-gradient(circle, rgba(250,204,21,.10), transparent 60%); }
+  .tt { position:absolute; left:0; right:0; text-align:center; font-weight:900; letter-spacing:-0.03em; line-height:1.02; }
+  .win { position:absolute; left:90px; top:860px; width:900px; height:680px; border-radius:36px; z-index:3;
+         background: linear-gradient(160deg, rgba(19,26,58,.98), rgba(10,14,39,.98)); border:2px solid #2A3460;
+         box-shadow: 0 40px 120px rgba(0,0,0,.55); overflow:hidden; transform-origin: 50% 50%; }
+  .bar { position:absolute; left:0; right:0; top:0; height:72px; background: rgba(42,52,96,.45); }
+  .bar i { position:absolute; top:27px; width:18px; height:18px; border-radius:50%; background: rgba(148,163,184,.55); }
+  .bar .url { position:absolute; left:130px; right:40px; top:20px; height:32px; font-size:26px; text-transform:none; color:#94A3B8; letter-spacing:.02em; }
+  .pan { position:absolute; inset:0; }
+  .hd { position:absolute; left:70px; top:104px; font-size:26px; }
+  .row { position:absolute; left:0; width:900px; height:64px; }
+  .cb { position:absolute; left:70px; top:0; width:64px; height:64px; border:4px solid #94A3B8; border-radius:14px; }
+  .lb { position:absolute; left:170px; top:4px; font-size:40px; font-weight:700; line-height:56px; white-space:nowrap; color:#FFFFFF; }
+  .cur { position:absolute; left:0; top:0; width:40px; height:40px; z-index:5; }
+  .sello { position:absolute; left:600px; top:870px; width:400px; height:130px; flex-direction:column; z-index:4; background:#FACC15; color:#0A0E27;
+           font-size:76px; font-weight:900; letter-spacing:.04em; line-height:1; display:flex; align-items:center; justify-content:center;
+           border-radius:22px; outline:6px solid #FACC15; outline-offset:6px; }
+  .vsec { position:absolute; left:0; right:0; text-align:center; }
+</style></head>
+<body>
+<div class="fondo"><div class="pts"></div><div id="g1" class="glow1"></div><div id="g2" class="glow2"></div></div>
+
+<div id="e1" class="capa"><div id="chip1" class="vsec mono" style="top:190px;font-size:38px;color:#FACC15;letter-spacing:.18em">3 SEÑALES</div><div id="t1" class="tt titulo" style="top:300px;font-size:104px">¿Tu web tiene<br>fecha de<br><span class="clave">vencimiento</span>?</div></div>
+<div id="e2" class="capa"><div id="t2" class="tt titulo" style="top:300px;font-size:96px">Señales 1 y 2:<br>versión y<br><span class="clave">actualizaciones</span></div></div>
+<div id="e3" class="capa"><div id="a3" class="vsec" style="top:650px;font-size:40px;font-weight:700;color:#94A3B8">Software viejo = más fácil de <span style="color:#FACC15">atacar</span></div><div id="t3" class="tt titulo" style="top:300px;font-size:96px">Señal 3: quien la<br>hizo ya no<br><span class="clave">contesta</span></div></div>
+<div id="e4" class="capa">
+  <div id="t4" class="tt titulo" style="top:300px;font-size:120px">Tu web,<br><span class="clave">al día</span></div>
+  <div id="s4a" class="vsec mono" style="top:580px;font-size:40px;color:#FFFFFF">● JDT TECHNOLOGICS</div>
+  <div id="s4b" class="vsec" style="top:630px;font-size:58px;font-weight:800;color:#FFFFFF">Desarrollo web a tu medida</div>
+</div>
+<div id="e5" class="capa">
+  <img id="logo5" src="../recursos/logo.jpeg" style="position:absolute;left:390px;top:330px;width:300px;border-radius:64px">
+  <div id="n5" class="vsec titulo" style="top:660px;font-size:52px;letter-spacing:.12em">JDT TECHNOLOGICS</div>
+  <div id="c5" class="tt titulo" style="top:790px;font-size:104px">Hablemos de<br>tu <span class="clave">proyecto.</span></div>
+  <div id="p5" style="position:absolute;left:0;right:0;top:1090px;text-align:center"><span class="pildora">@technologicsjdt</span></div>
+</div>
+
+<div id="win" class="win">
+  <div class="bar"><i style="left:30px"></i><i style="left:58px"></i><i style="left:86px"></i><span class="url mono">www.tu-negocio.com</span></div>
+  <div id="panChk" class="pan"><div class="hd mono">Revisión de tu web</div></div>
+  <div id="panEst" class="pan" style="display:none">
+    <div class="hd mono">Estado de tu web</div>
+    <svg id="ring" width="300" height="300" viewBox="0 0 300 300" style="position:absolute;left:300px;top:120px">
+      <circle cx="150" cy="150" r="110" fill="none" stroke="rgba(148,163,184,.22)" stroke-width="22"/>
+      <circle id="arc" cx="150" cy="150" r="110" fill="none" stroke="#94A3B8" stroke-width="22" stroke-linecap="round" transform="rotate(-90 150 150)" stroke-dasharray="691.15" stroke-dashoffset="691.15"/>
+    </svg>
+    <div id="rlab" class="vsec titulo" style="top:244px;left:300px;right:auto;width:300px;font-size:36px;color:#94A3B8">VENCIDO</div>
+  </div>
+  <div id="rows"></div>
+  <svg id="cur" class="cur" viewBox="0 0 36 36"><path d="M1 1 L1 28 L8 22 L13 33 L18 31 L13 20 L23 20 Z" fill="#FFFFFF" stroke="#0A0E27" stroke-width="2" stroke-linejoin="round"/></svg>
+</div>
+
+<div id="sello" class="sello" style="display:none"><span style="font-size:24px;letter-spacing:.14em;font-weight:800">CONSUMIR ANTES DE</span>VENCE</div>
+<svg id="leche" width="110" height="140" viewBox="0 0 110 140" style="position:absolute;left:500px;top:740px;z-index:4;display:none"><path d="M20 50 L55 18 L90 50 L90 128 L20 128 Z" fill="#FFFFFF" stroke="#FACC15" stroke-width="6" stroke-linejoin="round"/><path d="M20 50 L90 50" stroke="#FACC15" stroke-width="6"/><rect x="34" y="70" width="42" height="36" rx="6" fill="#FACC15"/></svg>
+<div id="fl" class="capa" style="background:#fff;opacity:0;z-index:7"></div>
+<div id="hud" class="hud"></div>
+
+<script>
+const {seg, E, clamp, lerp} = JDT; const $ = id => document.getElementById(id);
+window.DURACION = 24.0;
+const ESC = [["e1",0,3.83,"01 · GANCHO"],["e2",3.83,10.27,"02 · SEÑALES"],["e3",10.27,15.82,"03 · SEÑAL 3"],["e4",15.82,21.69,"04 · SOLUCIÓN"],["e5",21.69,99,"05 · CIERRE"]];
+const CHK = [4.6, 7.0, 11.6];          // casillas de revision (marca del cursor)
+const EST = [16.6, 17.0, 17.4];        // filas que se arman en el panel de estado
+const LABS = ["¿Qué versión corre?", "¿Cuándo se actualizó?", "¿Quién la mantiene?"];
+const LABS_EST = ["Versión: vigente", "Actualizaciones: al día", "Soporte: activo"];
+const YS = [220, 340, 460], YE = [440, 520, 600];
+// cursor: [x, y, t] en coordenadas de la ventana (el centro de cada casilla está en x=102)
+const WP = [[30,560,2.4],[30,220,3.9],[102,220,4.5],[40,250,5.1],[30,340,5.6],[102,340,6.3],[102,340,7.0],[40,370,7.6],[30,460,10.2],[102,460,11.0],[102,460,11.6],[40,490,12.1]];
+const C_RING = 2 * Math.PI * 110;
+
+function curPos(t) {
+  if (t <= WP[0][2]) return [WP[0][0], WP[0][1]];
+  for (let i = 0; i < WP.length - 1; i++) {
+    const a = WP[i], b = WP[i + 1];
+    if (t <= b[2]) { const k = E.inOutCubic(clamp((t - a[2]) / (b[2] - a[2]))); return [lerp(a[0], b[0], k), lerp(a[1], b[1], k)]; }
+  }
+  const l = WP[WP.length - 1]; return [l[0], l[1]];
+}
+function escala(t) {
+  if (t < 3.83) return 1;
+  if (t < 8.5) return lerp(1, 1.12, seg(t, 3.83, 8.5, "inOutCubic"));
+  if (t < 14.6) return 1.12;
+  if (t < 15.7) return lerp(1.12, 1, seg(t, 14.6, 15.7, "inOutCubic"));
+  if (t < 16) return 1;
+  return lerp(1, 1.08, seg(t, 16, 18.5, "inOutCubic"));
+}
+
+// filas: una casilla con marca animada (el trazo de la marca se dibuja con dashoffset)
+const CHECK = '<svg viewBox="0 0 56 56" width="56" height="56" style="position:absolute;left:0;top:0"><path d="M13 30 L24 41 L43 17" fill="none" stroke="#0A0E27" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/></svg>';
+const filas = [0, 1, 2].map(() => {
+  const r = document.createElement("div"); r.className = "row";
+  r.innerHTML = '<div class="cb">' + CHECK + '</div><div class="lb"></div>';
+  $("rows").appendChild(r);
+  return { el: r, cb: r.querySelector(".cb"), path: r.querySelector("path"), lb: r.querySelector(".lb") };
+});
+const ARC = $("arc"), RLAB = $("rlab");
+
+window.render = (t) => {
+  ESC.forEach(([id, a, b]) => $(id).style.display = (t >= a && t < b) ? "block" : "none");
+  // fondo con deriva lenta y deterministica
+  $("g1").style.transform = `translate(${Math.sin(t * .35) * 60}px,${Math.cos(t * .28) * 80}px)`;
+  $("g2").style.transform = `translate(${Math.cos(t * .3) * 70}px,${Math.sin(t * .25) * 60}px)`;
+
+  // titulares: el de t=0 ya se lee; los demas entran con un leve ascenso
+  $("t1").style.transform = `translateY(${lerp(30, 0, seg(t, 0, .4))}px)`;
+  [["t2", 3.83], ["t3", 10.27]].forEach(([id, a]) => {
+    $(id).style.opacity = seg(t, a, a + .25, "lineal");
+    $(id).style.transform = `translateY(${lerp(30, 0, seg(t, a, a + .4))}px)`;
+  });
+  $("t4").style.opacity = seg(t, 15.82, 16.1, "lineal");
+  $("t4").style.transform = `translateY(${lerp(30, 0, seg(t, 15.82, 16.2))}px)`;
+  $("s4a").style.opacity = seg(t, 16.3, 16.6, "lineal");
+  $("s4b").style.opacity = seg(t, 16.3, 16.6, "lineal");
+  $("s4b").style.transform = `translateY(${lerp(20, 0, seg(t, 16.3, 16.7))}px)`;
+  $("a3").style.opacity = seg(t, 13.5, 13.8, "lineal");
+  // cierre
+  $("logo5").style.opacity = seg(t, 21.69, 21.95, "lineal");
+  $("n5").style.opacity = seg(t, 21.9, 22.15, "lineal");
+  $("c5").style.opacity = seg(t, 22.1, 22.35, "lineal");
+  $("c5").style.transform = `translateY(${lerp(40, 0, seg(t, 22.1, 22.6))}px)`;
+  $("p5").style.opacity = seg(t, 22.7, 22.95, "lineal");
+
+  // sello VENCE: cae sobre la ventana con la frase "como la leche" (2.0 s)
+  const sello = $("sello");
+  if (t >= 1.0 && t < 3.83) {
+    const k = seg(t, 1.0, 1.35, "outExpo");
+    $("leche").style.display = "block"; $("leche").style.opacity = seg(t, 1.0, 1.2, "lineal");
+    sello.style.display = "flex"; sello.style.opacity = seg(t, 1.0, 1.08, "lineal");
+    sello.style.transform = `rotate(-10deg) scale(${lerp(2.4, 1, k)})`;
+  } else { sello.style.display = "none"; $("leche").style.display = "none"; }
+
+  // ventana de navegador
+  const win = $("win");
+  if (t >= 21.69) win.style.display = "none";
+  else {
+    win.style.display = "block";
+    win.style.opacity = seg(t, .2, .7, "lineal");
+    win.style.transform = `translateY(${lerp(40, 0, seg(t, .2, .9))}px) scale(${escala(t)})`;
+  }
+
+  // cursor: marca las casillas una a una
+  const cur = $("cur");
+  if (t >= 2.4 && t < 15.6) {
+    const [x, y] = curPos(t);
+    cur.style.opacity = seg(t, 2.4, 2.9, "lineal");
+    cur.style.transform = `translate(${x}px,${y}px)`;
+  } else cur.style.opacity = 0;
+
+  // paneles: revision (señales) y estado (solucion)
+  const est = t >= 15.82;
+  $("panChk").style.display = est ? "none" : "block";
+  $("panEst").style.display = est ? "block" : "none";
+  filas.forEach((f, i) => {
+    const y = est ? YE[i] : YS[i];
+    f.el.style.top = (y - 32) + "px";
+    f.lb.textContent = est ? LABS_EST[i] : LABS[i];
+    const tc = est ? EST[i] : CHK[i];
+    const on = t >= tc && t >= (est ? 15.82 : 0) && (est || t < 15.82);
+    const k = on ? seg(t, tc, tc + .3, "outExpo") : 0;
+    f.cb.style.background = on ? "#FACC15" : "transparent";
+    f.cb.style.borderColor = on ? "#FACC15" : "#94A3B8";
+    f.path.style.strokeDashoffset = 100 * (1 - k);
+  });
+
+  // anillo: de vencido a al dia (datos que se arman)
+  if (est) {
+    const v = lerp(.18, 1, seg(t, 16.2, 18.0, "outExpo"));
+    ARC.setAttribute("stroke-dashoffset", (C_RING * (1 - v)).toFixed(2));
+    const al = t >= 17.2;
+    ARC.setAttribute("stroke", al ? "#FACC15" : "#94A3B8");
+    RLAB.textContent = al ? "AL DÍA" : "VENCIDO";
+    RLAB.style.color = al ? "#FACC15" : "#94A3B8";
+  }
+
+  // destello del giro (un solo, en el cambio de escena)
+  JDT.flash($("fl"), t > 15.82 && t < 16.02 ? 1 - (t - 15.82) / .2 : 0);
+  let nombre = ESC[0][3];
+  ESC.forEach(([, a, , n]) => { if (t >= a) nombre = n; });
+  JDT.hud($("hud"), t, 24.0, nombre);
+};
+</script></body></html>

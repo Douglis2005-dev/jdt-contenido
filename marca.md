@@ -48,4 +48,4 @@ Argumentos de venta propios del sitio:
 - No inventar cifras, clientes, casos de éxito, precios ni garantías. El sitio no publica testimonios ni casos, y sus contadores («proyectos entregados», «clientes satisfechos», «años de experiencia») no tienen valores reales: no citarlos.
 - Sí se puede decir «te respondemos en menos de 24 horas».
 - No usar logotipos, marcas ni personas reales de terceros en el video.
-- Hashtags base: #JDTTechnologics #SoftwareAMedida #DesarrolloDeSoftware #DesarrolloWeb #AppsMoviles #Automatizacion #TransformacionDigital #Bogota #Colombia
+- Hashtags: máximo 5 por publicación (límite de Instagram desde dic. 2025), entre 3 y 5, específicos y al menos uno local. Elige del servicio del tema: #SoftwareAMedida #DesarrolloWeb #AppsMoviles #AutomatizacionDeProcesos; del nicho (p. ej. #InventarioPyme, #AppsParaRestaurantes); local: #Bogota #SoftwareBogota #Colombia; marca: #JDTTechnologics. No usar genéricos como #TransformacionDigital, #Tecnologia, #Reels o #Viral. Lo valida caption.py.

@@ -1,0 +1,271 @@
+<!-- EJEMPLO de lo que escribe Lia para el motor HyperFrames (guion "cobros en cuaderno", 4 escenas + cierre).
+     Sin tiempos fijos, audio, marca ni cierre: los pone hyperframes_render.py. -->
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+<style>
+  :root { --fondo:#0A0E27; --sup:#131A3A; --borde:#2A3460; --gris:#94A3B8; --amarillo:#FACC15; --dorado:#EAB308; --blanco:#FFFFFF; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:1080px; height:1920px; overflow:hidden; background:var(--fondo); }
+  body { font-family:"Montserrat", sans-serif; color:#fff; }
+  #root { position:relative; width:1080px; height:1920px; overflow:hidden; }
+  .clip { position:absolute; inset:0; }
+  .clave { color:var(--amarillo); }
+  .t { position:absolute; left:0; right:0; text-align:center; font-weight:900; letter-spacing:-.035em; line-height:1.0; }
+  .vidrio { background:linear-gradient(145deg, rgba(255,255,255,.16), rgba(255,255,255,.04)); border:2px solid rgba(255,255,255,.22);
+            box-shadow:0 40px 120px rgba(0,0,0,.55), inset 0 2px 0 rgba(255,255,255,.25); backdrop-filter:blur(22px); }
+  .vidrio.oro { background:linear-gradient(145deg, rgba(250,204,21,.22), rgba(250,204,21,.05)); border-color:rgba(250,204,21,.5); }
+  .mono { font-family:"DejaVu Sans Mono", monospace; letter-spacing:.18em; text-transform:uppercase; font-size:26px; color:var(--gris); }
+  #marcaX { position:absolute; left:80px; top:132px; font-weight:800; font-size:34px; display:flex; align-items:center; gap:16px; z-index:20; }
+  #marca i { width:24px; height:24px; border-radius:50%; background:var(--amarillo); box-shadow:0 0 24px rgba(250,204,21,.8); }
+  /* 1 */
+  #cuadWrap { position:absolute; inset:0; perspective:1600px; perspective-origin:50% 40%; }
+  #cuad { position:absolute; left:190px; top:720px; width:700px; height:860px; scale:.82; transform-style:preserve-3d; }
+  .hoja { position:absolute; inset:0; border-radius:16px 30px 30px 16px; background:#fff; transform-origin:0 50%; backface-visibility:hidden; box-shadow:0 50px 120px rgba(0,0,0,.55); overflow:hidden; }
+  .tapa { position:absolute; inset:-16px -10px -16px -24px; border-radius:20px 36px 36px 20px; background:linear-gradient(160deg,#2A3460,#131A3A); transform:translateZ(-30px); }
+  #sello { position:absolute; left:660px; top:700px; width:300px; height:300px; border-radius:50%; background:radial-gradient(circle at 35% 30%, #FFE680, #FACC15 45%, #EAB308);
+           color:#0A0E27; font-weight:900; font-size:230px; display:flex; align-items:center; justify-content:center; box-shadow:0 0 90px rgba(250,204,21,.65), 0 30px 60px rgba(0,0,0,.5); }
+  /* 2 */
+  #notas { position:absolute; inset:0; perspective:1200px; }
+  .nota { position:absolute; left:390px; top:830px; width:300px; height:260px; font-weight:800; font-size:52px; color:#0A0E27; display:flex; align-items:center; justify-content:center; box-shadow:0 30px 60px rgba(0,0,0,.5); border-radius:6px; }
+  #busca { position:absolute; left:90px; top:330px; width:900px; height:140px; border-radius:70px; padding:0 50px 0 130px; display:flex; align-items:center; font-size:48px; font-weight:700; z-index:3; }
+  #res { position:absolute; left:140px; top:500px; width:800px; height:110px; border-radius:30px; display:flex; align-items:center; justify-content:center; font-size:44px; font-weight:800; color:#FACC15; z-index:3; }
+  /* 3 */
+  #tel { position:absolute; left:200px; top:560px; width:680px; height:1060px; border-radius:92px; background:linear-gradient(160deg,#2A3460,#0D1230); padding:18px; box-shadow:0 80px 160px rgba(0,0,0,.65), inset 0 2px 0 rgba(255,255,255,.25); }
+  #pant { position:relative; width:100%; height:100%; border-radius:76px; background:linear-gradient(180deg,#131A3A,#0A0E27); overflow:hidden; }
+  .isla { position:absolute; left:50%; top:22px; width:170px; height:46px; margin-left:-85px; border-radius:23px; background:#05081a; }
+  .fila { position:absolute; left:30px; right:30px; height:118px; border-radius:30px; background:rgba(255,255,255,.06); border:2px solid rgba(255,255,255,.10); display:flex; align-items:center; padding:0 26px; gap:22px; }
+  .av { width:62px; height:62px; border-radius:50%; background:#2A3460; flex:none; }
+  .nom { font-size:36px; font-weight:700; flex:1; white-space:nowrap; }
+  .est { white-space:nowrap; padding:10px 22px; border-radius:30px; font-size:26px; font-weight:800; background:#2A3460; color:#94A3B8; }
+  .est.ok { background:#FACC15; color:#0A0E27; }
+  #toast { position:absolute; left:30px; right:30px; bottom:40px; height:120px; border-radius:36px; background:#FACC15; color:#0A0E27; font-size:40px; font-weight:900; display:flex; align-items:center; gap:24px; padding:0 34px; }
+  #noti { position:absolute; left:110px; top:300px; width:860px; height:170px; border-radius:46px; display:flex; align-items:center; gap:28px; padding:0 34px; z-index:4; }
+  #noti img { width:104px; height:104px; border-radius:26px; }
+  .flot { position:absolute; border-radius:40px; filter:blur(7px); }
+  /* 4 */
+  #dashWrap { position:absolute; inset:0; perspective:1600px; }
+  #dash { position:absolute; left:90px; top:520px; width:900px; height:980px; border-radius:60px; padding:60px; }
+  #pil { position:absolute; left:540px; top:1080px; height:150px; border-radius:75px; background:#fff; color:#0A0E27; display:flex; align-items:center; gap:28px; padding:0 54px 0 24px; font-size:58px; font-weight:900; white-space:nowrap; transform:translateX(-50%); }
+  #pil .ic { width:110px; height:110px; border-radius:50%; background:#FACC15; display:flex; align-items:center; justify-content:center; }
+  #pil .ic svg { position:absolute; }
+  .chispa { position:absolute; left:532px; top:912px; width:16px; height:16px; border-radius:50%; }
+  /* 5 */
+  #rayos { position:absolute; left:-460px; top:-290px; width:2000px; height:2000px; border-radius:50%;
+           background:repeating-conic-gradient(from 0deg, rgba(250,204,21,.16) 0deg 6deg, rgba(250,204,21,0) 6deg 18deg);
+           -webkit-mask:radial-gradient(circle, #000 0, #000 18%, transparent 55%); mask:radial-gradient(circle, #000 0, #000 18%, transparent 55%); }
+  #logoF { position:absolute; left:300px; top:470px; width:480px; height:480px; border-radius:100px; overflow:hidden; box-shadow:0 0 120px rgba(250,204,21,.55), 0 40px 90px rgba(0,0,0,.6); }
+  #logoF img { width:100%; height:100%; display:block; }
+  #brillo { position:absolute; inset:0; background:linear-gradient(105deg, transparent 30%, rgba(255,255,255,.75) 48%, transparent 66%); }
+  .pildora { display:inline-block; padding:22px 56px; border-radius:999px; background:var(--amarillo); color:var(--fondo); font-weight:900; font-size:52px; box-shadow:0 0 60px rgba(250,204,21,.5); }
+  #flash { position:absolute; inset:0; background:#fff; opacity:0; z-index:30; pointer-events:none; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main">
+  <canvas id="bg" width="1080" height="1920" style="position:absolute;inset:0"></canvas>
+
+  <!-- 1 · gancho: el cuaderno viejo -->
+  <div id="s1" data-escena="1">
+    <div id="t1" class="t" style="top:250px;font-size:128px">¿Quién debe<br>y cuánto <span class="clave">falta</span>?</div>
+    <div id="cuadWrap"><div id="cuad"><div class="tapa"></div>
+      <div id="h2" class="hoja"></div><div id="h1" class="hoja"></div></div></div>
+    <div id="sello">?</div>
+  </div>
+
+  <!-- 2 · notas perdidas -->
+  <div id="s2" data-escena="2">
+    <div id="notas"></div>
+    <div id="busca" class="vidrio"><span id="q"></span></div>
+    <div id="res" class="vidrio oro">0 resultados</div>
+    <div id="t2" class="t" style="top:1240px;font-size:150px">Cartera<br><span class="clave">perdida</span></div>
+  </div>
+
+  <!-- puente: la lupa se transforma en el telefono (MorphSVG) -->
+  <svg id="puente" width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;inset:0;z-index:6;overflow:visible">
+    <path id="lupa" d="M193 400a33 33 0 1 0 0.1 0zM218 425l24 24" fill="none" stroke="#FACC15" stroke-width="9" stroke-linecap="round" style="filter:drop-shadow(0 0 18px rgba(250,204,21,.9))"/>
+    <path id="marco" d="M292 560H788A92 92 0 0 1 880 652V1528A92 92 0 0 1 788 1620H292A92 92 0 0 1 200 1528V652A92 92 0 0 1 292 560Z" fill="none" stroke="none"/>
+  </svg>
+
+  <!-- 3 · la app en uso -->
+  <div id="s3" data-escena="3">
+    <div id="flots"></div>
+    <div id="t3" class="t" style="top:250px;font-size:104px">Un solo <span class="clave">panel</span><br>de pagos</div>
+    <div id="tel"><div id="pant"><div class="isla"></div>
+      <div style="position:absolute;left:44px;top:110px;font-size:54px;font-weight:900">Cobros</div>
+      <img src="assets/logo.jpeg" style="position:absolute;right:40px;top:100px;width:80px;height:80px;border-radius:22px">
+      <div id="filas"></div>
+      <div id="toast"><svg width="64" height="64" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#0A0E27"/><path id="chk" d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#FACC15" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>¡Pago registrado!</div>
+    </div></div>
+    <div id="ripple" style="position:absolute;left:780px;top:1110px;width:40px;height:40px;border-radius:50%;border:8px solid #FACC15;opacity:0;z-index:4"></div>
+    <svg id="cur" width="120" height="140" viewBox="0 0 120 140" style="position:absolute;left:0;top:0;z-index:5;filter:drop-shadow(0 12px 18px rgba(0,0,0,.55))"><path d="M20 10v100l25-24 17 40 18-8-17-38h35z" fill="#fff" stroke="#0A0E27" stroke-width="6" stroke-linejoin="round"/></svg>
+    <div id="noti" class="vidrio"><img src="assets/logo.jpeg"><div><div style="font-size:42px;font-weight:900">Pago recibido</div><div style="font-size:32px;color:#94A3B8;font-weight:400;margin-top:6px">Cliente 03 · cartera al día</div></div></div>
+  </div>
+
+  <!-- 4 · cartera al dia -->
+  <div id="s4" data-escena="4">
+    <div id="t4" class="t" style="top:250px;font-size:120px">Cartera al <span class="clave">día</span></div>
+    <div id="dashWrap"><div id="dash" class="vidrio">
+      <div class="mono">Saldos · en vivo</div>
+      <svg width="560" height="560" viewBox="0 0 560 560" style="position:absolute;left:170px;top:120px">
+        <circle cx="280" cy="280" r="220" fill="none" stroke="rgba(255,255,255,.10)" stroke-width="46"/>
+        <circle id="arco" cx="280" cy="280" r="220" fill="none" stroke="#FACC15" stroke-width="46" stroke-linecap="round" transform="rotate(-90 280 280)" style="filter:drop-shadow(0 0 18px rgba(250,204,21,.8))"/>
+        <circle id="nucleo" cx="280" cy="280" r="0" fill="#FACC15"/>
+        <path id="chk2" d="M215 285l45 45 90-95" fill="none" stroke="#0A0E27" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div id="barras" style="position:absolute;left:110px;right:110px;bottom:70px;height:170px;display:flex;align-items:flex-end;gap:34px"></div>
+    </div></div>
+    <div id="pil"><div class="ic"><svg id="pic" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#0A0E27" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><g id="ic0"><circle cx="12" cy="12" r="9"/><path d="M12 6.5v11M14.8 9.4c-.6-.9-1.6-1.3-2.8-1.3-1.5 0-2.6.8-2.6 1.9 0 2.6 5.6 1.4 5.6 4 0 1.1-1.2 2-2.8 2-1.2 0-2.3-.5-2.9-1.4"/></g><g id="ic1"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></g><g id="ic2"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></g><g id="ic3"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></g></svg></div><span id="ptx">Pagos</span></div>
+    <div id="chispas"></div>
+    <div id="tag" style="position:absolute;left:0;right:0;top:1550px;text-align:center;font-size:46px;font-weight:800">Software a medida · <span class="clave">JDT</span></div>
+  </div>
+
+  <div id="flash"></div>
+</div>
+
+<script>
+CustomWiggle.create("sacude", { wiggles: 9, type: "easeOut" });
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const rnd = s => { const x = Math.sin(s * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const E = JDT.escenas;                                   // tiempos reales que pone el sistema
+const S = [...E.map(e => e.inicio), JDT.cierre.inicio, JDT.duracion];
+
+/* ---------- construir el DOM ---------- */
+function hoja(el, filas, semilla) {
+  let h = `<div style="position:absolute;top:0;bottom:0;left:105px;width:4px;background:rgba(234,179,8,.9)"></div>`;
+  for (let i = 0; i < 11; i++) h += `<div style="position:absolute;left:0;right:0;height:3px;top:${(110 + i * 78) * .8775}px;background:rgba(148,163,184,.55)"></div>`;
+  h += '<svg width="700" height="860" viewBox="0 0 800 980" style="position:absolute;inset:0">';
+  for (let i = 0; i < filas; i++) {
+    const y = 92 + i * 78, l1 = 220 + rnd(i + semilla) * 200;
+    let d = `M150 ${y}`; for (let k = 1; k <= 18; k++) d += ` L${(150 + l1 * k / 18).toFixed(1)} ${(y + Math.sin(k * 1.9 + i + semilla) * 9).toFixed(1)}`;
+    let d2 = `M${(470 + rnd(i * 3 + semilla) * 40).toFixed(0)} ${y}`; for (let k = 1; k <= 8; k++) d2 += ` l14 ${(k % 2 ? -10 : 10)}`;
+    h += `<path class="g${semilla}" d="${d}" fill="none" stroke="#0A0E27" stroke-width="6" stroke-linecap="round"/><path class="g${semilla}" d="${d2}" fill="none" stroke="#2A3460" stroke-width="5" stroke-linecap="round"/>`;
+    if (i % 3 === 1) h += `<path class="tach${semilla}" d="M140 ${y + 6} L${(160 + l1).toFixed(0)} ${y - 8}" stroke="#94A3B8" stroke-width="7" stroke-linecap="round"/>`;
+  }
+  el.innerHTML = h + "</svg>";
+}
+hoja($("#h1"), 6, 1); hoja($("#h2"), 11, 7);
+const TXT = ["¿Pagó?", "Debe", "¿Cuánto?", "Abonó", "¿Cuándo?", "Pendiente", "¿Quién?", "Fiado", "¿Pagó?", "Debe", "Saldo", "¿Cuánto?", "Abonó", "Fiado", "¿Quién?", "Pendiente"];
+TXT.forEach((x, i) => { const d = document.createElement("div"); d.className = "nota"; d.textContent = x; d.style.background = ["#fff", "#FACC15", "#EAB308"][i % 3]; $("#notas").appendChild(d); });
+[["Cliente 01", 1], ["Cliente 02", 0], ["Cliente 03", 0], ["Cliente 04", 0], ["Cliente 05", 1], ["Cliente 06", 0]].forEach(([n, ok], i) => {
+  const f = document.createElement("div"); f.className = "fila"; f.style.top = `${220 + i * 136}px`;
+  f.innerHTML = `<div class="av"></div><div class="nom">${n}</div><div class="est ${ok ? "ok" : ""}">${ok ? "Pagado" : "Pendiente"}</div>`; $("#filas").appendChild(f); });
+[[-120, 700, 340, 420], [820, 560, 360, 300], [-60, 1380, 300, 260], [840, 1300, 330, 380]].forEach((a, i) => {
+  const f = document.createElement("div"); f.className = "flot vidrio" + (i % 2 ? " oro" : "");
+  Object.assign(f.style, { left: a[0] + "px", top: a[1] + "px", width: a[2] + "px", height: a[3] + "px" }); $("#flots").appendChild(f); });
+[70, 100, 85, 125, 110, 160].forEach((h, i) => { const b = document.createElement("div"); b.className = "barra"; b.dataset.h = h;
+  b.style.cssText = `flex:1;height:${h}px;border-radius:16px;background:${i === 5 ? "#FACC15" : "#2A3460"};transform-origin:50% 100%`; $("#barras").appendChild(b); });
+for (let i = 0; i < 34; i++) { const c = document.createElement("div"); c.className = "chispa"; c.style.background = i % 3 ? "#FACC15" : "#fff"; $("#chispas").appendChild(c); }
+
+/* ---------- fondo en canvas (lo mueve un tween "reloj") ---------- */
+const bg = $("#bg").getContext("2d"), W = 1080, H = 1920;
+function fondo(t) {
+  const oro = t > S[4] ? .3 : .12;
+  bg.fillStyle = "#0A0E27"; bg.fillRect(0, 0, W, H);
+  [[.18, .22, 900, "42,52,96", .9], [.85, .62, 850, "250,204,21", oro], [.35, .95, 1000, "28,37,80", .9]].forEach(([x, y, r, c, a], i) => {
+    const cx = W * x + Math.sin(t * .35 + i * 2) * 110, cy = H * y + Math.cos(t * .3 + i) * 130;
+    const g = bg.createRadialGradient(cx, cy, 0, cx, cy, r); g.addColorStop(0, `rgba(${c},${a})`); g.addColorStop(1, `rgba(${c},0)`);
+    bg.fillStyle = g; bg.fillRect(0, 0, W, H); });
+  bg.fillStyle = "rgba(255,255,255,.06)";
+  for (let x = 30; x < W; x += 60) for (let y = 30; y < H; y += 60) bg.fillRect(x, y, 3, 3);
+  for (let i = 0; i < 50; i++) {
+    const x = (rnd(i) * W + Math.sin(t * .6 + i) * 30) % W, y = ((rnd(i + 99) * H - t * (20 + rnd(i + 5) * 60)) % H + H) % H;
+    bg.fillStyle = i % 4 ? "rgba(255,255,255,.30)" : "rgba(250,204,21,.6)"; bg.beginPath(); bg.arc(x, y, 2 + rnd(i + 7) * 3, 0, 7); bg.fill(); }
+}
+
+/* ---------- linea de tiempo ---------- */
+const tl = gsap.timeline({ paused: true });
+const reloj = { t: 0 };
+tl.to(reloj, { t: S[5], duration: S[5], ease: "none", onUpdate: () => fondo(reloj.t) }, 0);
+
+// 1 · gancho
+const s1 = SplitText.create("#t1", { type: "lines,chars", mask: "lines" });
+tl.fromTo(s1.chars, { yPercent: 28 }, { yPercent: 0, duration: .45, stagger: .01, ease: "expo.out" }, 0);
+tl.fromTo("#t1", { filter: "blur(3px)" }, { filter: "blur(0px)", duration: .35 }, 0);
+gsap.set("#cuad", { transformPerspective: 1600 });
+tl.fromTo("#cuad", { rotationX: 52, rotationZ: -15, y: 160, scale: .9 }, { rotationX: 30, rotationZ: -6, y: 0, scale: 1.0, duration: 3.5, ease: "power2.inOut" }, 0);
+tl.fromTo(".g1", { drawSVG: "0%" }, { drawSVG: "100%", duration: .3, stagger: .06, ease: "power2.out" }, 0);
+tl.to("#h1", { rotationY: -172, duration: .6, ease: "power3.inOut" }, 1.15);
+tl.set("#h1", { zIndex: 0 }, 1.45);
+tl.fromTo(".g7", { drawSVG: "0%" }, { drawSVG: "100%", duration: .25, stagger: .045, ease: "power2.out" }, 1.4);
+tl.fromTo(".tach7", { drawSVG: "0%" }, { drawSVG: "100%", duration: .22, stagger: .06, ease: "expo.out" }, 2.0);
+gsap.set(".tach1", { drawSVG: "0%" });
+tl.fromTo("#sello", { scale: 3.2, rotation: -40, autoAlpha: 0 }, { scale: 1, rotation: 12, autoAlpha: 1, duration: .45, ease: "back.out(2.6)" }, 2.35);
+tl.to("#s1", { x: 18, y: 10, duration: .4, ease: "sacude" }, 2.62);
+tl.fromTo("#flash", { opacity: .45 }, { opacity: 0, duration: .25, immediateRender: false }, 2.62);
+tl.to("#sello", { rotation: 4, scale: 1.06, duration: .3, ease: "sine.inOut", yoyo: true, repeat: 1 }, 2.9);
+
+// 2 · notas, buscador y "cartera perdida"
+$$(".nota").forEach((n, i) => {
+  const x = (rnd(i + 21) - .5) * 1500, y = (rnd(i + 41) - .5) * 1700 + 150, r = (rnd(i + 61) - .5) * 70, z0 = -1900 + rnd(i + 11) * 1300;
+  tl.fromTo(n, { x, y, z: z0, rotation: r, filter: "blur(10px)", autoAlpha: 0 },
+               { z: z0 + 1900 + rnd(i + 3) * 1400, rotation: r + (rnd(i) - .5) * 160, filter: "blur(0px)", autoAlpha: 1, duration: 2.6, ease: "power1.in" }, S[1] + rnd(i + 8) * .25);
+  tl.to(n, { autoAlpha: 0, duration: .2 }, S[1] + 2.6); });
+tl.fromTo("#busca", { y: -220, autoAlpha: 0, scale: .9 }, { y: 0, autoAlpha: 1, scale: 1, duration: .5, ease: "back.out(1.8)" }, S[1] + .05);
+tl.to("#q", { text: "¿Pagó el cliente 03?", duration: 1, ease: "none" }, S[1] + .35);
+tl.fromTo("#res", { autoAlpha: 0, scale: .6 }, { autoAlpha: 1, scale: 1, duration: .35, ease: "back.out(2.4)" }, S[1] + 1.5);
+tl.to("#res", { scrambleText: { text: "0 resultados", chars: "0123456789", speed: .6 }, duration: .45 }, S[1] + 1.5);
+tl.to("#res", { x: 22, duration: .5, ease: "sacude" }, S[1] + 1.8);
+tl.fromTo("#t2", { autoAlpha: 0, scale: 1.6, filter: "blur(16px)" }, { autoAlpha: 1, scale: 1, filter: "blur(0px)", duration: .45, ease: "expo.out" }, S[1] + 1.9);
+tl.to(["#t2", "#res", "#busca"], { autoAlpha: 0, y: -40, duration: .3, ease: "power2.in", stagger: .04 }, S[2] - .75);
+// puente: la lupa del buscador crece y se vuelve el marco del telefono
+gsap.set("#lupa", { autoAlpha: 0 });
+tl.set("#lupa", { autoAlpha: 1 }, S[2] - .75);
+tl.to("#lupa", { morphSVG: { shape: "#marco", type: "rotational" }, duration: .7, ease: "expo.inOut" }, S[2] - .62);
+tl.to("#lupa", { strokeWidth: 18, duration: .4 }, S[2] - .45);
+tl.to("#lupa", { autoAlpha: 0, duration: .35, ease: "power2.in" }, S[2] + .05);
+
+// 3 · app en uso
+tl.fromTo("#tel", { autoAlpha: 0, scale: .98 }, { autoAlpha: 1, scale: 1, duration: .35, ease: "power2.out" }, S[2]);
+tl.fromTo("#tel", { rotationY: 0 }, { rotationY: -9, rotationX: 5, transformPerspective: 1800, duration: 3.2, ease: "sine.inOut" }, S[2] + .2);
+tl.fromTo(".flot", { autoAlpha: 0, y: 60 }, { autoAlpha: .75, y: 0, duration: .8, stagger: .08, ease: "expo.out" }, S[2] + .2);
+tl.fromTo("#t3", { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: .45, ease: "expo.out" }, S[2] + .1);
+tl.fromTo(".fila", { x: 140, autoAlpha: 0 }, { x: 0, autoAlpha: 1, duration: .45, stagger: .06, ease: "expo.out" }, S[2] + .4);
+const TAP = S[2] + 1.55, f3 = $$(".fila")[2];
+gsap.set("#cur", { x: 1150, y: 1900 });
+tl.to("#cur", { motionPath: { path: [{ x: 1150, y: 1900 }, { x: 980, y: 1450 }, { x: 790, y: 1125 }], curviness: 1.4 }, duration: .85, ease: "power3.inOut" }, S[2] + .65);
+tl.to("#cur", { scale: .85, duration: .1, yoyo: true, repeat: 1, transformOrigin: "20px 10px" }, TAP - .05);
+tl.to(f3, { scale: .95, duration: .1, yoyo: true, repeat: 1, ease: "power2.inOut" }, TAP - .05);
+tl.set(f3, { borderColor: "#FACC15", background: "rgba(250,204,21,.10)" }, TAP);
+tl.set(f3.querySelector(".av"), { background: "#FACC15" }, TAP + .1);
+tl.set(f3.querySelector(".est"), { className: "est ok", text: "Pagado" }, TAP + .1);
+tl.fromTo(f3.querySelector(".est"), { scale: 1.4 }, { scale: 1, duration: .35, ease: "back.out(3)" }, TAP + .1);
+tl.fromTo("#ripple", { scale: 1, autoAlpha: 1 }, { scale: 6, autoAlpha: 0, duration: .5, ease: "expo.out" }, TAP);
+tl.fromTo("#toast", { y: 220 }, { y: 0, duration: .45, ease: "back.out(1.7)" }, TAP + .25);
+tl.fromTo("#chk", { drawSVG: "0%" }, { drawSVG: "100%", duration: .3 }, TAP + .45);
+tl.to("#cur", { x: "+=420", y: "+=380", autoAlpha: 0, duration: .5, ease: "power3.in" }, TAP + .4);
+tl.to("#t3", { autoAlpha: 0, y: -40, duration: .3 }, S[2] + 2.3);
+tl.fromTo("#noti", { y: -260, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: .7, ease: "elastic.out(1,.6)" }, S[2] + 2.45);
+tl.to("#s3", { scale: 4.2, filter: "blur(18px)", duration: .32, ease: "expo.in" }, S[3] - .3);
+
+// 4 · cartera al dia
+tl.fromTo("#dash", { rotationX: 28, scale: 1.6, filter: "blur(14px)", autoAlpha: 0, transformPerspective: 1600 }, { rotationX: 6, scale: 1, filter: "blur(0px)", autoAlpha: 1, duration: .7, ease: "expo.out" }, S[3]);
+tl.to("#dash", { rotationX: 2, rotationY: 4, y: -8, duration: 3, ease: "sine.inOut" }, S[3] + .7);
+tl.fromTo("#t4", { autoAlpha: 0, scale: 1.15 }, { autoAlpha: 1, scale: 1, duration: .45, ease: "expo.out" }, S[3]);
+tl.fromTo("#arco", { drawSVG: "0%" }, { drawSVG: "100%", duration: 1.9, ease: "power2.inOut" }, S[3] + .3);
+tl.fromTo(".barra", { scaleY: 0 }, { scaleY: 1, duration: .7, stagger: .07, ease: "back.out(2)" }, S[3] + .3);
+const DONE = S[3] + 2.25;
+gsap.set(["#ic1", "#ic2", "#ic3"], { autoAlpha: 0 });
+tl.fromTo("#pil", { scale: 0 }, { scale: 1, duration: .4, ease: "back.out(2)" }, S[3] + .2);
+["Saldos", "Recordatorios", "Reportes"].forEach((p, i) => {
+  const at = S[3] + .77 + i * .42;
+  tl.set("#ptx", { text: p }, at); tl.set(`#ic${i}`, { autoAlpha: 0 }, at); tl.set(`#ic${i + 1}`, { autoAlpha: 1 }, at);
+  tl.fromTo("#pil", { scale: 1.08 }, { scale: 1, duration: .3, ease: "back.out(3)", immediateRender: false }, at); });
+tl.to("#pil", { scale: 0, autoAlpha: 0, duration: .3, ease: "back.in(2)" }, DONE - .15);
+tl.fromTo("#nucleo", { attr: { r: 0 } }, { attr: { r: 150 }, duration: .45, ease: "back.out(2)" }, DONE);
+tl.fromTo("#chk2", { drawSVG: "0%" }, { drawSVG: "100%", duration: .3, ease: "power2.out" }, DONE + .2);
+gsap.set(".chispa", { autoAlpha: 0 });
+tl.fromTo(".chispa", { x: 0, y: 0, autoAlpha: 1, scale: i => .6 + rnd(i) * 1.2 },
+  { immediateRender: false, physics2D: { velocity: i => 700 + rnd(i + 3) * 900, angle: i => i * (360 / 34) + rnd(i) * 8, gravity: 900 }, autoAlpha: 0, duration: 1.1, ease: "none" }, DONE);
+tl.fromTo("#flash", { opacity: .35 }, { opacity: 0, duration: .2, immediateRender: false }, DONE);
+tl.fromTo("#tag", { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: .4, ease: "expo.out" }, DONE + .5);
+
+// 5 · el cierre lo pone el sistema: solo un destello de entrada
+tl.fromTo("#flash", { opacity: 0 }, { opacity: .8, duration: .15, ease: "power2.in", immediateRender: false }, S[4] - .15);
+tl.to("#flash", { opacity: 0, duration: .2 }, S[4]);
+
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>

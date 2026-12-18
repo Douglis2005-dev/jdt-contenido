@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "CONSEJO",
+  "icono": "candado",
+  "puntos": [
+    "Guarda datos en tu servidor",
+    "Desactiva accesos externos",
+    "Implementa auditorías regulares"
+  ],
+  "subtitulo": "Controla tus datos, protege tu negocio",
+  "titulo": "¿Quién controla tus *datos*?",
+  "salida": "banners/2026-12-03-2114-proceso-jdt-analisis-entrega.png",
+  "estilo": "collage-recorte"
+}

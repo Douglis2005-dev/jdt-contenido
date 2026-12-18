@@ -1,0 +1,94 @@
+{
+  "concepto": "IA sin control drena presupuesto, JDT lo frena",
+  "escenas": [
+    {
+      "detalles": [
+        "IA sin revisión",
+        "$200/h"
+      ],
+      "etiquetas": [
+        "Alerta",
+        "Gasto alto"
+      ],
+      "iconos": [
+        "alerta",
+        "moneda"
+      ],
+      "look": "amarillo",
+      "tipo": "notificaciones",
+      "voz": "¿Tu IA está gastando sin que lo veas?",
+      "duracion": 3.119
+    },
+    {
+      "etiqueta": "Sin que *nadie* se desvele",
+      "tipo": "contador",
+      "transicion": "fundido",
+      "unidad": "monitor",
+      "valor": "24/7",
+      "voz": "Mira cómo el gasto se dispara sin límites.",
+      "duracion": 2.704
+    },
+    {
+      "frases": [
+        "Flujo",
+        "de",
+        "dinero",
+        "rápido"
+      ],
+      "tipo": "palabras",
+      "voz": "Sin control, el flujo derrama dinero rápido.",
+      "duracion": 3.227
+    },
+    {
+      "fx": [
+        "glitch"
+      ],
+      "palabras": [
+        "GASTO",
+        "EN",
+        "AUMENTO"
+      ],
+      "tipo": "marquesina",
+      "voz": "Con JDT pones límite, permisos y revisión humana al instante.",
+      "duracion": 4.653
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "engranaje",
+          "tam": 30,
+          "x": 30,
+          "y": 20
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Todo bajo control",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "look": "azul",
+      "tipo": "libre",
+      "voz": "Así tu presupuesto queda bajo control y tu negocio prospera.",
+      "duracion": 3.601
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "storytelling",
+  "produccion": "look amarillo en primera escena, fx glitch en cuarta, transicion fundido entre notificaciones y contador",
+  "salida": "videos/2026-12-01-1810-ia-revision-humana.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-01-1810-ia-revision-humana.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

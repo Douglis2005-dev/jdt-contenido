@@ -1,0 +1,422 @@
+[
+  {
+    "id": "2026-11-30-0506-app-de-campo-sin-senal",
+    "tipo": "util",
+    "fecha": "2026-11-30T10:14:55.351358+00:00"
+  },
+  {
+    "id": "2026-11-30-1050-automatiza-reportes-gestion",
+    "tipo": "detras",
+    "fecha": "2026-11-30T16:08:59.122249+00:00"
+  },
+  {
+    "id": "2026-11-30-2115-ia-revision-humana",
+    "tipo": "util",
+    "fecha": "2026-12-01T02:27:28.036826+00:00"
+  },
+  {
+    "id": "2026-12-01-0310-automatizacion-ia-documentos",
+    "tipo": "util",
+    "fecha": "2026-12-01T11:11:51.793742+00:00"
+  },
+  {
+    "id": "2026-12-01-1207-cuidado-apps-meta-pauta",
+    "tipo": "util",
+    "fecha": "2026-12-01T19:23:57.666073+00:00"
+  },
+  {
+    "id": "2026-12-01-1508-portal-clientes-seguimiento-pedidos",
+    "tipo": "venta",
+    "fecha": "2026-12-01T20:58:10.823860+00:00"
+  },
+  {
+    "id": "2026-12-01-1810-ia-revision-humana",
+    "tipo": "util",
+    "fecha": "2026-12-01T23:17:56.526700+00:00"
+  },
+  {
+    "id": "2026-12-02-0506-software-a-tu-forma",
+    "tipo": "detras",
+    "fecha": "2026-12-02T10:15:29.592413+00:00"
+  },
+  {
+    "id": "2026-12-02-1454-citas-reservas-eficientes",
+    "tipo": "util",
+    "fecha": "2026-12-02T19:55:55.394072+00:00"
+  },
+  {
+    "id": "2026-12-02-1457-ia-con-revision-humana",
+    "tipo": "detras",
+    "fecha": "2026-12-02T20:01:12.483369+00:00"
+  },
+  {
+    "id": "2026-12-02-1513-inventario-automatizado",
+    "tipo": "util",
+    "fecha": "2026-12-02T21:15:52.125417+00:00"
+  },
+  {
+    "id": "2026-12-02-1814-mvp-movil-validar",
+    "tipo": "util",
+    "fecha": "2026-12-02T23:17:32.698170+00:00"
+  },
+  {
+    "id": "2026-12-03-0506-app-de-campo-sin-senal-v3",
+    "tipo": "util",
+    "fecha": "2026-12-03T10:14:08.500652+00:00"
+  },
+  {
+    "id": "2026-12-03-0013-ia-no-arregla-proceso-roto",
+    "tipo": "util",
+    "fecha": "2026-12-03T11:09:45.109222+00:00"
+  },
+  {
+    "id": "2026-12-03-0613-accesos-web-tuyos-checklist",
+    "tipo": "util",
+    "fecha": "2026-12-03T11:18:20.228682+00:00"
+  },
+  {
+    "id": "2026-12-03-0913-automatiza-transferencia-datos",
+    "tipo": "util",
+    "fecha": "2026-12-03T14:32:54.530521+00:00"
+  },
+  {
+    "id": "2026-12-03-1214-apps-moviles-campo",
+    "tipo": "venta",
+    "fecha": "2026-12-03T19:28:28.005833+00:00"
+  },
+  {
+    "id": "2026-12-03-1513-reportes-automaticos-gerencia",
+    "tipo": "util",
+    "fecha": "2026-12-03T21:42:04.188665+00:00"
+  },
+  {
+    "id": "2026-12-03-2114-proceso-jdt-analisis-entrega",
+    "tipo": "detras",
+    "fecha": "2026-12-04T03:29:28.699474+00:00"
+  },
+  {
+    "id": "2026-12-04-0014-base-conocimiento-pyme",
+    "tipo": "util",
+    "fecha": "2026-12-04T12:00:52.197640+00:00"
+  },
+  {
+    "id": "2026-12-04-1314-proceso-jdt-detras",
+    "tipo": "detras",
+    "fecha": "2026-12-04T19:36:18.655400+00:00"
+  },
+  {
+    "id": "2026-12-04-1515-automatiza-flujo-trabajo",
+    "tipo": "util",
+    "fecha": "2026-12-05T00:03:41.788041+00:00"
+  },
+  {
+    "id": "2026-12-05-0614-software-a-tu-medida",
+    "tipo": "util",
+    "fecha": "2026-12-05T16:17:07.078029+00:00"
+  },
+  {
+    "id": "2026-12-05-0015-ia-borra-datos-sin-aviso",
+    "tipo": "util",
+    "fecha": "2026-12-05T16:26:56.498805+00:00"
+  },
+  {
+    "id": "2026-12-05-1214-cliente-habla-humano",
+    "tipo": "util",
+    "fecha": "2026-12-05T19:20:39.127643+00:00"
+  },
+  {
+    "id": "2026-12-06-0508-ia-con-revision-humana-v2",
+    "tipo": "detras",
+    "fecha": "2026-12-06T10:20:16.868867+00:00"
+  },
+  {
+    "id": "2026-12-06-0314-facturas-proveedores-sin-portal",
+    "tipo": "util",
+    "fecha": "2026-12-06T14:23:41.220044+00:00"
+  },
+  {
+    "id": "2026-12-06-1515-inventario-digital-automatizado",
+    "tipo": "venta",
+    "fecha": "2026-12-07T00:19:44.216420+00:00"
+  },
+  {
+    "id": "2026-12-06-1215-portal-estado-cliente",
+    "tipo": "venta",
+    "fecha": "2026-12-07T00:20:48.835270+00:00"
+  },
+  {
+    "id": "2026-12-06-2119-equipo-campo-app",
+    "tipo": "util",
+    "fecha": "2026-12-07T02:56:44.304749+00:00"
+  },
+  {
+    "id": "2026-12-07-0505-reservas-por-chat",
+    "tipo": "util",
+    "fecha": "2026-12-07T10:12:35.872653+00:00"
+  },
+  {
+    "id": "2026-12-07-0941-analisis-desarrollo-entrega",
+    "tipo": "detras",
+    "fecha": "2026-12-07T14:48:24.878684+00:00"
+  },
+  {
+    "id": "2026-12-07-1219-equipo-campo-sin-senal",
+    "tipo": "util",
+    "fecha": "2026-12-07T20:20:31.206270+00:00"
+  },
+  {
+    "id": "2026-12-07-1527-dejar-datos-externos-brechas",
+    "tipo": "util",
+    "fecha": "2026-12-07T20:34:15.329251+00:00"
+  },
+  {
+    "id": "2026-12-07-1823-automatiza-reportes-ia",
+    "tipo": "util",
+    "fecha": "2026-12-07T23:37:57.923694+00:00"
+  },
+  {
+    "id": "2026-12-08-0506-copiar-y-pegar",
+    "tipo": "util",
+    "fecha": "2026-12-08T10:14:18.097909+00:00"
+  },
+  {
+    "id": "2026-12-08-0845-como-trabaja-jdt-proceso",
+    "tipo": "detras",
+    "fecha": "2026-12-08T20:17:02.266939+00:00"
+  },
+  {
+    "id": "2026-12-08-1314-automatizacion-ia-revision-humana",
+    "tipo": "detras",
+    "fecha": "2026-12-08T20:18:12.390094+00:00"
+  },
+  {
+    "id": "2026-12-08-1625-seo-web-marca-visible",
+    "tipo": "detras",
+    "fecha": "2026-12-08T23:06:58.073915+00:00"
+  },
+  {
+    "id": "2026-12-09-0505-copiar-y-pegar-v2",
+    "tipo": "util",
+    "fecha": "2026-12-09T10:13:14.761455+00:00"
+  },
+  {
+    "id": "2026-12-08-1814-aprobaciones-ia-humana",
+    "tipo": "util",
+    "fecha": "2026-12-09T13:19:57.255971+00:00"
+  },
+  {
+    "id": "2026-12-09-0536-digitaliza-inventario-con-ia",
+    "tipo": "util",
+    "fecha": "2026-12-09T13:26:12.880419+00:00"
+  },
+  {
+    "id": "2026-12-09-0836-inventario-digital-ia",
+    "tipo": "util",
+    "fecha": "2026-12-09T15:14:00.444033+00:00"
+  },
+  {
+    "id": "2026-12-09-0929-ia-inventario-mano-realtime",
+    "tipo": "venta",
+    "fecha": "2026-12-09T15:15:05.989266+00:00"
+  },
+  {
+    "id": "2026-12-09-1446-fundador-sistemas-no-hablan",
+    "tipo": "util",
+    "fecha": "2026-12-09T20:04:10.310213+00:00"
+  },
+  {
+    "id": "2026-12-09-1728-portal-facturas-proveedores",
+    "tipo": "util",
+    "fecha": "2026-12-09T22:38:58.991304+00:00"
+  },
+  {
+    "id": "2026-12-10-0505-copiar-y-pegar-v3",
+    "tipo": "util",
+    "fecha": "2026-12-10T10:12:13.154659+00:00"
+  },
+  {
+    "id": "2026-12-10-0511-app-offline-campo-productividad",
+    "tipo": "util",
+    "fecha": "2026-12-10T12:20:34.892944+00:00"
+  },
+  {
+    "id": "2026-12-10-1412-analizamos-desarrollamos-entregamos",
+    "tipo": "detras",
+    "fecha": "2026-12-10T19:18:41.485956+00:00"
+  },
+  {
+    "id": "2026-12-10-0813-app-offline-campo",
+    "tipo": "util",
+    "fecha": "2026-12-10T19:19:36.191359+00:00"
+  },
+  {
+    "id": "2026-12-10-0932-app-pedidos-whatsapp-proceso",
+    "tipo": "detras",
+    "fecha": "2026-12-10T19:31:21.536177+00:00"
+  },
+  {
+    "id": "2026-12-11-0506-informe-lunes-automatico",
+    "tipo": "util",
+    "fecha": "2026-12-11T10:13:33.331169+00:00"
+  },
+  {
+    "id": "2026-12-11-0317-control-de-datos",
+    "tipo": "util",
+    "fecha": "2026-12-11T11:03:13.434502+00:00"
+  },
+  {
+    "id": "2026-12-11-0650-pedidos-whatsapp-guardados",
+    "tipo": "util",
+    "fecha": "2026-12-11T11:54:03.725693+00:00"
+  },
+  {
+    "id": "2026-12-11-0704-reservas-chat-paso-a-paso",
+    "tipo": "util",
+    "fecha": "2026-12-11T12:11:12.014763+00:00"
+  },
+  {
+    "id": "2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in",
+    "tipo": "venta",
+    "fecha": "2026-12-11T15:41:35.374950+00:00"
+  },
+  {
+    "id": "2026-12-11-1222-dependencia-plataformas-externas",
+    "tipo": "util",
+    "fecha": "2026-12-11T19:33:56.847227+00:00"
+  },
+  {
+    "id": "2026-12-11-1811-hojas-de-calculo-dispersas",
+    "tipo": "util",
+    "fecha": "2026-12-11T23:23:24.877333+00:00"
+  },
+  {
+    "id": "2026-12-11-2108-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q",
+    "tipo": "util",
+    "fecha": "2026-12-12T02:14:15.451188+00:00"
+  },
+  {
+    "id": "2026-12-12-0505-pregunta-antes-de-programar",
+    "tipo": "detras",
+    "fecha": "2026-12-12T10:12:58.418091+00:00"
+  },
+  {
+    "id": "2026-12-12-0615-ia-extrae-datos-facturas",
+    "tipo": "util",
+    "fecha": "2026-12-12T14:06:45.190121+00:00"
+  },
+  {
+    "id": "2026-12-12-0014-proceso-de-trabajo-jdt",
+    "tipo": "detras",
+    "fecha": "2026-12-12T14:08:08.843002+00:00"
+  },
+  {
+    "id": "2026-12-12-0316-desarrollo-a-medida",
+    "tipo": "detras",
+    "fecha": "2026-12-12T14:21:18.043408+00:00"
+  },
+  {
+    "id": "2026-12-12-0910-automatizacion-facturas",
+    "tipo": "util",
+    "fecha": "2026-12-12T14:42:41.647522+00:00"
+  },
+  {
+    "id": "2026-12-12-1129-markdown-automatizacion-pdf",
+    "tipo": "util",
+    "fecha": "2026-12-12T20:15:04.521661+00:00"
+  },
+  {
+    "id": "2026-12-12-1139-automatizacion-ia-riesgos",
+    "tipo": "util",
+    "fecha": "2026-12-12T20:16:10.592635+00:00"
+  },
+  {
+    "id": "2026-12-12-1509-la-trampa-de-las-suscripciones-recurrentes-miles",
+    "tipo": "util",
+    "fecha": "2026-12-12T22:56:46.324614+00:00"
+  },
+  {
+    "id": "2026-12-12-1809-search-smuggling-ai-rigs-its-research-to-prove-i",
+    "tipo": "venta",
+    "fecha": "2026-12-13T00:15:45.069530+00:00"
+  },
+  {
+    "id": "2026-12-12-2013-clientes-que-llaman-pedido",
+    "tipo": "util",
+    "fecha": "2026-12-13T16:01:54.582908+00:00"
+  },
+  {
+    "id": "2026-12-13-0012-pagar-licencias-no-usar",
+    "tipo": "util",
+    "fecha": "2026-12-13T16:02:43.519007+00:00"
+  },
+  {
+    "id": "2026-12-13-0928-instalando-pwa-just-became-way-easier",
+    "tipo": "util",
+    "fecha": "2026-12-13T16:03:33.841399+00:00"
+  },
+  {
+    "id": "2026-12-12-2114-sistemas-que-no-hablan",
+    "tipo": "util",
+    "fecha": "2026-12-13T16:15:44.704480+00:00"
+  },
+  {
+    "id": "2026-12-13-0313-cobros-en-cuaderno",
+    "tipo": "util",
+    "fecha": "2026-12-13T16:16:11.236067+00:00"
+  },
+  {
+    "id": "2026-12-13-0616-instalar-aplicaciones-web-pyme",
+    "tipo": "util",
+    "fecha": "2026-12-13T17:29:52.835634+00:00"
+  },
+  {
+    "id": "2026-12-13-1218-detras-equipo-en-campo",
+    "tipo": "detras",
+    "fecha": "2026-12-13T17:42:15.978220+00:00"
+  },
+  {
+    "id": "2026-12-13-1732-proceso-analizamos-desarrollamos-entregamos",
+    "tipo": "detras",
+    "fecha": "2026-12-13T23:20:56.346977+00:00"
+  },
+  {
+    "id": "2026-12-13-1809-la-caida-global-de-la-nube-y-el-riesgo-de-depend",
+    "tipo": "detras",
+    "fecha": "2026-12-13T23:21:35.464970+00:00"
+  },
+  {
+    "id": "2026-12-14-1624-pedidos-perdidos-whatsapp",
+    "tipo": "util",
+    "fecha": "2026-12-14T23:13:12.528909+00:00"
+  },
+  {
+    "id": "2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano",
+    "tipo": "util",
+    "fecha": "2026-12-14T23:20:32.187560+00:00"
+  },
+  {
+    "id": "2026-12-16-0002-control-de-tus-datos",
+    "tipo": "venta",
+    "fecha": "2026-12-16T05:05:35.292758+00:00"
+  },
+  {
+    "id": "2026-12-16-0314-citas-y-reservas-chat",
+    "tipo": "util",
+    "fecha": "2026-12-16T12:18:23.053356+00:00"
+  },
+  {
+    "id": "2026-12-17-0506-web-sin-clientes",
+    "tipo": "util",
+    "fecha": "2026-12-17T10:11:53.998616+00:00"
+  },
+  {
+    "id": "2026-12-17-0315-ia-facturas-sin-errores",
+    "tipo": "util",
+    "fecha": "2026-12-17T13:41:13.620258+00:00"
+  },
+  {
+    "id": "2026-12-17-1329-suspenden-gcp-por-violacion-gemini",
+    "tipo": "util",
+    "fecha": "2026-12-17T18:43:55.336147+00:00"
+  }
+]

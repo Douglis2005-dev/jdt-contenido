@@ -1,0 +1,164 @@
+[
+ {
+  "slug": "hojas-de-calculo-dispersas",
+  "titulo": "Tu negocio vive en diez hojas de cálculo que nadie cuadra",
+  "servicio": "Software a medida",
+  "url": "jdt:hojas-de-calculo-dispersas"
+ },
+ {
+  "slug": "sistemas-que-no-se-hablan",
+  "titulo": "Contabilidad, ERP y CRM que no se hablan: copiar y pegar todo el día",
+  "servicio": "Software a medida (integraciones por API)",
+  "url": "jdt:sistemas-que-no-se-hablan"
+ },
+ {
+  "slug": "reportes-a-mano-gerencia",
+  "titulo": "El informe para gerencia que alguien arma a mano cada lunes",
+  "servicio": "Automatización de procesos (reportes automáticos)",
+  "url": "jdt:reportes-a-mano-gerencia"
+ },
+ {
+  "slug": "equipo-en-campo-sin-app",
+  "titulo": "Tu equipo en campo reporta por WhatsApp y fotos sueltas",
+  "servicio": "Apps móviles (apps internas para equipos en campo)",
+  "url": "jdt:equipo-en-campo-sin-app"
+ },
+ {
+  "slug": "web-que-no-aparece",
+  "titulo": "Tu página web existe, pero nadie la encuentra en Google",
+  "servicio": "Desarrollo web (SEO)",
+  "url": "jdt:web-que-no-aparece"
+ },
+ {
+  "slug": "reservas-por-chat",
+  "titulo": "Citas y reservas que se pierden entre mensajes de chat",
+  "servicio": "Apps móviles (reservas y citas)",
+  "url": "jdt:reservas-por-chat"
+ },
+ {
+  "slug": "aprobaciones-por-correo",
+  "titulo": "Aprobaciones que se quedan atascadas en una cadena de correos",
+  "servicio": "Automatización de procesos (aprobaciones y notificaciones)",
+  "url": "jdt:aprobaciones-por-correo"
+ },
+ {
+  "slug": "software-generico-se-queda-corto",
+  "titulo": "Cuando el software genérico te obliga a cambiar tu proceso",
+  "servicio": "Software a medida («se adapta a tu proceso, no al revés»)",
+  "url": "jdt:software-generico-se-queda-corto"
+ },
+ {
+  "slug": "portal-de-clientes",
+  "titulo": "Clientes que llaman diez veces para saber cómo va su pedido",
+  "servicio": "Software a medida (portales para clientes)",
+  "url": "jdt:portal-de-clientes"
+ },
+ {
+  "slug": "documentos-a-mano",
+  "titulo": "Facturas y documentos que alguien transcribe dato por dato",
+  "servicio": "Automatización con IA (extraer datos de documentos, con revisión humana)",
+  "url": "jdt:documentos-a-mano"
+ },
+ {
+  "slug": "catalogo-y-tienda-online",
+  "titulo": "Vender por catálogo en PDF cuando podrías tener tienda online",
+  "servicio": "Desarrollo web (catálogos y tiendas online)",
+  "url": "jdt:catalogo-y-tienda-online"
+ },
+ {
+  "slug": "mvp-para-validar",
+  "titulo": "Tienes la idea de una app: pruébala con un MVP antes de gastar de más",
+  "servicio": "Apps móviles (prototipos y MVP)",
+  "url": "jdt:mvp-para-validar"
+ },
+ {
+  "slug": "pagas-funciones-que-no-usas",
+  "titulo": "Pagas licencias llenas de funciones que nunca usas",
+  "servicio": "Software a medida (pagas solo lo que necesitas)",
+  "url": "jdt:pagas-funciones-que-no-usas"
+ },
+ {
+  "slug": "control-de-tus-datos",
+  "titulo": "¿Quién controla los datos de tu negocio?",
+  "servicio": "Software a medida (más control sobre tus datos)",
+  "url": "jdt:control-de-tus-datos"
+ },
+ {
+  "slug": "cuando-el-cliente-pide-cambios",
+  "titulo": "Cada cambio pequeño se vuelve una semana de espera",
+  "servicio": "Software a medida (sistemas que evolucionan contigo)",
+  "url": "jdt:cuando-el-cliente-pide-cambios"
+ },
+ {
+  "slug": "datos-que-no-son-tuyos",
+  "titulo": "Tu información vive en la nube de otro y no puedes exportarla fácil",
+  "servicio": "Software a medida (datos bajo tu control)",
+  "url": "jdt:datos-que-no-son-tuyos"
+ },
+ {
+  "slug": "pedidos-por-whatsapp",
+  "titulo": "Pedidos y pagos que se pierden entre mensajes de WhatsApp",
+  "servicio": "Apps móviles (pedidos para clientes)",
+  "url": "jdt:pedidos-por-whatsapp"
+ },
+ {
+  "slug": "gerencia-espera-el-informe",
+  "titulo": "Gerencia espera el informe y nadie sabe qué cifra es la correcta",
+  "servicio": "Automatización de procesos (reportes automáticos)",
+  "url": "jdt:gerencia-espera-el-informe"
+ },
+ {
+  "slug": "inventario-en-una-libreta",
+  "titulo": "El inventario vive en una libreta o en la cabeza de una persona",
+  "servicio": "Software a medida (sistemas de gestión internos)",
+  "url": "jdt:inventario-en-una-libreta"
+ },
+ {
+  "slug": "la-pagina-que-no-convierte",
+  "titulo": "Tu sitio se ve bien, pero no llega ni a un contacto al mes",
+  "servicio": "Desarrollo web (páginas que convierten)",
+  "url": "jdt:la-pagina-que-no-convierte"
+ },
+ {
+  "slug": "integrar-sin-copiar-y-pegar",
+  "titulo": "Pasar datos de una herramienta a otra a mano cada día",
+  "servicio": "Automatización de procesos (flujos entre sistemas)",
+  "url": "jdt:integrar-sin-copiar-y-pegar"
+ },
+ {
+  "slug": "clientes-que-piden-estado",
+  "titulo": "Clientes que escriben todos los días para preguntar cómo va su caso",
+  "servicio": "Software a medida (portales para clientes)",
+  "url": "jdt:clientes-que-piden-estado"
+ },
+ {
+  "slug": "proveedores-sin-portal",
+  "titulo": "Proveedores que mandan facturas por correo y nadie sabe cuál está aprobada",
+  "servicio": "Software a medida (portales para proveedores)",
+  "url": "jdt:proveedores-sin-portal"
+ },
+ {
+  "slug": "app-de-campo-sin-internet",
+  "titulo": "Tu equipo en campo necesita trabajar donde no hay señal",
+  "servicio": "Apps móviles (apps internas para equipos en campo)",
+  "url": "jdt:app-de-campo-sin-internet"
+ },
+ {
+  "slug": "ia-que-borra-tu-trabajo",
+  "titulo": "¿Una IA que responde por ti sin que nadie revise? Mejor con revisión humana",
+  "servicio": "Automatización con IA (con revisión humana)",
+  "url": "jdt:ia-que-borra-tu-trabajo"
+ },
+ {
+  "slug": "pagos-y-cobros-a-mano",
+  "titulo": "Cobros que se siguen en un cuaderno y la cartera se vuelve un misterio",
+  "servicio": "Software a medida (integraciones con pasarelas de pago)",
+  "url": "jdt:pagos-y-cobros-a-mano"
+ },
+ {
+  "slug": "como-trabaja-jdt",
+  "titulo": "Analizamos, desarrollamos, entregamos: así se construye tu sistema",
+  "servicio": "Proceso JDT en tres pasos",
+  "url": "jdt:como-trabaja-jdt"
+ }
+]

@@ -1,0 +1,79 @@
+{
+  "concepto": "Dejar el cuaderno atrás y pasar al control digital",
+  "escenas": [
+    {
+      "frases": [
+        "¿Aún con *cuadernos*?",
+        "Perdiendo *dinero*."
+      ],
+      "tipo": "palabras",
+      "voz": "¿Aún llevas tu inventario en cuadernos? Estás quemando plata.",
+      "look": "amarillo",
+      "duracion": 4.054
+    },
+    {
+      "detalles": [
+        "Alerta de caja",
+        "Cero faltantes"
+      ],
+      "etiquetas": [
+        "Stock bajo: 2",
+        "Venta registrada"
+      ],
+      "iconos": [
+        "campana",
+        "moneda"
+      ],
+      "tipo": "notificaciones",
+      "voz": "Controla cada producto sin enredos y evita faltantes de stock.",
+      "duracion": 3.903
+    },
+    {
+      "etiquetas": [
+        "Cuentas enredadas",
+        "Stock exacto"
+      ],
+      "fx": [
+        "destello"
+      ],
+      "iconos": [
+        "papeles",
+        "robot"
+      ],
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "voz": "Digitaliza tu inventario y mira el impacto real en tus ventas.",
+      "duracion": 4.542
+    },
+    {
+      "etiqueta": "Sin errores en tu *negocio*",
+      "fx": [
+        "pulso"
+      ],
+      "tipo": "contador",
+      "unidad": "sincronizado",
+      "valor": "24/7",
+      "voz": "Sincronización al instante para que crezcas sin dolores.",
+      "duracion": 3.507
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "transicion": "barrido",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "Reels 20-30s",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-09-0929-ia-inventario-mano-realtime.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-09-0929-ia-inventario-mano-realtime.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

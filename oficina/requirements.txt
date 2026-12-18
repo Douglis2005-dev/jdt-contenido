@@ -1,0 +1,6 @@
+pillow
+numpy
+scipy
+imageio-ffmpeg
+playwright
+piper-tts

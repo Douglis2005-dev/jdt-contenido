@@ -1,0 +1,71 @@
+{
+  "concepto": "Inventario descontrolado vs automatización con JDT",
+  "duracion": 25,
+  "escenas": [
+    {
+      "frases": [
+        "¿Hojas de *cálculo*?",
+        "Demasiados *errores*."
+      ],
+      "look": "amarillo",
+      "tipo": "palabras",
+      "transicion": "desliza-izq",
+      "voz": "¿Cansado de que las hojas de cálculo te fallen siempre en el peor momento posible hoy?",
+      "duracion": 5.901
+    },
+    {
+      "camara": "empuja",
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "entra": "pop",
+          "nombre": "caja",
+          "tam": 32,
+          "x": 50,
+          "y": 48
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Sin *quiebres* de stock",
+          "x": 50,
+          "y": 72
+        }
+      ],
+      "texto": "Control total",
+      "tipo": "libre",
+      "transicion": "zoom",
+      "voz": "Unificamos tus compras, ventas y stock en tiempo real.",
+      "duracion": 4.088
+    },
+    {
+      "lineas": [
+        "> sincronizando pedidos",
+        "> stock actualizado al 100%"
+      ],
+      "look": "azul",
+      "tipo": "terminal",
+      "titulo": "sistema@jdt",
+      "transicion": "desliza-arriba",
+      "voz": "Elimina tareas manuales aburridas y deja que el sistema trabaje por ti todos los días.",
+      "duracion": 6.019
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "transicion": "barrido",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "problema-solucion",
+  "produccion": "look:amarillo",
+  "salida": "videos/2026-12-07-0941-analisis-desarrollo-entrega.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-07-0941-analisis-desarrollo-entrega.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

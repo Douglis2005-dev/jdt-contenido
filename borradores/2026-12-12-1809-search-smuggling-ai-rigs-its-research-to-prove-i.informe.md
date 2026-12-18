@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
+- Voz: 21.89 s, 165 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.63 st, mediana 188 Hz.
+- Lo que se oye coincide 100% con el guion. Transcripcion: «cansado de perder dinero porque tus programas no se comunican entre sí. Unir tu plataforma con otros sistemas elimina la captura manual de datos en tu negocio. Toda la información viaja segura y sin errores hacia tu pantalla principal. Desarrollamos la conexión exacta que pide tu empresa para escala»
+- Escenas: 1) caos/oscuro/acerca 4.48 s — Sin datos, Retraso, Error, Sistemas *aislados*, glitch; 2) dividida/oscuro 5.19 s — Doble captura manual, Integración por API, papeles, enlace, ANTES, AHO; 3) contador/oscuro/latido 4.45 s — Todo sincronizado al *instante*, zoom, sistema, uno; 4) libre/amarillo 4.52 s — icono, engranaje, texto, l, Automatiza tu *flujo*, fundido; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.

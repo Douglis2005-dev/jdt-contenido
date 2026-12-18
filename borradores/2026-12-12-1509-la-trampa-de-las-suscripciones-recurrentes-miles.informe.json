@@ -1,0 +1,112 @@
+{
+  "base": "2026-12-12-1509-la-trampa-de-las-suscripciones-recurrentes-miles",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "chat",
+      "look": "oscuro",
+      "camara": "acerca",
+      "voz": "¿Cuánta plata pierdes en sistemas que nadie usa en tu empresa?",
+      "palabras": 11,
+      "textos": [
+        "Factura cobrada",
+        "Nadie usa el sistema",
+        "Cancelar el servicio",
+        "Sistema",
+        "Equipo",
+        "Dueño"
+      ],
+      "dur_s": 4.02
+    },
+    {
+      "n": 2,
+      "tipo": "dividida",
+      "look": "oscuro",
+      "camara": "paneo",
+      "voz": "Compara gastos y ahorra dinero con una plataforma hecha a tu medida.",
+      "palabras": 12,
+      "textos": [
+        "Pagar funciones que sobran",
+        "Tu sistema exacto a la medida",
+        "tarjeta",
+        "codigo",
+        "ANTES",
+        "AHORA"
+      ],
+      "dur_s": 4.37
+    },
+    {
+      "n": 3,
+      "tipo": "notificaciones",
+      "look": "amarillo",
+      "camara": "latido",
+      "voz": "Recibes cobros mensuales y no ves utilidad real en pantalla.",
+      "palabras": 10,
+      "textos": [
+        "Cobro recurrente",
+        "Sin retorno",
+        "Cobro mensual",
+        "Cero uso real",
+        "moneda",
+        "alerta"
+      ],
+      "dur_s": 4.43
+    },
+    {
+      "n": 4,
+      "tipo": "palabras",
+      "look": "oscuro",
+      "camara": "aleja",
+      "voz": "Pagas únicamente por las funciones necesarias para tu negocio.",
+      "palabras": 9,
+      "textos": [
+        "Pagas",
+        "solo",
+        "lo",
+        "que",
+        "*usas.*",
+        "fundido"
+      ],
+      "dur_s": 4.22
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "palabras": 6,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-12-1509-la-trampa-de-las-suscripciones-recurrentes-miles.hoja.jpg",
+  "transcripcion": "¿Cuánta plata pierdes en sistemas que nadie usa en puenpresa? Comparacastos y ahora dinero con una plataforma, hecha a tu medida, presidas cobros mensuales y noves utilidad real en pantalla, pagas únicamente por las funciones necesarias para tu negocio, hablemos de tu proyecto o y mismo.",
+  "coincide_con_guion": 0.81,
+  "audio": {
+    "duracion_s": 20.27,
+    "habla_s": 18.78,
+    "inicio_habla_s": 0.14,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "tono": {
+      "mediana_hz": 188,
+      "variacion_st": 2.89,
+      "rango_st": 7.36
+    },
+    "silencio_total": false,
+    "palabras_por_min": 153
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-12-1509-la-trampa-de-las-suscripciones-recurrentes-miles.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 20.27 s, 153 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.89 st, mediana 188 Hz.\n- Lo que se oye coincide 81% con el guion. Transcripcion: «¿Cuánta plata pierdes en sistemas que nadie usa en puenpresa? Comparacastos y ahora dinero con una plataforma, hecha a tu medida, presidas cobros mensuales y noves utilidad real en pantalla, pagas únicamente por las funciones necesarias para tu negocio, hablemos de tu proyecto o y mismo.»\n- Escenas: 1) chat/oscuro/acerca 4.02 s — Factura cobrada, Nadie usa el sistema, Cancelar el servicio, Sistema, ; 2) dividida/oscuro/paneo 4.37 s — Pagar funciones que sobran, Tu sistema exacto a la medida, tarjeta, co; 3) notificaciones/amarillo/latido 4.43 s — Cobro recurrente, Sin retorno, Cobro mensual, Cero uso real, moneda, a; 4) palabras/oscuro/aleja 4.22 s — Pagas, solo, lo, que, *usas.*, fundido; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

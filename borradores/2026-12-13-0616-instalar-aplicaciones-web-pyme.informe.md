@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
+- Voz: 20.48 s, 149 palabras/min, 2 pausas (la mayor 0.38 s), tono variacion 2.79 st, mediana 188 Hz.
+- Lo que se oye coincide 89% con el guion. Transcripcion: «cansado de perder dinero con tanto papel acumulado cada semana. Transformar el desorden manual en un sistema digital rápido, y seguro. Centraliza la operación de tonegocio con una plataforma propia, disfruta de control total y cero errores en cada proceso, hablemos de tu proyecto o emismo.»
+- Escenas: 1) documento/oscuro/latido 4.45 s — Facturas en hojas, Archivos perdidos, Cuentas mal, Papel y más *papel*; 2) dividida/oscuro/paneo 4.86 s — Archivos lentos de antes, Datos en la nube ahora, papeles, nube, ANTES; 3) libre/amarillo/empuja 4.3 s — icono, engranaje, tarjeta, Plataforma a medida, Todo en *un lugar*, zo; 4) contador/oscuro/giro-lento 3.62 s — Control total sin *pausas*, persiana, horas, 24/7; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto, fundido
+- Sin alertas: las medidas estan dentro de lo comodo.

@@ -1,0 +1,173 @@
+{
+ "salida": "videos/2026-12-02-0506-software-a-tu-forma.mp4",
+ "formato": "Reel vertical ~20 s tipo detrás de cámaras: la pieza con la forma de TU proceso contra el hueco cuadrado del software genérico; JDT hace el hueco líquido en tres pasos (Analizamos, Desarrollamos, Entregamos).",
+ "concepto": "Una pieza dorada con la forma real de tu negocio no cabe en el hueco cuadrado del software genérico: o recortas tu proceso o cambias el hueco. En JDT el hueco se vuelve líquido y toma TU forma.",
+ "produccion": "Vidrio líquido como protagonista: panel de vidrio 3D con hueco rígido, pieza dorada que se recorta al forzarla, metaball líquido que moldea el hueco; cámara 3D suave; un solo glitch en el golpe de la pieza recortada; apoyo datos que se arman: tres anillos Analizamos/Desarrollamos/Entregamos que se llenan; un destello único al revelar JDT.",
+ "fuente": "marca.md",
+ "url": "jdt:software-generico-se-queda-corto",
+ "titulo": "Cuando el software genérico te obliga a cambiar tu proceso",
+ "tema": "Plan B de JDT: software a medida, tipo detrás de cámaras (cómo trabaja JDT), sin cifras",
+ "tendencias": {
+  "video": "vidrio-liquido",
+  "apoyo": "datos-que-se-arman",
+  "gancho": "pregunta-incomoda",
+  "ritmo": "mixto",
+  "banner": "bento",
+  "pulso": "2026-12-02: dos búsquedas solo devolvieron títulos (metricool.com/es/tendencias-instagram; marketing4ecommerce.net/que-funciona-en-instagram-en-2026; advids.co/blog/enterprise-saas-product-explainer-video-swipe-file). Señal débil: más Reels y menos hashtags, producto/proceso en acción, texto legible sin sonido. Aplicación: vidrio líquido que se moldea a la forma del proceso del cliente.",
+  "fuentes": [
+   "https://metricool.com/es/tendencias-instagram/",
+   "https://marketing4ecommerce.net/que-funciona-en-instagram-en-2026/",
+   "https://advids.co/blog/enterprise-saas-product-explainer-video-swipe-file"
+  ]
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "texto": "¿Tu negocio se adapta al *software*?",
+   "voz": "¿Tu negocio se adapta al software, o el software a tu negocio?",
+   "duracion": 3.756
+  },
+  {
+   "tipo": "titular",
+   "texto": "Recortas tu *proceso* para que quepa",
+   "voz": "Con el genérico, recortas tu forma de trabajar para que quepa.",
+   "duracion": 4.014
+  },
+  {
+   "tipo": "titular",
+   "texto": "Primero, *Analizamos* cómo trabajas",
+   "voz": "En JDT lo hacemos al revés: Analizamos cómo trabajas.",
+   "duracion": 4.014
+  },
+  {
+   "tipo": "titular",
+   "texto": "*Desarrollamos* software a medida",
+   "voz": "Después Desarrollamos software a medida con tus reglas.",
+   "duracion": 3.194
+  },
+  {
+   "tipo": "titular",
+   "texto": "*Entregamos* un sistema a tu forma",
+   "voz": "Y Entregamos un sistema que se parece a tu negocio.",
+   "duracion": 2.914
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Hablemos de tu proyecto",
+   "subtexto": "@technologicsjdt",
+   "voz": "Cuéntanos tu caso. Hablemos de tu proyecto.",
+   "duracion": 3.4
+  }
+ ],
+ "audio": "videos/2026-12-02-0506-software-a-tu-forma.mp3",
+ "sincronia": "exacta",
+ "voz_motor": "local",
+ "tiempos": {
+  "inicios": [
+   0.0,
+   3.94,
+   7.96,
+   11.97,
+   15.17,
+   18.08
+  ],
+  "retardo": 0.3,
+  "duracion": 21.87
+ },
+ "direccion": {
+  "hook": "Titular «¿Tu negocio se adapta al software?» visible desde el cuadro 0 sobre una pieza dorada con la forma de tu proceso (tres lengüetas con etiquetas) que no cabe en el hueco cuadrado de un panel de vidrio",
+  "payoff": "La misma pieza encaja exacta en el hueco que JDT moldeó con sus tres pasos (Analizamos, Desarrollamos, Entregamos), JDT TECHNOLOGICS como software a medida y CTA «Hablemos de tu proyecto»",
+  "familias": [
+   "motion-graphics",
+   "vfx-tracking"
+  ],
+  "hipotesis": "Una metáfora física simple (pieza que no cabe y se recorta) que se entiende sin sonido, más tres pasos que se completan, debería sostener la atención y dar algo que guardar (el proceso de JDT); contrastar con retencionMediaSeg y guardados cuando haya métricas confiables.",
+  "beats": [
+   {
+    "inicio": 0,
+    "fin": 2.0,
+    "funcion": "hook",
+    "familia": "motion-graphics",
+    "visual": "Titular visible y pieza dorada con lengüetas «APROBAR · REGLAS · REPORTE» flotando sobre el hueco cuadrado; destello dorado recorre el borde del panel"
+   },
+   {
+    "inicio": 2.0,
+    "fin": 3.94,
+    "funcion": "tension",
+    "familia": "vfx-tracking",
+    "visual": "La pieza baja anclada al hueco, las etiquetas la acompañan y choca: vibra sin entrar"
+   },
+   {
+    "inicio": 3.94,
+    "fin": 5.4,
+    "funcion": "demostracion",
+    "familia": "vfx-tracking",
+    "visual": "La cámara 3D se mueve mientras la pieza se fuerza en el hueco; un solo glitch en el golpe; las lengüetas se cortan"
+   },
+   {
+    "inicio": 5.4,
+    "fin": 7.96,
+    "funcion": "tension",
+    "familia": "motion-graphics",
+    "visual": "Las etiquetas recortadas caen y la pieza se vuelve gris y sale del hueco"
+   },
+   {
+    "inicio": 7.96,
+    "fin": 9.9,
+    "funcion": "contexto",
+    "familia": "motion-graphics",
+    "visual": "Tras el corte limpio aparece el anillo 1 y el contorno real de tu proceso se dibuja en dorado sobre el hueco"
+   },
+   {
+    "inicio": 9.9,
+    "fin": 11.97,
+    "funcion": "respiro",
+    "familia": "vfx-tracking",
+    "visual": "Las etiquetas REGLAS y REPORTE se anclan a las lengüetas del plano y el anillo 1 se completa"
+   },
+   {
+    "inicio": 11.97,
+    "fin": 13.6,
+    "funcion": "demostracion",
+    "familia": "motion-graphics",
+    "visual": "Titular Desarrollamos y etiqueta JDT TECHNOLOGICS · SOFTWARE A MEDIDA; el hueco se hace líquido y brotan las lengüetas con rebote"
+   },
+   {
+    "inicio": 13.6,
+    "fin": 15.17,
+    "funcion": "recompensa",
+    "familia": "motion-graphics",
+    "visual": "El hueco queda con tu forma, brilla en dorado y el anillo 2 se completa"
+   },
+   {
+    "inicio": 15.17,
+    "fin": 16.9,
+    "funcion": "giro",
+    "familia": "vfx-tracking",
+    "visual": "La pieza dorada reaparece arriba, desciende y encaja exacta en el hueco con un único destello"
+   },
+   {
+    "inicio": 16.9,
+    "fin": 18.08,
+    "funcion": "recompensa",
+    "familia": "motion-graphics",
+    "visual": "Las etiquetas se apagan, el panel destella en el borde y el anillo 3 se completa con check"
+   },
+   {
+    "inicio": 18.08,
+    "fin": 20.1,
+    "funcion": "payoff",
+    "familia": "motion-graphics",
+    "visual": "Escena se desenfoca y entra el logo JDT con fundido; «Hablemos de tu proyecto» en tipografía grande"
+   },
+   {
+    "inicio": 20.1,
+    "fin": 21.87,
+    "funcion": "cierre",
+    "familia": "motion-graphics",
+    "visual": "SOFTWARE A MEDIDA · JDT TECHNOLOGICS y @technologicsjdt, cierre limpio"
+   }
+  ]
+ },
+ "validacion": "corregido: JSON alineado con el HTML (titulares), etiquetas visibles desde t=0 y chip derecho separado del contorno (revisor opus, nota interna 8/10)"
+}

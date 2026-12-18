@@ -1,0 +1,174 @@
+{
+  "salida": "videos/2026-12-07-0505-reservas-por-chat.mp4",
+  "formato": "Reel «util» de 3 señales: cada señal con un número gigante y una sola imagen; la solución (agenda de app) se arma al final.",
+  "concepto": "Tu agenda vive en un chat y no lo sabes: tres señales (doble reserva, cliente que no llega, respuestas a las once de la noche) y una app de reservas con agenda propia como atajo.",
+  "produccion": "Minimalismo audaz sobre azul marino propio: un número gigante amarillo por señal y una sola metáfora por escena (burbujas que chocan, silla vacía, reloj de noche); gancho con chat apilado y titular desde el cuadro 0; apoyo datos-que-se-arman: la agenda se llena casilla a casilla; un solo glitch en la doble reserva; un destello al revelar JDT.",
+  "fuente": "marca.md",
+  "url": "jdt:reservas-por-chat",
+  "titulo": "Citas y reservas que se pierden entre mensajes de chat",
+  "tema": "Tema propio de JDT (plan B): sin noticia verificable de utilidad para pymes; servicio apps móviles (reservas y citas).",
+  "tipo_pieza": "util",
+  "tendencias": {
+    "video": "minimalismo-audaz",
+    "apoyo": "datos-que-se-arman",
+    "gancho": "tres-senales",
+    "ritmo": "rapido",
+    "banner": "collage-recorte",
+    "pulso": "2026-12-07: 2 búsquedas (Reels marcas dic 2026; motion/UI B2B 2026) solo dieron títulos. Señal débil: UI/proceso en acción, texto legible sin sonido, menos hashtags. Aplicación: tres señales con número gigante y agenda que se arma.",
+    "fuentes": [
+      "https://metricool.com/es/tendencias-instagram/",
+      "https://marketing4ecommerce.net/que-funciona-en-instagram-en-2026/",
+      "https://advids.co/blog/ui-animation-motion-design-trends"
+    ]
+  },
+  "escenas": [
+    {
+      "tipo": "titular",
+      "texto": "¿Tu agenda vive en un *chat*?",
+      "voz": "¿Tu agenda vive en un chat? Guarda estas tres señales.",
+      "duracion": 3.668
+    },
+    {
+      "tipo": "titular",
+      "texto": "Dos clientes, *una hora*",
+      "voz": "Una: dos clientes, la misma hora, y tú en medio.",
+      "duracion": 4.274
+    },
+    {
+      "tipo": "titular",
+      "texto": "Nadie confirma y *no llega*",
+      "voz": "Dos: nadie confirma, y el cliente no llega.",
+      "duracion": 3.434
+    },
+    {
+      "tipo": "titular",
+      "texto": "Respondes de *noche*",
+      "voz": "Tres: respondes reservas a las once de la noche.",
+      "duracion": 3.469
+    },
+    {
+      "tipo": "titular",
+      "texto": "La agenda se *arma sola*",
+      "voz": "JDT TECHNOLOGICS hace apps móviles de reservas, con agenda y confirmaciones.",
+      "duracion": 5.284
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Hablemos de tu proyecto",
+      "subtexto": "@technologicsjdt",
+      "voz": "Guárdalo. ¿Tu app? Hablemos de tu proyecto.",
+      "duracion": 3.42
+    }
+  ],
+  "audio": "videos/2026-12-07-0505-reservas-por-chat.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "tiempos": {
+    "inicios": [
+      0.0,
+      4.47,
+      8.13,
+      11.56,
+      15.03,
+      20.32
+    ],
+    "retardo": 0.3,
+    "duracion": 24.0
+  },
+  "direccion": {
+    "hook": "«¿TU AGENDA VIVE EN UN CHAT?» con chat ya lleno de mensajes en el cuadro 0",
+    "payoff": "JDT TECHNOLOGICS hace apps móviles de reservas: la agenda se llena sola, sin dobles y con confirmaciones; CTA",
+    "familias": [
+      "motion-graphics",
+      "vfx-tracking"
+    ],
+    "hipotesis": "Un «3 señales» guardable con número gigante y una sola metáfora por escena debería aumentar guardados y compartidos y sostener la retención hasta el final (≈24 s). Contrastar con % visto y guardados.",
+    "beats": [
+      {
+        "inicio": 0,
+        "fin": 2.2,
+        "funcion": "hook",
+        "familia": "motion-graphics",
+        "visual": "«¿TU AGENDA VIVE EN UN CHAT?» y el chat ya apilado con mensajes desde el cuadro 0"
+      },
+      {
+        "inicio": 2.2,
+        "fin": 4.47,
+        "funcion": "contexto",
+        "familia": "motion-graphics",
+        "visual": "El chat sale y entran tres píldoras 1-2-3: doble reserva, no llega, todo a mano"
+      },
+      {
+        "inicio": 4.47,
+        "fin": 6.3,
+        "funcion": "tension",
+        "familia": "vfx-tracking",
+        "visual": "Número 1 gigante; dos burbujas «Jueves 4 pm» entran de lados opuestos"
+      },
+      {
+        "inicio": 6.3,
+        "fin": 8.13,
+        "funcion": "giro",
+        "familia": "vfx-tracking",
+        "visual": "Signo = entre las dos, glitch y rótulo ⚠ DOBLE RESERVA"
+      },
+      {
+        "inicio": 8.13,
+        "fin": 10.0,
+        "funcion": "tension",
+        "familia": "motion-graphics",
+        "visual": "Número 2 gigante; burbuja «¿Confirmas tu cita?» y estado «visto · sin respuesta»"
+      },
+      {
+        "inicio": 10.0,
+        "fin": 11.56,
+        "funcion": "recompensa",
+        "familia": "motion-graphics",
+        "visual": "Tarjeta de cita punteada «SILLA VACÍA» y rótulo NO LLEGÓ"
+      },
+      {
+        "inicio": 11.56,
+        "fin": 13.4,
+        "funcion": "tension",
+        "familia": "vfx-tracking",
+        "visual": "Número 3 gigante; reloj que avanza hacia las 11:00 PM"
+      },
+      {
+        "inicio": 13.4,
+        "fin": 15.03,
+        "funcion": "demostracion",
+        "familia": "motion-graphics",
+        "visual": "Mensajes pendientes y respuesta que se teclea a mano; rótulo A MANO"
+      },
+      {
+        "inicio": 15.03,
+        "fin": 17.5,
+        "funcion": "payoff",
+        "familia": "motion-graphics",
+        "visual": "Destello: placa JDT TECHNOLOGICS · Apps móviles de reservas"
+      },
+      {
+        "inicio": 17.5,
+        "fin": 20.32,
+        "funcion": "payoff",
+        "familia": "motion-graphics",
+        "visual": "La placa sube y la agenda se llena casilla a casilla con chips sin dobles, recordatorio, confirma"
+      },
+      {
+        "inicio": 20.32,
+        "fin": 22.3,
+        "funcion": "cierre",
+        "familia": "motion-graphics",
+        "visual": "Logo JDT, «Hablemos de tu proyecto» y @technologicsjdt"
+      },
+      {
+        "inicio": 22.3,
+        "fin": 24.0,
+        "funcion": "cierre",
+        "familia": "motion-graphics",
+        "visual": "Pulso del @ y «Guárdalo para cuando lo necesites»"
+      }
+    ]
+  },
+  "validacion": "corregido: opus 8,0 → chips de agenda completos antes de apagarse y a 34 px, estado «visto» legible en blanco, etiqueta de cierre en dos líneas, píldora 3 «RESPONDES DE NOCHE» coherente con la voz"
+}

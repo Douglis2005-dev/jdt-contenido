@@ -1,0 +1,99 @@
+{
+  "concepto": "Software a la medida que simplifica tu operación",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "frases": [
+        "¿PERDIENDO",
+        "TIEMPO?",
+        "*AUTOMATIZA*"
+      ],
+      "look": "amarillo",
+      "tipo": "palabras",
+      "voz": "¿Sigues perdiendo horas enteras con procesos manuales que frenan el crecimiento?",
+      "duracion": 5.04
+    },
+    {
+      "camara": "empuja",
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "mueve": "flota",
+          "nombre": "casa",
+          "tam": 20,
+          "x": 20,
+          "y": 30
+        },
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "mueve": "flota",
+          "nombre": "carrito",
+          "tam": 20,
+          "x": 80,
+          "y": 30
+        },
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "mueve": "flota",
+          "nombre": "datos",
+          "tam": 20,
+          "x": 50,
+          "y": 30
+        },
+        {
+          "color": "blanco",
+          "el": "texto",
+          "tam": "l",
+          "texto": "Solución *Unificada*",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "look": "azul",
+      "tipo": "libre",
+      "transicion": "zoom",
+      "voz": "Creamos software a la medida que conecta tus áreas y acelera cada venta.",
+      "duracion": 4.705
+    },
+    {
+      "camara": "paneo",
+      "detalles": [
+        "Mesa 4",
+        "Bodega central"
+      ],
+      "etiquetas": [
+        "Pedido Confirmado",
+        "Stock Actualizado"
+      ],
+      "iconos": [
+        "check",
+        "bolsa"
+      ],
+      "look": "azul",
+      "tipo": "notificaciones",
+      "transicion": "barrido",
+      "voz": "Controla todo en tiempo real de forma segura.",
+      "duracion": 3.152
+    },
+    {
+      "camara": "aleja",
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "transicion": "fundido",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "narrativo",
+  "produccion": "Look amarillo y azul, alta energía visual, transiciones rápidas, contraste alto (texto blanco sobre azul) y animaciones dinámicas variadas.",
+  "salida": "videos/2026-12-08-1314-automatizacion-ia-revision-humana.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-08-1314-automatizacion-ia-revision-humana.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

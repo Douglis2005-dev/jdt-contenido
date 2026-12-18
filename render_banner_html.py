@@ -108,7 +108,7 @@ BASE_CSS = f"""
 :root {{ --fondo:#0A0E27; --fondo2:#0D1230; --sup:#131A3A; --borde:#2A3460; --azul:#5466B4; --gris:#94A3B8;
         --amarillo:#FACC15; --dorado:#EAB308; --blanco:#FFFFFF; --papel:#F4F6FB; }}
 * {{ box-sizing:border-box; margin:0; padding:0; }}
-html,body {{ width:{W}px; height:{H}px; overflow:hidden; background:var(--fondo); }}
+html,body {{ width:{W}px; height:{H}px; overflow:hidden; background:radial-gradient(circle at 50% 30%, rgba(250,204,21,0.12) 0%, transparent 70%), var(--fondo); }}
 body {{ font-family:"Montserrat","Segoe UI",sans-serif; color:var(--blanco); position:relative; }}
 .abs {{ position:absolute; }}
 .t {{ font-weight:900; letter-spacing:-.035em; line-height:1.02; }}
@@ -175,6 +175,7 @@ body { background:radial-gradient(120% 80% at 20% 0%, #131A3A 0%, #0A0E27 60%); 
 
 
 def estilo_tipografia_gigante(b, logo, ico):
+    ico = _icono_uri(b.get("icono"), NAVY) if b.get("icono") else ico
     palabras = _plano(b["titulo"]).upper().split()
     fondo = ""
     for i in range(7):
@@ -321,7 +322,7 @@ body { background:linear-gradient(180deg,#0A0E27 0%,#131A3A 55%,#0A0E27 100%); }
 .tit .k { background:linear-gradient(180deg,#FFFFFF 0%,#F4F6FB 40%,#94A3B8 60%,#5466B4 100%); -webkit-background-clip:text; background-clip:text; color:transparent; }
 .sub { position:absolute; left:90px; right:90px; top:585px; height:80px; text-align:center; font-size:30px; color:#E2E8F0; font-weight:600; line-height:1.3; text-shadow:0 4px 20px #0A0E27; z-index:5; }
 .sub span { background:rgba(10,14,39,.72); padding:4px 18px; border-radius:14px; -webkit-box-decoration-break:clone; box-decoration-break:clone; line-height:1.6; }
-.chips { position:absolute; left:50px; right:50px; top:882px; display:flex; flex-direction:column; gap:12px; align-items:center; z-index:6; }
+.chips { position:absolute; left:50px; right:50px; top:950px; display:flex; flex-direction:column; gap:12px; align-items:center; z-index:10; opacity:1; transition:opacity 0.5s ease-out; }
 .chip { padding:12px 48px; border-radius:999px; background:rgba(10,14,39,.82); border:3px solid var(--amarillo); color:#fff; font-weight:800; font-size:34px; box-shadow:0 0 30px rgba(250,204,21,.35); backdrop-filter:blur(6px); }
 .ico { position:absolute; left:50%; top:680px; width:180px; height:180px; margin-left:-90px; z-index:4; filter:drop-shadow(0 0 30px rgba(250,204,21,.6)); }
 """

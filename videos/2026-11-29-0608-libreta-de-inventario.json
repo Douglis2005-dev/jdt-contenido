@@ -1,0 +1,172 @@
+{
+ "salida": "videos/2026-11-29-0608-libreta-de-inventario.mp4",
+ "formato": "Reel vertical 24 s: POV creador con afirmación absurda (la libreta con mancha de café) y pantalla dividida libreta vs inventario en vivo.",
+ "concepto": "Todo tu inventario vive en una libreta con mancha de café y la tiene una sola persona; JDT lo pasa a una pantalla en vivo para todo el equipo.",
+ "produccion": "Estilo principal creator-autentico: encuadre cercano de libreta de papel con notas adhesivas y círculo a mano sobre «Cajas ???», cámara simulada con leve vaivén; apoyo pantalla-dividida-dinamica en la escena 3 (libreta a la izquierda, tablero a la derecha con intercambio de posiciones). Un solo destello en el giro; fondo navy, amarillo pleno en la solución, cierre navy.",
+ "fuente": "marca.md",
+ "url": "jdt:inventario-en-una-libreta",
+ "titulo": "El inventario vive en una libreta o en la cabeza de una persona",
+ "tema": "Plan B de JDT: inventario en libreta; software a medida (sistema de gestión interno), sin cifras",
+ "tendencias": {
+  "video": "creator-autentico",
+  "apoyo": "pantalla-dividida-dinamica",
+  "gancho": "afirmacion-absurda",
+  "ritmo": "contemplativo",
+  "banner": "neobrutal",
+  "pulso": "2026-11-29: búsquedas devolvieron solo títulos (metricool.com/es/tendencias-instagram; reasonwhy.es estudio Metricool 2026; advids.co UI animation 2026): texto legible sin sonido, UI/proceso en acción, menos hashtags. En metricas.md el POV de la hoja de cálculo tuvo la mayor retención. Aplicación: POV cercano con libreta y pantalla dividida.",
+  "fuentes": [
+   "https://metricool.com/es/tendencias-instagram/",
+   "https://advids.co/blog/ui-animation-motion-design-trends"
+  ]
+ },
+ "escenas": [
+  {
+   "tipo": "palabras",
+   "frases": [
+    "Tu inventario",
+    "vive en una *libreta*.",
+    "¡Con mancha de café!"
+   ],
+   "texto": "Tu inventario vive en una *libreta*",
+   "voz": "Tu inventario vive en una libreta... ¡con mancha de café!",
+   "duracion": 3.475
+  },
+  {
+   "tipo": "palabras",
+   "frases": [
+    "¿Cuántas quedan?",
+    "Nadie *sabe*."
+   ],
+   "texto": "¿Cuántas quedan? Nadie *sabe*",
+   "voz": "¿Cuántas quedan? Nadie sabe. La libreta la tiene Carlos, y hoy no vino.",
+   "duracion": 4.923
+  },
+  {
+   "tipo": "titular",
+   "texto": "Tu inventario en *una pantalla*",
+   "voz": "En JDT TECHNOLOGICS hacemos software a medida: tu inventario en una pantalla, para todo el equipo.",
+   "duracion": 7.237
+  },
+  {
+   "tipo": "palabras",
+   "frases": [
+    "Cada venta *descuenta*.",
+    "Cada compra *suma*."
+   ],
+   "texto": "Cada venta descuenta",
+   "voz": "Cada venta descuenta, cada compra suma. Nadie adivina.",
+   "duracion": 4.17
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Hablemos de tu proyecto.",
+   "subtexto": "@technologicsjdt",
+   "voz": "¡Adiós, libreta! Hablemos de tu proyecto.",
+   "duracion": 3.707
+  }
+ ],
+ "audio": "videos/2026-11-29-0608-libreta-de-inventario.mp3",
+ "sincronia": "exacta",
+ "voz_motor": "local",
+ "tiempos": {
+  "inicios": [
+   0.0,
+   3.67,
+   8.59,
+   15.82,
+   19.99
+  ],
+  "retardo": 0.3,
+  "duracion": 24.0
+ },
+ "direccion": {
+  "hook": "Titular «Tu inventario vive en una libreta.» con la libreta de papel y sus anotaciones dudosas visibles desde el cuadro 0",
+  "payoff": "El inventario pasa de la libreta a un tablero en vivo que ve todo el equipo (software a medida de JDT); cierre con CTA y @technologicsjdt",
+  "familias": [
+   "motion-graphics",
+   "mixed-media",
+   "vfx-tracking"
+  ],
+  "hipotesis": "Una afirmación absurda y reconocible (inventario en una libreta con mancha de café) más una pantalla dividida libreta/tablero debería dar un gancho legible sin sonido y un contraste claro; contrastar con retencionMediaSeg y pasoInicioPct en metricas.json.",
+  "beats": [
+   {
+    "inicio": 0,
+    "fin": 1.8,
+    "funcion": "hook",
+    "familia": "motion-graphics",
+    "visual": "Titular «Tu inventario vive en una libreta.» y libreta de papel con anotaciones dudosas desde el cuadro 0"
+   },
+   {
+    "inicio": 1.8,
+    "fin": 3.67,
+    "funcion": "tension",
+    "familia": "mixed-media",
+    "visual": "La mancha de café (anillo dorado) cae como sello sobre la libreta y aparece la etiqueta «¡Con mancha de café!»"
+   },
+   {
+    "inicio": 3.67,
+    "fin": 6.0,
+    "funcion": "tension",
+    "familia": "mixed-media",
+    "visual": "Zoom a la libreta; notas adhesivas con ? saltan alrededor y el titular pregunta «¿Cuántas quedan?»"
+   },
+   {
+    "inicio": 6.0,
+    "fin": 8.59,
+    "funcion": "tension",
+    "familia": "motion-graphics",
+    "visual": "«Nadie sabe.» y tarjeta «Carlos tiene la libreta · hoy no vino»; la libreta se apaga"
+   },
+   {
+    "inicio": 8.59,
+    "fin": 10.8,
+    "funcion": "giro",
+    "familia": "vfx-tracking",
+    "visual": "Destello y divisor diagonal: pantalla dividida libreta | tablero «Inventario en vivo» (apoyo pantalla-dividida) con chip «JDT TECHNOLOGICS · Software a medida»"
+   },
+   {
+    "inicio": 10.8,
+    "fin": 13.2,
+    "funcion": "demostracion",
+    "familia": "motion-graphics",
+    "visual": "Las filas Producto A/B/C del tablero se llenan una a una con barras"
+   },
+   {
+    "inicio": 13.2,
+    "fin": 15.82,
+    "funcion": "recompensa",
+    "familia": "vfx-tracking",
+    "visual": "Intercambio: la libreta sale a la izquierda, el tablero se centra y aparecen chips Ventas, Bodega, Compras"
+   },
+   {
+    "inicio": 15.82,
+    "fin": 17.9,
+    "funcion": "demostracion",
+    "familia": "motion-graphics",
+    "visual": "«Cada venta descuenta»: chip Venta −1 baja y la barra de Producto A se reduce"
+   },
+   {
+    "inicio": 17.9,
+    "fin": 19.99,
+    "funcion": "demostracion",
+    "familia": "motion-graphics",
+    "visual": "«Cada compra suma»: chip Compra +1 sube y la barra de Producto C crece"
+   },
+   {
+    "inicio": 19.99,
+    "fin": 21.9,
+    "funcion": "payoff",
+    "familia": "mixed-media",
+    "visual": "«¡Adiós, libreta!»: la libreta se cierra y cae fuera de cuadro"
+   },
+   {
+    "inicio": 21.9,
+    "fin": 24.0,
+    "funcion": "cierre",
+    "familia": "motion-graphics",
+    "visual": "Logo JDT, nombre JDT TECHNOLOGICS, «Hablemos de tu proyecto.» y @technologicsjdt"
+   }
+  ]
+ },
+ "validacion": "corregido: chip JDT TECHNOLOGICS·Software a medida y nombre en cierre, divisor fuera del texto, tablero desde 8,6 s, chips Venta/Compra horizontales, fondo propio sin lavanda #5466B4, libreta manuscrita con círculo a mano, JSON igual al HTML (nota revisor 6 antes de corregir)"
+}

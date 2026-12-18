@@ -8,7 +8,72 @@
     "2026-11-23-0307-aprobaciones-por-correo": 8.5,
     "2026-11-23-0406-sistemas-que-no-se-hablan": 7.5,
     "2026-11-23-0505-reservas-por-chat": 7.0,
-    "2026-11-23-0707-hojas-de-calculo-dispersas": 7.6
+    "2026-11-23-0707-hojas-de-calculo-dispersas": 7.6,
+    "2026-11-24-0306-software-que-te-obliga": 8.0,
+    "2026-11-24-0406-documentos-a-mano": 7.0,
+    "2026-11-24-0506-catalogo-y-tienda-online": 7.0,
+    "2026-11-24-0606-mvp-para-validar": 8.0,
+    "2026-11-24-0706-pagas-funciones-que-no-usas": 7.0,
+    "2026-11-25-0306-control-de-tus-datos": 7.0,
+    "2026-11-25-0406-como-trabaja-jdt": 7.0,
+    "2026-11-25-0506-inventario-conteo-manual": 7.5,
+    "2026-11-25-0707-dependencia-de-una-persona": 5.0,
+    "2026-11-26-0307-cotizar-a-mano-v2": 7.5,
+    "2026-11-26-0407-agentes-que-se-reparten": 8.5,
+    "2026-11-26-0505-ia-con-revision-humana": 7.5,
+    "2026-11-28-0305-tienda-con-invitados": 8.0,
+    "2026-11-28-0406-cambio-pequeno": 8.0,
+    "2026-11-28-0506-datos-en-nube-ajena": 8.0,
+    "2026-11-28-0606-el-no-del-cafe": 8.0,
+    "2026-11-28-0706-pedidos-en-el-chat": 8.0,
+    "2026-11-29-0308-informe-tres-cifras": 8.0,
+    "2026-11-29-0608-libreta-de-inventario": 8.0,
+    "2026-11-29-0909-pagina-que-no-convierte": 8.0,
+    "2026-11-29-1208-copiar-y-pegar-entre-sistemas": 8.0,
+    "2026-11-29-1510-web-con-fecha-de-vencimiento": 8.0,
+    "2026-11-30-0506-app-de-campo-sin-senal": 8.0,
+    "2026-12-01-0506-app-de-campo-sin-senal-v2": 9.0,
+    "2026-12-02-0506-software-a-tu-forma": 8.5,
+    "2026-12-03-0506-app-de-campo-sin-senal-v3": 8.0,
+    "2026-12-06-0508-ia-con-revision-humana-v2": 8.0,
+    "2026-12-07-0505-reservas-por-chat": 8.0,
+    "2026-12-08-0506-copiar-y-pegar": 8.5,
+    "2026-12-09-0505-copiar-y-pegar-v2": 8.0,
+    "2026-12-10-0505-copiar-y-pegar-v3": 8.3,
+    "2026-12-11-0506-informe-lunes-automatico": 8.5,
+    "2026-12-12-0505-pregunta-antes-de-programar": 8.5,
+    "2026-12-17-0506-web-sin-clientes": 8.5
   },
-  "revisados": {}
+  "revisados": {
+    "2026-11-25-0606-cotizar-a-mano": {
+      "nueva_version": "2026-11-26-0307-cotizar-a-mano-v2",
+      "fecha": "2026-11-26",
+      "cambio": "Se rehizo el Reel (nunca se renderizó) y el banner con estilos distintos; concepto de vidrio que se empaña y cotizador a medida; burbuja del cliente y fila TOTAL."
+    },
+    "2026-11-30-0506-app-de-campo-sin-senal": {
+      "nueva_version": "2026-12-01-0506-app-de-campo-sin-senal-v2",
+      "fecha": "2026-12-01",
+      "cambio": "Concepto POV nuevo, subtítulos cinéticos de 120-200 px, logo con fundido y desenfoque; estilo tipografía cinética en lugar de zine"
+    },
+    "2026-12-01-0506-app-de-campo-sin-senal-v2": {
+      "nueva_version": "2026-12-03-0506-app-de-campo-sin-senal-v3",
+      "fecha": "2026-12-03",
+      "cambio": "Reel rehecho con personaje, pantalla dividida y gancho absurdo; se agregó banner"
+    },
+    "2026-12-02-1457-ia-con-revision-humana": {
+      "nueva_version": "2026-12-06-0508-ia-con-revision-humana-v2",
+      "fecha": "2026-12-06",
+      "cambio": "Concepto nuevo (IA redacta, persona aprueba), fondo azul marino, ortografía y sincronía revisadas, banner nuevo neobrutal"
+    },
+    "2026-12-08-0506-copiar-y-pegar": {
+      "nueva_version": "2026-12-09-0505-copiar-y-pegar-v2",
+      "fecha": "2026-12-09",
+      "cambio": "Nuevo concepto de cuenta regresiva 4:59 PM en vidrio líquido, sincronía voz-animación por beats, cierre largo con CTA y contacto, banner con ID propio"
+    },
+    "2026-12-09-0505-copiar-y-pegar-v2": {
+      "nueva_version": "2026-12-10-0505-copiar-y-pegar-v3",
+      "fecha": "2026-12-10",
+      "cambio": "v3: Reel con personaje y demo paso a paso del flujo, cierre con contacto; banner publicado bajo el mismo ID para que el revisor los empareje"
+    }
+  }
 }

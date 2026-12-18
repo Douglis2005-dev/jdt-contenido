@@ -1,0 +1,133 @@
+{
+  "concepto": "Cómo trabajamos en JDT paso a paso",
+  "escenas": [
+    {
+      "frases": [
+        "¿Cómo",
+        "elegimos",
+        "la",
+        "mejor",
+        "*herramienta*?"
+      ],
+      "tipo": "palabras",
+      "voz": "¿Cómo sabemos qué herramienta necesita tu negocio?",
+      "look": "amarillo",
+      "duracion": 3.733
+    },
+    {
+      "elementos": [
+        {
+          "alto": 48,
+          "ancho": 85,
+          "color": "amarillo",
+          "el": "forma",
+          "forma": "rect",
+          "x": 50,
+          "y": 55
+        },
+        {
+          "color": "borde",
+          "el": "icono",
+          "nombre": "lupa",
+          "tam": 28,
+          "x": 50,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Tu *proceso* real",
+          "x": 50,
+          "y": 72
+        }
+      ],
+      "texto": "Paso 1: *Analizamos*",
+      "tipo": "libre",
+      "voz": "Primero estudiamos tu operación sin enredos raros.",
+      "transicion": "barrido",
+      "duracion": 3.376
+    },
+    {
+      "elementos": [
+        {
+          "alto": 48,
+          "ancho": 85,
+          "color": "amarillo",
+          "el": "forma",
+          "forma": "rect",
+          "x": 50,
+          "y": 55
+        },
+        {
+          "color": "borde",
+          "el": "icono",
+          "nombre": "codigo",
+          "tam": 28,
+          "x": 50,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "A tu *medida*",
+          "x": 50,
+          "y": 72
+        }
+      ],
+      "texto": "Paso 2: *Desarrollamos*",
+      "tipo": "libre",
+      "voz": "Construimos exactamente lo que tu equipo necesita.",
+      "transicion": "desliza-izq",
+      "duracion": 3.176
+    },
+    {
+      "elementos": [
+        {
+          "alto": 48,
+          "ancho": 85,
+          "color": "amarillo",
+          "el": "forma",
+          "forma": "rect",
+          "x": 50,
+          "y": 55
+        },
+        {
+          "color": "borde",
+          "el": "icono",
+          "nombre": "caja",
+          "tam": 28,
+          "x": 50,
+          "y": 40
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Listo para *usar*",
+          "x": 50,
+          "y": 72
+        }
+      ],
+      "texto": "Paso 3: *Entregamos*",
+      "tipo": "libre",
+      "voz": "Y entregamos funcionando desde el primer día.",
+      "transicion": "zoom",
+      "duracion": 2.882
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "transicion": "desliza-arriba",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "detras",
+  "produccion": "look:amarillo",
+  "salida": "videos/2026-12-04-1314-proceso-jdt-detras.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-04-1314-proceso-jdt-detras.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

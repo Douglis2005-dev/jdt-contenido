@@ -1,0 +1,167 @@
+{
+ "salida": "videos/2026-12-10-0505-copiar-y-pegar-v3.mp4",
+ "formato": "Reel «util»: pregunta incómoda + 3 señales guardables + demo paso a paso del flujo que arma el reporte solo, con un personaje que pasa de agobiado a aliviado.",
+ "concepto": "Un oficinista de formas simples copia el mismo dato una y otra vez; tras tres señales guardables, el correo, la hoja y las facturas viajan solas por un flujo dorado y el reporte se arma sin tocar nada: el personaje se recuesta aliviado.",
+ "produccion": "Personaje con actitud (agobiado→aliviado) sobre azul marino propio; datos que se arman (paquetes que viajan por líneas y llenan el reporte); un solo glitch en el gancho y un solo destello al revelar a JDT; fondo azul constante, sin fondos amarillos; cierre limpio de ~4,4 s (completo y quieto ~3 s) con contacto.",
+ "fuente": "marca.md",
+ "url": "jdt:integrar-sin-copiar-y-pegar",
+ "titulo": "Pasar datos de una herramienta a otra a mano cada día (v3)",
+ "tema": "Tema propio de JDT (plan B); mejora v3 de 2026-12-09-0505-copiar-y-pegar-v2; servicio automatización de procesos.",
+ "tipo_pieza": "util",
+ "tendencias": {
+  "video": "mascota-con-actitud",
+  "apoyo": "datos-que-se-arman",
+  "gancho": "pregunta-incomoda",
+  "ritmo": "rapido",
+  "banner": "tipografia-gigante",
+  "pulso": "2026-12-10: Reels con producto/proceso en acción y texto legible sin sonido (títulos de metricool.com/es/tendencias-instagram, advids.co B2B motion graphics). Aplicación: demo visual del flujo con personaje y texto grande.",
+  "fuentes": [
+   "https://metricool.com/es/tendencias-instagram/",
+   "https://marketing4ecommerce.mx/que-funciona-en-instagram-en-2026/",
+   "https://advids.co/blog/30-b2b-motion-graphics-video-examples-to-drive-engagement"
+  ]
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "texto": "¿Cuántas veces copiaste *lo mismo*?",
+   "voz": "¿Cuántas veces copiaste lo mismo esta semana?",
+   "duracion": 3.102
+  },
+  {
+   "tipo": "titular",
+   "texto": "Tres *señales* de automatizar",
+   "voz": "Señales: repites datos, armas reportes a mano, las cifras no cuadran.",
+   "duracion": 5.427
+  },
+  {
+   "tipo": "titular",
+   "texto": "El reporte *se arma solo*",
+   "voz": "Imagina que correo, hoja y facturas llegan solos a un flujo: el reporte se arma SOLO.",
+   "duracion": 6.516
+  },
+  {
+   "tipo": "titular",
+   "texto": "JDT *automatiza* tus procesos",
+   "voz": "Eso hace JDT TECHNOLOGICS: automatización de procesos.",
+   "duracion": 4.22
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Hablemos de tu proyecto",
+   "subtexto": "@technologicsjdt",
+   "voz": "Guárdalo. Hablemos de tu proyecto.",
+   "duracion": 3.2
+  }
+ ],
+ "audio": "videos/2026-12-10-0505-copiar-y-pegar-v3.mp3",
+ "sincronia": "exacta",
+ "voz_motor": "local",
+ "tiempos": {
+  "inicios": [
+   0.0,
+   3.29,
+   8.72,
+   15.23,
+   19.45
+  ],
+  "retardo": 0.3,
+  "duracion": 23.9
+ },
+ "direccion": {
+  "hook": "Pregunta incómoda con personaje agobiado desde el cuadro 0: ¿cuántas veces copiaste lo mismo?",
+  "payoff": "El reporte se arma solo por un flujo de JDT TECHNOLOGICS (automatización de procesos); guárdalo y CTA",
+  "familias": [
+   "motion-graphics",
+   "vfx-tracking"
+  ],
+  "hipotesis": "Mostrar paso a paso cómo correo, hoja y facturas llegan solos al reporte (demo más detallada pedida por el revisor) y un cierre con contacto completo ~3 s con contacto debería mejorar guardados y % visto. Contrastar con métricas reales.",
+  "beats": [
+   {
+    "inicio": 0,
+    "fin": 1.6,
+    "funcion": "hook",
+    "familia": "motion-graphics",
+    "visual": "Personaje agobiado entre HOJA y SISTEMA y la pregunta ¿CUÁNTAS VECES COPIASTE LO MISMO? desde el cuadro 0"
+   },
+   {
+    "inicio": 1.6,
+    "fin": 3.3,
+    "funcion": "tension",
+    "familia": "vfx-tracking",
+    "visual": "Fichas «Ana P.» viajan una y otra vez de HOJA a SISTEMA; un solo glitch en el titular"
+   },
+   {
+    "inicio": 3.3,
+    "fin": 5.4,
+    "funcion": "contexto",
+    "familia": "motion-graphics",
+    "visual": "El personaje se encoge a la esquina; señal 1: repites datos, dos fichas iguales y signo ="
+   },
+   {
+    "inicio": 5.4,
+    "fin": 7.2,
+    "funcion": "tension",
+    "familia": "motion-graphics",
+    "visual": "Señal 2: reportes a mano, barras que se llenan despacio"
+   },
+   {
+    "inicio": 7.2,
+    "fin": 8.75,
+    "funcion": "giro",
+    "familia": "motion-graphics",
+    "visual": "Señal 3: cifras que no cuadran, dos bloques y signo ≠ que gira"
+   },
+   {
+    "inicio": 8.75,
+    "fin": 10.4,
+    "funcion": "demostracion",
+    "familia": "vfx-tracking",
+    "visual": "Tres fuentes (CORREO, HOJA, FACTURAS) caen y sus líneas doradas se dibujan hasta el engranaje"
+   },
+   {
+    "inicio": 10.4,
+    "fin": 12.3,
+    "funcion": "demostracion",
+    "familia": "motion-graphics",
+    "visual": "Paquetes de datos viajan por las líneas y el reporte aparece"
+   },
+   {
+    "inicio": 12.3,
+    "fin": 15.25,
+    "funcion": "recompensa",
+    "familia": "motion-graphics",
+    "visual": "Las tres filas del reporte se llenan solas; el personaje se alivia; sello SIN COPIAR NI PEGAR"
+   },
+   {
+    "inicio": 15.25,
+    "fin": 17.4,
+    "funcion": "payoff",
+    "familia": "motion-graphics",
+    "visual": "Destello único; personaje celebrando y panel de cristal dorado JDT TECHNOLOGICS"
+   },
+   {
+    "inicio": 17.4,
+    "fin": 19.45,
+    "funcion": "respiro",
+    "familia": "motion-graphics",
+    "visual": "Píldora Automatización de procesos y subtítulo TU PROCESO, SIN COPIAR; escena quieta"
+   },
+   {
+    "inicio": 19.45,
+    "fin": 20.9,
+    "funcion": "cierre",
+    "familia": "motion-graphics",
+    "visual": "Logo JDT, GUÁRDALO PARA TU PRÓXIMO REPORTE, Hablemos de tu proyecto, @ y contacto entran antes de 20,9 s"
+   },
+   {
+    "inicio": 20.9,
+    "fin": 23.9,
+    "funcion": "cierre",
+    "familia": "motion-graphics",
+    "visual": "CTA, @technologicsjdt, correo, teléfono y 24 horas completos y quietos hasta el final (~3 s)"
+   }
+  ]
+ },
+ "validacion": "corregido: fichas del gancho bajo las cabeceras, paquetes escalonados que se apagan antes del engranaje, texto genérico en las barras del reporte, personaje mayor en la esquina, entradas del cierre adelantadas (CTA completo desde ~20,9 s)"
+}

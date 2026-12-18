@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
+- Voz: 19.47 s, 164 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 3.03 st, mediana 195 Hz.
+- Lo que se oye coincide 89% con el guion. Transcripcion: «Del caos a un sistema que sí sirve, así trabajamos en Jota de T, en la primera reunión de finimos y vas por web, a o automatización. Desarrollamos sin rodeos justo lo que tu empresa pide, tres fases directas para que tu operación crezcas sin parches. Hablemos de tu proyecto.»
+- Escenas: 1) dividida/oscuro/empuja 4.68 s — Caos *operativo*, Solución a *medida*, papeles, robot, ANTES, AHORA; 2) comparar/oscuro/latido 4.51 s — Web, App, Auto, IA, look:amarillo, ¿Qué *elegimos*?; 3) libre/amarillo/giro-lento 3.42 s — icono, gira, engranaje, texto, l, Desarrollo *exacto*; 4) contador/oscuro/aleja 3.61 s — Proceso *claro*, look:amarillo, barrido, fases, 3; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.

@@ -1,0 +1,78 @@
+{
+  "concepto": "De caos en WhatsApp a control total con app JDT",
+  "escenas": [
+    {
+      "camara": "paneo",
+      "frases": [
+        "Fotos volando",
+        "Mensajes perdidos",
+        "*Caos* total"
+      ],
+      "fx": [
+        "vibra"
+      ],
+      "look": "amarillo",
+      "tipo": "palabras",
+      "transicion": "fundido",
+      "voz": "¡Mira el caos de fotos y notas sueltas en WhatsApp, todo perdido en un segundo!",
+      "duracion": 5.101
+    },
+    {
+      "detalles": [
+        "Grupo A",
+        "Cliente X"
+      ],
+      "etiquetas": [
+        "Foto sin contexto",
+        "Nota sin asignar"
+      ],
+      "iconos": [
+        "campana",
+        "chat"
+      ],
+      "look": "azul",
+      "tipo": "notificaciones",
+      "voz": "Cada dato suelto se pierde y genera retrabajo, clientes sin respuesta.",
+      "duracion": 5.009
+    },
+    {
+      "etiqueta": "Sin que *nadie* se desvele",
+      "fx": [
+        "glitch"
+      ],
+      "look": "azul",
+      "tipo": "contador",
+      "unidad": "soporte",
+      "valor": "24/7",
+      "voz": "Soporte 24/7, sin interrupciones y sin que nadie se entere, tu negocio sigue rodando.",
+      "duracion": 6.988
+    },
+    {
+      "look": "amarillo",
+      "palabras": [
+        "CENTRALIZA",
+        "ASIGNA",
+        "CONTROL"
+      ],
+      "tipo": "marquesina",
+      "transicion": "fundido",
+      "voz": "Centraliza evidencia, asigna responsables, controla todo en una sola app.",
+      "duracion": 5.401
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "problema_consecuencia_solución",
+  "produccion": "look amarillo en palabras y marquesina, look azul en notificaciones y contador, fx glitch en contador, transicion fundido en palabras y marquesina, camara paneo en palabras",
+  "salida": "videos/2026-12-01-1207-cuidado-apps-meta-pauta.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-01-1207-cuidado-apps-meta-pauta.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

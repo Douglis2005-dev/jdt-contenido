@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
+- Voz: 16.95 s, 160 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 3.16 st, mediana 186 Hz.
+- Lo que se oye coincide 90% con el guion. Transcripcion: «Tus clientes llaman cada horas sin certeza sobre su pedido, pierdes tiempo respondiendo lo mismo por cada canal, un sistema a la medida muestra estados al instante, ellos ven en la bán se real desde cualquier pantalla, ablemos de tu proyecto.»
+- Escenas: 1) palabras/azul/empuja 3.87 s — ¿Llamadas., Sin., *Pausar*., desliza-izq; 2) terminal/oscuro/paneo 3.42 s — > ¿ya salió mi pedido?, revisando sistema..., > estado: en ruta, sopor; 3) libre/amarillo/latido 3.2 s — tarjeta, Pedido en ruta, texto, l, Acceso total sin esperar, Tu client; 4) notificaciones/oscuro/aleja 3.21 s — Mesa cuatro, Actualizado, Pedido en línea, Consulta web, pantalla, che; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto, fundido
+- Sin alertas: las medidas estan dentro de lo comodo.

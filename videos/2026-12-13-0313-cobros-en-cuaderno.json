@@ -1,0 +1,64 @@
+{
+  "concepto": "Organizar el cobro y la cartera con un sistema a medida",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "texto": "¿Quién debe y cuánto *falta*?",
+      "tipo": "telefono",
+      "voz": "¿Quién debe y cuánto falta en ese cuaderno viejo?",
+      "duracion": 3.511
+    },
+    {
+      "detalles": [
+        "Hoja manchada",
+        "Sin alerta"
+      ],
+      "etiquetas": [
+        "Nota perdida",
+        "Cobro pendiente"
+      ],
+      "iconos": [
+        "alerta",
+        "reloj"
+      ],
+      "tipo": "notificaciones",
+      "voz": "Buscar notas a mano arruina la cartera del negocio.",
+      "look": "amarillo",
+      "duracion": 3.28
+    },
+    {
+      "camara": "paneo",
+      "texto": "Un solo *panel* de pagos",
+      "tipo": "web",
+      "voz": "Un sistema a medida centraliza cada pago de forma clara.",
+      "duracion": 3.701
+    },
+    {
+      "camara": "aleja",
+      "etiquetas": [
+        "Entrada",
+        "Saldo",
+        "Alerta"
+      ],
+      "texto": "Cartera al *día*",
+      "tipo": "panel",
+      "voz": "La pasarela integrada muestra saldos al instante sin errores.",
+      "duracion": 3.774
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-13-0313-cobros-en-cuaderno.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-13-0313-cobros-en-cuaderno.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

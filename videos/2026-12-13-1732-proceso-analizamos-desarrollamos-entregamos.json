@@ -1,0 +1,82 @@
+{
+  "concepto": "Transformar datos caóticos en una solución única con JDT Technologics",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "etiquetas": [
+        "Hojas sueltas",
+        "Sistema *único*"
+      ],
+      "iconos": [
+        "documento",
+        "pantalla"
+      ],
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "voz": "¿Tus datos están atrapados en mil hojas?",
+      "duracion": 2.865
+    },
+    {
+      "camara": "paneo-der",
+      "detalles": [
+        "Proceso lento",
+        "Fuga de dinero",
+        "Solución a la medida"
+      ],
+      "etiquetas": [
+        "¿Qué duele hoy?",
+        "¿Dónde se frena?",
+        "¿Cuál es la meta?"
+      ],
+      "iconos": [
+        "pregunta",
+        "reloj",
+        "objetivo"
+      ],
+      "texto": "Diagnóstico de tu *negocio*",
+      "tipo": "chat",
+      "voz": "En la primera reunión descubrimos dónde se frena tu negocio.",
+      "duracion": 3.595
+    },
+    {
+      "camara": "latido",
+      "frases": [
+        "ANALIZAR",
+        "CONSTRUIR",
+        "*ENTREGAR*"
+      ],
+      "look": "amarillo",
+      "tipo": "palabras",
+      "voz": "Analizamos tus fuentes para armar un plan a la medida.",
+      "duracion": 3.279
+    },
+    {
+      "camara": "aleja",
+      "etiqueta": "Control *total* garantizado",
+      "look": "azul",
+      "tipo": "contador",
+      "unidad": "sistema",
+      "valor": "1 solo",
+      "voz": "Desarrollamos el sistema exacto para tu empresa.",
+      "duracion": 3.233
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-13-1732-proceso-analizamos-desarrollamos-entregamos.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-13-1732-proceso-analizamos-desarrollamos-entregamos.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

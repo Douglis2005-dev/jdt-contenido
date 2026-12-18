@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
+- Voz: 17.66 s, 163 palabras/min, 1 pausas (la mayor 0.4 s), tono variacion 2.9 st, mediana 193 Hz.
+- Lo que se oye coincide 82% con el guion. Transcripcion: «cansado de perder tiempo con archivos lentos. Tus datos caen en un sistema viejo, que frena la venta, con tres cliques instala a la estuapicación propia en cualquier pantalla, serojas sueltas y datos claros para todo el equipo, ablemos de tu proyecto o in mismo.»
+- Escenas: 1) libre/azul/acerca 3.04 s — texto, l, ¿Cansado de perder tiempo?, icono, documento, Adiós *excel*; 2) notificaciones/oscuro/empuja 3.68 s — Frena la venta, Sin soporte, Base lenta, Error de memoria, alerta, equ; 3) contador/amarillo/latido 4.18 s — Instalas tu *aplicación*, destello, clics, 3; 4) dividida/oscuro/giro-lento 3.51 s — Cero hojas sueltas, Datos claros en vivo, papeles, tabla, ANTES, AHORA; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto, fundido
+- Sin alertas: las medidas estan dentro de lo comodo.

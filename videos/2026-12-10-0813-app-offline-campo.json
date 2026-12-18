@@ -1,0 +1,63 @@
+{
+  "concepto": "Del papel a los datos",
+  "escenas": [
+    {
+      "camara": "empuja",
+      "frases": [
+        "Facturas",
+        "en papel.",
+        "*Se pierden.*"
+      ],
+      "look": "azul",
+      "tipo": "palabras",
+      "transicion": "desliza-izq",
+      "voz": "Olvídate de perseguir facturas puestas a mano que siempre se pierden.",
+      "duracion": 4.447
+    },
+    {
+      "camara": "acerca",
+      "etiquetas": [
+        "Cliente",
+        "Monto",
+        "Estado"
+      ],
+      "texto": "Base *actualizada*",
+      "tipo": "documento",
+      "transicion": "barrido",
+      "voz": "Conviértela en cifras ordenadas que se mueven solas.",
+      "duracion": 3.303
+    },
+    {
+      "fx": [
+        "pulso"
+      ],
+      "lineas": [
+        "> sincronizando",
+        "> stock OK",
+        "> venta cerrada"
+      ],
+      "look": "amarillo",
+      "tipo": "terminal",
+      "titulo": "sistema@datos",
+      "transicion": "zoom",
+      "voz": "Tu inventario y caja se cuadran en tiempo real.",
+      "duracion": 3.863
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto y demos el salto digital hoy mismo.",
+      "transicion": "barrido",
+      "duracion": 4.494
+    }
+  ],
+  "formato": "lista",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-10-0813-app-offline-campo.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-10-0813-app-offline-campo.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

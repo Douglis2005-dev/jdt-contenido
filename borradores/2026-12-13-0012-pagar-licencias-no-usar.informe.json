@@ -1,0 +1,109 @@
+{
+  "base": "2026-12-13-0012-pagar-licencias-no-usar",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "terminal",
+      "look": "oscuro",
+      "camara": "empuja",
+      "voz": "¿Pagas una licencia completa para usar solo tres funciones?",
+      "palabras": 9,
+      "textos": [
+        "> licencia premium",
+        "> funciones muertas",
+        "pago total aprobado",
+        "factura mensual",
+        "zoom"
+      ],
+      "dur_s": 4.16
+    },
+    {
+      "n": 2,
+      "tipo": "pasos",
+      "look": "oscuro",
+      "camara": "paneo",
+      "voz": "Revisas tu factura y notas que la mayor parte del sistema se queda sin usar.",
+      "palabras": 15,
+      "textos": [
+        "1. Pagar por todo",
+        "2. funciones ocultas",
+        "3. costo elevado",
+        "Módulos que *nadie* usa",
+        "desliza-izq"
+      ],
+      "dur_s": 4.85
+    },
+    {
+      "n": 3,
+      "tipo": "flujo",
+      "look": "oscuro",
+      "camara": "aleja",
+      "voz": "Mientras tanto tu equipo trabaja con métodos lentos que frenan tu negocio.",
+      "palabras": 12,
+      "textos": [
+        "hojas sueltas",
+        "calculadora vieja",
+        "tiempo perdido",
+        "Tu equipo *sufre* hoy",
+        "barrido"
+      ],
+      "dur_s": 4.46
+    },
+    {
+      "n": 4,
+      "tipo": "libre",
+      "look": "amarillo",
+      "camara": "latido",
+      "voz": "Con un desarrollo a la medida pagas solo lo que tu negocio necesita.",
+      "palabras": 13,
+      "textos": [
+        "icono",
+        "cohete",
+        "texto",
+        "l",
+        "Pagas solo lo justo",
+        "Un *sistema* a medida"
+      ],
+      "dur_s": 4.09
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "palabras": 6,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-13-0012-pagar-licencias-no-usar.hoja.jpg",
+  "transcripcion": "para su una licencia completa para usar solo tres funciones. Reviza su factura y notas que la mayor parte del sistema se queda sin usar, mientras tanto tu equipo trabaja con métodos lentos que frenan tu negocio, con un desarrollo a la medida para solo lo que tu negocio necesita, hablemos de tu proyecto o in mismo.",
+  "coincide_con_guion": 0.91,
+  "audio": {
+    "duracion_s": 20.8,
+    "habla_s": 19.32,
+    "inicio_habla_s": 0.12,
+    "pausas": 1,
+    "pausa_mas_larga_s": 0.46,
+    "tono": {
+      "mediana_hz": 188,
+      "variacion_st": 2.94,
+      "rango_st": 7.44
+    },
+    "silencio_total": false,
+    "palabras_por_min": 171
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-13-0012-pagar-licencias-no-usar.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 20.8 s, 171 palabras/min, 1 pausas (la mayor 0.46 s), tono variacion 2.94 st, mediana 188 Hz.\n- Lo que se oye coincide 91% con el guion. Transcripcion: «para su una licencia completa para usar solo tres funciones. Reviza su factura y notas que la mayor parte del sistema se queda sin usar, mientras tanto tu equipo trabaja con métodos lentos que frenan tu negocio, con un desarrollo a la medida para solo lo que tu negocio necesita, hablemos de tu proye»\n- Escenas: 1) terminal/oscuro/empuja 4.16 s — > licencia premium, > funciones muertas, pago total aprobado, factura ; 2) pasos/oscuro/paneo 4.85 s — 1. Pagar por todo, 2. funciones ocultas, 3. costo elevado, Módulos que; 3) flujo/oscuro/aleja 4.46 s — hojas sueltas, calculadora vieja, tiempo perdido, Tu equipo *sufre* ho; 4) libre/amarillo/latido 4.09 s — icono, cohete, texto, l, Pagas solo lo justo, Un *sistema* a medida; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

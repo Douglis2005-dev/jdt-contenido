@@ -1,0 +1,107 @@
+{
+  "base": "2026-12-10-0511-app-offline-campo-productividad",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "conexion",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Tus sistemas hablan idiomas distintos? Esa desconexión te cuesta plata y tiempo cada día.",
+      "palabras": 14,
+      "textos": [
+        "Negocio",
+        "¿Sistemas aislados?"
+      ],
+      "dur_s": 6.06
+    },
+    {
+      "n": 2,
+      "tipo": "libre",
+      "look": "amarillo",
+      "camara": "empuja",
+      "voz": "Conecta cada punto clave de tu operación y haz que la información fluya sin trabas.",
+      "palabras": 15,
+      "textos": [
+        "icono",
+        "late",
+        "red",
+        "Conexión total",
+        "desliza-izq"
+      ],
+      "dur_s": 5.39
+    },
+    {
+      "n": 3,
+      "tipo": "notificaciones",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Cada evento se registra al instante.",
+      "palabras": 6,
+      "textos": [
+        "Mesa 4",
+        "Actualizado",
+        "Venta POS",
+        "Stock actual",
+        "carrito",
+        "caja"
+      ],
+      "dur_s": 2.6
+    },
+    {
+      "n": 4,
+      "tipo": "contador",
+      "look": "azul",
+      "camara": "",
+      "voz": "Un solo flujo operativo sin errores ni reprocesos manuales.",
+      "palabras": 9,
+      "textos": [
+        "Cero fricción",
+        "1 solo flujo",
+        "zoom",
+        "flujo",
+        "1 solo"
+      ],
+      "dur_s": 4.14
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto",
+        "fundido"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-10-0511-app-offline-campo-productividad.hoja.jpg",
+  "transcripcion": "Pues sistemas hablan idiomas distintos, esa desconexión te cuesta plata y tiempo cada dida, conecta cada punto clave de tu operación y haz que la información fluye sin trabajo, cada evento se registra al instante, un solo flujo operativo sin errores ni reprocesos manuales, hablemos de tu proyecto.",
+  "coincide_con_guion": 0.92,
+  "audio": {
+    "duracion_s": 21.44,
+    "habla_s": 18.98,
+    "inicio_habla_s": 0.18,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "tono": {
+      "mediana_hz": 190,
+      "variacion_st": 2.88,
+      "rango_st": 6.94
+    },
+    "silencio_total": false,
+    "palabras_por_min": 152
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-10-0511-app-offline-campo-productividad.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 21.44 s, 152 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.88 st, mediana 190 Hz.\n- Lo que se oye coincide 92% con el guion. Transcripcion: «Pues sistemas hablan idiomas distintos, esa desconexión te cuesta plata y tiempo cada dida, conecta cada punto clave de tu operación y haz que la información fluye sin trabajo, cada evento se registra al instante, un solo flujo operativo sin errores ni reprocesos manuales, hablemos de tu proyecto.»\n- Escenas: 1) conexion/oscuro 6.06 s — Negocio, ¿Sistemas aislados?; 2) libre/amarillo/empuja 5.39 s — icono, late, red, Conexión total, desliza-izq; 3) notificaciones/oscuro 2.6 s — Mesa 4, Actualizado, Venta POS, Stock actual, carrito, caja; 4) contador/azul 4.14 s — Cero fricción, 1 solo flujo, zoom, flujo, 1 solo; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto, fundido\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

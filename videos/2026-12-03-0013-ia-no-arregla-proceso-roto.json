@@ -1,0 +1,108 @@
+{
+  "concepto": "Señales de alerta antes de agregar automatización avanzada a procesos",
+  "escenas": [
+    {
+      "frases": [
+        "Copiar datos",
+        "Pegar registro",
+        "*Duplicar* errores"
+      ],
+      "tipo": "palabras",
+      "voz": "Copia, pega y vuelve a empezar. ¿Automatizas esto?",
+      "duracion": 4.49
+    },
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "engranaje",
+          "tam": 30,
+          "x": 50,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Fuga en el *sistema*",
+          "x": 50,
+          "y": 75
+        },
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "alerta",
+          "tam": 20,
+          "x": 70,
+          "y": 60
+        }
+      ],
+      "texto": "",
+      "tipo": "libre",
+      "voz": "Tu flujo tiene fallas y acelera el problema.",
+      "transicion": "barrido",
+      "duracion": 3.289
+    },
+    {
+      "etiqueta": "Sin que *nadie* se desvele",
+      "look": "amarillo",
+      "tipo": "contador",
+      "unidad": "soporte",
+      "valor": "24/7",
+      "voz": "Sin control, el sistema opera sin dirección.",
+      "duracion": 3.145
+    },
+    {
+      "detalles": [
+        "WhatsApp",
+        "Registro"
+      ],
+      "etiquetas": [
+        "Dato duplicado",
+        "Error manual"
+      ],
+      "iconos": [
+        "campana",
+        "alerta"
+      ],
+      "tipo": "notificaciones",
+      "voz": "Alertas constantes: corrige sin que vuelva a fallar.",
+      "duracion": 3.463
+    },
+    {
+      "etiquetas": [
+        "Antes",
+        "Después *limpio*"
+      ],
+      "fx": [
+        "destello"
+      ],
+      "iconos": [
+        "papeles",
+        "robot"
+      ],
+      "rotulos": [
+        "CAOS",
+        "ORDEN"
+      ],
+      "tipo": "dividida",
+      "voz": "Sin diseño, la herramienta agrava el caos.",
+      "duracion": 2.927
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Diseña el flujo. Hablemos de tu proyecto.",
+      "duracion": 3.441
+    }
+  ],
+  "formato": "lista guardable",
+  "produccion": "look amarillo en escena 3, transiciones limpias",
+  "salida": "videos/2026-12-03-0013-ia-no-arregla-proceso-roto.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-03-0013-ia-no-arregla-proceso-roto.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

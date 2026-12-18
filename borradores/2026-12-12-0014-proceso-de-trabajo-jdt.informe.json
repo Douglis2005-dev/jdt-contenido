@@ -1,0 +1,111 @@
+{
+  "base": "2026-12-12-0014-proceso-de-trabajo-jdt",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "dividida",
+      "look": "oscuro",
+      "camara": "empuja",
+      "voz": "¿Del caos a un sistema que sí sirve? Así trabajamos en JDT.",
+      "palabras": 12,
+      "textos": [
+        "Caos *operativo*",
+        "Solución a *medida*",
+        "papeles",
+        "robot",
+        "ANTES",
+        "AHORA"
+      ],
+      "dur_s": 4.68
+    },
+    {
+      "n": 2,
+      "tipo": "comparar",
+      "look": "oscuro",
+      "camara": "latido",
+      "voz": "En la primera reunión definimos si vas por web, app o automatización.",
+      "palabras": 12,
+      "textos": [
+        "Web",
+        "App",
+        "Auto",
+        "IA",
+        "look:amarillo",
+        "¿Qué *elegimos*?"
+      ],
+      "dur_s": 4.51
+    },
+    {
+      "n": 3,
+      "tipo": "libre",
+      "look": "amarillo",
+      "camara": "giro-lento",
+      "voz": "Desarrollamos sin rodeos justo lo que tu empresa pide.",
+      "palabras": 9,
+      "textos": [
+        "icono",
+        "gira",
+        "engranaje",
+        "texto",
+        "l",
+        "Desarrollo *exacto*"
+      ],
+      "dur_s": 3.42
+    },
+    {
+      "n": 4,
+      "tipo": "contador",
+      "look": "oscuro",
+      "camara": "aleja",
+      "voz": "Tres fases directas para que tu operación crezca sin parches.",
+      "palabras": 10,
+      "textos": [
+        "Proceso *claro*",
+        "look:amarillo",
+        "barrido",
+        "fases",
+        "3"
+      ],
+      "dur_s": 3.61
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-12-0014-proceso-de-trabajo-jdt.hoja.jpg",
+  "transcripcion": "Del caos a un sistema que sí sirve, así trabajamos en Jota de T, en la primera reunión de finimos y vas por web, a o automatización. Desarrollamos sin rodeos justo lo que tu empresa pide, tres fases directas para que tu operación crezcas sin parches. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.89,
+  "audio": {
+    "duracion_s": 19.47,
+    "habla_s": 17.16,
+    "inicio_habla_s": 0.14,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "tono": {
+      "mediana_hz": 195,
+      "variacion_st": 3.03,
+      "rango_st": 7.87
+    },
+    "silencio_total": false,
+    "palabras_por_min": 164
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-12-0014-proceso-de-trabajo-jdt.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 19.47 s, 164 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 3.03 st, mediana 195 Hz.\n- Lo que se oye coincide 89% con el guion. Transcripcion: «Del caos a un sistema que sí sirve, así trabajamos en Jota de T, en la primera reunión de finimos y vas por web, a o automatización. Desarrollamos sin rodeos justo lo que tu empresa pide, tres fases directas para que tu operación crezcas sin parches. Hablemos de tu proyecto.»\n- Escenas: 1) dividida/oscuro/empuja 4.68 s — Caos *operativo*, Solución a *medida*, papeles, robot, ANTES, AHORA; 2) comparar/oscuro/latido 4.51 s — Web, App, Auto, IA, look:amarillo, ¿Qué *elegimos*?; 3) libre/amarillo/giro-lento 3.42 s — icono, gira, engranaje, texto, l, Desarrollo *exacto*; 4) contador/oscuro/aleja 3.61 s — Proceso *claro*, look:amarillo, barrido, fases, 3; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

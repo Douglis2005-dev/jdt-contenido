@@ -39,7 +39,8 @@ def arg(n, d=None):
 
 def tramos_de_voz(audio):
     ff = imageio_ffmpeg.get_ffmpeg_exe()
-    r = subprocess.run([ff, "-hide_banner", "-i", audio, "-af", "silencedetect=noise=-35dB:d=0.18", "-f", "null", "-"],
+    # Ajustamos el umbral y duración de silencio para capturar mejor las pausas naturales
+    r = subprocess.run([ff, "-hide_banner", "-i", audio, "-af", "silencedetect=noise=-38dB:d=0.12", "-f", "null", "-"],
                        capture_output=True, text=True, errors="replace").stderr
     m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", r)
     total = int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3])
@@ -59,6 +60,18 @@ def tramos_de_voz(audio):
 def letras(s):
     s = re.sub(r"\[[^\]]*\]", "", s)
     return max(1, len(re.sub(r"[^\wáéíóúñü]", "", s, flags=re.I)))
+
+
+ACENTOS_SUELTOS = str.maketrans("áéíóúÁÉÍÓÚ", "aeiouAEIOU")
+
+
+def limpiar_acentos_voz(texto):
+    # Normaliza la 'i' acentuada erronea u otros detalles segun pedido local
+    texto = texto.replace("í a ", "i a ").replace("í-a", "ia").replace("a pe í", "A P I").replace("A P Í", "A P I").replace("Á P Í", "A P I")
+    # Quita el acento solo a las vocales sueltas (como la 'í' de "í a"): Piper las leeria como
+    # letras y la voz suena mal. No toca palabras como "país" o "también".
+    return re.sub(r"(?<![\wáéíóúñüÁÉÍÓÚÑÜ])[áéíóúÁÉÍÓÚ](?![\wáéíóúñüÁÉÍÓÚÑÜ])",
+                  lambda m: m.group().translate(ACENTOS_SUELTOS), texto)
 
 
 def norm(w):

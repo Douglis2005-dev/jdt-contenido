@@ -1,0 +1,43 @@
+<!doctype html><html lang="es"><head><style>
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Montserrat,sans-serif;color:#fff}
+</style></head><body>
+<div id="root" data-composition-id="main">
+  <div data-escena="1"></div><div data-escena="2"></div><div data-escena="3"></div><div data-escena="4"></div>
+  <div data-escena="5"></div><div data-escena="6"></div><div data-escena="7"></div><div data-escena="8"></div><div data-escena="9"></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+const E = JDT.escenas;
+KIT.fondo(tl);
+// 1 · plano técnico + teclado
+KIT.titular(tl, 1, "Diseñamos *cada pixel*", E[0].inicio, { top: 240, tam: 110 });
+KIT.planos(tl, 1, E[0].inicio + .3, { texto: "Tu *app*", top: 560, estilo: "solido" });
+KIT.teclado(tl, 1, E[0].inicio + 2.2, "Pedido listo", { campo: 1180, top: 1380 });
+// 2 · despiece + bézier
+KIT.titular(tl, 2, "Por *dentro*", E[1].inicio, { top: 240, tam: 120 });
+KIT.despiece(tl, 2, E[1].inicio + .2, [["Base de datos", "datos"], ["Lógica", "engranaje"], ["Tu *app*", "telefono"]], { estilo: "solido" });
+// 3 · rejilla + selección
+KIT.seleccion(tl, 3, E[2].inicio, "Control *total*", { top: 260, tam: 120 });
+KIT.rejilla(tl, 3, E[2].inicio + .6, { top: 640 });
+// 4 · globo
+KIT.titular(tl, 4, "Clientes en *todo* el mundo", E[3].inicio, { top: 240, tam: 104 });
+KIT.globo(tl, 4, E[3].inicio + .2, { top: 600, dur: E[3].duracion });
+// 5 · mapa isométrico
+KIT.titular(tl, 5, "Rutas en *tiempo real*", E[4].inicio, { top: 240, tam: 110 });
+KIT.mapa(tl, 5, E[4].inicio + .2, { destino: "Tu *cliente*", detalle: "Llega en 8 min", estilo: "contorno" });
+// 6 · pines + segmentos
+KIT.titular(tl, 6, "Tus *sedes*, en un mapa", E[5].inicio, { top: 240, tam: 104 });
+KIT.pines(tl, 6, E[5].inicio + .2, [["Sede Norte", "4,9"], ["Sede Centro", "4,8"], ["Sede Sur", "5,0"]], { top: 480 });
+KIT.segmentos(tl, 6, E[5].inicio + 2.2, ["Pedido", "Preparando", "En camino", "Entregado"], { top: 1520, dur: 1.6, estilo: "oro" });
+// 7 · edificios + eta + descarga
+KIT.titular(tl, 7, "Ventas *arriba*", E[6].inicio, { top: 240, tam: 120 });
+KIT.edificios(tl, 7, E[6].inicio + .2, [12, 25, 41, 68, 95], { etiquetas: ["Ene", "Feb", "Mar", "Abr", "May"], sufijo: "%", top: 480 });
+KIT.eta(tl, 7, E[6].inicio + 1.6, { top: 1340, estilo: "solido", dur: 1.6 });
+// 8 · bézier
+KIT.titular(tl, 8, "Animaciones *fluidas*", E[7].inicio, { top: 240, tam: 110 });
+KIT.bezier(tl, 8, E[7].inicio + .2, { top: 620, etiqueta: "ease-out" });
+// 9 · descarga
+KIT.titular(tl, 9, "Tu app, *lista*", E[8].inicio, { top: 240, tam: 120 });
+KIT.descarga(tl, 9, E[8].inicio + .2, { top: 560 });
+window.__timelines["main"] = tl;
+</script></body></html>

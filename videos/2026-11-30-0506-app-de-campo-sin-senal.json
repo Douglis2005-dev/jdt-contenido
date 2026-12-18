@@ -1,0 +1,166 @@
+{
+ "salida": "videos/2026-11-30-0506-app-de-campo-sin-senal.mp4",
+ "formato": "Reel vertical ~22 s tipo útil: revista/zine con tres números gigantes (1, 2, 3) y anotaciones a mano; checklist guardable de lo que debe tener una app para equipos en campo.",
+ "concepto": "Lo que nadie te cuenta de las apps de campo: se caen justo donde se trabaja. Tres requisitos que se tachan como en una revista antes de pagar una app: funciona sin internet, sincroniza sola, la oficina lo ve en un solo lugar.",
+ "produccion": "Estilo principal editorial-zine: fondo claro gris azulado con tinta azul marino, números enormes 1-2-3, flechas, círculos y subrayados amarillos que se dibujan a mano; apoyo collage-recorte en la escena del servicio JDT (tiras de papel, cinta y nota adhesiva que se pegan con rebote en stop motion). Un solo destello en el giro del cierre.",
+ "fuente": "marca.md",
+ "url": "jdt:app-de-campo-sin-internet",
+ "titulo": "Tu equipo en campo necesita trabajar donde no hay señal",
+ "tema": "Plan B de JDT: apps móviles para equipos en campo, tipo útil, sin cifras",
+ "tendencias": {
+  "video": "editorial-zine",
+  "apoyo": "collage-recorte",
+  "gancho": "nadie-te-cuenta",
+  "ritmo": "mixto",
+  "banner": "amarillo-total",
+  "pulso": "2026-11-30: dos búsquedas devolvieron solo títulos (metricool.com/es/tendencias-instagram; marketing4ecommerce.net/que-funciona-en-instagram-en-2026; advids.co/blog/ui-animation-motion-design-trends). Señal débil: texto legible sin sonido, menos hashtags, proceso en acción. Aplicación: revista con números gigantes y anotaciones a mano para un checklist guardable.",
+  "fuentes": [
+   "https://metricool.com/es/tendencias-instagram/",
+   "https://advids.co/blog/ui-animation-motion-design-trends"
+  ]
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "texto": "Tu app se cae *sin señal*",
+   "voz": "Lo que nadie te cuenta de las apps de campo: se caen justo donde trabajas.",
+   "duracion": 4.816
+  },
+  {
+   "tipo": "titular",
+   "texto": "1. Funciona *sin internet*",
+   "voz": "Revisa tres cosas antes de pagar una. UNO: que funcione sin internet.",
+   "duracion": 4.621
+  },
+  {
+   "tipo": "titular",
+   "texto": "2. Sincroniza *sola*",
+   "voz": "DOS: que sincronice sola al volver la señal.",
+   "duracion": 3.096
+  },
+  {
+   "tipo": "titular",
+   "texto": "3. Todo en *un lugar*",
+   "voz": "TRES: que la oficina lo vea todo en un lugar.",
+   "duracion": 3.021
+  },
+  {
+   "tipo": "titular",
+   "texto": "JDT: apps móviles *a tu medida*",
+   "voz": "¿La quieres a tu medida? En JDT TECHNOLOGICS hacemos apps móviles. ¡Guárdalo!",
+   "duracion": 5.196
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Hablemos de tu proyecto.",
+   "subtexto": "@technologicsjdt",
+   "voz": "Hablemos de tu proyecto.",
+   "duracion": 3.4
+  }
+ ],
+ "audio": "videos/2026-11-30-0506-app-de-campo-sin-senal.mp3",
+ "sincronia": "exacta",
+ "voz_motor": "local",
+ "tiempos": {
+  "inicios": [
+   0.0,
+   5.01,
+   9.63,
+   12.72,
+   15.75,
+   20.94
+  ],
+  "retardo": 0.3,
+  "duracion": 24.0
+ },
+ "direccion": {
+  "hook": "Titular «Tu app se cae sin señal» legible desde el cuadro 0 sobre una revista cuadriculada, con un teléfono que se queda cargando",
+  "payoff": "Tres requisitos tachados como en una revista (sin internet, sincroniza sola, todo en un lugar) y JDT TECHNOLOGICS con apps móviles a medida, guárdalo y CTA",
+  "familias": [
+   "motion-graphics",
+   "vfx-tracking",
+   "mixed-media"
+  ],
+  "hipotesis": "Un checklist numerado 1-2-3 con anotaciones a mano y demostración visual de cada requisito (comprensible sin sonido) debería invitar a guardar y a ver hasta el final; contrastar con guardados y retencionMediaSeg cuando haya métricas maduras.",
+  "beats": [
+   {
+    "inicio": 0,
+    "fin": 1.8,
+    "funcion": "hook",
+    "familia": "motion-graphics",
+    "visual": "Titular «Tu app se cae sin señal» con subrayado amarillo y teléfono cargando"
+   },
+   {
+    "inicio": 1.8,
+    "fin": 3.4,
+    "funcion": "tension",
+    "familia": "vfx-tracking",
+    "visual": "Las barras de señal caen a cero y una X se dibuja sobre el teléfono: «Sin señal»"
+   },
+   {
+    "inicio": 3.4,
+    "fin": 5.01,
+    "funcion": "contexto",
+    "familia": "mixed-media",
+    "visual": "Óvalo y flecha dibujados a mano: «justo donde trabajas», «sin datos, no hay registro»"
+   },
+   {
+    "inicio": 5.01,
+    "fin": 7.0,
+    "funcion": "demostracion",
+    "familia": "motion-graphics",
+    "visual": "Número 1 gigante con círculo amarillo y título «Funciona sin internet»"
+   },
+   {
+    "inicio": 7.0,
+    "fin": 9.63,
+    "funcion": "recompensa",
+    "familia": "vfx-tracking",
+    "visual": "Teléfono con wifi tachado: el formulario se llena y marca «Guardado ✓»"
+   },
+   {
+    "inicio": 9.63,
+    "fin": 12.72,
+    "funcion": "demostracion",
+    "familia": "vfx-tracking",
+    "visual": "Número 2: el teléfono recupera señal, las barras se llenan y la nube se marca como sincronizada"
+   },
+   {
+    "inicio": 12.72,
+    "fin": 15.75,
+    "funcion": "giro",
+    "familia": "motion-graphics",
+    "visual": "Número 3: monitor de oficina donde aparecen tres visitas con check, una a una"
+   },
+   {
+    "inicio": 15.75,
+    "fin": 18.2,
+    "funcion": "contexto",
+    "familia": "mixed-media",
+    "visual": "Collage de tiras de papel y cinta en stop motion: «Apps móviles a tu medida»"
+   },
+   {
+    "inicio": 18.2,
+    "fin": 20.94,
+    "funcion": "payoff",
+    "familia": "mixed-media",
+    "visual": "Tira «Para tu equipo en campo», sello JDT TECHNOLOGICS y nota adhesiva «¡Guárdalo para tu equipo!» con marcador"
+   },
+   {
+    "inicio": 20.94,
+    "fin": 22.3,
+    "funcion": "cierre",
+    "familia": "motion-graphics",
+    "visual": "Destello único, logo JDT y «Hablemos de tu proyecto»"
+   },
+   {
+    "inicio": 22.3,
+    "fin": 24.0,
+    "funcion": "cierre",
+    "familia": "motion-graphics",
+    "visual": "Aparece @technologicsjdt y se sostiene el cierre limpio"
+   }
+  ]
+ },
+ "validacion": "corregido: gancho visible desde t=0, círculos y óvalo sin cruzar titulares, nota adhesiva sin tapar, flecha de sincronía visible (Opus, nota interna 7 antes de correcciones)"
+}

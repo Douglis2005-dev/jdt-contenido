@@ -1,0 +1,85 @@
+{
+  "concepto": "Sistemas aislados frente a integraciones a la medida",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "etiquetas": [
+        "Sin datos",
+        "Retraso",
+        "Error"
+      ],
+      "texto": "Sistemas *aislados*",
+      "tipo": "caos",
+      "transicion": "glitch",
+      "voz": "¿Cansado de perder dinero porque tus programas no se comunican entre sí?",
+      "duracion": 4.429
+    },
+    {
+      "etiquetas": [
+        "Doble captura manual",
+        "Integración por API"
+      ],
+      "iconos": [
+        "papeles",
+        "enlace"
+      ],
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "transicion": "desliza-arriba",
+      "voz": "Unir tu plataforma con otros sistemas elimina la captura manual de datos en tu negocio.",
+      "duracion": 5.139
+    },
+    {
+      "camara": "latido",
+      "etiqueta": "Todo sincronizado al *instante*",
+      "tipo": "contador",
+      "transicion": "zoom",
+      "unidad": "sistema",
+      "valor": "uno",
+      "voz": "Toda la información viaja segura y sin errores hacia tu pantalla principal.",
+      "duracion": 4.401
+    },
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "engranaje",
+          "tam": 32,
+          "x": 50,
+          "y": 45
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Automatiza tu *flujo*",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "look": "amarillo",
+      "tipo": "libre",
+      "transicion": "fundido",
+      "voz": "Desarrollamos la conexión exacta que pide tu empresa para escalar hoy.",
+      "duracion": 4.475
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "comparativa",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-12-1809-search-smuggling-ai-rigs-its-research-to-prove-i.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-12-1809-search-smuggling-ai-rigs-its-research-to-prove-i.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

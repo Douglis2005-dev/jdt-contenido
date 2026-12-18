@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "SEGURIDAD",
+  "icono": "candado",
+  "puntos": [
+    "Audita accesos",
+    "Cifra respaldos",
+    "restringe permisos"
+  ],
+  "subtitulo": "Protege tu información crítica hoy mismo",
+  "titulo": "¿Quién controla los *datos* de tu negocio?",
+  "salida": "banners/2026-12-11-0317-control-de-datos.png",
+  "estilo": "vidrio-liquido"
+}

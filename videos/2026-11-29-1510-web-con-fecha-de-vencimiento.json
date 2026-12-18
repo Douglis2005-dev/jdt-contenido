@@ -1,0 +1,171 @@
+{
+ "salida": "videos/2026-11-29-1510-web-con-fecha-de-vencimiento.mp4",
+ "formato": "Reel vertical ~24 s: '3 señales' sobre una ventana de navegador genérica donde se usa la interfaz: un cursor marca una lista de revisión y un sello de 'vence' cae como en un empaque de leche; la solución es una web nueva que se actualiza.",
+ "concepto": "Tu página web tiene fecha de vencimiento, como la leche: el software viejo sobre el que corre también caduca, y JDT la construye a tu medida y al día.",
+ "produccion": "Estilo principal interfaz-en-movimiento: ventana de navegador genérica sobre azul marino con cursor que marca tres casillas (señales) y zoom a un detalle por escena; apoyo datos-que-se-arman en una escena con un indicador/anillo genérico que pasa de 'vencido' a 'al día'. Un solo destello en el giro; amarillo pleno en el sello 'VENCE' del gancho.",
+ "fuente": "https://adamgreenough.net/blog/wordpress-php-versions/",
+ "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+ "titulo": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+ "tema": "Noticia usada solo como tema general (software de sitios web que se queda sin soporte), sin citar cifras. Servicio: desarrollo web.",
+ "tendencias": {
+  "video": "interfaz-en-movimiento",
+  "apoyo": "datos-que-se-arman",
+  "gancho": "tres-senales",
+  "ritmo": "rapido",
+  "banner": "neobrutal",
+  "pulso": "2026-11-29: dos búsquedas devolvieron solo títulos (metricool.com/es/tendencias-instagram; marketing4ecommerce.net/que-funciona-en-instagram-en-2026; advids.co/blog/ui-animation-motion-design-trends). Señal débil: UI en acción, texto legible sin sonido, menos hashtags. Aplicación: ventana de navegador con tres señales que se marcan una a una.",
+  "fuentes": [
+   "https://metricool.com/es/tendencias-instagram/",
+   "https://advids.co/blog/ui-animation-motion-design-trends"
+  ]
+ },
+ "escenas": [
+  {
+   "tipo": "palabras",
+   "frases": [
+    "¿Tu web",
+    "tiene fecha",
+    "de *vencimiento*?"
+   ],
+   "texto": "¿Tu web tiene fecha de *vencimiento*?",
+   "voz": "¿Tu web tiene fecha de vencimiento? Como la leche... ¡sí!",
+   "duracion": 3.644
+  },
+  {
+   "tipo": "titular",
+   "texto": "Señal 1 y 2: nadie sabe su *versión*",
+   "voz": "Señal uno: nadie sabe qué versión corre. Dos: sus piezas llevan meses sin actualizarse.",
+   "duracion": 6.441
+  },
+  {
+   "tipo": "titular",
+   "texto": "Señal 3: quien la hizo ya no *contesta*",
+   "voz": "Tres: quien la hizo ya no contesta. Y el software viejo es más fácil de atacar.",
+   "duracion": 5.55
+  },
+  {
+   "tipo": "titular",
+   "texto": "Tu web, *al día*",
+   "voz": "En JDT TECHNOLOGICS hacemos desarrollo web a tu medida: moderno, rápido y al día.",
+   "duracion": 5.865,
+   "subtexto": "● JDT TECHNOLOGICS · Desarrollo web a tu medida"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Hablemos de tu proyecto.",
+   "subtexto": "@technologicsjdt",
+   "voz": "Hablemos de tu proyecto.",
+   "duracion": 3.4
+  }
+ ],
+ "audio": "videos/2026-11-29-1510-web-con-fecha-de-vencimiento.mp3",
+ "sincronia": "exacta",
+ "voz_motor": "local",
+ "tiempos": {
+  "inicios": [
+   0.0,
+   3.83,
+   10.27,
+   15.82,
+   21.69
+  ],
+  "retardo": 0.3,
+  "duracion": 24.0
+ },
+ "direccion": {
+  "hook": "Chip «3 SEÑALES» y titular «¿Tu web tiene fecha de vencimiento?» desde t=0; ventana de navegador entra; a 1,0 s cae el sello «CONSUMIR ANTES DE / VENCE» con un cartón de leche dibujado.",
+  "payoff": "La ventana pasa de «VENCIDO» a «AL DÍA» con las tres filas marcadas; aparece JDT TECHNOLOGICS con «Desarrollo web a tu medida» y el cierre «Hablemos de tu proyecto.» con @technologicsjdt.",
+  "familias": [
+   "motion-graphics",
+   "mixed-media"
+  ],
+  "hipotesis": "Un gancho con objeto reconocible (ventana de navegador con sello) y el cursor marcando señales una a una deberían retener los primeros 2 s y sostener la lectura de la voz; el anillo que cambia de estado y el destello único en el giro deberían llevar al cierre. Se contrasta con retención y pasoInicioPct de metricas.json cuando haya datos maduros.",
+  "beats": [
+   {
+    "inicio": 0.0,
+    "fin": 1.0,
+    "funcion": "hook",
+    "familia": "motion-graphics",
+    "visual": "Titular grande con «vencimiento» en amarillo; la ventana de navegador entra desde abajo con fundido."
+   },
+   {
+    "inicio": 1.0,
+    "fin": 3.83,
+    "funcion": "tension",
+    "familia": "mixed-media",
+    "visual": "Cae el sello amarillo «CONSUMIR ANTES DE / VENCE» con un cartón de leche junto a la ventana (una sola vez)."
+   },
+   {
+    "inicio": 3.83,
+    "fin": 7.0,
+    "funcion": "demostracion",
+    "familia": "motion-graphics",
+    "visual": "Titular «Señales 1 y 2: versión y actualizaciones»; el cursor marca «¿Qué versión corre?» y «¿Cuándo se actualizó?» y se aparta de la casilla; zoom suave a 1,12."
+   },
+   {
+    "inicio": 7.0,
+    "fin": 10.2,
+    "funcion": "demostracion",
+    "familia": "motion-graphics",
+    "visual": "Pausa con zoom sostenido; el cursor se desplaza a la tercera fila sin tapar el texto."
+   },
+   {
+    "inicio": 10.2,
+    "fin": 11.9,
+    "funcion": "tension",
+    "familia": "motion-graphics",
+    "visual": "Titular «Señal 3: quien la hizo ya no contesta»; el cursor marca la tercera casilla y se aparta."
+   },
+   {
+    "inicio": 11.9,
+    "fin": 14.6,
+    "funcion": "respiro",
+    "familia": "motion-graphics",
+    "visual": "Aparece el subtítulo «Software viejo = más fácil de atacar» (13,5 s) con zoom sostenido sobre la fila marcada."
+   },
+   {
+    "inicio": 14.6,
+    "fin": 15.82,
+    "funcion": "contexto",
+    "familia": "motion-graphics",
+    "visual": "La ventana vuelve a escala 1,0 mientras se prepara el cambio de estado."
+   },
+   {
+    "inicio": 15.82,
+    "fin": 17.2,
+    "funcion": "giro",
+    "familia": "motion-graphics",
+    "visual": "Destello blanco único (0,2 s) y el panel pasa a «Estado de tu web»; el anillo arranca en VENCIDO y las filas se marcan una a una."
+   },
+   {
+    "inicio": 17.2,
+    "fin": 18.4,
+    "funcion": "recompensa",
+    "familia": "motion-graphics",
+    "visual": "El anillo se completa en amarillo y la etiqueta cambia a «AL DÍA»; zoom a 1,08 sobre el anillo."
+   },
+   {
+    "inicio": 18.4,
+    "fin": 20.4,
+    "funcion": "demostracion",
+    "familia": "motion-graphics",
+    "visual": "Titular «Tu web, al día»; desde 16,3 s se lee «● JDT TECHNOLOGICS» y «Desarrollo web a tu medida» (servicio en pantalla antes del cierre)."
+   },
+   {
+    "inicio": 20.4,
+    "fin": 21.69,
+    "funcion": "payoff",
+    "familia": "motion-graphics",
+    "visual": "Titular «Tu web, al día» con JDT TECHNOLOGICS y «Desarrollo web a tu medida» ya en pantalla; el anillo completo se mantiene."
+   },
+   {
+    "inicio": 21.69,
+    "fin": 24.0,
+    "funcion": "cierre",
+    "familia": "motion-graphics",
+    "visual": "Logo de JDT, nombre, «Hablemos de tu proyecto.» y la píldora @technologicsjdt; la ventana desaparece."
+   }
+  ]
+ },
+ "validacion": "corregido: sello adelantado a 1,0 s con cartón de leche, chip «3 SEÑALES», subtítulo de ataque, cursor fuera de las casillas, marca JDT a 16,3 s (Opus, nota interna 7,5 antes de correcciones)"
+}

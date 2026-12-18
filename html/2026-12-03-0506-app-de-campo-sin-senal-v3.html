@@ -1,0 +1,190 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="jdt.css"><script src="jdt.js"></script>
+<style>
+  .abs { position:absolute; }
+  #sub { position:absolute; left:40px; right:40px; top:1190px; height:380px; text-align:center; font-weight:900; letter-spacing:-0.03em; line-height:1.0; z-index:5; display:flex; align-items:center; justify-content:center; }
+  .col { position:absolute; top:250px; width:540px; height:840px; z-index:3; }
+  .chip { position:absolute; left:50%; top:0; transform:translateX(-50%); padding:12px 30px; border-radius:30px; font-family:"DejaVu Sans Mono",monospace; font-weight:700; font-size:30px; letter-spacing:.12em; white-space:nowrap; }
+  .phone { position:absolute; left:130px; top:490px; width:280px; height:340px; border-radius:40px; background:#0D1230; border:4px solid #2A3460; overflow:hidden; box-shadow:0 30px 70px rgba(0,0,0,.5); }
+  .phone .bars { position:absolute; right:20px; top:14px; width:46px; height:24px; }
+  .phone .bars i { position:absolute; bottom:0; width:8px; border-radius:2px; background:#FFFFFF; }
+  .pc { position:absolute; left:18px; width:244px; height:62px; border-radius:16px; background:#131A3A; border:2px solid #2A3460; }
+  .pc b { position:absolute; left:16px; top:10px; font-size:20px; font-weight:800; }
+  .pc s { position:absolute; left:16px; top:36px; font-size:13px; text-decoration:none; color:#94A3B8; font-family:"DejaVu Sans Mono",monospace; letter-spacing:.08em; }
+  .pc em { position:absolute; right:14px; top:14px; width:34px; height:34px; border-radius:50%; background:#FACC15; color:#0A0E27; font-style:normal; font-weight:900; text-align:center; line-height:34px; font-size:22px; }
+  .rc { position:absolute; left:50px; width:980px; height:190px; border-radius:36px; background:#131A3A; border:4px solid #2A3460; z-index:3; }
+  .rc .t { position:absolute; left:190px; top:34px; font-size:54px; font-weight:900; letter-spacing:-.02em; }
+  .rc .s { position:absolute; left:190px; top:110px; font-size:25px; }
+  .rc .ic { position:absolute; left:30px; top:28px; width:130px; height:130px; }
+  .rc .ok { position:absolute; right:34px; top:50px; width:84px; height:84px; border-radius:50%; background:#FACC15; color:#0A0E27; font-size:56px; font-weight:900; text-align:center; line-height:84px; opacity:0; }
+  svg { overflow:visible; }
+</style></head>
+<body>
+<div id="e0" class="capa" style="z-index:0"></div>
+
+<!-- columna OFICINA -->
+<div id="offi" class="col" style="left:0">
+  <div class="chip" style="background:#FACC15;color:#0A0E27">OFICINA</div>
+  <div id="ch1" class="abs" style="left:110px;top:70px;width:320px;height:440px"></div>
+  <div class="phone" id="ph1"><div class="bars"><i style="left:0;height:8px"></i><i style="left:13px;height:14px"></i><i style="left:26px;height:20px"></i><i style="left:39px;height:24px"></i></div>
+    <div class="abs titulo" style="left:18px;top:12px;font-size:20px">Visitas</div>
+    <div class="pc" style="top:60px"><b>Cliente A</b><s>ORDEN 0412</s><em>✓</em></div>
+    <div class="pc" style="top:134px"><b>Cliente B</b><s>ORDEN 0413</s><em>✓</em></div>
+    <div class="pc" style="top:208px"><b>Cliente C</b><s>ORDEN 0414</s><em>✓</em></div>
+    <div class="abs mono" style="left:0;right:0;top:288px;text-align:center;font-size:14px;color:#FACC15">TODO FUNCIONA</div>
+  </div>
+</div>
+<!-- columna SOTANO -->
+<div id="sot" class="col" style="left:540px;background:#0D1230;border-radius:0 0 0 0">
+  <div class="chip" style="background:#131A3A;color:#FFFFFF;border:3px solid #94A3B8">SÓTANO</div>
+  <div id="ch2" class="abs" style="left:110px;top:70px;width:320px;height:440px"></div>
+  <div class="phone" id="ph2"><div class="bars"><i style="left:0;height:8px;background:#2A3460"></i><i style="left:13px;height:14px;background:#2A3460"></i><i style="left:26px;height:20px;background:#2A3460"></i><i style="left:39px;height:24px;background:#2A3460"></i></div>
+    <div id="perr" class="abs" style="left:18px;top:56px;width:244px;height:220px;border-radius:24px;background:#FACC15;color:#0A0E27;text-align:center"><div class="titulo" style="font-size:30px;margin-top:34px">⚠ ERROR</div><div class="titulo" style="font-size:40px;margin-top:20px;line-height:1.1">SIN<br>SEÑAL</div></div>
+    <div id="perr2" class="abs mono" style="left:0;right:0;top:296px;text-align:center;font-size:14px">NO SE PUDO GUARDAR</div><div id="pok" class="abs" style="left:18px;top:56px;width:244px;height:220px;border-radius:24px;background:#131A3A;border:3px solid #FACC15;text-align:center;display:none"><div class="titulo clave" style="font-size:34px;margin-top:40px">✓ GUARDADO</div><div class="mono" style="font-size:13px;margin-top:22px;line-height:1.6;color:#FFFFFF">SE ENVÍA SOLO<br>AL VOLVER<br>LA SEÑAL</div></div>
+  </div>
+</div>
+<div id="div" class="abs" style="left:530px;top:230px;width:20px;height:880px;background:#FACC15;z-index:4;transform:skewX(-6deg);opacity:0"></div>
+
+<!-- tarjetas de exigencias -->
+<div id="rc0" class="rc" style="top:270px;opacity:0"><svg class="ic" viewBox="0 0 130 130"><rect x="35" y="10" width="60" height="110" rx="12" fill="none" stroke="#FFFFFF" stroke-width="7"/><line x1="15" y1="115" x2="115" y2="15" stroke="#FACC15" stroke-width="9" stroke-linecap="round"/></svg><div class="t">1 · SIN INTERNET</div><div class="s mono">GUARDA EN EL CELULAR</div><div class="ok">✓</div></div>
+<div id="rc1" class="rc" style="top:490px;opacity:0"><svg class="ic" viewBox="0 0 130 130"><g id="spin" style="transform-origin:65px 65px"><circle cx="65" cy="65" r="48" fill="none" stroke="#2A3460" stroke-width="12"/><path d="M65 17 A48 48 0 0 1 113 65" fill="none" stroke="#FACC15" stroke-width="12" stroke-linecap="round"/></g></svg><div class="t">2 · SINCRONIZA SOLA</div><div class="s mono">AL VOLVER LA SEÑAL</div><div class="ok">✓</div></div>
+<div id="rc2" class="rc" style="top:710px;opacity:0"><svg class="ic" viewBox="0 0 130 130"><rect x="10" y="20" width="110" height="72" rx="10" fill="none" stroke="#FFFFFF" stroke-width="7"/><rect x="50" y="100" width="30" height="8" fill="#FFFFFF"/><path d="M38 56 L58 74 L92 38" fill="none" stroke="#FACC15" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="t">3 · LA OFICINA LO VE</div><div class="s mono">TODO EN UN SOLO LUGAR</div><div class="ok">✓</div></div>
+<div id="ch3" class="abs" style="left:760px;top:930px;width:240px;height:330px;z-index:3;opacity:0"></div>
+
+<div id="sub"></div>
+
+<div id="plate" class="abs" style="left:0;right:0;top:560px;z-index:4;opacity:0;text-align:center">
+  <div id="pl1" class="titulo" style="font-size:112px">JDT<br>TECHNOLOGICS</div>
+  <div id="pl2" class="titulo clave" style="margin-top:50px;font-size:78px">Apps móviles<br>a tu medida</div>
+</div>
+<div id="guarda" class="abs" style="left:0;right:0;top:560px;z-index:5;opacity:0;text-align:center">
+  <div style="display:inline-block;width:150px;height:210px;background:#FACC15;clip-path:polygon(0 0,100% 0,100% 100%,50% 76%,0 100%);margin-bottom:30px"></div>
+  <div class="titulo" style="font-size:150px">¡<span class="clave">Guárdalo</span>!</div>
+  <div class="mono" style="margin-top:26px;font-size:34px">PARA TU PRÓXIMA COTIZACIÓN</div>
+</div>
+<div id="cierre" class="capa" style="z-index:6;opacity:0;background:#0A0E27">
+  <img id="logo" src="../recursos/logo.jpeg" style="position:absolute;left:340px;top:420px;width:400px;border-radius:84px">
+  <div id="c1" class="abs titulo" style="left:0;right:0;text-align:center;top:930px;font-size:112px">Hablemos<br>de tu <span class="oro">proyecto</span></div>
+  <div id="c2" class="abs" style="left:0;right:0;text-align:center;top:1330px"><span class="pildora">@technologicsjdt</span></div>
+</div>
+<div id="fl" class="capa" style="background:#fff;opacity:0;z-index:9"></div>
+
+<script>
+const {seg, E, clamp, lerp} = JDT; const $ = id => document.getElementById(id);
+window.DURACION = 22.4;
+const bg = JDT.lienzo(0);
+const FOND = (t) => {
+  bg.fillStyle = "#0A0E27"; bg.fillRect(0, 0, JDT.W, JDT.H);
+  [[.15, .2, 800, "42,52,96", .55], [.9, .6, 900, "250,204,21", .06], [.4, 1, 900, "42,52,96", .5]].forEach(([x, y, r, c, a], i) => {
+    const cx = JDT.W * x + Math.sin(t * .25 + i * 2) * 60, cy = JDT.H * y + Math.cos(t * .2 + i) * 70, g = bg.createRadialGradient(cx, cy, 0, cx, cy, r);
+    g.addColorStop(0, `rgba(${c},${a})`); g.addColorStop(1, `rgba(${c},0)`); bg.fillStyle = g; bg.fillRect(0, 0, JDT.W, JDT.H);
+  });
+  bg.fillStyle = "rgba(255,255,255,.05)";
+  for (let x = 30; x < JDT.W; x += 60) for (let y = 30; y < JDT.H; y += 60) bg.fillRect(x, y, 3, 3);
+};
+document.getElementById("e0").remove();
+
+/* ---- personaje: tecnico con casco amarillo ---- */
+function char(id) {
+  return `<svg id="${id}" viewBox="0 0 300 420" width="100%" height="100%">
+  <g id="${id}-brazos"><line x1="82" y1="262" x2="40" y2="340" stroke="#2A3460" stroke-width="30" stroke-linecap="round"/><line x1="218" y1="262" x2="262" y2="340" stroke="#2A3460" stroke-width="30" stroke-linecap="round"/></g>
+  <rect x="78" y="226" width="144" height="170" rx="44" fill="#2A3460"/>
+  <rect x="78" y="300" width="144" height="16" fill="#FACC15"/><rect x="78" y="330" width="144" height="10" fill="#FACC15"/>
+  <circle cx="150" cy="150" r="72" fill="#CBD5E1"/>
+  <path d="M76 142 A74 74 0 0 1 224 142 Z" fill="#FACC15"/><rect x="62" y="138" width="176" height="18" rx="9" fill="#EAB308"/><rect x="136" y="72" width="28" height="64" rx="10" fill="#EAB308"/>
+  <g id="${id}-orgullo"><path d="M104 172 Q116 158 128 172" fill="none" stroke="#0A0E27" stroke-width="7" stroke-linecap="round"/><path d="M172 172 Q184 158 196 172" fill="none" stroke="#0A0E27" stroke-width="7" stroke-linecap="round"/><path d="M112 198 Q150 236 188 198 Z" fill="#0A0E27"/><rect x="128" y="198" width="44" height="9" fill="#FFFFFF"/></g>
+  <g id="${id}-susto" style="display:none"><circle cx="118" cy="170" r="19" fill="#FFFFFF"/><circle cx="182" cy="170" r="19" fill="#FFFFFF"/><circle cx="118" cy="174" r="7" fill="#0A0E27"/><circle cx="182" cy="174" r="7" fill="#0A0E27"/><ellipse cx="150" cy="214" rx="16" ry="22" fill="#0A0E27"/><path d="M206 120 Q218 142 206 152 Q194 142 206 120 Z" fill="#94A3B8"/><line x1="98" y1="146" x2="136" y2="154" stroke="#0A0E27" stroke-width="6" stroke-linecap="round"/><line x1="202" y1="146" x2="164" y2="154" stroke="#0A0E27" stroke-width="6" stroke-linecap="round"/></g>
+  <g id="${id}-alivio" style="display:none"><path d="M104 172 Q116 158 128 172" fill="none" stroke="#0A0E27" stroke-width="7" stroke-linecap="round"/><path d="M172 172 Q184 158 196 172" fill="none" stroke="#0A0E27" stroke-width="7" stroke-linecap="round"/><path d="M118 200 Q150 222 182 200" fill="none" stroke="#0A0E27" stroke-width="8" stroke-linecap="round"/></g>
+  </svg>`;
+}
+["ch1", "ch2", "ch3"].forEach(id => $(id).innerHTML = char(id + "s"));
+const moods = {};
+function mood(id, m) { if (moods[id] === m) return; moods[id] = m; ["orgullo", "susto", "alivio"].forEach(k => $(id + "-" + k).style.display = k === m ? "block" : "none"); }
+
+/* ---- subtitulos cineticos ---- */
+const CH = [
+  [0, 2.1, "MI APP FUNCIONA<br>*PERFECTO*", 112], [2.1, 3.95, "…EN LA<br>*OFICINA*", 150],
+  [3.95, 6.34, "SÓTANO:<br>*CERO SEÑAL*", 130],
+  [6.34, 8.3, "EXIGE<br>*3 COSAS*", 150], [8.3, 10.4, "*1* GUARDA SIN<br>INTERNET", 110], [10.4, 12.2, "*2* SINCRONIZA<br>SOLA", 112], [12.2, 14.2, "*3* LA OFICINA<br>LO VE", 112],
+  [14.2, 16.4, "UNA APP<br>*A TU MEDIDA*", 118]
+];
+const html = s => s.replace(/\*([^*]+)\*/g, '<span class="clave">$1</span>');
+let chAct = -1;
+function subs(t) {
+  const i = CH.findIndex(([a, b]) => t >= a && t < b), el = $("sub");
+  if (i < 0) { el.style.opacity = 0; chAct = -1; return; }
+  const [a, b, tx, fs] = CH[i];
+  if (i !== chAct) { el.innerHTML = "<div>" + html(tx) + "</div>"; el.style.fontSize = fs + "px"; chAct = i; }
+  const k = i === 0 ? 1 : seg(t, a, a + .28, "outBack"), sal = 1 - seg(t, b - .1, b, "lineal");
+  el.style.opacity = clamp(k * 1.6) * sal; el.style.transform = `translateY(${lerp(50, 0, k)}px) scale(${lerp(.82, 1, k)})`;
+}
+const dentro = (t, a, b) => t >= a && t < b;
+
+window.render = (t) => {
+  FOND(t); subs(t);
+  const bob = Math.sin(t * 5) * 6;
+  /* ---- S1: oficina, personaje orgulloso ---- */
+  const w2 = t >= 14.2 && t < 16.45;
+  const sale = w2 ? 0 : seg(t, 5.9, 6.34, "inOutCubic");
+  const colVis = t < 6.4 || w2;
+  $("offi").style.display = colVis ? "block" : "none"; $("sot").style.display = colVis ? "block" : "none";
+  const k2 = w2 ? 1 : seg(t, 3.95, 4.5, "inOutCubic");
+  const s1 = lerp(1.12 + Math.min(t, 3.95) * .012, 1, k2);
+  $("offi").style.transform = `translateX(${lerp(270, 0, k2)}px) scale(${s1})`;
+  const op2 = w2 ? seg(t, 14.2, 14.45, "lineal") * (1 - seg(t, 16.2, 16.45, "lineal")) : 1 - sale;
+  $("offi").style.opacity = op2; $("sot").style.opacity = op2;
+  mood("ch1s", "orgullo");
+  document.querySelectorAll("#ph1 .pc em").forEach((e, i) => { const q = seg(t, .25 + i * .55, .55 + i * .55, "outBack"); e.style.transform = `scale(${q})`; });
+  $("ch1").style.transform = `translateY(${bob}px) rotate(${Math.sin(t * 2.5) * 2}deg)`;
+  /* ---- S2: sotano entra, personaje con susto, UN glitch ---- */
+  const ks = w2 ? 1 : seg(t, 3.95, 4.55, "outExpo");
+  $("sot").style.transform = `translateX(${lerp(600, 0, ks)}px)`;
+  $("sot").style.display = colVis && (t >= 3.95) ? "block" : "none";
+  const alivio2 = t >= 14.2;
+  $("perr").style.display = alivio2 ? "none" : "block"; $("perr2").style.display = alivio2 ? "none" : "block"; $("pok").style.display = alivio2 ? "block" : "none";
+  mood("ch2s", alivio2 ? "alivio" : "susto");
+  $("ch2").style.transform = `translateX(${t > 4.5 && !alivio2 ? Math.sin(t * 38) * 5 : 0}px) translateY(${bob * .4}px)`;
+  $("ph2").style.transform = "none";
+  if (dentro(t, 4.1, 4.5)) JDT.glitch($("sot"), 1 - (t - 4.1) / .4, Math.floor(t * 30)); else { $("sot").style.clipPath = ""; $("sot").style.filter = "none"; }
+  $("div").style.opacity = dentro(t, 3.95, 6.0) ? seg(t, 3.95, 4.3, "lineal") * (1 - seg(t, 5.8, 6.0, "lineal")) : (w2 ? seg(t, 14.2, 14.5, "lineal") * (1 - seg(t, 16.2, 16.45, "lineal")) : 0);
+  $("div").style.transform = `skewX(-6deg) translateX(${w2 ? 0 : lerp(560, 0, ks)}px)`;
+
+  /* ---- S3: tres exigencias ---- */
+  const act = [dentro(t, 8.3, 10.4), dentro(t, 10.4, 12.2), dentro(t, 12.2, 14.2)];
+  const hecho = [t >= 10.4, t >= 12.2, t >= 14.2];
+  const salida4 = seg(t, 14.0, 14.2, "lineal");
+  [0, 1, 2].forEach(i => {
+    const e = $("rc" + i), a = 6.34 + i * .18, k = seg(t, a, a + .45, "outBack");
+    e.style.opacity = t < a ? 0 : clamp(k * 2) * (1 - salida4);
+    e.style.transform = `translateX(${lerp(-300, 0, k)}px)`;
+    const on = act[i], dn = hecho[i];
+    e.style.background = on ? "#FACC15" : "#131A3A"; e.style.borderColor = on || dn ? "#FACC15" : "#2A3460";
+    e.querySelector(".t").style.color = on ? "#0A0E27" : "#FFFFFF"; e.querySelector(".s").style.color = on ? "#0A0E27" : "#94A3B8";
+    const ok = e.querySelector(".ok"); ok.style.opacity = on || dn ? seg(t, [8.3, 10.4, 12.2][i] + .5, [8.3, 10.4, 12.2][i] + .8, "outBack") : 0;
+    ok.style.background = on ? "#0A0E27" : "#FACC15"; ok.style.color = on ? "#FACC15" : "#0A0E27";
+    e.style.display = t >= a && t < 14.2 ? "block" : "none";
+  });
+  $("spin").style.transform = `rotate(${t * 300}deg)`;
+  /* personaje chico reacciona */
+  const mv = dentro(t, 6.4, 14.2) || dentro(t, 16.4, 18.2);
+  const enP = t >= 16.4;
+  $("ch3").style.display = mv ? "block" : "none"; $("ch3").style.opacity = enP ? seg(t, 16.5, 16.9, "lineal") * (1 - seg(t, 18.0, 18.2, "lineal")) : seg(t, 6.4, 6.8, "lineal") * (1 - salida4);
+  $("ch3").style.left = enP ? "420px" : "760px"; $("ch3").style.top = enP ? "1130px" : "930px";
+  mood("ch3s", t < 8.3 ? "susto" : "alivio");
+  $("ch3").style.transform = `translateY(${bob}px) rotate(${t > 8.3 ? Math.sin(t * 6) * 4 : 0}deg)`;
+
+  /* ---- S4: placa JDT ---- */
+  const placa = seg(t, 16.4, 16.85, "outExpo") * (1 - seg(t, 18.0, 18.2, "lineal"));
+  $("plate").style.opacity = placa;
+  if (t >= 16.4 && t < 18.2) { $("pl1").style.transform = `translateY(${lerp(60, 0, seg(t, 16.4, 17.0))}px)`; JDT.revelar($("pl1"), seg(t, 16.4, 17.0, "outExpo")); $("pl2").style.opacity = seg(t, 17.0, 17.4, "lineal"); }
+  const gu = seg(t, 18.2, 18.55, "outBack") * (1 - seg(t, 19.0, 19.16, "lineal"));
+  $("guarda").style.opacity = clamp(gu * 2); $("guarda").style.transform = `scale(${lerp(.8, 1, clamp(gu))})`;
+  /* ---- S5: cierre ---- */
+  const c0 = 19.16, ck = seg(t, c0, c0 + .9, "outQuart");
+  $("cierre").style.opacity = ck;
+  $("logo").style.filter = `blur(${lerp(14, 0, ck)}px)`; $("logo").style.transform = `scale(${lerp(.9, 1, ck)})`;
+  $("c1").style.opacity = seg(t, c0 + .5, c0 + 1.1, "lineal"); $("c1").style.transform = `translateY(${lerp(40, 0, seg(t, c0 + .5, c0 + 1.2))}px)`;
+  $("c2").style.opacity = seg(t, c0 + 1.0, c0 + 1.5, "lineal");
+  JDT.flash($("fl"), t > 16.4 && t < 16.65 ? .7 * (1 - (t - 16.4) / .25) : 0);
+};
+</script></body></html>

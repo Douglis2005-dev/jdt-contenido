@@ -1,0 +1,85 @@
+{
+  "concepto": "Pagas una licencia completa para usar solo tres funciones",
+  "escenas": [
+    {
+      "camara": "empuja",
+      "lineas": [
+        "> licencia premium",
+        "> funciones muertas",
+        "pago total aprobado"
+      ],
+      "tipo": "terminal",
+      "titulo": "factura mensual",
+      "transicion": "zoom",
+      "voz": "¿Pagas una licencia completa para usar solo tres funciones?",
+      "duracion": 4.106
+    },
+    {
+      "camara": "paneo",
+      "etiquetas": [
+        "1. Pagar por todo",
+        "2. funciones ocultas",
+        "3. costo elevado"
+      ],
+      "texto": "Módulos que *nadie* usa",
+      "tipo": "pasos",
+      "transicion": "desliza-izq",
+      "voz": "Revisas tu factura y notas que la mayor parte del sistema se queda sin usar.",
+      "duracion": 4.8
+    },
+    {
+      "camara": "aleja",
+      "etiquetas": [
+        "hojas sueltas",
+        "calculadora vieja",
+        "tiempo perdido"
+      ],
+      "texto": "Tu equipo *sufre* hoy",
+      "tipo": "flujo",
+      "transicion": "barrido",
+      "voz": "Mientras tanto tu equipo trabaja con métodos lentos que frenan tu negocio.",
+      "duracion": 4.41
+    },
+    {
+      "camara": "latido",
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "cohete",
+          "tam": 32,
+          "x": 50,
+          "y": 45
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Pagas solo lo justo",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "look": "amarillo",
+      "texto": "Un *sistema* a medida",
+      "tipo": "libre",
+      "transicion": "fundido",
+      "voz": "Con un desarrollo a la medida pagas solo lo que tu negocio necesita.",
+      "duracion": 4.039
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-13-0012-pagar-licencias-no-usar.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-13-0012-pagar-licencias-no-usar.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

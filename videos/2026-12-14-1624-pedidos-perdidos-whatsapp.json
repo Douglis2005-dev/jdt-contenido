@@ -1,0 +1,62 @@
+{
+  "concepto": "Pedidos perdidos en WhatsApp se centralizan en una app",
+  "escenas": [
+    {
+      "frases": [
+        "Pedidos perdidos",
+        "Sin historial",
+        "*Alertas*"
+      ],
+      "tipo": "palabras",
+      "voz": "¿Pierdes pedidos por mensajes y no los encuentras en tu sistema.",
+      "duracion": 4.083
+    },
+    {
+      "iconos": [
+        "chat",
+        "robot"
+      ],
+      "texto": "Los chats se vuelven confusión y el cliente se queja del servicio.",
+      "tipo": "chat",
+      "voz": "Los chats se vuelven confusión y el cliente se queja del servicio.",
+      "transicion": "barrido",
+      "duracion": 4.113
+    },
+    {
+      "etiqueta": "Sin que *nadie* se desvele",
+      "tipo": "contador",
+      "unidad": "alertas",
+      "valor": "24/7",
+      "voz": "Cada error consume tiempo y reduce los ingresos del negocio.",
+      "duracion": 4.145
+    },
+    {
+      "lineas": [
+        "> abrir app",
+        "pedido registrado"
+      ],
+      "look": "amarillo",
+      "tipo": "terminal",
+      "titulo": "app@jdttech",
+      "voz": "Con nuestra aplicación móvil cada pedido queda registrado en pantalla.",
+      "duracion": 4.652
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "type": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "transicion": "desliza-izq",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "problema-solucion",
+  "produccion": "look azul y zoom",
+  "salida": "videos/2026-12-14-1624-pedidos-perdidos-whatsapp.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-14-1624-pedidos-perdidos-whatsapp.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

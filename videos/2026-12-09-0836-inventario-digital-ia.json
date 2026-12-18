@@ -1,0 +1,109 @@
+{
+  "concepto": "Inventario digital para pymes",
+  "escenas": [
+    {
+      "frases": [
+        "¿Perdiendo *dinero*?",
+        "Basta de *papel*.",
+        "*Control* real."
+      ],
+      "tipo": "palabras",
+      "transicion": "desliza-izq",
+      "voz": "¿Papel te hace perder dinero? Deja de adivinar.",
+      "look": "amarillo",
+      "duracion": 3.389
+    },
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "mueve": "flota",
+          "nombre": "caja",
+          "tam": 32,
+          "x": 50,
+          "y": 45
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Stock al *día*",
+          "x": 50,
+          "y": 75
+        }
+      ],
+      "texto": "Stock al día",
+      "tipo": "libre",
+      "transicion": "zoom",
+      "voz": "Con nuestra app a medida, tienes control total.",
+      "duracion": 3.307
+    },
+    {
+      "etiquetas": [
+        "Caos en papel",
+        "Digital *rápido*"
+      ],
+      "iconos": [
+        "papeles",
+        "telefono"
+      ],
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "transicion": "barrido",
+      "voz": "Cambia el cuaderno por un sistema digital.",
+      "duracion": 2.574
+    },
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "mueve": "balancea",
+          "nombre": "ciclo",
+          "tam": 28,
+          "x": 35,
+          "y": 45
+        },
+        {
+          "color": "blanco",
+          "el": "icono",
+          "mueve": "late",
+          "nombre": "check",
+          "tam": 28,
+          "x": 65,
+          "y": 55
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Inventario *exacto*",
+          "x": 50,
+          "y": 75
+        }
+      ],
+      "texto": "Cero mermas",
+      "tipo": "libre",
+      "transicion": "fundido",
+      "voz": "Tus niveles exactos y cero mermas hoy.",
+      "duracion": 3.037
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Tu negocio gana precisión. Hablemos de tu proyecto.",
+      "duracion": 3.777
+    }
+  ],
+  "formato": "comparativa",
+  "produccion": "look:amarillo",
+  "salida": "videos/2026-12-09-0836-inventario-digital-ia.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-09-0836-inventario-digital-ia.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

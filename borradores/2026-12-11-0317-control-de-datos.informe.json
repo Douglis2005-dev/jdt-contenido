@@ -1,0 +1,106 @@
+{
+  "base": "2026-12-11-0317-control-de-datos",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "marquesina",
+      "look": "oscuro",
+      "camara": "acerca",
+      "voz": "¿Tus datos en software ajeno? ¡Un riesgo total para tu negocio!",
+      "palabras": 11,
+      "textos": [
+        "SIN CONTROL",
+        "DATOS AJENOS",
+        "desliza-izq"
+      ],
+      "dur_s": 4.35
+    },
+    {
+      "n": 2,
+      "tipo": "pasos",
+      "look": "oscuro",
+      "camara": "empuja",
+      "voz": "Suben tarifas o cierran sin avisar, dejando tu operación en el aire.",
+      "palabras": 12,
+      "textos": [
+        "1. Suben tarifas",
+        "2. Cierran sin aviso",
+        "3. Cero respaldo",
+        "Riesgos SaaS",
+        "zoom"
+      ],
+      "dur_s": 4.55
+    },
+    {
+      "n": 3,
+      "tipo": "terminal",
+      "look": "amarillo",
+      "camara": "paneo",
+      "voz": "Pierdes años de información clave de un día para otro.",
+      "palabras": 10,
+      "textos": [
+        "> bloquear acceso",
+        "datos retenidos",
+        "tu_info@servidor",
+        "glitch"
+      ],
+      "dur_s": 3.63
+    },
+    {
+      "n": 4,
+      "tipo": "libre",
+      "look": "oscuro",
+      "camara": "aleja",
+      "voz": "Con software a medida, el control absoluto es tuyo.",
+      "palabras": 9,
+      "textos": [
+        "icono",
+        "candado",
+        "texto",
+        "l",
+        "Software a medida",
+        "Dueño de *tus datos*"
+      ],
+      "dur_s": 3.7
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Protege tu empresa. Hablemos de tu proyecto en @technologicsjdt.",
+      "palabras": 9,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 5.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-11-0317-control-de-datos.hoja.jpg",
+  "transcripcion": "Tus datos en software ageno, un ríbesco total para tu negocio. Su ventarifas o sieran sin avisar, dejando tu operación en el aire, pierdes años de información clave de un dilapará otro, con software a medida. El control absoluto es tuyo. Protege tu empresa, hablemos de tu proyecto de narrovatecológicos JT.",
+  "coincide_con_guion": 0.82,
+  "audio": {
+    "duracion_s": 21.48,
+    "habla_s": 20.68,
+    "inicio_habla_s": 0.12,
+    "pausas": 2,
+    "pausa_mas_larga_s": 0.46,
+    "tono": {
+      "mediana_hz": 188,
+      "variacion_st": 3.33,
+      "rango_st": 9.0
+    },
+    "silencio_total": false,
+    "palabras_por_min": 148
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-11-0317-control-de-datos.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 21.48 s, 148 palabras/min, 2 pausas (la mayor 0.46 s), tono variacion 3.33 st, mediana 188 Hz.\n- Lo que se oye coincide 82% con el guion. Transcripcion: «Tus datos en software ageno, un ríbesco total para tu negocio. Su ventarifas o sieran sin avisar, dejando tu operación en el aire, pierdes años de información clave de un dilapará otro, con software a medida. El control absoluto es tuyo. Protege tu empresa, hablemos de tu proyecto de narrovatecológi»\n- Escenas: 1) marquesina/oscuro/acerca 4.35 s — SIN CONTROL, DATOS AJENOS, desliza-izq; 2) pasos/oscuro/empuja 4.55 s — 1. Suben tarifas, 2. Cierran sin aviso, 3. Cero respaldo, Riesgos SaaS; 3) terminal/amarillo/paneo 3.63 s — > bloquear acceso, datos retenidos, tu_info@servidor, glitch; 4) libre/oscuro/aleja 3.7 s — icono, candado, texto, l, Software a medida, Dueño de *tus datos*; 5) cierre/oscuro 5.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

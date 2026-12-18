@@ -1,0 +1,209 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="jdt.css"><script src="jdt.js"></script>
+<style>
+.abs{position:absolute}
+.centrado{position:absolute;left:0;right:0;text-align:center;padding:0 60px;box-sizing:border-box}
+.fa{background:#FACC15}
+.fila{position:absolute;left:90px;width:900px;height:290px;padding:0;box-sizing:border-box}
+.fila .et{position:absolute;left:44px;top:34px;font-family:"DejaVu Sans Mono",monospace;letter-spacing:.14em;font-size:30px;color:#94A3B8;font-weight:700}
+.fila .bar{position:absolute;left:44px;height:46px;border-radius:23px}
+.fila .ico{position:absolute;right:46px;top:86px;width:120px;height:120px}
+.neq{position:absolute;left:470px;width:140px;height:84px;border-radius:42px;background:#FACC15;color:#0A0E27;font-weight:900;font-size:64px;line-height:80px;text-align:center;box-shadow:0 14px 30px rgba(0,0,0,.4);opacity:0;z-index:3}
+.hoja{position:absolute;width:420px;height:520px;padding:36px;box-sizing:border-box}
+.ln{height:22px;border-radius:11px;background:rgba(148,163,184,.45);margin-bottom:26px}
+.chip{position:absolute;padding:16px 34px;border-radius:999px;font-weight:800;font-size:38px;white-space:nowrap}
+.cg{background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.35);color:#fff;backdrop-filter:blur(14px)}
+.cy{background:#FACC15;color:#0A0E27}
+.col{position:absolute;bottom:90px;width:96px;border-radius:20px 20px 8px 8px;background:#FACC15;transform-origin:50% 100%}
+.tag{position:absolute;padding:14px 32px;border-radius:999px;background:#FFFFFF;color:#0A0E27;font-weight:900;font-size:46px;white-space:nowrap}
+.nodo{position:absolute;width:250px;height:100px;margin-left:-125px;margin-top:-50px;border-radius:50px;background:#0A0E27;color:#fff;font-weight:800;font-size:38px;line-height:100px;text-align:center;box-shadow:0 12px 0 rgba(10,14,39,.25)}
+</style></head><body>
+<div id="bgw" class="capa"></div>
+
+<!-- E1 · gancho: un informe, tres cifras -->
+<div id="e1" class="capa">
+  <div id="q1" class="centrado titulo" style="top:190px;font-size:112px;line-height:1.05;color:#fff">Un informe.<br><span class="clave">Tres cifras.</span></div>
+  <div id="f1" class="vidrio fila" style="top:560px"><div class="et">EXCEL DE ANA</div><div class="bar" style="top:130px;width:520px;background:#FACC15"></div><div class="bar" style="top:200px;width:300px;background:rgba(255,255,255,.55)"></div><svg class="ico" viewBox="0 0 100 100"><rect x="14" y="10" width="72" height="80" rx="10" fill="none" stroke="#fff" stroke-width="6"/><path d="M30,34 H70 M30,50 H70 M30,66 H56" stroke="#FACC15" stroke-width="7" stroke-linecap="round"/></svg></div>
+  <div id="f2" class="vidrio fila" style="top:900px"><div class="et">CORREO DE LUIS</div><div class="bar" style="top:130px;width:380px;background:#FACC15"></div><div class="bar" style="top:200px;width:470px;background:rgba(255,255,255,.55)"></div><svg class="ico" viewBox="0 0 100 100"><rect x="10" y="22" width="80" height="56" rx="10" fill="none" stroke="#fff" stroke-width="6"/><path d="M14,28 L50,56 L86,28" fill="none" stroke="#FACC15" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div id="f3" class="vidrio fila" style="top:1240px"><div class="et">EL SISTEMA</div><div class="bar" style="top:130px;width:610px;background:#FACC15"></div><div class="bar" style="top:200px;width:210px;background:rgba(255,255,255,.55)"></div><svg class="ico" viewBox="0 0 100 100"><ellipse cx="50" cy="24" rx="34" ry="13" fill="none" stroke="#fff" stroke-width="6"/><path d="M16,24 V74 C16,84 84,84 84,74 V24 M16,49 C16,59 84,59 84,49" fill="none" stroke="#FACC15" stroke-width="6"/></svg></div>
+  <div id="n1" class="neq" style="top:818px">≠</div><div id="n2" class="neq" style="top:1158px">≠</div>
+</div>
+
+<!-- E2 · copiar y pegar, ¿a cuál le creemos? -->
+<div id="e2" class="capa">
+  <div id="h2a" class="centrado titulo" style="top:190px;font-size:112px;line-height:1.05;color:#fff">Copiar y<br><span class="clave">pegar.</span></div>
+  <div id="h2b" class="centrado titulo" style="top:190px;font-size:112px;line-height:1.05;color:#fff;opacity:0">¿A cuál<br><span class="clave">le creemos?</span></div>
+  <div id="sc" class="abs" style="left:0;top:0;width:1080px;height:1920px">
+    <div id="hA" class="vidrio hoja" style="left:70px;top:600px"><div class="ln" style="width:70%"></div><div class="ln" style="width:92%"></div><div class="ln" style="width:55%"></div><div class="ln" style="width:80%"></div><div id="cA" class="abs" style="left:36px;top:250px;width:340px;height:70px;border-radius:20px;background:#FACC15"></div></div>
+    <div id="hB" class="vidrio hoja" style="left:590px;top:900px"><div class="ln" style="width:85%"></div><div class="ln" style="width:60%"></div><div class="ln" style="width:75%"></div><div id="cB" class="abs" style="left:36px;top:250px;width:340px;height:70px;border-radius:20px;background:#FACC15;opacity:0"></div></div>
+    <div id="vol" class="abs" style="left:0;top:0;width:340px;height:70px;border-radius:20px;background:#FACC15;opacity:0;z-index:4"></div>
+    <div id="cc" class="chip cg" style="left:120px;top:1300px">Ctrl + C</div>
+    <div id="cv" class="chip cg" style="left:660px;top:1300px">Ctrl + V</div>
+    <svg id="cur" class="abs" style="left:0;top:0;z-index:5" width="110" height="110" viewBox="0 0 100 100"><path d="M20,10 L20,78 L38,62 L50,90 L62,84 L50,58 L76,58 Z" fill="#fff" stroke="#0A0E27" stroke-width="5" stroke-linejoin="round"/></svg>
+  </div>
+  <div id="ger" class="abs" style="left:290px;top:640px;width:500px;height:500px;opacity:0"></div>
+  <div id="q0" class="abs" style="left:0;top:0;width:1080px;height:1920px;opacity:0"></div>
+  <div id="rel2" class="abs" style="left:800px;top:1440px;width:140px;height:140px;opacity:0"></div>
+</div>
+
+<!-- E3 · giro: se arma solo -->
+<div id="e3" class="capa">
+  <div id="h3" class="centrado titulo" style="top:190px;font-size:128px;line-height:1.05;color:#fff;opacity:0">Se arma <span class="clave">solo</span></div>
+  <div id="p3" class="vidrio oro" style="left:90px;top:560px;width:900px;height:760px;opacity:0">
+    <div class="abs mono" style="left:50px;top:40px;color:#FFFFFF;opacity:.8;font-size:30px">INFORME · HOY</div>
+    <div id="cols"></div>
+    <div id="ok3" class="abs" style="left:700px;top:30px;width:150px;height:150px;opacity:0"></div>
+  </div>
+  <div id="ch1" class="chip cg" style="left:90px;top:1460px;opacity:0">Excel</div>
+  <div id="ch2" class="chip cg" style="left:400px;top:1460px;opacity:0">Correo</div>
+  <div id="ch3" class="chip cg" style="left:740px;top:1460px;opacity:0">Sistema</div>
+  <div id="t1" class="tag" style="left:130px;top:1400px;opacity:0">Mismos datos</div>
+  <div id="t2" class="tag" style="left:560px;top:1520px;opacity:0">Misma hora</div>
+</div>
+
+<!-- E4 · JDT: reportes automáticos -->
+<div id="e4" class="capa fa">
+  <img id="lg4" src="../recursos/logo.jpeg" style="position:absolute;left:465px;top:170px;width:150px;height:150px;border-radius:32px">
+  <div id="jn" class="centrado" style="top:336px;font-weight:800;font-size:34px;letter-spacing:.12em;color:#0A0E27">JDT TECHNOLOGICS</div>
+  <div id="t4" class="centrado titulo" style="top:420px;font-size:112px;line-height:1.1;color:#0A0E27">Reportes<br><span style="background:#0A0E27;color:#FACC15;padding:0 34px 8px;border-radius:70px;display:inline-block;margin-top:8px">automáticos</span></div>
+  <svg id="rg" class="abs" style="left:0;top:820px" width="1080" height="900" viewBox="0 0 1080 900"></svg>
+  <div id="nd" class="abs" style="left:0;top:820px;width:1080px;height:900px"></div>
+  <div id="cp" class="abs" style="left:0;right:0;top:1730px;text-align:center;opacity:0"><span style="display:inline-block;position:relative;font-weight:900;font-size:44px;color:#0A0E27;padding:6px 26px;border-radius:999px;border:5px solid #0A0E27">Ctrl+C &nbsp; Ctrl+V<span id="tach" class="abs" style="left:-8px;top:50%;height:8px;width:0;background:#0A0E27;border-radius:4px;transform:rotate(-4deg)"></span></span></div>
+</div>
+
+<!-- E5 · payoff y cierre -->
+<div id="e5" class="capa">
+  <div id="k0" class="centrado titulo" style="top:190px;font-size:112px;line-height:1.05;color:#fff">Una sola<br><span class="clave">cifra.</span></div>
+  <div id="p5" class="vidrio oro" style="left:140px;top:660px;width:800px;height:640px">
+    <div class="abs mono" style="left:46px;top:40px">INFORME DE HOY</div>
+    <div class="abs" style="left:60px;top:200px;width:480px;height:70px;border-radius:35px;background:#FACC15"></div>
+    <div class="abs" style="left:60px;top:310px;width:340px;height:44px;border-radius:22px;background:rgba(255,255,255,.55)"></div>
+    <div class="abs" style="left:60px;top:390px;width:420px;height:44px;border-radius:22px;background:rgba(255,255,255,.3)"></div>
+    <div id="ok5" class="abs" style="left:560px;top:230px;width:190px;height:190px;opacity:0"></div>
+    <div id="par" class="abs" style="left:60px;top:500px;font-weight:900;font-size:48px;color:#fff;opacity:0">Todos ven lo mismo</div>
+  </div>
+  <img id="lg" src="../recursos/logo.jpeg" style="position:absolute;left:350px;top:640px;width:380px;height:380px;border-radius:76px;opacity:0">
+  <div id="k2" class="centrado titulo" style="top:1130px;font-size:104px;line-height:1.05;color:#fff;opacity:0">Hablemos de tu <span class="oro">proyecto.</span></div>
+  <div id="k3" class="abs" style="left:0;right:0;top:1440px;text-align:center;opacity:0"><span class="pildora">@technologicsjdt</span></div>
+</div>
+<div id="fl" class="capa" style="background:#fff;opacity:0;z-index:8"></div>
+
+<script>
+const {seg, E, clamp, lerp} = JDT; const $ = id => document.getElementById(id);
+window.DURACION = 22.82;
+const ESC = [["e1", 0, 4.74], ["e2", 4.74, 9.36], ["e3", 9.36, 13.85], ["e4", 13.85, 18.49], ["e5", 18.49, 22.82]];
+const dentro = (t, a, b) => t >= a && t < b;
+const bg = JDT.lienzo(0), fg = JDT.lienzo(5);
+const cam = (el, k, ry, rx) => { el.style.opacity = clamp(k * 3); JDT.camara(el, {ry: ry * (1 - E.outExpo(clamp(k))), rx, s: lerp(.9, 1, E.outBack(clamp(k))), y: lerp(60, 0, E.outExpo(clamp(k)))}); };
+const pop = (el, k) => { el.style.opacity = clamp(k * 3); el.style.transform = `scale(${lerp(.6, 1, E.outBack(clamp(k)))})`; };
+const CHECK = `<svg viewBox="0 0 100 100" width="100%" height="100%"><circle cx="50" cy="50" r="44" fill="#FACC15"/><path d="M30,52 L45,67 L72,36" stroke="#0A0E27" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const cara = (boca, ceja) => `<svg viewBox="0 0 100 100" width="100%" height="100%"><circle cx="50" cy="50" r="42" fill="#131A3A" stroke="#FACC15" stroke-width="3.5"/><circle cx="36" cy="46" r="5" fill="#fff"/><circle cx="64" cy="46" r="5" fill="#fff"/><path d="${ceja}" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="${boca}" stroke="#FACC15" stroke-width="4.5" fill="none" stroke-linecap="round"/></svg>`;
+$("ok3").innerHTML = CHECK; $("ok5").innerHTML = CHECK;
+// columnas del informe (E3)
+const ALT = [260, 380, 200, 460, 330];
+$("cols").innerHTML = ALT.map((h, i) => `<div id="c${i}" class="col" style="left:${70 + i * 150}px;height:${h}px;transform:scaleY(0)"></div>`).join("");
+// nodos y anillos (E4)
+const NODOS = [["Ventas", -300, 120], ["Finanzas", 300, 120], ["Inventario", 0, 700]];
+const CX = 540, CY = 400;
+$("nd").innerHTML = NODOS.map((n, i) => `<div id="nn${i}" class="nodo" style="left:${CX + n[1]}px;top:${n[2]}px;opacity:0">${n[0]}</div>`).join("") + `<div id="cen" class="abs" style="left:${CX - 100}px;top:${CY - 100}px;width:200px;height:200px;border-radius:50%;background:#0A0E27;opacity:0"><svg viewBox="0 0 100 100" width="100%" height="100%"><rect x="28" y="22" width="44" height="56" rx="8" fill="none" stroke="#FACC15" stroke-width="6"/><path d="M38,40 H62 M38,52 H62 M38,64 H54" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg></div>`;
+
+window.render = (t) => {
+  ESC.forEach(([id, a, b]) => $(id).style.display = dentro(t, a, b) ? "block" : "none");
+  bg.clearRect(0, 0, JDT.W, JDT.H); fg.clearRect(0, 0, JDT.W, JDT.H);
+  JDT.fondo(bg, t);
+  // ---- E1 (0 a 4.74)
+  if (dentro(t, 0, 4.74)) {
+    const sw = Math.sin(t * 1.4) * 4;
+    cam($("f1"), seg(t, 0, .5), -14 + sw, 4); cam($("f2"), seg(t, .9, 1.6), 0, 4); cam($("f3"), seg(t, 1.3, 1.9), 14 - sw, 4);
+    $("f1").style.opacity = 1;
+    $("q1").style.transform = `scale(${lerp(1.05, 1, seg(t, 0, .7))})`;
+    pop($("n1"), seg(t, 1.6, 2.0)); pop($("n2"), seg(t, 1.8, 2.2));
+    // las barras de cada informe "tiemblan" un poco: no coinciden
+    ["f1", "f2", "f3"].forEach((id, i) => { $(id).querySelectorAll(".bar").forEach((b, j) => b.style.opacity = .85 + .15 * Math.sin(t * 3 + i + j)); });
+  }
+  // ---- E2 (4.74 a 9.36)
+  if (dentro(t, 4.74, 9.36)) {
+    metaballs2(t);
+    const A = seg(t, 4.74, 5.15);
+    $("h2a").style.opacity = (A < 1 ? A : 1) * (1 - seg(t, 7.0, 7.3, "lineal"));
+    $("h2b").style.opacity = seg(t, 7.5, 7.9, "lineal"); $("h2b").style.transform = `translateY(${lerp(40, 0, seg(t, 7.5, 8.1))}px)`;
+    // fase copiar y pegar (4.74 a 6.7)
+    const fase = t < 6.7;
+    const ciclo = ((t - 4.9) % 1.15) / 1.15; // 0..1
+    const x0 = 110, y0 = 850, x1 = 630, y1 = 1150;
+    const kmov = clamp((ciclo - .25) / .5);
+    const mv = E.inOutCubic(kmov);
+    const bx = lerp(x0, x1, mv), by = lerp(y0, y1, mv);
+    $("hA").style.opacity = fase ? 1 : lerp(1, .0, seg(t, 6.7, 7.1)); $("hB").style.opacity = fase ? 1 : lerp(1, .0, seg(t, 6.7, 7.1));
+    $("sc").style.opacity = fase ? 1 : 1 - seg(t, 6.7, 7.1, "lineal");
+    $("vol").style.opacity = (fase && ciclo > .25 && ciclo < .78) ? 1 : 0;
+    $("vol").style.transform = `translate(${bx}px,${by}px) rotate(${Math.sin(mv * 3.14) * -4}deg)`;
+    $("cB").style.opacity = ciclo >= .78 || t > 6.0 ? 1 : 0;
+    $("cur").style.transform = `translate(${bx + 260}px,${by + 40}px) scale(${(ciclo > .22 && ciclo < .3) ? .85 : 1})`;
+    pop($("cc"), seg(t, 4.9, 5.3)); pop($("cv"), seg(t, 5.2, 5.6));
+    $("cc").style.background = (ciclo > .2 && ciclo < .35) ? "#FACC15" : ""; $("cc").style.color = (ciclo > .2 && ciclo < .35) ? "#0A0E27" : "";
+    $("cv").style.background = (ciclo > .76 && ciclo < .92) ? "#FACC15" : ""; $("cv").style.color = (ciclo > .76 && ciclo < .92) ? "#0A0E27" : "";
+    // fase gerente (6.7 a 9.36)
+    const g = seg(t, 6.7, 7.3);
+    $("ger").style.opacity = clamp(g * 3); $("ger").style.transform = `scale(${lerp(.5, 1, E.outBack(g))}) rotate(${Math.sin(t * 2.4) * 3}deg)`;
+    const duda = t > 8.0;
+    $("ger").innerHTML = cara(duda ? "M36,74 Q50,62 64,74" : "M36,72 L64,72", duda ? "M26,30 L44,38 M56,30 L74,26" : "M28,32 L44,32 M56,32 L72,32");
+    $("q0").style.opacity = seg(t, 7.2, 7.6, "lineal");
+    $("q0").innerHTML = [["Excel", 0], ["Correo", 2.1], ["Sistema", 4.2]].map(([n, f]) => { const a = t * 1.2 + f, x = 540 + 400 * Math.cos(a), y = 880 + 350 * Math.sin(a); return `<div class="chip cg" style="left:${x - 110}px;top:${y - 36}px;font-size:34px">${n}</div><div class="abs" style="left:${x + 70}px;top:${y - 110}px;width:70px;height:70px;border-radius:50%;background:#FACC15;color:#0A0E27;font-weight:900;font-size:50px;line-height:70px;text-align:center">?</div>`; }).join("");
+    const rr = seg(t, 7.2, 7.6, "lineal");
+    $("rel2").style.opacity = rr;
+    $("rel2").innerHTML = `<svg viewBox="0 0 100 100" width="100%" height="100%"><circle cx="50" cy="50" r="42" fill="none" stroke="#94A3B8" stroke-width="7"/><line x1="50" y1="50" x2="${50 + 28 * Math.sin(t * 2.4)}" y2="${50 - 28 * Math.cos(t * 2.4)}" stroke="#FACC15" stroke-width="7" stroke-linecap="round"/><line x1="50" y1="50" x2="50" y2="30" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg>`;
+  }
+  // ---- E3 (9.36 a 13.85)
+  if (dentro(t, 9.36, 13.85)) {
+    JDT.metaballs(bg, t, {x: .5, y: .5, r: 190, n: 4, k: seg(t, 9.4, 10.4, "outBack")});
+    $("h3").style.opacity = seg(t, 9.6, 9.95, "lineal"); $("h3").style.transform = `translateY(${lerp(40, 0, seg(t, 9.6, 10.3))}px)`;
+    cam($("p3"), seg(t, 9.5, 10.2), -18 + 10 * seg(t, 9.5, 13.5, "inOutCubic"), 6);
+    // fichas que vuelan hacia el informe
+    [["ch1", 9.8], ["ch2", 10.05], ["ch3", 10.3]].forEach(([id, a], i) => {
+      const k = seg(t, a, a + .9, "inOutCubic"), el = $(id);
+      const sx = [90, 400, 740][i], sy = 1460; const tx = 340 + i * 150, ty = 1000 - i * 40;
+      el.style.opacity = seg(t, a - .1, a + .1, "lineal") * (1 - seg(t, a + .8, a + 1.0, "lineal"));
+      el.style.transform = `translate(${lerp(0, tx - sx, k)}px,${lerp(0, ty - sy, k)}px) scale(${lerp(1, .7, k)})`;
+    });
+    ALT.forEach((h, i) => { $("c" + i).style.transform = `scaleY(${E.outBack(seg(t, 10.6 + i * .18, 11.4 + i * .18))})`; });
+    pop($("ok3"), seg(t, 11.7, 12.2));
+    pop($("t1"), seg(t, 11.5, 11.95)); pop($("t2"), seg(t, 12.5, 12.95));
+    $("t1").style.transform += " rotate(-3deg)"; $("t2").style.transform += " rotate(2deg)";
+  }
+  // ---- E4 (13.85 a 18.49)
+  if (dentro(t, 13.85, 18.49)) {
+    const k1 = seg(t, 13.9, 14.5, "outExpo");
+    $("lg4").style.opacity = seg(t, 13.9, 14.15, "lineal"); $("lg4").style.transform = `scale(${lerp(.8, 1, k1)})`;
+    $("jn").style.opacity = seg(t, 14.2, 14.6, "lineal");
+    $("t4").style.opacity = seg(t, 14.3, 14.7, "lineal"); $("t4").style.transform = `translateY(${lerp(50, 0, seg(t, 14.3, 15.0, "outExpo"))}px)`;
+    // anillos que giran y se conectan (bucle)
+    const ra = seg(t, 15.0, 16.0, "outExpo");
+    let s = "";
+    [160, 280, 400].forEach((r, i) => { s += `<circle cx="${CX}" cy="${CY}" r="${r * ra}" fill="none" stroke="#0A0E27" stroke-width="${i == 0 ? 8 : 5}" stroke-dasharray="${i == 1 ? "6 26" : i == 2 ? "40 30" : "none"}" stroke-dashoffset="${(i % 2 ? 1 : -1) * t * 60}" opacity="${.9 - i * .2}"/>`; });
+    NODOS.forEach((n, i) => {
+      const nx = CX + n[1], ny = n[2], kk = seg(t, 15.4 + i * .25, 16.0 + i * .25);
+      s += `<line x1="${nx}" y1="${ny}" x2="${CX}" y2="${CY}" stroke="#0A0E27" stroke-width="7" stroke-linecap="round" opacity="${kk}"/>`;
+      const p = ((t * .9 + i * .33) % 1); s += `<circle cx="${lerp(nx, CX, p)}" cy="${lerp(ny, CY, p)}" r="14" fill="#fff" stroke="#0A0E27" stroke-width="5" opacity="${kk}"/>`;
+      pop($("nn" + i), kk);
+    });
+    $("rg").innerHTML = s;
+    pop($("cen"), seg(t, 15.2, 15.8));
+    $("cp").style.opacity = seg(t, 16.4, 16.8, "lineal"); $("tach").style.width = (seg(t, 17.0, 17.5, "inOutCubic") * 110) + "%";
+  }
+  // ---- E5 (18.49 a 22.82)
+  if (dentro(t, 18.49, 22.82)) {
+    const sal = seg(t, 20.5, 20.9, "lineal");
+    $("k0").style.opacity = seg(t, 18.6, 18.95, "lineal") * (1 - sal);
+    cam($("p5"), seg(t, 18.5, 19.2), 12, 4); $("p5").style.opacity = clamp(seg(t, 18.5, 18.8) * 3) * (1 - sal);
+    pop($("ok5"), seg(t, 19.3, 19.8)); $("par").style.opacity = seg(t, 19.8, 20.2, "lineal");
+    $("lg").style.opacity = seg(t, 20.8, 21.2, "lineal"); $("lg").style.transform = `scale(${lerp(.85, 1, seg(t, 20.8, 21.6, "outBack"))})`;
+    $("k2").style.opacity = seg(t, 21.0, 21.4, "lineal"); $("k3").style.opacity = seg(t, 21.7, 22.1, "lineal");
+  }
+  // un barrido en el giro (9.36) y un solo destello al llegar JDT (13.85)
+  const kb = (t > 9.1 && t < 9.9) ? (t - 9.1) / .4 : 0; JDT.barrido(fg, kb);
+  JDT.flash($("fl"), t > 13.85 && t < 14.07 ? 1 - (t - 13.85) / .22 : 0);
+  JDT.grano(fg, t, .04);
+};
+function metaballs2(t) { JDT.metaballs(bg, t, {x: .5, y: .62, r: 150, n: 3, k: seg(t, 4.74, 5.6, "outBack")}); }
+</script></body></html>

@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
+- Voz: 19.28 s, 125 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.75 st, mediana 190 Hz.
+- Lo que se oye coincide 80% con el guion. Transcripcion: «cansado de perder horas copiando facturas entre sistemas complejos. Vas a uno detectar sistemas aslados, vas a dos, diseñar integraciones a la medida, vas a tres, automatizar el flujo, vas a cuatro, me dira ahorro total, ablemos de tu proyecto.»
+- Escenas: 1) conexion/oscuro/acerca 4.58 s — Facturas, Excel, Cartera, Banco, Sistemas *aislados* hoy, zoom; 2) libre/oscuro/paneo 3.06 s — icono, lupa, texto, m, Paso uno, Detectar *sistemas* aislados; 3) notificaciones/oscuro/aleja 3.16 s — Seguro, Rápido, Diseñar API, Conectar datos, enlace, codigo; 4) contador/amarillo/latido 2.63 s — Flujo de *datos* al instante, persiana, errores, cero; 5) marquesina/oscuro/empuja 2.6 s — MEDIR, AHORRO, PRECISION, fundido; 6) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.

@@ -1,0 +1,125 @@
+{
+  "base": "2026-12-12-2114-sistemas-que-no-hablan",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "conexion",
+      "look": "oscuro",
+      "camara": "acerca",
+      "voz": "¿Cansado de perder horas copiando facturas entre sistemas complejos?",
+      "palabras": 9,
+      "textos": [
+        "Facturas",
+        "Excel",
+        "Cartera",
+        "Banco",
+        "Sistemas *aislados* hoy",
+        "zoom"
+      ],
+      "dur_s": 4.58
+    },
+    {
+      "n": 2,
+      "tipo": "libre",
+      "look": "oscuro",
+      "camara": "paneo",
+      "voz": "Paso uno. Detectar sistemas aislados.",
+      "palabras": 5,
+      "textos": [
+        "icono",
+        "lupa",
+        "texto",
+        "m",
+        "Paso uno",
+        "Detectar *sistemas* aislados"
+      ],
+      "dur_s": 3.06
+    },
+    {
+      "n": 3,
+      "tipo": "notificaciones",
+      "look": "oscuro",
+      "camara": "aleja",
+      "voz": "Paso dos. Diseñar integraciones a la medida.",
+      "palabras": 7,
+      "textos": [
+        "Seguro",
+        "Rápido",
+        "Diseñar API",
+        "Conectar datos",
+        "enlace",
+        "codigo"
+      ],
+      "dur_s": 3.16
+    },
+    {
+      "n": 4,
+      "tipo": "contador",
+      "look": "amarillo",
+      "camara": "latido",
+      "voz": "Paso tres. Automatizar el flujo.",
+      "palabras": 5,
+      "textos": [
+        "Flujo de *datos* al instante",
+        "persiana",
+        "errores",
+        "cero"
+      ],
+      "dur_s": 2.63
+    },
+    {
+      "n": 5,
+      "tipo": "marquesina",
+      "look": "oscuro",
+      "camara": "empuja",
+      "voz": "Paso cuatro. Medir ahorro total.",
+      "palabras": 5,
+      "textos": [
+        "MEDIR",
+        "AHORRO",
+        "PRECISION",
+        "fundido"
+      ],
+      "dur_s": 2.6
+    },
+    {
+      "n": 6,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-12-2114-sistemas-que-no-hablan.hoja.jpg",
+  "transcripcion": "cansado de perder horas copiando facturas entre sistemas complejos. Vas a uno detectar sistemas aslados, vas a dos, diseñar integraciones a la medida, vas a tres, automatizar el flujo, vas a cuatro, me dira ahorro total, ablemos de tu proyecto.",
+  "coincide_con_guion": 0.8,
+  "audio": {
+    "duracion_s": 19.28,
+    "habla_s": 16.82,
+    "inicio_habla_s": 0.12,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "tono": {
+      "mediana_hz": 190,
+      "variacion_st": 2.75,
+      "rango_st": 7.21
+    },
+    "silencio_total": false,
+    "palabras_por_min": 125
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-12-2114-sistemas-que-no-hablan.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 19.28 s, 125 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.75 st, mediana 190 Hz.\n- Lo que se oye coincide 80% con el guion. Transcripcion: «cansado de perder horas copiando facturas entre sistemas complejos. Vas a uno detectar sistemas aslados, vas a dos, diseñar integraciones a la medida, vas a tres, automatizar el flujo, vas a cuatro, me dira ahorro total, ablemos de tu proyecto.»\n- Escenas: 1) conexion/oscuro/acerca 4.58 s — Facturas, Excel, Cartera, Banco, Sistemas *aislados* hoy, zoom; 2) libre/oscuro/paneo 3.06 s — icono, lupa, texto, m, Paso uno, Detectar *sistemas* aislados; 3) notificaciones/oscuro/aleja 3.16 s — Seguro, Rápido, Diseñar API, Conectar datos, enlace, codigo; 4) contador/amarillo/latido 2.63 s — Flujo de *datos* al instante, persiana, errores, cero; 5) marquesina/oscuro/empuja 2.6 s — MEDIR, AHORRO, PRECISION, fundido; 6) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

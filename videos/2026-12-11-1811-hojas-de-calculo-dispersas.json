@@ -1,0 +1,64 @@
+{
+  "concepto": "Unificar hojas de cálculo dispersas con IA abierta para automatizar el negocio",
+  "escenas": [
+    {
+      "camara": "acerca",
+      "etiquetas": [
+        "Revisar ventas",
+        "Actualizar stock",
+        "Cruzar datos"
+      ],
+      "texto": "Basta de *archivos* sueltos",
+      "tipo": "chat",
+      "voz": "Cansado de perder horas cruzando archivos de Excel que no cuadran?",
+      "duracion": 4.02
+    },
+    {
+      "camara": "empuja",
+      "detalles": [
+        "Centraliza tus bases",
+        "Conecta modelos IA"
+      ],
+      "etiquetas": [
+        "Paso uno",
+        "Paso dos"
+      ],
+      "iconos": [
+        "carpeta",
+        "robot"
+      ],
+      "look": "azul",
+      "tipo": "notificaciones",
+      "voz": "Ordena tus datos y conecta un modelo de inteligencia artificial abierto.",
+      "duracion": 5.034
+    },
+    {
+      "camara": "aleja",
+      "frases": [
+        "Unifica.",
+        "Automatiza.",
+        "*Escala.*"
+      ],
+      "look": "amarillo",
+      "tipo": "palabras",
+      "voz": "Automatiza las tareas repetitivas y deja que el sistema trabaje por ti.",
+      "duracion": 5.167
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Desarrollamos el software a medida que tu empresa necesita. Hablemos de tu proyecto.",
+      "transicion": "barrido",
+      "duracion": 5.382
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-11-1811-hojas-de-calculo-dispersas.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-11-1811-hojas-de-calculo-dispersas.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

@@ -1,0 +1,177 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="jdt.css"><script src="jdt.js"></script>
+<style>
+  .abs { position:absolute; }
+  #sub { position:absolute; left:40px; right:40px; top:1190px; height:380px; text-align:center; font-weight:900; letter-spacing:-0.03em; line-height:1.0; z-index:5; display:flex; align-items:center; justify-content:center; }
+  #win { position:absolute; left:50px; top:240px; width:980px; height:860px; border-radius:40px; background:#0D1230; border:4px solid #2A3460; box-shadow:0 40px 90px rgba(0,0,0,.55); z-index:3; overflow:hidden; }
+  #win .hd { position:absolute; left:0; top:0; right:0; height:76px; background:#131A3A; border-bottom:3px solid #2A3460; }
+  #win .hd i { position:absolute; top:28px; width:20px; height:20px; border-radius:50%; background:#2A3460; }
+  #win .hd span { position:absolute; left:130px; top:22px; font-family:"DejaVu Sans Mono",monospace; font-size:28px; letter-spacing:.1em; color:#94A3B8; }
+  #bub { position:absolute; left:30px; top:104px; width:640px; height:96px; border-radius:28px 28px 28px 8px; background:#2A3460; }
+  #bub b { position:absolute; left:28px; top:26px; font-size:36px; font-weight:700; }
+  #bub s { position:absolute; right:-130px; top:34px; text-decoration:none; font-family:"DejaVu Sans Mono",monospace; font-size:26px; color:#FACC15; }
+  #card { position:absolute; left:30px; top:236px; width:920px; height:590px; border-radius:32px; background:#131A3A; border:4px solid #2A3460; }
+  #chip { position:absolute; left:30px; top:28px; padding:10px 26px; border-radius:26px; font-family:"DejaVu Sans Mono",monospace; font-weight:700; font-size:28px; letter-spacing:.1em; white-space:nowrap; }
+  #txt { position:absolute; left:34px; top:116px; width:850px; font-size:46px; font-weight:700; line-height:1.3; }
+  #btn { position:absolute; left:540px; top:464px; width:340px; height:90px; border-radius:24px; font-weight:900; font-size:40px; text-align:center; line-height:90px; letter-spacing:.04em; }
+  #sent { position:absolute; left:34px; top:490px; font-family:"DejaVu Sans Mono",monospace; font-size:28px; letter-spacing:.1em; color:#94A3B8; }
+  #ring { position:absolute; left:360px; top:190px; width:200px; height:200px; }
+  #per { position:absolute; left:790px; top:20px; width:90px; height:90px; }
+  #cur { position:absolute; left:0; top:0; width:70px; height:70px; z-index:6; }
+  #flag { position:absolute; left:34px; top:372px; padding:8px 22px; border-radius:20px; background:#FACC15; color:#0A0E27; font-family:"DejaVu Sans Mono",monospace; font-weight:700; font-size:26px; letter-spacing:.08em; }
+  .mk { background:rgba(250,204,21,.28); border-bottom:5px solid #FACC15; }
+  #plate { position:absolute; left:0; right:0; top:420px; z-index:4; text-align:center; opacity:0; }
+  .fl { position:absolute; left:90px; width:900px; height:100px; border-radius:30px; background:#131A3A; border:4px solid #2A3460; z-index:4; opacity:0; }
+  .fl b { position:absolute; left:130px; top:24px; font-size:44px; font-weight:900; letter-spacing:-.01em; }
+  .fl em { position:absolute; left:28px; top:14px; width:68px; height:68px; border-radius:50%; background:#FACC15; color:#0A0E27; font-style:normal; font-weight:900; font-size:42px; text-align:center; line-height:68px; }
+</style></head>
+<body>
+<div id="e0" class="capa" style="z-index:0"></div>
+
+<div id="win">
+  <div class="hd"><i style="left:28px"></i><i style="left:58px"></i><i style="left:88px"></i><span>ATENCIÓN AL CLIENTE</span></div>
+  <div id="bub"><b id="bt">¿Tienen espacio para mañana?</b><s>22:00</s></div>
+  <div id="card">
+    <div id="chip"></div>
+    <svg id="per" viewBox="0 0 90 90"><circle cx="45" cy="45" r="43" fill="#2A3460"/><circle cx="45" cy="34" r="15" fill="#FFFFFF"/><path d="M16 78 Q45 40 74 78 Z" fill="#FFFFFF"/></svg>
+    <div id="txt"></div>
+    <div id="flag">⚠ NO CUADRA: VERIFICAR HORARIO</div><div id="ul" style="position:absolute;left:34px;top:316px;height:8px;border-radius:4px;background:#FACC15;width:0"></div>
+    <svg id="ring" viewBox="0 0 200 200"><circle cx="100" cy="100" r="70" fill="none" stroke="#2A3460" stroke-width="10"/><g id="orb" style="transform-origin:100px 100px"><circle cx="100" cy="30" r="16" fill="#FACC15"/><circle cx="170" cy="100" r="10" fill="#FFFFFF"/><circle cx="52" cy="152" r="8" fill="#94A3B8"/></g><text x="100" y="112" text-anchor="middle" font-family="Montserrat,DejaVu Sans" font-weight="900" font-size="38" fill="#FFFFFF">IA</text></svg>
+    <div id="btn"></div>
+    <div id="sent">ENVIADO AL CLIENTE ✓</div>
+  </div>
+  <svg id="cur" viewBox="0 0 70 70"><path d="M10 6 L10 54 L22 43 L31 64 L40 60 L31 40 L48 40 Z" fill="#FFFFFF" stroke="#0A0E27" stroke-width="4" stroke-linejoin="round"/></svg>
+</div>
+
+<div id="plate">
+  <div id="pl1" class="titulo" style="font-size:112px">JDT<br>TECHNOLOGICS</div>
+  <div id="pl2" class="titulo clave" style="margin-top:36px;font-size:62px">Automatización<br>con IA</div>
+</div>
+<div id="f0" class="fl" style="top:790px"><em>1</em><b>LA IA REDACTA</b></div>
+<div id="f1" class="fl" style="top:920px"><em>2</em><b>TU EQUIPO APRUEBA</b></div>
+<div id="f2" class="fl" style="top:1050px"><em>3</em><b>EL CLIENTE RECIBE</b></div>
+
+<div id="sub"></div>
+<div id="cierre" class="capa" style="z-index:6;opacity:0;background:#0A0E27">
+  <img id="logo" src="../recursos/logo.jpeg" style="position:absolute;left:340px;top:420px;width:400px;border-radius:84px">
+  <div id="c1" class="abs titulo" style="left:0;right:0;text-align:center;top:930px;font-size:112px">Hablemos<br>de tu <span class="oro">proyecto</span></div>
+  <div id="c2" class="abs" style="left:0;right:0;text-align:center;top:1330px"><span class="pildora">@technologicsjdt</span></div>
+</div>
+<div id="fl" class="capa" style="background:#fff;opacity:0;z-index:9"></div>
+
+<script>
+const {seg, E, clamp, lerp} = JDT; const $ = id => document.getElementById(id);
+window.DURACION = 22.89;
+const bg = JDT.lienzo(0);
+const FOND = (t) => {
+  bg.fillStyle = "#0A0E27"; bg.fillRect(0, 0, JDT.W, JDT.H);
+  [[.15, .2, 800, "42,52,96", .55], [.9, .6, 900, "250,204,21", .06], [.4, 1, 900, "42,52,96", .5]].forEach(([x, y, r, c, a], i) => {
+    const cx = JDT.W * x + Math.sin(t * .25 + i * 2) * 60, cy = JDT.H * y + Math.cos(t * .2 + i) * 70, g = bg.createRadialGradient(cx, cy, 0, cx, cy, r);
+    g.addColorStop(0, `rgba(${c},${a})`); g.addColorStop(1, `rgba(${c},0)`); bg.fillStyle = g; bg.fillRect(0, 0, JDT.W, JDT.H);
+  });
+  bg.fillStyle = "rgba(255,255,255,.05)";
+  for (let x = 30; x < JDT.W; x += 60) for (let y = 30; y < JDT.H; y += 60) bg.fillRect(x, y, 3, 3);
+};
+document.getElementById("e0").remove();
+
+const CH = [
+  [0, 2.4, "DIEZ DE LA *NOCHE*<br>YA RESPONDIDO", 86], [2.4, 4.65, "LA RESPUESTA<br>*YA ESTÁ LISTA*", 112],
+  [4.65, 7.9, "LA *IA*<br>REDACTA", 150], [7.9, 9.9, "NO SALE<br>*SOLA*", 150], [9.9, 11.98, "TU EQUIPO<br>*APRUEBA*", 130],
+  [11.98, 13.8, "¿ALGO NO<br>*CUADRA?*", 140], [13.8, 15.69, "SE *CORRIGE*<br>ANTES", 130],
+  [15.69, 20.28, "*IA* CON REVISIÓN<br>HUMANA", 100]
+];
+const html = s => s.replace(/\*([^*]+)\*/g, '<span class="clave">$1</span>');
+let chAct = -1;
+function subs(t) {
+  const i = CH.findIndex(([a, b]) => t >= a && t < b), el = $("sub");
+  if (i < 0) { el.style.opacity = 0; chAct = -1; return; }
+  const [a, b, tx, fs] = CH[i];
+  if (i !== chAct) { el.innerHTML = "<div>" + html(tx) + "</div>"; el.style.fontSize = fs + "px"; chAct = i; }
+  const k = i === 0 ? 1 : seg(t, a, a + .28, "outBack"), sal = 1 - seg(t, b - .1, b, "lineal");
+  el.style.opacity = clamp(k * 1.6) * sal; el.style.transform = `translateY(${lerp(50, 0, k)}px) scale(${lerp(.82, 1, k)})`;
+}
+const dentro = (t, a, b) => t >= a && t < b;
+const T1 = "Hola, claro que sí. Mañana tenemos espacio. ¿A qué hora te sirve?";
+const T2a = "Sí, entregamos <span class='mk'>todos los domingos.</span>";
+const T2b = "Te confirmo hoy mismo el horario del domingo.";
+const part = (s, k) => s.slice(0, Math.floor(clamp(k) * s.length));
+function chip(txt, bgc, col, borde) { const c = $("chip"); c.textContent = txt; c.style.background = bgc; c.style.color = col; c.style.border = "3px solid " + (borde || bgc); }
+function boton(txt, on) { const b = $("btn"); b.textContent = txt; b.style.background = on ? "#FACC15" : "#2A3460"; b.style.color = on ? "#0A0E27" : "#FFFFFF"; }
+function cur(x, y, s = 1) { $("cur").style.transform = `translate(${x}px,${y}px) scale(${s})`; }
+
+window.render = (t) => {
+  FOND(t); subs(t);
+  /* ventana: entra al inicio sin animacion (cuadro 0 ya muestra el resultado), sale al revelar JDT */
+  const sale = seg(t, 15.69, 16.1, "inOutCubic");
+  $("win").style.opacity = 1 - sale; $("win").style.display = t < 16.15 ? "block" : "none";
+  $("win").style.transform = `scale(${lerp(1.03 - Math.min(t, 15) * .002, .9, sale)}) translateY(${lerp(0, 40, sale)}px)`;
+  const bubT = t < 11.98 ? "¿Tienen espacio para mañana?" : "¿Hacen entregas los domingos?";
+  if ($("bt").textContent !== bubT) $("bt").textContent = bubT;
+  $("bub").style.transform = dentro(t, 11.98, 12.4) ? `translateX(${lerp(-60, 0, seg(t, 11.98, 12.4))}px)` : "none";
+  let txt = "", curX = 900, curY = 760, curS = 1;
+  $("ring").style.display = "none"; $("per").style.display = "none"; $("flag").style.display = "none"; $("sent").style.display = "none";
+  $("btn").style.display = "none"; $("ul").style.display = "none";
+  if (t < 4.65) {                                   // A: resultado primero
+    chip("✓ APROBADO", "#FACC15", "#0A0E27"); txt = T1;
+    $("sent").style.display = "block"; $("sent").style.opacity = 1;
+    $("per").style.display = "block";
+    curX = 760; curY = 680;
+  } else if (t < 6.2) {                             // B: la IA redacta (anillo)
+    chip("IA REDACTANDO…", "#131A3A", "#FACC15", "#FACC15");
+    $("ring").style.display = "block"; $("ring").style.opacity = seg(t, 4.75, 5.05, "lineal") * (1 - seg(t, 6.0, 6.2, "lineal"));
+    $("orb").style.transform = `rotate(${(t - 4.65) * 420}deg)`;
+    $("ring").style.transform = `scale(${lerp(.7, 1, seg(t, 4.65, 5.2, "outBack"))})`;
+  } else if (t < 7.9) {                             // C: escribe el borrador
+    chip("BORRADOR · IA", "#2A3460", "#FFFFFF"); txt = part(T1, seg(t, 6.2, 7.6, "lineal"));
+  } else if (t < 11.98) {                           // D+E: la persona revisa y aprueba
+    chip("EN REVISIÓN", "#131A3A", "#FFFFFF", "#94A3B8"); txt = T1;
+    $("per").style.display = "block"; $("per").style.transform = `scale(${lerp(.4, 1, seg(t, 7.9, 8.3, "outBack"))})`;
+    $("btn").style.display = "block"; boton("APROBAR", false);
+    const kmov = seg(t, 8.1, 9.6, "inOutCubic"), kb = seg(t, 9.9, 10.6, "inOutCubic");
+    curX = lerp(lerp(860, 64 + 850 * kmov, seg(t, 8.1, 8.2, "lineal")), 850, kb); curY = lerp(lerp(700, 585, seg(t, 8.1, 8.2, "lineal")), 770, kb);
+    $("ul").style.display = "block"; $("ul").style.width = (850 * kmov) + "px";
+    const press = dentro(t, 10.75, 10.95);
+    curS = press ? .85 : 1;
+    if (t >= 10.85) { chip("✓ APROBADO", "#FACC15", "#0A0E27"); boton("✓ APROBADO", true); }
+    $("btn").style.transform = `scale(${press ? .95 : 1})`;
+    if (t >= 11.2) { $("sent").style.display = "block"; $("sent").style.opacity = seg(t, 11.2, 11.5, "outBack"); }
+  } else if (t < 13.8) {                            // F: algo no cuadra
+    chip("EN REVISIÓN", "#131A3A", "#FFFFFF", "#94A3B8"); txt = T2a;
+    $("per").style.display = "block"; $("btn").style.display = "block"; boton("APROBAR", false); $("btn").style.transform = "none";
+    $("flag").style.display = "block"; $("flag").style.opacity = seg(t, 12.4, 12.7, "outBack");
+    const kc = seg(t, 12.1, 13.2, "inOutCubic"); curX = lerp(860, 300, kc); curY = lerp(720, 665, kc);
+  } else {                                          // G: corrige y aprueba
+    const kt = seg(t, 13.85, 14.6, "lineal"); txt = kt < 1 ? part(T2b, kt) : T2b;
+    $("per").style.display = "block"; $("btn").style.display = "block";
+    const ok = t >= 15.4; if (ok) chip("✓ APROBADO", "#FACC15", "#0A0E27"); else if (t >= 14.6) chip("✓ CORREGIDO", "#FACC15", "#0A0E27"); else chip("REESCRIBIENDO…", "#131A3A", "#FFFFFF", "#94A3B8"); boton(ok ? "✓ APROBADO" : "APROBAR", ok);
+    const kb = seg(t, 14.8, 15.3, "inOutCubic"); curX = lerp(300, 850, kb); curY = lerp(665, 770, kb);
+    $("btn").style.transform = "none";
+  }
+  $("txt").innerHTML = txt;
+  cur(curX, curY, curS); $("cur").style.display = (t < 4.65 || t >= 7.9) && t < 16 && !(t < 4.65) ? "block" : "none";
+  /* un solo glitch en el golpe «no cuadra» */
+  if (dentro(t, 12.0, 12.4)) JDT.glitch($("card"), 1 - (t - 12.0) / .4, Math.floor(t * 30)); else { $("card").style.clipPath = ""; $("card").style.filter = "none"; }
+
+  /* ---- JDT ---- */
+  const placa = seg(t, 15.69, 16.2, "outExpo") * (1 - seg(t, 20.1, 20.28, "lineal"));
+  $("plate").style.opacity = placa;
+  if (t >= 15.69 && t < 20.3) {
+    JDT.revelar($("pl1"), seg(t, 15.69, 16.4, "outExpo")); $("pl2").style.opacity = seg(t, 16.4, 16.8, "lineal");
+    const up = seg(t, 17.2, 17.7, "inOutCubic");
+    $("plate").style.transform = `translateY(${lerp(0, -330, up)}px) scale(${lerp(1, .62, up)})`;
+  }
+  [0, 1, 2].forEach(i => {
+    const a = 17.8 + i * .6, k = seg(t, a, a + .45, "outBack"), e = $("f" + i);
+    e.style.opacity = t < a ? 0 : clamp(k * 2) * (1 - seg(t, 20.1, 20.28, "lineal"));
+    e.style.transform = `translateX(${lerp(-200, 0, k)}px)`;
+    e.style.borderColor = t >= a ? "#FACC15" : "#2A3460";
+  });
+  /* ---- cierre ---- */
+  const c0 = 20.28, ck = seg(t, c0, c0 + .9, "outQuart");
+  $("cierre").style.opacity = ck;
+  $("logo").style.filter = `blur(${lerp(14, 0, ck)}px)`; $("logo").style.transform = `scale(${lerp(.9, 1, ck)})`;
+  $("c1").style.opacity = seg(t, c0 + .3, c0 + .8, "lineal"); $("c1").style.transform = `translateY(${lerp(40, 0, seg(t, c0 + .3, c0 + 1))}px)`;
+  $("c2").style.opacity = seg(t, c0 + .7, c0 + 1.2, "lineal");
+  JDT.flash($("fl"), t > 15.69 && t < 15.94 ? .7 * (1 - (t - 15.69) / .25) : 0);
+};
+</script></body></html>

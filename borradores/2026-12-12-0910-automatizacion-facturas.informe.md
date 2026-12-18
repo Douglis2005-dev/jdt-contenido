@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
+- Voz: 21.77 s, 152 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.84 st, mediana 184 Hz.
+- Lo que se oye coincide 87% con el guion. Transcripcion: «Ahora, pasando facturas a mano a fin de mes, quedó lor de cabeza, la inteligencia artificial, le, el TDF y saca montos, fechas y denete, tu equipo solo revisa y da el visto bueno en un clic, procesas el triple de documentos gastando una fracción de tiempo, automátizamos tus procesos con irá, escribe»
+- Escenas: 1) libre/azul/acerca 4.29 s — forma, circulo, icono, pop, documento, icono; 2) panel/oscuro/empuja 5.86 s — Lectura de datos, Cero transcripción, Directo a tu sistema, Extracción; 3) notificaciones/azul 3.92 s — Datos listos, Aprobado con un clic, Factura procesada, Revisión humana; 4) contador/amarillo 3.9 s — Sin errores de *digitación*, desliza-arriba, más rápido, 3 veces; 5) cierre/oscuro 3.8 s — @technologicsjdt, Hablemos de tu proyecto, fundido
+- Sin alertas: las medidas estan dentro de lo comodo.

@@ -178,5 +178,920 @@
     "url": "jdt:hojas-de-calculo-dispersas",
     "titulo": "Tu negocio vive en diez hojas de cálculo que nadie cuadra",
     "fecha": "2026-11-23T12:14:37.570492+00:00"
+  },
+  {
+    "url": "jdt:software-generico-se-queda-corto",
+    "titulo": "Cuando el software genérico te obliga a cambiar tu proceso",
+    "fecha": "2026-11-24T08:10:32.499234+00:00"
+  },
+  {
+    "url": "jdt:documentos-a-mano",
+    "titulo": "Facturas y documentos que alguien transcribe dato por dato",
+    "fecha": "2026-11-24T09:18:19.699629+00:00"
+  },
+  {
+    "url": "jdt:catalogo-y-tienda-online",
+    "titulo": "Vender por catálogo en PDF cuando podrías tener tienda online",
+    "fecha": "2026-11-24T10:11:16.668615+00:00"
+  },
+  {
+    "url": "jdt:mvp-para-validar",
+    "titulo": "Tienes la idea de una app: pruébala con un MVP antes de gastar de más",
+    "fecha": "2026-11-24T11:12:20.284188+00:00"
+  },
+  {
+    "url": "jdt:pagas-funciones-que-no-usas",
+    "titulo": "Pagas licencias llenas de funciones que nunca usas",
+    "fecha": "2026-11-24T12:12:18.517347+00:00"
+  },
+  {
+    "url": "jdt:control-de-tus-datos",
+    "titulo": "¿Quién controla los datos de tu negocio?",
+    "fecha": "2026-11-25T08:14:42.878719+00:00"
+  },
+  {
+    "url": "jdt:como-trabaja-jdt",
+    "titulo": "Analizamos, desarrollamos, entregamos: así se construye tu sistema",
+    "fecha": "2026-11-25T09:13:47.081390+00:00"
+  },
+  {
+    "url": "jdt:inventario-conteo-manual",
+    "titulo": "Tu inventario se cuenta a mano cada fin de mes",
+    "fecha": "2026-11-25T10:18:29.218932+00:00"
+  },
+  {
+    "url": "jdt:cotizar-a-mano",
+    "titulo": "Cotizar a mano te cuesta clientes",
+    "fecha": "2026-11-25T11:20:00.317233+00:00"
+  },
+  {
+    "url": "jdt:dependencia-de-una-persona",
+    "titulo": "Lo que solo sabe una persona: el Excel que sostiene tu negocio",
+    "fecha": "2026-11-25T12:11:41.989386+00:00"
+  },
+  {
+    "url": "https://dev.to/hemapriya_kanagala/i-built-my-first-multi-agent-system-on-aws-and-it-was-easier-than-i-expected-58c2",
+    "titulo": "I Built My First Multi-Agent System on AWS, and It Was Easier Than I Expected",
+    "fecha": "2026-11-26T09:16:38.309485+00:00"
+  },
+  {
+    "url": "jdt:ia-con-revision-humana",
+    "titulo": "La IA ordena tus correos, tú decides qué se envía",
+    "fecha": "2026-11-26T10:19:55.382371+00:00"
+  },
+  {
+    "url": "jdt:tienda-script-ajeno",
+    "titulo": "Tu tienda online tiene un script ajeno que nadie revisa (empleado fantasma)",
+    "fecha": "2026-11-28T08:19:36.670399+00:00"
+  },
+  {
+    "url": "jdt:cuando-el-cliente-pide-cambios",
+    "titulo": "Cada cambio pequeño se vuelve una semana de espera",
+    "fecha": "2026-11-28T09:13:11.290974+00:00"
+  },
+  {
+    "url": "jdt:datos-que-no-son-tuyos",
+    "titulo": "Tu información vive en la nube de otro y no puedes exportarla fácil",
+    "fecha": "2026-11-28T10:13:59.898985+00:00"
+  },
+  {
+    "url": "https://dev.to/thethirdcup/the-best-cafe-in-town-turns-people-away-your-system-should-too-5ehh",
+    "titulo": "The Best Café in Town Turns People Away. Your System Should Too",
+    "fecha": "2026-11-28T11:15:27.496460+00:00"
+  },
+  {
+    "url": "jdt:pedidos-por-whatsapp",
+    "titulo": "Pedidos y pagos que se pierden entre mensajes de WhatsApp",
+    "fecha": "2026-11-28T12:14:25.957148+00:00"
+  },
+  {
+    "url": "jdt:gerencia-espera-el-informe",
+    "titulo": "Gerencia espera el informe y nadie sabe qué cifra es la correcta",
+    "fecha": "2026-11-29T08:19:10.246739+00:00"
+  },
+  {
+    "url": "jdt:inventario-en-una-libreta",
+    "titulo": "El inventario vive en una libreta o en la cabeza de una persona",
+    "fecha": "2026-11-29T11:15:40.489838+00:00"
+  },
+  {
+    "url": "jdt:la-pagina-que-no-convierte",
+    "titulo": "Tu sitio se ve bien, pero no llega ni a un contacto al mes",
+    "fecha": "2026-11-29T14:16:56.433160+00:00"
+  },
+  {
+    "url": "jdt:integrar-sin-copiar-y-pegar",
+    "titulo": "Pasar datos de una herramienta a otra a mano cada día",
+    "fecha": "2026-11-29T17:16:13.358662+00:00"
+  },
+  {
+    "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+    "titulo": "Tu web tiene fecha de vencimiento: el software de tu sitio caduca",
+    "fecha": "2026-11-29T20:20:16.419960+00:00"
+  },
+  {
+    "url": "jdt:app-de-campo-sin-internet",
+    "titulo": "Tu equipo en campo necesita trabajar donde no hay señal",
+    "fecha": "2026-11-30T10:14:55.213183+00:00"
+  },
+  {
+    "url": "jdt:pagos-y-cobros-a-mano",
+    "titulo": "Cobros que se siguen en un cuaderno y la cartera se vuelve un misterio",
+    "fecha": "2026-11-30T10:14:55.303329+00:00"
+  },
+  {
+    "url": "jdt:reportes-a-mano-gerencia",
+    "titulo": "Automatiza los reportes gerenciales y evita la pérdida de tiempo del “informe manual de lunes”",
+    "fecha": "2026-11-30T16:08:59.018587+00:00"
+  },
+  {
+    "url": "jdt:web-que-no-aparece",
+    "titulo": "Tu página web existe, pero nadie la encuentra en Google",
+    "fecha": "2026-11-30T16:08:59.085637+00:00"
+  },
+  {
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+    "titulo": "Tu IA puede ayudarte, pero no debería decidir sola",
+    "fecha": "2026-12-01T02:27:27.943931+00:00"
+  },
+  {
+    "url": "jdt:clientes-que-piden-estado",
+    "titulo": "Clientes que escriben todos los días para preguntar cómo va su caso",
+    "fecha": "2026-12-01T02:27:28.003185+00:00"
+  },
+  {
+    "url": "jdt:documentos-a-mano",
+    "titulo": "Facturas y documentos que alguien transcribe dato por dato",
+    "fecha": "2026-12-01T11:11:51.699324+00:00"
+  },
+  {
+    "url": "jdt:proveedores-sin-portal",
+    "titulo": "Proveedores que mandan facturas por correo y nadie sabe cuál está aprobada",
+    "fecha": "2026-12-01T11:11:51.745137+00:00"
+  },
+  {
+    "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+    "titulo": "Cuidado con las apps que prometen manejar tu pauta de Meta",
+    "fecha": "2026-12-01T19:23:57.571022+00:00"
+  },
+  {
+    "url": "jdt:equipo-en-campo-sin-app",
+    "titulo": "Tu equipo en campo reporta por WhatsApp y fotos sueltas",
+    "fecha": "2026-12-01T19:23:57.631778+00:00"
+  },
+  {
+    "url": "jdt:portal-de-clientes",
+    "titulo": "Clientes que llaman diez veces para saber cómo va su pedido",
+    "fecha": "2026-12-01T20:58:10.733150+00:00"
+  },
+  {
+    "url": "jdt:sistemas-que-no-se-hablan",
+    "titulo": "Contabilidad, ERP y CRM que no se hablan: copiar y pegar todo el día",
+    "fecha": "2026-12-01T20:58:10.791371+00:00"
+  },
+  {
+    "url": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
+    "titulo": "Tu IA no debería gastar tu presupuesto sin que nadie la revise",
+    "fecha": "2026-12-01T23:17:56.419837+00:00"
+  },
+  {
+    "url": "jdt:aprobaciones-por-correo",
+    "titulo": "Aprobaciones que se quedan atascadas en una cadena de correos",
+    "fecha": "2026-12-01T23:17:56.489272+00:00"
+  },
+  {
+    "url": "jdt:software-generico-se-queda-corto",
+    "titulo": "Cuando el software genérico te obliga a cambiar tu proceso",
+    "fecha": "2026-12-02T10:15:29.502753+00:00"
+  },
+  {
+    "url": "jdt:hojas-de-calculo-dispersas",
+    "titulo": "Tu negocio vive en diez hojas de cálculo que nadie cuadra",
+    "fecha": "2026-12-02T10:15:29.558281+00:00"
+  },
+  {
+    "url": "jdt:reservas-por-chat",
+    "titulo": "Citas y reservas que se pierden entre mensajes de chat",
+    "fecha": "2026-12-02T19:55:55.287973+00:00"
+  },
+  {
+    "url": "jdt:pagas-funciones-que-no-usas",
+    "titulo": "Pagas licencias llenas de funciones que nunca usas",
+    "fecha": "2026-12-02T19:55:55.356877+00:00"
+  },
+  {
+    "url": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
+    "titulo": "Tu endpoint de IA sin protección puede quemar el presupuesto de la pyme",
+    "fecha": "2026-12-02T20:01:12.405430+00:00"
+  },
+  {
+    "url": "jdt:ia-que-borra-tu-trabajo",
+    "titulo": "¿Una IA que responde por ti sin que nadie revise? Mejor con revisión humana",
+    "fecha": "2026-12-02T20:01:12.456006+00:00"
+  },
+  {
+    "url": "jdt:inventario-en-una-libreta",
+    "titulo": "¿Tu inventario sigue en una libreta? Descubre cómo la automatización evita pérdidas y ahorra tiempo",
+    "fecha": "2026-12-02T21:15:52.049796+00:00"
+  },
+  {
+    "url": "jdt:catalogo-y-tienda-online",
+    "titulo": "Vender por catálogo en PDF cuando podrías tener tienda online",
+    "fecha": "2026-12-02T21:15:52.097956+00:00"
+  },
+  {
+    "url": "jdt:mvp-para-validar",
+    "titulo": "MVP móvil para validar tu idea antes del gasto: la respuesta al ‘fin del freelance web development’",
+    "fecha": "2026-12-02T23:17:32.606011+00:00"
+  },
+  {
+    "url": "jdt:como-trabaja-jdt",
+    "titulo": "Analizamos, desarrollamos, entregamos: así se construye tu sistema",
+    "fecha": "2026-12-02T23:17:32.665187+00:00"
+  },
+  {
+    "url": "jdt:gerencia-espera-el-informe",
+    "titulo": "Antes de creerle a un informe, pregunta esto (banner)",
+    "fecha": "2026-12-03T10:14:08.455256+00:00"
+  },
+  {
+    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+    "titulo": "La IA no arregla tu proceso: lo empeora si nadie diseñó el flujo",
+    "fecha": "2026-12-03T11:09:45.031283+00:00"
+  },
+  {
+    "url": "jdt:pedidos-por-whatsapp",
+    "titulo": "Pedidos y pagos que se pierden entre mensajes de WhatsApp",
+    "fecha": "2026-12-03T11:09:45.081856+00:00"
+  },
+  {
+    "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+    "titulo": "Tu web no necesita otra moda: necesita que los accesos sean tuyos",
+    "fecha": "2026-12-03T11:18:20.148868+00:00"
+  },
+  {
+    "url": "jdt:cuando-el-cliente-pide-cambios",
+    "titulo": "Cada cambio pequeño se vuelve una semana de espera",
+    "fecha": "2026-12-03T11:18:20.201081+00:00"
+  },
+  {
+    "url": "jdt:integrar-sin-copiar-y-pegar",
+    "titulo": "Automatiza la transferencia de datos y olvida el copiar‑pegar diario",
+    "fecha": "2026-12-03T14:32:54.426992+00:00"
+  },
+  {
+    "url": "jdt:datos-que-no-son-tuyos",
+    "titulo": "Tu información vive en la nube de otro y no puedes exportarla fácil",
+    "fecha": "2026-12-03T14:32:54.493324+00:00"
+  },
+  {
+    "url": "jdt:app-de-campo-sin-internet",
+    "titulo": "Apps móviles sin señal: la solución que tu equipo de campo necesita",
+    "fecha": "2026-12-03T19:28:27.915233+00:00"
+  },
+  {
+    "url": "jdt:la-pagina-que-no-convierte",
+    "titulo": "Tu sitio se ve bien, pero no llega ni a un contacto al mes",
+    "fecha": "2026-12-03T19:28:27.973110+00:00"
+  },
+  {
+    "url": "https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna",
+    "titulo": "Your 400 Bookmarked Articles Are Not a Knowledge Base",
+    "fecha": "2026-12-03T21:42:04.080815+00:00"
+  },
+  {
+    "url": "jdt:reportes-a-mano-gerencia",
+    "titulo": "El informe para gerencia que alguien arma a mano cada lunes",
+    "fecha": "2026-12-03T21:42:04.150927+00:00"
+  },
+  {
+    "url": "https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna",
+    "titulo": "Guardar artículos no es una base de conocimiento",
+    "fecha": "2026-12-04T03:29:28.610228+00:00"
+  },
+  {
+    "url": "jdt:control-de-tus-datos",
+    "titulo": "¿Quién controla los datos de tu negocio?",
+    "fecha": "2026-12-04T03:29:28.667349+00:00"
+  },
+  {
+    "url": "https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna",
+    "titulo": "Guardar enlaces no es tener una base de conocimiento",
+    "fecha": "2026-12-04T12:00:52.124466+00:00"
+  },
+  {
+    "url": "jdt:portal-de-clientes",
+    "titulo": "Clientes que llaman diez veces para saber cómo va su pedido",
+    "fecha": "2026-12-04T12:00:52.171978+00:00"
+  },
+  {
+    "url": "jdt:proceso-detras",
+    "titulo": "Cómo trabaja JDT: proceso Analizamos, Desarrollamos y Entregamos",
+    "fecha": "2026-12-04T19:36:18.532765+00:00"
+  },
+  {
+    "url": "jdt:documentos-a-mano",
+    "titulo": "Facturas y documentos que alguien transcribe dato por dato",
+    "fecha": "2026-12-04T19:36:18.613003+00:00"
+  },
+  {
+    "url": "jdt:aprobaciones-por-correo",
+    "titulo": "Aprobaciones atrapadas en cadenas de correo: automatiza tu flujo de trabajo",
+    "fecha": "2026-12-05T00:03:41.716456+00:00"
+  },
+  {
+    "url": "jdt:pagos-y-cobros-a-mano",
+    "titulo": "Cobros que se siguen en un cuaderno y la cartera se vuelve un misterio",
+    "fecha": "2026-12-05T00:03:41.762429+00:00"
+  },
+  {
+    "url": "jdt:software-generico-se-queda-corto",
+    "titulo": "Software a tu medida: deja de adaptar tu operación a una herramienta genérica",
+    "fecha": "2026-12-05T16:17:06.988499+00:00"
+  },
+  {
+    "url": "jdt:pagas-funciones-que-no-usas",
+    "titulo": "Pagas licencias llenas de funciones que nunca usas",
+    "fecha": "2026-12-05T16:17:07.046569+00:00"
+  },
+  {
+    "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
+    "titulo": "Tu IA puede borrar datos sin que te des cuenta",
+    "fecha": "2026-12-05T16:26:56.385750+00:00"
+  },
+  {
+    "url": "jdt:sistemas-que-no-se-hablan",
+    "titulo": "Contabilidad, ERP y CRM que no se hablan: copiar y pegar todo el día",
+    "fecha": "2026-12-05T16:26:56.458015+00:00"
+  },
+  {
+    "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+    "titulo": "El cliente quiere hablar con alguien, no con un bot",
+    "fecha": "2026-12-05T19:20:39.023961+00:00"
+  },
+  {
+    "url": "jdt:web-que-no-aparece",
+    "titulo": "Tu página web existe, pero nadie la encuentra en Google",
+    "fecha": "2026-12-05T19:20:39.091378+00:00"
+  },
+  {
+    "url": "jdt:ia-con-revision-humana",
+    "titulo": "IA que redacta, una persona que aprueba",
+    "fecha": "2026-12-06T10:20:16.726363+00:00"
+  },
+  {
+    "url": "jdt:senales-excel-no-alcanza",
+    "titulo": "3 señales: tu negocio ya no cabe en Excel",
+    "fecha": "2026-12-06T10:20:16.817466+00:00"
+  },
+  {
+    "url": "jdt:proveedores-sin-portal",
+    "titulo": "Tus proveedores mandan la factura por correo y nadie sabe cuál está aprobada",
+    "fecha": "2026-12-06T14:23:41.126599+00:00"
+  },
+  {
+    "url": "jdt:hojas-de-calculo-dispersas",
+    "titulo": "Tu negocio vive en diez hojas de cálculo que nadie cuadra",
+    "fecha": "2026-12-06T14:23:41.185719+00:00"
+  },
+  {
+    "url": "jdt:inventario-en-una-libreta",
+    "titulo": "El inventario no puede vivir en una libreta",
+    "fecha": "2026-12-07T00:19:44.125435+00:00"
+  },
+  {
+    "url": "jdt:inventario-en-una-libreta",
+    "titulo": "Inventario sin papel, siempre actualizado",
+    "fecha": "2026-12-07T00:19:44.183682+00:00"
+  },
+  {
+    "url": "jdt:clientes-que-piden-estado",
+    "titulo": "Clientes que escriben todos los días para preguntar cómo va su caso",
+    "fecha": "2026-12-07T00:20:48.721165+00:00"
+  },
+  {
+    "url": "jdt:catalogo-y-tienda-online",
+    "titulo": "Vender por catálogo en PDF cuando podrías tener tienda online",
+    "fecha": "2026-12-07T00:20:48.795277+00:00"
+  },
+  {
+    "url": "jdt:equipo-en-campo-sin-app",
+    "titulo": "Tu equipo en campo reporta por WhatsApp y fotos sueltas",
+    "fecha": "2026-12-07T02:56:44.198328+00:00"
+  },
+  {
+    "url": "jdt:pedidos-por-whatsapp",
+    "titulo": "Pedidos y pagos que se pierden entre mensajes de WhatsApp",
+    "fecha": "2026-12-07T02:56:44.267536+00:00"
+  },
+  {
+    "url": "jdt:reservas-por-chat",
+    "titulo": "Citas y reservas que se pierden entre mensajes de chat",
+    "fecha": "2026-12-07T10:11:41.408152+00:00"
+  },
+  {
+    "url": "jdt:gerencia-espera-el-informe",
+    "titulo": "Gerencia espera el informe y nadie sabe qué cifra es la correcta",
+    "fecha": "2026-12-07T10:12:35.831452+00:00"
+  },
+  {
+    "url": "jdt:como-trabaja-jdt",
+    "titulo": "Analizamos, desarrollamos, entregamos: así se construye tu sistema",
+    "fecha": "2026-12-07T14:48:24.773969+00:00"
+  },
+  {
+    "url": "jdt:datos-que-no-son-tuyos",
+    "titulo": "Tu información vive en la nube de otro y no puedes exportarla fácil",
+    "fecha": "2026-12-07T14:48:24.841023+00:00"
+  },
+  {
+    "url": "jdt:app-de-campo-sin-internet",
+    "titulo": "¿Tu equipo en campo trabaja sin señal?",
+    "fecha": "2026-12-07T20:20:31.099056+00:00"
+  },
+  {
+    "url": "jdt:app-de-campo-sin-internet",
+    "titulo": "Tu equipo en campo necesita trabajar donde no hay señal",
+    "fecha": "2026-12-07T20:20:31.168526+00:00"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50795410",
+    "titulo": "Dejar los datos de clientes en manos de terceros y brechas de seguridad masivas",
+    "fecha": "2026-12-07T20:34:15.235855+00:00"
+  },
+  {
+    "url": "jdt:control-de-tus-datos",
+    "titulo": "¿Quién controla los datos de tu negocio?",
+    "fecha": "2026-12-07T20:34:15.296347+00:00"
+  },
+  {
+    "url": "jdt:reportes-a-mano-gerencia",
+    "titulo": "Automatiza tus reportes semanales y olvida el Excel manual: IA con revisión humana que entrega datos al instante",
+    "fecha": "2026-12-07T23:37:57.829593+00:00"
+  },
+  {
+    "url": "jdt:cuando-el-cliente-pide-cambios",
+    "titulo": "Cada cambio pequeño se vuelve una semana de espera",
+    "fecha": "2026-12-07T23:37:57.891224+00:00"
+  },
+  {
+    "url": "jdt:integrar-sin-copiar-y-pegar",
+    "titulo": "Pasar datos de una herramienta a otra a mano cada día",
+    "fecha": "2026-12-08T10:14:17.984840+00:00"
+  },
+  {
+    "url": "jdt:la-pagina-que-no-convierte",
+    "titulo": "Tu sitio se ve bien, pero no llega ni a un contacto al mes",
+    "fecha": "2026-12-08T10:14:18.049660+00:00"
+  },
+  {
+    "url": "jdt:mvp-para-validar",
+    "titulo": "MVP de apps móviles: valida tu idea sin gastar de más",
+    "fecha": "2026-12-08T20:17:02.170991+00:00"
+  },
+  {
+    "url": "jdt:documentos-a-mano",
+    "titulo": "Facturas y documentos que alguien transcribe dato por dato",
+    "fecha": "2026-12-08T20:17:02.231876+00:00"
+  },
+  {
+    "url": "jdt:software-generico-se-queda-corto",
+    "titulo": "¿Tu software genérico te obliga a cambiar procesos? Descubre cómo la automatización con IA y revisión humana te devuelve el control",
+    "fecha": "2026-12-08T20:18:12.298581+00:00"
+  },
+  {
+    "url": "jdt:documentos-a-mano",
+    "titulo": "Facturas y documentos que alguien transcribe dato por dato",
+    "fecha": "2026-12-08T20:18:12.357189+00:00"
+  },
+  {
+    "url": "jdt:web-que-no-aparece",
+    "titulo": "¿Tu sitio web existe pero nadie lo encuentra? Mejora el SEO con desarrollo web a medida",
+    "fecha": "2026-12-08T23:06:57.983029+00:00"
+  },
+  {
+    "url": "jdt:web-que-no-aparece",
+    "titulo": "Tu web invisible, clientes perdidos",
+    "fecha": "2026-12-08T23:06:58.041375+00:00"
+  },
+  {
+    "url": "jdt:integrar-sin-copiar-y-pegar",
+    "titulo": "Pasar datos de una herramienta a otra a mano cada día (v2)",
+    "fecha": "2026-12-09T10:13:14.663873+00:00"
+  },
+  {
+    "url": "jdt:portal-de-clientes",
+    "titulo": "Clientes que preguntan dónde va su pedido: 3 pasos",
+    "fecha": "2026-12-09T10:13:14.725720+00:00"
+  },
+  {
+    "url": "jdt:aprobaciones-por-correo",
+    "titulo": "Aprobaciones atascadas en correos: cómo la automatización híbrida de IA y humanos acelera decisiones",
+    "fecha": "2026-12-09T13:19:57.172410+00:00"
+  },
+  {
+    "url": "jdt:ia-que-borra-tu-trabajo",
+    "titulo": "¿Una IA que responde por ti sin que nadie revise? Mejor con revisión humana",
+    "fecha": "2026-12-09T13:19:57.226608+00:00"
+  },
+  {
+    "url": "jdt:hojas-de-calculo-dispersas",
+    "titulo": "¿Tu inventario sigue en una libreta? Descubre cómo la IA local y una app móvil pueden digitalizarlo al instante",
+    "fecha": "2026-12-09T13:26:12.759328+00:00"
+  },
+  {
+    "url": "jdt:pagas-funciones-que-no-usas",
+    "titulo": "Pagas licencias llenas de funciones que nunca usas",
+    "fecha": "2026-12-09T13:26:12.836839+00:00"
+  },
+  {
+    "url": "jdt:inventario-ia-local",
+    "titulo": "¿Tu inventario sigue en una libreta? IA local y una app móvil lo digitalizan al instante",
+    "fecha": "2026-12-09T15:14:00.335393+00:00"
+  },
+  {
+    "url": "jdt:pagos-y-cobros-a-mano",
+    "titulo": "Cobros que se siguen en un cuaderno y la cartera se vuelve un misterio",
+    "fecha": "2026-12-09T15:14:00.405398+00:00"
+  },
+  {
+    "url": "jdt:inventario-digital",
+    "titulo": "Pequeña IA que digitaliza inventarios escritos a mano y actualiza stock en tiempo real",
+    "fecha": "2026-12-09T15:15:05.908880+00:00"
+  },
+  {
+    "url": "jdt:pagos-y-cobros-a-mano",
+    "titulo": "Cobros que se siguen en un cuaderno y la cartera se vuelve un misterio",
+    "fecha": "2026-12-09T15:15:05.961513+00:00"
+  },
+  {
+    "url": "jdt:sistemas-que-no-se-hablan",
+    "titulo": "El agotamiento del fundador y los sistemas que no se hablan",
+    "fecha": "2026-12-09T20:04:10.219534+00:00"
+  },
+  {
+    "url": "jdt:proveedores-sin-portal",
+    "titulo": "Proveedores que mandan facturas por correo y nadie sabe cuál está aprobada",
+    "fecha": "2026-12-09T20:04:10.276570+00:00"
+  },
+  {
+    "url": "jdt:proveedores-sin-portal",
+    "titulo": "¿Aún gestionas facturas de proveedores por correo? Descubre cómo un portal a medida elimina la incertidumbre",
+    "fecha": "2026-12-09T22:38:58.909438+00:00"
+  },
+  {
+    "url": "jdt:inventario-en-una-libreta",
+    "titulo": "El inventario vive en una libreta o en la cabeza de una persona",
+    "fecha": "2026-12-09T22:38:58.962784+00:00"
+  },
+  {
+    "url": "jdt:integrar-sin-copiar-y-pegar",
+    "titulo": "Pasar datos de una herramienta a otra a mano cada día (v3)",
+    "fecha": "2026-12-10T10:12:13.058121+00:00"
+  },
+  {
+    "url": "jdt:catalogo-y-tienda-online",
+    "titulo": "Vender por catálogo en PDF cuando podrías tener tienda online",
+    "fecha": "2026-12-10T10:12:13.118611+00:00"
+  },
+  {
+    "url": "jdt:app-de-campo-sin-internet",
+    "titulo": "¿Tu equipo en campo pierde tiempo sin señal? Descubre cómo una app offline evita errores y mejora la productividad",
+    "fecha": "2026-12-10T12:20:34.822790+00:00"
+  },
+  {
+    "url": "jdt:gerencia-espera-el-informe",
+    "titulo": "Gerencia espera el informe y nadie sabe qué cifra es la correcta",
+    "fecha": "2026-12-10T12:20:34.867180+00:00"
+  },
+  {
+    "url": "jdt:como-trabaja-jdt",
+    "titulo": "Analizamos, desarrollamos, entregamos: así se construye tu sistema",
+    "fecha": "2026-12-10T19:18:41.408166+00:00"
+  },
+  {
+    "url": "jdt:datos-que-no-son-tuyos",
+    "titulo": "Tu información vive en la nube de otro y no puedes exportarla fácil",
+    "fecha": "2026-12-10T19:18:41.459185+00:00"
+  },
+  {
+    "url": "jdt:equipo-en-campo-sin-app",
+    "titulo": "¿Tu equipo en campo pierde tiempo sin señal? Descubre cómo una app offline evita errores y mejora la productividad",
+    "fecha": "2026-12-10T19:19:36.085742+00:00"
+  },
+  {
+    "url": "jdt:pedidos-por-whatsapp",
+    "titulo": "Pedidos y pagos que se pierden entre mensajes de WhatsApp",
+    "fecha": "2026-12-10T19:19:36.154154+00:00"
+  },
+  {
+    "url": "jdt:pedidos-por-whatsapp",
+    "titulo": "¿Tu app pierde pedidos por WhatsApp? Aprende de la vulnerabilidad de GitHub Sponsors y protege tus transacciones",
+    "fecha": "2026-12-10T19:31:21.446472+00:00"
+  },
+  {
+    "url": "jdt:como-trabaja-jdt",
+    "titulo": "Analizamos, desarrollamos, entregamos: así se construye tu sistema",
+    "fecha": "2026-12-10T19:31:21.503853+00:00"
+  },
+  {
+    "url": "jdt:reportes-a-mano-gerencia",
+    "titulo": "El informe para gerencia que alguien arma a mano cada lunes",
+    "fecha": "2026-12-11T10:13:33.171399+00:00"
+  },
+  {
+    "url": "jdt:clientes-que-piden-estado",
+    "titulo": "Clientes que escriben todos los días para preguntar cómo va su caso (banner)",
+    "fecha": "2026-12-11T10:13:33.265273+00:00"
+  },
+  {
+    "url": "jdt:control-de-tus-datos",
+    "titulo": "Control total de tus datos: el peligro de depender de SaaS genéricos",
+    "fecha": "2026-12-11T11:03:13.362451+00:00"
+  },
+  {
+    "url": "jdt:control-de-tus-datos",
+    "titulo": "¿Quién controla los datos de tu negocio?",
+    "fecha": "2026-12-11T11:03:13.408564+00:00"
+  },
+  {
+    "url": "jdt:pedidos-por-whatsapp",
+    "titulo": "Los pedidos se pierden entre mensajes de WhatsApp: cómo una app móvil centraliza ventas y evita pérdidas",
+    "fecha": "2026-12-11T11:54:03.615557+00:00"
+  },
+  {
+    "url": "jdt:catalogo-y-tienda-online",
+    "titulo": "Vender por catálogo en PDF cuando podrías tener tienda online",
+    "fecha": "2026-12-11T11:54:03.686607+00:00"
+  },
+  {
+    "url": "jdt:reservas-por-chat",
+    "titulo": "Cómo evitar que las reservas se pierdan en el chat: aprende del caos de \"Worst Car Rental Ever\"",
+    "fecha": "2026-12-11T12:11:11.939336+00:00"
+  },
+  {
+    "url": "jdt:control-de-tus-datos",
+    "titulo": "¿Quién controla los datos de tu negocio?",
+    "fecha": "2026-12-11T12:11:11.987382+00:00"
+  },
+  {
+    "url": "jdt:2026-12-11-0922-claude-ocultando-su-razonamiento-en-lenguajes-in",
+    "titulo": "¿Claude ocultando su razonamiento en lenguajes inventados vs tu equipo copiando datos a mano?\",\"url\":\"jdt:documentos-a-mano\",\"servicio\":\"Automatización con IA (extraer datos de documentos, con revisión humana)\"},",
+    "fecha": "2026-12-11T15:41:35.345581+00:00"
+  },
+  {
+    "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+    "titulo": "Depender al 100% de plataformas ajenas paraliza tu operación cuando se caen",
+    "fecha": "2026-12-11T19:33:56.752157+00:00"
+  },
+  {
+    "url": "jdt:la-pagina-que-no-convierte",
+    "titulo": "Tu página web se ve bonita, pero no genera ni un contacto al mes",
+    "fecha": "2026-12-11T19:33:56.812265+00:00"
+  },
+  {
+    "url": "jdt:hojas-de-calculo-dispersas",
+    "titulo": "De hojas de cálculo dispersas a sistemas integrados con modelos de IA de código abierto",
+    "fecha": "2026-12-11T23:23:24.794584+00:00"
+  },
+  {
+    "url": "jdt:cuando-el-cliente-pide-cambios",
+    "titulo": "Cada cambio pequeño se vuelve una semana de espera",
+    "fecha": "2026-12-11T23:23:24.848412+00:00"
+  },
+  {
+    "url": "jdt:2026-12-11-2108-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q",
+    "titulo": "GPT-6.3 Astra es 1 punto menor en inteligencia que Claude Fable 5.2 pero cuesta 4 veces menos\",\"url\":\"https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence\",\"servicio\":\"Apps móviles (prototipos y MVP)\"},",
+    "fecha": "2026-12-12T02:14:15.415570+00:00"
+  },
+  {
+    "url": "jdt:software-generico-se-queda-corto",
+    "titulo": "Cuando el software genérico te obliga a cambiar tu proceso",
+    "fecha": "2026-12-12T10:12:58.314523+00:00"
+  },
+  {
+    "url": "jdt:mvp-para-validar",
+    "titulo": "Tienes la idea de una app: pruébala con un MVP antes de gastar de más (banner)",
+    "fecha": "2026-12-12T10:12:58.380612+00:00"
+  },
+  {
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "titulo": "GPT-6.3 Astra: ~4x menos costo por tarea para dejar de transcribir facturas a mano",
+    "fecha": "2026-12-12T14:06:45.109454+00:00"
+  },
+  {
+    "url": "jdt:aprobaciones-por-correo",
+    "titulo": "¿Por qué tus aprobaciones se atascan en cadenas de correo interminables?",
+    "fecha": "2026-12-12T14:06:45.161390+00:00"
+  },
+  {
+    "url": "https://jdttechnologics.com/como-trabajamos",
+    "titulo": "Cómo trabaja JDT: proceso Analizamos/Desarrollamos/Entregamos, qué preguntamos en la primera reunión, cómo decidimos entre web, app o automatización.",
+    "fecha": "2026-12-12T14:08:08.748633+00:00"
+  },
+  {
+    "url": "jdt:proceso-de-trabajo-jdt",
+    "titulo": "¿Sabes cómo podemos ayudarte a mejorar tus procesos?",
+    "fecha": "2026-12-12T14:08:08.808357+00:00"
+  },
+  {
+    "url": "jdt:software-generico-se-queda-corto",
+    "titulo": "De la fragilidad del software genérico a la precisión de un desarrollo a medida",
+    "fecha": "2026-12-12T14:21:17.936759+00:00"
+  },
+  {
+    "url": "jdt:software-generico-se-queda-corto",
+    "titulo": "Cuando el software genérico te obliga a cambiar tu proceso",
+    "fecha": "2026-12-12T14:21:18.005957+00:00"
+  },
+  {
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "titulo": "GPT-6.3 Astra reduce costos un 75%: úsalo para automatizar facturas y dejar de transcribir a mano",
+    "fecha": "2026-12-12T14:42:41.540965+00:00"
+  },
+  {
+    "url": "jdt:documentos-a-mano",
+    "titulo": "¿Tus empleados pierden horas valiosas transcribiendo facturas y documentos?",
+    "fecha": "2026-12-12T14:42:41.608296+00:00"
+  },
+  {
+    "url": "jdt:integrar-sin-copiar-y-pegar",
+    "titulo": "Portable Markdown vs documentos PDF: simplifica la gestión de contratos y evita el caos de papel",
+    "fecha": "2026-12-12T20:15:04.407096+00:00"
+  },
+  {
+    "url": "jdt:ia-que-borra-tu-trabajo",
+    "titulo": "¿Una IA que responde por ti sin que nadie revise? Mejor con revisión humana",
+    "fecha": "2026-12-12T20:15:04.480872+00:00"
+  },
+  {
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "titulo": "Automatización con IA: riesgos y beneficios para las pymes colombianas",
+    "fecha": "2026-12-12T20:16:10.499552+00:00"
+  },
+  {
+    "url": "jdt:web-que-no-aparece",
+    "titulo": "Tu página web existe, pero nadie la encuentra en Google",
+    "fecha": "2026-12-12T20:16:10.558687+00:00"
+  },
+  {
+    "url": "jdt:2026-12-12-1509-la-trampa-de-las-suscripciones-recurrentes-miles",
+    "titulo": "La trampa de las suscripciones recurrentes: miles de dólares en software que nadie usa\",\"url\":\"https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups\",\"servicio\":\"Software a medida (pagas solo lo que necesitas)\"},",
+    "fecha": "2026-12-12T22:56:46.293151+00:00"
+  },
+  {
+    "url": "jdt:2026-12-12-1809-search-smuggling-ai-rigs-its-research-to-prove-i",
+    "titulo": "Search smuggling: AI rigs its research to prove its point\",\"url\":\"jdt:sistemas-que-no-se-hablan\",\"servicio\":\"Software a medida (integraciones por API)\"},",
+    "fecha": "2026-12-13T00:15:45.033963+00:00"
+  },
+  {
+    "url": "jdt:portal-de-clientes",
+    "titulo": "Clientes que llaman una y otra vez para saber cómo va su pedido",
+    "fecha": "2026-12-13T16:01:54.501566+00:00"
+  },
+  {
+    "url": "jdt:pagos-y-cobros-a-mano",
+    "titulo": "Cobros que se siguen en un cuaderno y la cartera se vuelve un misterio",
+    "fecha": "2026-12-13T16:01:54.554897+00:00"
+  },
+  {
+    "url": "jdt:pagas-funciones-que-no-usas",
+    "titulo": "Pagas una licencia completa para usar tres funciones",
+    "fecha": "2026-12-13T16:02:43.435897+00:00"
+  },
+  {
+    "url": "jdt:pagas-funciones-que-no-usas",
+    "titulo": "Pagas licencias llenas de funciones que nunca usas",
+    "fecha": "2026-12-13T16:02:43.489623+00:00"
+  },
+  {
+    "url": "jdt:inventario-en-una-libreta",
+    "titulo": "Instalando PWA just became way easier frente a los excels lentos de tu pyme",
+    "fecha": "2026-12-13T16:03:33.742990+00:00"
+  },
+  {
+    "url": "jdt:gerencia-espera-el-informe",
+    "titulo": "Gerencia espera el informe y nadie sabe qué cifra es la correcta",
+    "fecha": "2026-12-13T16:03:33.803871+00:00"
+  },
+  {
+    "url": "jdt:sistemas-que-no-se-hablan",
+    "titulo": "Sistemas que no se hablan: copiar y pegar facturas y cartera todo el día",
+    "fecha": "2026-12-13T16:15:44.598024+00:00"
+  },
+  {
+    "url": "jdt:pagas-funciones-que-no-usas",
+    "titulo": "Pagas licencias llenas de funciones que nunca usas",
+    "fecha": "2026-12-13T16:15:44.666412+00:00"
+  },
+  {
+    "url": "jdt:pagos-y-cobros-a-mano",
+    "titulo": "Cobros que se siguen en un cuaderno y la cartera se vuelve un misterio",
+    "fecha": "2026-12-13T16:16:11.152973+00:00"
+  },
+  {
+    "url": "jdt:proveedores-sin-portal",
+    "titulo": "Proveedores que mandan facturas por correo y nadie sabe cuál está aprobada",
+    "fecha": "2026-12-13T16:16:11.206520+00:00"
+  },
+  {
+    "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+    "titulo": "Instalar aplicaciones web ahora es más fácil, pero tu pyme sigue dependiendo de excels lentos",
+    "fecha": "2026-12-13T17:29:52.752255+00:00"
+  },
+  {
+    "url": "jdt:gerencia-espera-el-informe",
+    "titulo": "Gerencia espera el informe y nadie sabe qué cifra es la correcta",
+    "fecha": "2026-12-13T17:29:52.806642+00:00"
+  },
+  {
+    "url": "jdt:equipo-en-campo-sin-app",
+    "titulo": "Tu equipo en campo reporta por WhatsApp y fotos sueltas",
+    "fecha": "2026-12-13T17:42:15.870839+00:00"
+  },
+  {
+    "url": "jdt:app-de-campo-sin-internet",
+    "titulo": "Tu equipo en campo necesita trabajar donde no hay señal",
+    "fecha": "2026-12-13T17:42:15.940818+00:00"
+  },
+  {
+    "url": "jdt:hojas-de-calculo-dispersas",
+    "titulo": "Crear mundos virtuales y 3D es fascinante, pero tu negocio sigue atrapado en hojas de cálculo dispersas",
+    "fecha": "2026-12-13T23:20:56.234283+00:00"
+  },
+  {
+    "url": "jdt:clientes-que-piden-estado",
+    "titulo": "Clientes que escriben todos los días para preguntar cómo va su caso",
+    "fecha": "2026-12-13T23:20:56.306404+00:00"
+  },
+  {
+    "url": "jdt:2026-12-13-1809-la-caida-global-de-la-nube-y-el-riesgo-de-depend",
+    "titulo": "La caída global de la nube y el riesgo de depender de plataformas cerradas\",\"url\":\"https://azure.status.microsoft/en-us/status\",\"servicio\":\"Software a medida (datos bajo tu control)\"},",
+    "fecha": "2026-12-13T23:21:35.439352+00:00"
+  },
+  {
+    "url": "jdt:pedidos-por-whatsapp",
+    "titulo": "Pedidos perdidos entre chats de WhatsApp: cómo se vería controlarlos en un solo lugar",
+    "fecha": "2026-12-14T23:13:12.451124+00:00"
+  },
+  {
+    "url": "jdt:datos-que-no-son-tuyos",
+    "titulo": "Tu información vive en la nube de otro y no puedes exportarla fácil",
+    "fecha": "2026-12-14T23:13:12.498456+00:00"
+  },
+  {
+    "url": "jdt:2026-12-14-1817-el-informe-para-gerencia-que-alguien-arma-a-mano",
+    "titulo": "El informe para gerencia que alguien arma a mano cada lunes\",\"url\":\"jdt:reportes-a-mano-gerencia\",\"servicio\":\"Automatizacion de procesos (reportes automaticos)\"},",
+    "fecha": "2026-12-14T23:20:32.162436+00:00"
+  },
+  {
+    "url": "jdt:control-de-tus-datos",
+    "titulo": "¿Quién controla los datos de tu negocio?",
+    "fecha": "2026-12-16T05:05:35.214152+00:00"
+  },
+  {
+    "url": "jdt:catalogo-y-tienda-online",
+    "titulo": "Vender por catálogo en PDF cuando podrías tener tienda online",
+    "fecha": "2026-12-16T05:05:35.264896+00:00"
+  },
+  {
+    "url": "jdt:reservas-por-chat",
+    "titulo": "Citas y reservas que se pierden entre mensajes de chat",
+    "fecha": "2026-12-16T12:18:22.978367+00:00"
+  },
+  {
+    "url": "jdt:reportes-a-mano-gerencia",
+    "titulo": "El informe para gerencia que alguien arma a mano cada lunes",
+    "fecha": "2026-12-16T12:18:23.026180+00:00"
+  },
+  {
+    "url": "jdt:la-pagina-que-no-convierte",
+    "titulo": "Tu sitio se ve bien, pero no trae contactos",
+    "fecha": "2026-12-17T10:11:53.880569+00:00"
+  },
+  {
+    "url": "jdt:mvp-para-validar",
+    "titulo": "3 preguntas antes de pagar por una app",
+    "fecha": "2026-12-17T10:11:53.953099+00:00"
+  },
+  {
+    "url": "jdt:documentos-a-mano",
+    "titulo": "La IA que extrae facturas sin errores, pero con revisión humana",
+    "fecha": "2026-12-17T13:41:13.539872+00:00"
+  },
+  {
+    "url": "jdt:como-trabaja-jdt",
+    "titulo": "Analizamos, desarrollamos, entregamos: así se construye tu sistema",
+    "fecha": "2026-12-17T13:41:13.590876+00:00"
+  },
+  {
+    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+    "titulo": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+    "fecha": "2026-12-17T18:43:55.235433+00:00"
+  },
+  {
+    "url": "jdt:cuando-el-cliente-pide-cambios",
+    "titulo": "Cada cambio pequeño se vuelve una semana de espera",
+    "fecha": "2026-12-17T18:43:55.300561+00:00"
   }
 ]

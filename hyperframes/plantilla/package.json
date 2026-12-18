@@ -1,0 +1,8 @@
+{
+  "name": "jdt-hyperframes",
+  "private": true,
+  "description": "Motor 3 de JDT: videos HyperFrames + GSAP que escribe Lia (ver hyperframes/LIA.md y hyperframes_render.py)",
+  "dependencies": {
+    "hyperframes": "0.10.46"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "base": "2026-12-09-1446-fundador-sistemas-no-hablan",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "chat",
+      "look": "oscuro",
+      "camara": "empuja",
+      "voz": "El cliente pregunta y el sistema contesta rápido.",
+      "palabras": 8,
+      "textos": [
+        "Cliente: ¿Hay stock?",
+        "Sistema: 5 unidades",
+        "Sistema: ¡Aparta ya!",
+        "Inventario *activo*",
+        "desliza-izq"
+      ],
+      "dur_s": 3.55
+    },
+    {
+      "n": 2,
+      "tipo": "notificaciones",
+      "look": "azul",
+      "camara": "",
+      "voz": "Alertas automáticas eviten que pierdas ventas.",
+      "palabras": 6,
+      "textos": [
+        "Mesa 4",
+        "Generado",
+        "Stock bajo",
+        "Pedido sugerido",
+        "alerta",
+        "carrito"
+      ],
+      "dur_s": 3.07
+    },
+    {
+      "n": 3,
+      "tipo": "palabras",
+      "look": "amarillo",
+      "camara": "",
+      "voz": "Menos errores y muchas más ventas cada día.",
+      "palabras": 8,
+      "textos": [
+        "Cero",
+        "huecos",
+        "*control*",
+        "barrido"
+      ],
+      "dur_s": 3.23
+    },
+    {
+      "n": 4,
+      "tipo": "libre",
+      "look": "azul",
+      "camara": "acerca",
+      "voz": "Todo en orden sin estrés ni complicaciones.",
+      "palabras": 7,
+      "textos": [
+        "icono",
+        "gira",
+        "crecimiento",
+        "icono",
+        "flota",
+        "bolsa"
+      ],
+      "dur_s": 2.75
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto, ¡vamos ya!",
+      "palabras": 6,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-09-1446-fundador-sistemas-no-hablan.hoja.jpg",
+  "transcripcion": "El cliente pregunta y el sistema contesta rápido, alerta asatomáticas eviten que pierdas ventas, menos errores y muchas más ventas cada dila, todo en orden sin estrés mi complicaciones. Hablamos de tu proyecto, vamos ya.",
+  "coincide_con_guion": 0.86,
+  "audio": {
+    "duracion_s": 15.86,
+    "habla_s": 14.32,
+    "inicio_habla_s": 0.22,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "tono": {
+      "mediana_hz": 193,
+      "variacion_st": 2.84,
+      "rango_st": 7.11
+    },
+    "silencio_total": false,
+    "palabras_por_min": 147
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-09-1446-fundador-sistemas-no-hablan.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 15.86 s, 147 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.84 st, mediana 193 Hz.\n- Lo que se oye coincide 86% con el guion. Transcripcion: «El cliente pregunta y el sistema contesta rápido, alerta asatomáticas eviten que pierdas ventas, menos errores y muchas más ventas cada dila, todo en orden sin estrés mi complicaciones. Hablamos de tu proyecto, vamos ya.»\n- Escenas: 1) chat/oscuro/empuja 3.55 s — Cliente: ¿Hay stock?, Sistema: 5 unidades, Sistema: ¡Aparta ya!, Inven; 2) notificaciones/azul 3.07 s — Mesa 4, Generado, Stock bajo, Pedido sugerido, alerta, carrito; 3) palabras/amarillo 3.23 s — Cero, huecos, *control*, barrido; 4) libre/azul/acerca 2.75 s — icono, gira, crecimiento, icono, flota, bolsa; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "CONSEJO",
+  "icono": "codigo",
+  "puntos": [
+    "Define metas claras por sprint",
+    "Revisa código en equipo",
+    "Automatiza pruebas unitarias"
+  ],
+  "subtitulo": "Mejora la calidad de tus entregas técnicas hoy mismo",
+  "titulo": "Optimiza tu *desarrollo de software* con estos simples pasos",
+  "salida": "banners/2026-12-12-1509-la-trampa-de-las-suscripciones-recurrentes-miles.png",
+  "estilo": "terminal-ui"
+}

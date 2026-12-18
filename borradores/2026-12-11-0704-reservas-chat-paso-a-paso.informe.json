@@ -1,0 +1,100 @@
+{
+  "base": "2026-12-11-0704-reservas-chat-paso-a-paso",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "web",
+      "look": "oscuro",
+      "camara": "acerca",
+      "voz": "¿Tu inventario vive en Excel y te hace perder plata cada día?",
+      "palabras": 12,
+      "textos": [
+        "Control *en tiempo real*",
+        "desliza-izq"
+      ],
+      "dur_s": 4.55
+    },
+    {
+      "n": 2,
+      "tipo": "panel",
+      "look": "oscuro",
+      "camara": "empuja",
+      "voz": "Pierdes horas buscando existencias que no sabes si tienes en bodega hoy.",
+      "palabras": 12,
+      "textos": [
+        "Sin *pérdidas* de tiempo",
+        "zoom"
+      ],
+      "dur_s": 4.28
+    },
+    {
+      "n": 3,
+      "tipo": "telefono",
+      "look": "oscuro",
+      "camara": "paneo",
+      "voz": "Con nuestro sistema a medida, manejas todo desde la pantalla sin enredos.",
+      "palabras": 12,
+      "textos": [
+        "Ventas al *instante*",
+        "fundido"
+      ],
+      "dur_s": 5.21
+    },
+    {
+      "n": 4,
+      "tipo": "notificaciones",
+      "look": "amarillo",
+      "camara": "latido",
+      "voz": "Mira cómo todo se actualiza solo y sin errores en tu caja registradora.",
+      "palabras": 13,
+      "textos": [
+        "Stock al día",
+        "Corte listo",
+        "Alerta",
+        "Corte",
+        "campana",
+        "moneda"
+      ],
+      "dur_s": 4.75
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.25
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-11-0704-reservas-chat-paso-a-paso.hoja.jpg",
+  "transcripcion": "Tu inventario vive en excelite hace perder plata cada dira, pierdes horas buscando existencias que no sabe si tienes en bodera hoy, con nuestro sistema medida, manejas todo desde la pantalla, sin enredos, mira como todo se actualiza solo, y sin errores en tu caja registradora. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.87,
+  "audio": {
+    "duracion_s": 22.04,
+    "habla_s": 19.8,
+    "inicio_habla_s": 0.12,
+    "pausas": 2,
+    "pausa_mas_larga_s": 0.44,
+    "tono": {
+      "mediana_hz": 184,
+      "variacion_st": 2.92,
+      "rango_st": 7.92
+    },
+    "silencio_total": false,
+    "palabras_por_min": 161
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-11-0704-reservas-chat-paso-a-paso.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 22.04 s, 161 palabras/min, 2 pausas (la mayor 0.44 s), tono variacion 2.92 st, mediana 184 Hz.\n- Lo que se oye coincide 87% con el guion. Transcripcion: «Tu inventario vive en excelite hace perder plata cada dira, pierdes horas buscando existencias que no sabe si tienes en bodera hoy, con nuestro sistema medida, manejas todo desde la pantalla, sin enredos, mira como todo se actualiza solo, y sin errores en tu caja registradora. Hablemos de tu proyect»\n- Escenas: 1) web/oscuro/acerca 4.55 s — Control *en tiempo real*, desliza-izq; 2) panel/oscuro/empuja 4.28 s — Sin *pérdidas* de tiempo, zoom; 3) telefono/oscuro/paneo 5.21 s — Ventas al *instante*, fundido; 4) notificaciones/amarillo/latido 4.75 s — Stock al día, Corte listo, Alerta, Corte, campana, moneda; 5) cierre/oscuro 3.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

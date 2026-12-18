@@ -1,0 +1,53 @@
+# Oficina de agentes · memoria de aprendizaje (pedido del dueño, 2026-12-02).
+# Cada vez que llegan métricas nuevas de Instagram (n8n) o notas nuevas del revisor, regenera
+# oficina/aprendizaje.json con aprendizaje.py. El worker "jdt" lo lee de main antes de cada
+# producción y le pasa a cada agente su parte: qué temas y formatos funcionan, qué corrige
+# el revisor más seguido y por qué bajaron las notas.
+# Solo usa la biblioteca estándar de Python y no necesita secretos.
+name: Oficina · aprendizaje
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - metricas.json
+      - calificaciones.md
+      - calidad_estado.json
+      - mezcla_estado.json
+      - aprendizaje.py
+  schedule:
+    - cron: "17 11 * * *"   # 6:17 a. m. de Colombia, por si algún cambio no disparó el push
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: oficina-aprendizaje
+  cancel-in-progress: false
+
+jobs:
+  aprendizaje:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Regenerar oficina/aprendizaje.json
+        run: python aprendizaje.py
+      - name: Subir si cambió
+        run: |
+          git add oficina/aprendizaje.json
+          if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
+          git config user.name "Oficina de agentes JDT"
+          git config user.email "oficina@jdttechnologics.com"
+          git commit -qm "oficina: aprendizaje actualizado"
+          for i in 1 2 3; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

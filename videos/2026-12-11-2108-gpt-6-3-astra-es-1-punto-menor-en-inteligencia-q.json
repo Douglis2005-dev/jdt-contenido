@@ -1,0 +1,60 @@
+{
+  "concepto": "Inteligencia alta sin pagar de más",
+  "escenas": [
+    {
+      "camara": "empuja",
+      "etiquetas": [
+        "Factura alta",
+        "IA costosa",
+        "Presupuesto"
+      ],
+      "texto": "¿Gastos *altos* en IA?",
+      "tipo": "caos",
+      "voz": "Gastos absurdos en inteligencia artificial ya no tienen sentido hoy.",
+      "duracion": 4.354
+    },
+    {
+      "camara": "aleja",
+      "etiqueta": "Misma potencia al *mejor* precio",
+      "look": "amarillo",
+      "tipo": "contador",
+      "unidad": "menos costo",
+      "valor": "4x",
+      "voz": "Hay opciones casi idénticas que cuestan hasta cuatro veces menos.",
+      "duracion": 4.105
+    },
+    {
+      "etiquetas": [
+        "Modelo costoso",
+        "Opción *inteligente*"
+      ],
+      "iconos": [
+        "moneda",
+        "robot"
+      ],
+      "rotulos": [
+        "ANTES",
+        "AHORA"
+      ],
+      "tipo": "dividida",
+      "voz": "Protege tu presupuesto y lanza tu prototipo sin quemar caja.",
+      "duracion": 4.267
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto y creemos tu app móvil hoy.",
+      "transicion": "barrido",
+      "duracion": 3.665
+    }
+  ],
+  "formato": "comparativa",
+  "produccion": "look:azul",
+  "salida": "videos/2026-12-11-2108-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-11-2108-gpt-6-3-astra-es-1-punto-menor-en-inteligencia-q.wav",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

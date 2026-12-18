@@ -1,0 +1,183 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="jdt.css"><script src="jdt.js"></script>
+<style>
+body{background:#E6EAF2}
+.abs{position:absolute}
+.tag{position:absolute;left:80px;top:150px;font-size:26px;color:#0A0E27;letter-spacing:.2em;font-family:"DejaVu Sans Mono",monospace;font-weight:700}
+.ink{color:#0A0E27}
+.big{position:absolute;font-weight:900;letter-spacing:-.05em;line-height:.8;color:#0A0E27}
+.h{position:absolute;left:80px;right:60px;font-weight:900;letter-spacing:-.035em;line-height:1.02;color:#0A0E27}
+.hl{position:relative;display:inline-block;z-index:0}
+.hl i{position:absolute;left:-10px;right:-10px;top:52%;bottom:-2%;background:#FACC15;z-index:-1;transform-origin:left;transform:scaleX(0)}
+.note{position:absolute;font-weight:800;color:#0A0E27;font-size:46px;line-height:1.1}
+.pill{position:absolute;padding:12px 28px;border-radius:999px;font-weight:800;font-size:34px;white-space:nowrap}
+svg{overflow:visible}
+.dots{position:absolute;left:0;right:0;bottom:380px;text-align:center}
+.dots b{display:inline-block;width:46px;height:46px;border-radius:50%;margin:0 12px;border:4px solid #0A0E27;font-size:26px;line-height:38px;font-weight:900;color:#0A0E27}
+.strip{position:absolute;background:#E6EAF2;color:#0A0E27;font-weight:900;letter-spacing:-.03em;padding:14px 34px;box-shadow:0 10px 24px rgba(0,0,0,.45);white-space:nowrap}
+.tape{position:absolute;width:150px;height:46px;background:rgba(250,204,21,.88)}
+</style></head><body>
+<div id="bg" class="capa"></div>
+<!-- ESCENA 1 -->
+<div id="e1" class="capa"><div class="tag">LO QUE NADIE TE CUENTA</div>
+  <div class="h" style="top:230px;font-size:150px"><span id="a1">Tu app</span><br><span id="a2">se cae</span><br><span class="hl" id="a3">sin señal<i id="hl1"></i></span></div>
+  <div id="ph1" class="abs" style="left:560px;top:880px;width:380px;height:640px"></div>
+  <svg class="abs" style="left:0;top:0" width="1080" height="1920" viewBox="0 0 1080 1920"><path id="x1" d="M600 960 L900 1440 M900 960 L600 1440" pathLength="1" stroke="#0A0E27" stroke-width="22" stroke-linecap="round" fill="none"/>
+   <path id="ar1" d="M330 1700 C240 1620 200 1560 250 1500" pathLength="1" stroke="#0A0E27" stroke-width="8" fill="none" stroke-linecap="round"/><path id="ar1b" d="M215 1530 L250 1498 L285 1530" pathLength="1" stroke="#0A0E27" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+   <ellipse id="ov1" cx="300" cy="1010" rx="240" ry="95" pathLength="1" stroke="#0A0E27" stroke-width="7" fill="none" transform="rotate(-6 300 1010)"/></svg>
+  <div id="n1" class="note" style="left:100px;top:960px;width:480px;font-size:54px">justo donde<br>trabajas</div>
+  <div id="n1b" class="note" style="left:360px;top:1680px;font-size:44px">¡sin datos, no hay registro!</div>
+</div>
+<!-- ESCENA 2 -->
+<div id="e2" class="capa"><div class="tag">REVISA ANTES DE PAGAR · 1/3</div>
+  <div id="b2" class="big" style="left:150px;top:260px;font-size:520px">1</div>
+  <svg class="abs" style="left:0;top:0" width="1080" height="1920" viewBox="0 0 1080 1920"><circle id="c2" cx="300" cy="520" r="240" pathLength="1" stroke="#FACC15" stroke-width="22" fill="none" transform="rotate(-90 300 520)"/></svg>
+  <div id="h2" class="h" style="left:590px;top:320px;font-size:78px;width:450px">Funciona <span class="hl">sin<br>internet<i id="hl2"></i></span></div>
+  <div id="ph2" class="abs" style="left:300px;top:930px;width:400px;height:670px"></div>
+  <div id="n2" class="note" style="left:730px;top:1110px;width:300px">aunque no haya señal ↩</div>
+  
+</div>
+<!-- ESCENA 3 -->
+<div id="e3" class="capa"><div class="tag">REVISA ANTES DE PAGAR · 2/3</div>
+  <div id="b3" class="big" style="left:150px;top:260px;font-size:520px">2</div>
+  <svg class="abs" style="left:0;top:0" width="1080" height="1920" viewBox="0 0 1080 1920"><circle id="c3" cx="300" cy="520" r="240" pathLength="1" stroke="#FACC15" stroke-width="22" fill="none" transform="rotate(-90 300 520)"/><path id="ar3" d="M470 1260 L720 1260" pathLength="1" stroke="#0A0E27" stroke-width="12" stroke-dasharray="1" fill="none" stroke-linecap="round"/></svg>
+  <div id="h3" class="h" style="left:590px;top:320px;font-size:78px;width:450px">Sincroniza <span class="hl">sola<i id="hl3"></i></span></div>
+  <div id="ph3" class="abs" style="left:100px;top:1010px;width:330px;height:560px"></div>
+  <div id="cl3" class="abs" style="left:740px;top:1090px;width:300px;height:300px"></div>
+  <div id="n3" class="note" style="left:470px;top:1430px;width:560px;text-align:center">al volver la señal</div>
+  
+</div>
+<!-- ESCENA 4 -->
+<div id="e4" class="capa"><div class="tag">REVISA ANTES DE PAGAR · 3/3</div>
+  <div id="b4" class="big" style="left:150px;top:260px;font-size:520px">3</div>
+  <svg class="abs" style="left:0;top:0" width="1080" height="1920" viewBox="0 0 1080 1920"><circle id="c4" cx="300" cy="520" r="240" pathLength="1" stroke="#FACC15" stroke-width="22" fill="none" transform="rotate(-90 300 520)"/></svg>
+  <div id="h4" class="h" style="left:590px;top:320px;font-size:78px;width:450px">Todo en <span class="hl">un lugar<i id="hl4"></i></span></div>
+  <div id="pn4" class="abs" style="left:100px;top:960px;width:880px;height:600px"></div>
+  
+</div>
+<!-- ESCENA 5 collage -->
+<div id="e5" class="capa" style="background:#0A0E27"><canvas id="cv5" class="abs" style="left:0;top:0"></canvas>
+  <div id="t5a" class="tape" style="left:90px;top:330px;transform:rotate(-8deg)"></div>
+  <div id="s5a" class="strip" style="left:110px;top:380px;font-size:100px">APPS MÓVILES</div>
+  <div id="s5b" class="strip" style="left:200px;top:610px;font-size:100px;background:#FACC15">A TU MEDIDA</div>
+  <div id="s5c" class="strip" style="left:90px;top:860px;font-size:44px;letter-spacing:.04em;background:#FFFFFF">PARA TU EQUIPO EN CAMPO</div>
+  <div id="n5" class="abs" style="left:620px;top:1290px;width:360px;height:360px;background:#FACC15;color:#0A0E27;padding:36px;font-weight:900;font-size:62px;line-height:1.05;box-shadow:0 14px 30px rgba(0,0,0,.5)">¡Guárdalo<br>para tu<br>equipo!<div style="margin-top:14px"><svg width="46" height="62" viewBox="0 0 46 62"><path d="M4 2h38v58L23 44 4 60z" fill="#0A0E27"/></svg></div></div>
+  <div id="j5" class="strip" style="left:90px;top:1010px;font-size:56px;letter-spacing:.1em;background:#0A0E27;color:#FACC15;border:5px solid #FACC15">JDT TECHNOLOGICS</div>
+</div>
+<!-- ESCENA 6 -->
+<div id="e6" class="capa">
+  <div id="logoW" class="abs" style="left:0;right:0;top:360px;text-align:center"><img src="../recursos/logo.jpeg" style="width:330px;border-radius:70px"></div>
+  <div id="nom" class="h" style="top:750px;font-size:58px;letter-spacing:.12em;text-align:center;color:#FFF;left:0;right:0">JDT TECHNOLOGICS</div>
+  <div id="cta" class="h" style="top:880px;font-size:122px;text-align:center;color:#FFF;left:0;right:0">Hablemos<br>de tu <span class="oro">proyecto</span></div>
+  <div id="ig" class="abs" style="left:0;right:0;top:1320px;text-align:center"><span class="pildora">@technologicsjdt</span></div>
+</div>
+<div id="fl" class="capa" style="background:#fff;opacity:0;z-index:7"></div>
+<script>
+const {seg, E, clamp, lerp} = JDT; const $ = id => document.getElementById(id);
+const bg = JDT.lienzo(0), fg = JDT.lienzo(5);
+window.DURACION = 24;
+const IN = [0, 5.01, 9.63, 12.72, 15.75, 20.94, 24.1];
+const dentro = (t, a, b) => t >= a && t < b;
+const tr = (el, x, y, r = 0, s = 1) => el.style.transform = `translate(${x}px,${y}px) rotate(${r}deg) scale(${s})`;
+const pop = (t, a, d = .45) => seg(t, a, a + d, "outBack");
+const dibuja = (el, k) => { el.style.strokeDasharray = 1; el.style.strokeDashoffset = 1 - clamp(k); };
+const fade = (el, k) => el.style.opacity = clamp(k);
+const hlk = (el, k) => el.style.transform = `scaleX(${clamp(k)})`;
+const col = (id, c) => $(id).style.color = c;
+function papel(ctx, t) {
+  ctx.fillStyle = "#E6EAF2"; ctx.fillRect(0, 0, 1080, 1920);
+  ctx.strokeStyle = "rgba(148,163,184,.35)"; ctx.lineWidth = 2;
+  for (let x = 80; x < 1080; x += 80) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, 1920); ctx.stroke(); }
+  for (let y = 80; y < 1920; y += 80) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(1080, y); ctx.stroke(); }
+  ctx.fillStyle = "#0A0E27"; ctx.fillRect(80, 120, 920, 6);
+}
+function oscuro(ctx, t) {
+  ctx.fillStyle = "#0A0E27"; ctx.fillRect(0, 0, 1080, 1920);
+  [[.2, .25, 700, "42,52,96", .55], [.85, .6, 800, "250,204,21", .08], [.4, .95, 900, "42,52,96", .45]].forEach(([x, y, rr, c, a], i) => {
+    const cx = 1080 * x + Math.sin(t * .35 + i * 2) * 90, cy = 1920 * y + Math.cos(t * .28 + i) * 110;
+    const g = ctx.createRadialGradient(cx, cy, 0, cx, cy, rr); g.addColorStop(0, `rgba(${c},${a})`); g.addColorStop(1, `rgba(${c},0)`);
+    ctx.fillStyle = g; ctx.fillRect(0, 0, 1080, 1920); });
+  ctx.fillStyle = "rgba(255,255,255,.06)"; for (let x = 30; x < 1080; x += 60) for (let y = 30; y < 1920; y += 60) ctx.fillRect(x, y, 3, 3);
+}
+const INK = "#0A0E27", Y = "#FACC15";
+// teléfono: pantalla = svg interno (360x? área 300x560)
+function phone(inner, w = 380) {
+  return `<svg viewBox="0 0 380 640" width="100%" height="100%"><rect x="6" y="6" width="368" height="628" rx="52" fill="${INK}"/><rect x="26" y="30" width="328" height="580" rx="34" fill="#FFFFFF"/><rect x="140" y="38" width="100" height="14" rx="7" fill="${INK}"/>${inner}</svg>`;
+}
+const bars = (n, x0 = 220, y0 = 96) => [0,1,2,3].map(i => `<rect x="${x0 + i*22}" y="${y0 - 14 - i*10}" width="14" height="${14 + i*10}" rx="3" fill="${i < n ? INK : '#C3CBD9'}"/>`).join("");
+const wifi = (x, y, k) => `<g transform="translate(${x} ${y})" fill="none" stroke="${INK}" stroke-width="10" stroke-linecap="round"><path d="M-70 -20q70 -56 140 0"/><path d="M-44 8q44 -36 88 0"/><circle cx="0" cy="38" r="9" fill="${INK}"/></g>`;
+const check = (x, y, k, s = 1) => `<path d="M${x} ${y}l${24*s} ${24*s} ${52*s}-${60*s}" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:${1-clamp(k)}" stroke="${INK}" stroke-width="${12*s}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+const dotsHTML = (n) => [1,2,3].map(i => `<b style="${i <= n ? 'background:#FACC15' : ''}">${i}</b>`).join("");
+
+window.render = (t) => {
+  ["e1","e2","e3","e4","e5","e6"].forEach((id, i) => $(id).style.display = dentro(t, IN[i] - (i ? .2 : 0), IN[i + 1] + (i == 4 ? .15 : 0)) ? "block" : "none");
+  fg.clearRect(0, 0, 1080, 1920);
+  if (t < IN[4] - .2) papel(bg, t); else if (t < IN[5]) oscuro(bg, Math.floor(t * 10) / 10); else oscuro(bg, t);
+  // ---------- 1: gancho
+  if (dentro(t, 0, 5.21)) {
+    const k0 = seg(t, 0, .3, "outExpo");
+    ["a1","a2","a3"].forEach((id, i) => { const k = seg(t, i * .12, .35 + i * .12, "outExpo"); $(id).style.opacity = 1; $(id).style.transform = `translateY(${lerp(24,0,k)}px)`; $(id).style.display = "inline-block"; });
+    hlk($("hl1"), seg(t, .5, 1.0, "inOutCubic"));
+    const sw = Math.sin(t * 1.2) * 3;
+    const n = t < 1.9 ? 3 : t < 2.3 ? 1 : 0;
+    $("ph1").innerHTML = phone(`${bars(n, 224, 96)}<rect x="60" y="130" width="260" height="22" rx="11" fill="#C3CBD9"/><rect x="60" y="170" width="200" height="22" rx="11" fill="#C3CBD9"/><rect x="50" y="260" width="280" height="150" rx="24" fill="${t < 1.9 ? '#FFFFFF' : '#E6EAF2'}" stroke="${INK}" stroke-width="5"/><text x="190" y="352" font-family="Montserrat" font-weight="900" font-size="46" text-anchor="middle" fill="${INK}">${t < 1.9 ? 'Cargando…' : 'Sin señal'}</text><circle cx="190" cy="500" r="${t < 1.9 ? 30 : 0}" fill="none" stroke="${Y}" stroke-width="12" stroke-dasharray="40 150" transform="rotate(${t * 380} 190 500)"/>`);
+    tr($("ph1"), 0, lerp(40, 0, seg(t, .1, .7, "outExpo")) + sw, -5);
+    dibuja($("x1"), seg(t, 2.1, 2.5, "outQuart")); 
+    dibuja($("ov1"), seg(t, 3.0, 3.6, "inOutCubic")); fade($("n1"), seg(t, 3.0, 3.4, "outExpo")); tr($("n1"), 0, lerp(20, 0, seg(t, 3.0, 3.4)));
+    dibuja($("ar1"), seg(t, 3.8, 4.3, "inOutCubic")); dibuja($("ar1b"), seg(t, 4.2, 4.5, "outQuart")); fade($("n1b"), seg(t, 3.9, 4.3, "outExpo"));
+  }
+  // ---------- 2: sin internet
+  if (dentro(t, IN[1] - .2, IN[2] + .2)) {
+    const u = t - IN[1];
+    const kb = seg(t, IN[1], IN[1] + .35, "outBack"); fade($("b2"), kb * 1.5); tr($("b2"), lerp(-60, 0, kb), 0, 0, 1);
+    dibuja($("c2"), seg(t, IN[1] + .2, IN[1] + .9, "inOutCubic"));
+    const kh = seg(t, IN[1] + .25, IN[1] + .75, "outExpo"); fade($("h2"), kh); tr($("h2"), 0, lerp(30, 0, kh)); hlk($("hl2"), seg(t, IN[1] + 1.2, IN[1] + 1.7, "inOutCubic"));
+    const f = clamp((u - 2.0) / 1.6);
+    $("ph2").innerHTML = phone(`<g transform="translate(190 190)">${wifi(0, 0)}<path d="M-100 -60L100 80" stroke="${INK}" stroke-width="16" stroke-linecap="round" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:${1 - seg(t, IN[1] + 1.1, IN[1] + 1.5, 'outQuart')}"/></g><rect x="60" y="330" width="260" height="46" rx="12" fill="#E6EAF2"/><rect x="60" y="330" width="${260 * f}" height="46" rx="12" fill="${Y}"/><rect x="60" y="400" width="260" height="46" rx="12" fill="#E6EAF2"/><rect x="60" y="400" width="${260 * clamp(f * 1.4 - .3)}" height="46" rx="12" fill="${Y}"/><rect x="60" y="500" width="260" height="70" rx="22" fill="${INK}"/><text x="190" y="546" font-family="Montserrat" font-weight="900" font-size="34" text-anchor="middle" fill="#FFF">${f >= 1 ? 'Guardado ✓' : 'Guardar'}</text>`);
+    tr($("ph2"), 0, lerp(50, 0, seg(t, IN[1] + .4, IN[1] + 1, "outExpo")) + Math.sin(t) * 3, 3);
+    fade($("n2"), seg(t, IN[1] + 3.0, IN[1] + 3.4)); 
+  }
+  // ---------- 3: sincroniza sola
+  if (dentro(t, IN[2] - .2, IN[3] + .2)) {
+    const u = t - IN[2];
+    const kb = seg(t, IN[2], IN[2] + .35, "outBack"); fade($("b3"), kb * 1.5); tr($("b3"), lerp(-60, 0, kb), 0);
+    dibuja($("c3"), seg(t, IN[2] + .2, IN[2] + .9, "inOutCubic"));
+    const kh = seg(t, IN[2] + .25, IN[2] + .75, "outExpo"); fade($("h3"), kh); tr($("h3"), 0, lerp(30, 0, kh)); hlk($("hl3"), seg(t, IN[2] + 1.0, IN[2] + 1.5, "inOutCubic"));
+    const señal = u > 1.0; const sync = clamp((u - 1.3) / 1.2);
+    $("ph3").innerHTML = phone(`${bars(señal ? 4 : 0, 224, 96)}<rect x="60" y="150" width="260" height="30" rx="12" fill="#E6EAF2"/><rect x="60" y="150" width="${260 * sync}" height="30" rx="12" fill="${Y}"/><rect x="60" y="210" width="260" height="30" rx="12" fill="#E6EAF2"/><rect x="60" y="210" width="${260 * clamp(sync * 1.5 - .4)}" height="30" rx="12" fill="${Y}"/><rect x="60" y="270" width="260" height="30" rx="12" fill="#E6EAF2"/><rect x="60" y="270" width="${260 * clamp(sync * 2 - 1)}" height="30" rx="12" fill="${Y}"/><text x="190" y="420" font-family="Montserrat" font-weight="900" font-size="36" text-anchor="middle" fill="${INK}">${sync >= 1 ? 'Sincronizado' : señal ? 'Sincronizando…' : 'Sin señal'}</text>`);
+    tr($("ph3"), 0, lerp(50, 0, seg(t, IN[2] + .4, IN[2] + 1, "outExpo")) + Math.sin(t) * 3, -3);
+    dibuja($("ar3"), seg(t, IN[2] + 1.3, IN[2] + 1.8, "inOutCubic"));
+    $("ar3").style.strokeDasharray = ".07 .05"; $("ar3").style.strokeDashoffset = -t * .4; $("ar3").style.opacity = seg(t, IN[2] + 1.3, IN[2] + 1.6);
+    $("cl3").innerHTML = `<svg viewBox="0 0 300 300" width="100%" height="100%"><path d="M80 210q-50 0 -50 -50t55 -50q10 -60 75 -60t80 60q55 0 55 50t-50 50z" fill="${sync >= 1 ? Y : '#FFFFFF'}" stroke="${INK}" stroke-width="10" stroke-linejoin="round"/>${check(105, 150, sync >= 1 ? seg(t, IN[2] + 2.5, IN[2] + 2.9, 'outQuart') : 0, 1.3)}</svg>`;
+    fade($("cl3"), seg(t, IN[2] + .6, IN[2] + 1.0)); fade($("n3"), seg(t, IN[2] + 1.9, IN[2] + 2.3));
+  }
+  // ---------- 4: todo en un lugar
+  if (dentro(t, IN[3] - .2, IN[4] + .2)) {
+    const u = t - IN[3];
+    const kb = seg(t, IN[3], IN[3] + .35, "outBack"); fade($("b4"), kb * 1.5); tr($("b4"), lerp(-60, 0, kb), 0);
+    dibuja($("c4"), seg(t, IN[3] + .2, IN[3] + .9, "inOutCubic"));
+    const kh = seg(t, IN[3] + .25, IN[3] + .75, "outExpo"); fade($("h4"), kh); tr($("h4"), 0, lerp(30, 0, kh)); hlk($("hl4"), seg(t, IN[3] + 1.0, IN[3] + 1.5, "inOutCubic"));
+    const filas = ["Visita · Norte", "Visita · Centro", "Visita · Sur"];
+    let h = `<svg viewBox="0 0 880 600" width="100%" height="100%"><rect x="10" y="10" width="860" height="470" rx="30" fill="#FFFFFF" stroke="${INK}" stroke-width="10"/><rect x="10" y="10" width="860" height="80" rx="30" fill="${INK}"/><text x="50" y="66" font-family="Montserrat" font-weight="900" font-size="38" fill="#FFF">Oficina · hoy</text><rect x="380" y="480" width="120" height="40" fill="${INK}"/><rect x="290" y="515" width="300" height="24" rx="12" fill="${INK}"/>`;
+    filas.forEach((f, i) => { const k = seg(t, IN[3] + 1.0 + i * .5, IN[3] + 1.4 + i * .5, "outBack"); const y = 130 + i * 110;
+      h += `<g opacity="${clamp(k * 2)}" transform="translate(${lerp(120, 0, k)} 0)"><rect x="40" y="${y}" width="800" height="84" rx="20" fill="#E6EAF2"/><circle cx="92" cy="${y + 42}" r="22" fill="${Y}" stroke="${INK}" stroke-width="5"/>${check(80, y + 40, seg(t, IN[3] + 1.3 + i * .5, IN[3] + 1.6 + i * .5, 'outQuart'), .5)}<text x="146" y="${y + 56}" font-family="Montserrat" font-weight="800" font-size="40" fill="${INK}">${f}</text></g>`; });
+    h += `</svg>`; $("pn4").innerHTML = h; tr($("pn4"), 0, lerp(50, 0, seg(t, IN[3] + .4, IN[3] + 1, "outExpo")));
+  }
+  $('e5').style.opacity = 1 - seg(t, IN[5], IN[5] + .15, 'lineal');
+  // ---------- 5: collage (stop motion cuantizado) con JDT
+  if (dentro(t, IN[4] - .2, IN[5] + .4)) {
+    const q = Math.floor(t * 10) / 10, u = q - IN[4];
+    const s = (id, a, r, ox = 0) => { const k = pop(q, IN[4] + a, .4); const el = $(id); el.style.opacity = clamp(k * 3); el.style.transform = `translate(${ox}px,${lerp(-80, 0, k)}px) rotate(${r}deg) scale(${.7 + .3 * k})`; };
+    s("s5a", .15, -4); s("t5a", .35, -8); s("s5b", .75, 3); s("s5c", 1.35, -2); s("j5", 2.3, 2); s("n5", 3.1, 5);
+    fg.fillStyle = "rgba(250,204,21,.18)"; for (let i = 0; i < 8; i++) for (let j = 0; j < 6; j++) { fg.beginPath(); fg.arc(700 + i * 40, 1700 + j * 40, 6, 0, 7); fg.fill(); }
+  }
+  // ---------- 6: cierre
+  if (dentro(t, IN[5] - .2, IN[6])) {
+    const kc = seg(t, IN[5] + .5, IN[5] + 1.2, "outExpo");
+    fade($("logoW"), seg(t, IN[5] + .1, IN[5] + .5)); fade($("nom"), seg(t, IN[5] + .4, IN[5] + .9));
+    fade($("cta"), kc); tr($("cta"), 0, lerp(50, 0, kc)); fade($("ig"), seg(t, IN[5] + 1.5, IN[5] + 2.0, "outQuart"));
+  }
+  JDT.flash($("fl"), (t > IN[5] - .1 && t < IN[5] + .15) ? .35 * (1 - (t - IN[5] + .1) / .25) : 0);
+  JDT.grano(fg, t, .025);
+};
+</script></body></html>

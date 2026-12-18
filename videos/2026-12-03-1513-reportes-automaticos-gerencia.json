@@ -1,0 +1,77 @@
+{
+  "concepto": "Tus cuatrocientos marcadores no son una base de conocimiento",
+  "escenas": [
+    {
+      "texto": "Tienes *400 enlaces* guardados",
+      "tipo": "titular",
+      "transicion": "zoom",
+      "voz": "Tienes cuatrocientos enlaces guardados y cada lunes pierdes horas buscando el reporte perfecto.",
+      "duracion": 6.327
+    },
+    {
+      "frases": [
+        "Buscar.",
+        "Copiar.",
+        "Pegar.",
+        "*Fracasar.*"
+      ],
+      "tipo": "palabras",
+      "transicion": "desliza-izq",
+      "voz": "Copiar de aquí, pegar allá y rezar para que no falle nada.",
+      "look": "amarillo",
+      "duracion": 4.191
+    },
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "mueve": "flota",
+          "nombre": "datos",
+          "tam": 32,
+          "x": 50,
+          "y": 45
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "Reportes automáticos",
+          "x": 50,
+          "y": 70
+        },
+        {
+          "a": [
+            80,
+            55
+          ],
+          "el": "linea",
+          "estilo": "flecha",
+          "pulso": true,
+          "x": 20,
+          "y": 55
+        }
+      ],
+      "texto": "Centraliza *tus datos* hoy",
+      "tipo": "libre",
+      "transicion": "circulo",
+      "voz": "La solución real es que los datos lleguen solos a la gerencia sin complicaciones.",
+      "duracion": 5.267
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto y automatiza tus reportes con @technologicsjdt.",
+      "transicion": "barrido",
+      "duracion": 6.12
+    }
+  ],
+  "formato": "lista de pasos",
+  "produccion": "look: amarillo",
+  "salida": "videos/2026-12-03-1513-reportes-automaticos-gerencia.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-03-1513-reportes-automaticos-gerencia.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

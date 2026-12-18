@@ -1,0 +1,178 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="jdt.css"><script src="jdt.js"></script>
+<style>
+  .abs { position:absolute; }
+  #sub { position:absolute; left:40px; right:40px; top:1190px; height:330px; text-align:center; font-weight:900; letter-spacing:-0.03em; line-height:1.0; z-index:5; display:flex; align-items:center; justify-content:center; }
+  #num { position:absolute; left:0; right:0; top:200px; text-align:center; font-weight:900; font-size:330px; line-height:1; color:#FACC15; z-index:2; letter-spacing:-.04em; opacity:0; }
+  #stg { position:absolute; left:50px; top:540px; width:980px; height:620px; z-index:3; }
+  .bb { position:absolute; padding:24px 38px; border-radius:34px; font-size:54px; font-weight:700; white-space:nowrap; background:#2A3460; color:#fff; opacity:0; }
+  .bb.y { background:#FACC15; color:#0A0E27; font-weight:900; }
+  .mono { font-family:"DejaVu Sans Mono",monospace; letter-spacing:.08em; }
+  #b1 { letter-spacing:0; }
+  .pl { position:absolute; left:0; width:980px; height:150px; border-radius:36px; background:#131A3A; border:4px solid #2A3460; opacity:0; }
+  .pl em { position:absolute; left:26px; top:24px; width:100px; height:100px; border-radius:50%; background:#FACC15; color:#0A0E27; font-style:normal; font-weight:900; font-size:66px; text-align:center; line-height:100px; }
+  .pl b { position:absolute; left:160px; top:44px; font-size:54px; font-weight:900; letter-spacing:-.01em; }
+  .flag { position:absolute; left:50%; padding:16px 36px; border-radius:30px; background:#FACC15; color:#0A0E27; font-weight:900; font-size:52px; letter-spacing:.04em; white-space:nowrap; opacity:0; }
+  .slot { position:absolute; width:300px; height:170px; border-radius:28px; border:4px solid #2A3460; background:#131A3A; opacity:0; }
+  .slot i { position:absolute; left:20px; top:12px; font-style:normal; font-size:28px; color:#94A3B8; }
+  .slot b { position:absolute; left:20px; top:78px; font-size:48px; font-weight:900; opacity:0; }
+  .chp { position:absolute; top:400px; height:70px; line-height:70px; padding:0 16px; border-radius:35px; background:#131A3A; border:3px solid #FACC15; font-weight:700; font-size:30px; letter-spacing:.01em; white-space:nowrap; opacity:0; }
+  #plate { position:absolute; left:0; right:0; top:420px; z-index:4; text-align:center; opacity:0; }
+</style></head>
+<body>
+<div id="e0" class="capa" style="z-index:0"></div>
+<div id="num"></div>
+<div id="stg">
+  <!-- gancho: chat apilado -->
+  <div id="c0" class="bb" style="left:0;top:20px">¿Hay cita el jueves?</div>
+  <div id="c1" class="bb y" style="right:0;top:170px">Sí, ¿a qué hora?</div>
+  <div id="c2" class="bb" style="left:0;top:320px">¿Y el viernes?</div>
+  <div id="c3" class="bb" style="right:0;top:470px;background:#131A3A;border:3px solid #2A3460">¿Sigue en pie mi cita?</div>
+  <!-- tres señales -->
+  <div id="p0" class="pl" style="top:20px"><em>1</em><b>DOBLE RESERVA</b></div>
+  <div id="p1" class="pl" style="top:225px"><em>2</em><b>NO LLEGA</b></div>
+  <div id="p2" class="pl" style="top:430px"><em>3</em><b>RESPONDES DE NOCHE</b></div>
+  <!-- señal 1 -->
+  <div id="a0" class="bb" style="left:0;top:50px">Jueves 4 pm · Ana</div>
+  <div id="a1" class="bb y" style="right:0;top:300px">Jueves 4 pm · Luis</div>
+  <div id="eq" class="abs titulo" style="left:0;right:0;top:170px;text-align:center;font-size:96px;color:#FACC15;opacity:0">=</div>
+  <div id="fg" class="flag" style="top:470px">⚠ DOBLE RESERVA</div>
+  <!-- señal 2 -->
+  <div id="b0" class="bb y" style="left:0;top:40px">¿Confirmas tu cita?</div>
+  <div id="b1" class="abs mono" style="left:30px;top:170px;font-size:48px;color:#FFFFFF;opacity:0">✓✓ Visto · sin respuesta</div>
+  <div id="b2" class="abs" style="left:150px;top:80px;width:680px;height:300px;border-radius:40px;border:6px dashed #94A3B8;opacity:0;text-align:center"><div class="abs mono" style="left:0;right:0;top:50px;font-size:46px;color:#94A3B8">JUEVES · 4:00 PM</div><div class="abs titulo" style="left:0;right:0;top:130px;font-size:100px;color:#FFFFFF">SILLA VACÍA</div></div>
+  <div id="b3" class="flag" style="top:430px">NO LLEGÓ</div>
+  <!-- señal 3 -->
+  <svg id="k" class="abs" style="left:290px;top:0;opacity:0" width="400" height="400" viewBox="0 0 400 400"><circle cx="200" cy="200" r="180" fill="#131A3A" stroke="#2A3460" stroke-width="10"/><g id="ticks"></g><line id="hm" x1="200" y1="200" x2="200" y2="110" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/><line id="hh" x1="200" y1="200" x2="200" y2="70" stroke="#FACC15" stroke-width="10" stroke-linecap="round" style="transform-origin:200px 200px"/><circle cx="200" cy="200" r="14" fill="#FACC15"/><path d="M300 70 a50 50 0 1 0 40 70 a40 40 0 1 1 -40 -70z" fill="#94A3B8" transform="translate(30 -30) scale(.8)"/></svg>
+  <div id="kt" class="abs titulo" style="left:0;right:0;top:420px;text-align:center;font-size:120px;opacity:0">11:00 <span class="clave">PM</span></div>
+  <div id="n0" class="bb" style="left:0;top:20px;font-size:46px">¿Tienen cita mañana?</div>
+  <div id="n1" class="bb" style="left:0;top:130px;font-size:46px">¿Y el sábado?</div>
+  <div id="n2" class="bb" style="left:0;top:240px;font-size:46px">Hola, ¿sigue disponible?</div>
+  <div id="n3" class="bb y" style="right:0;top:380px;font-size:44px;min-width:560px"><span id="ty"></span><span id="cu">|</span></div>
+  <div id="n4" class="flag" style="top:530px;font-size:44px">A MANO, UNO POR UNO</div>
+  <!-- agenda -->
+  <div id="g0" class="slot" style="left:0;top:0"><i class="mono">9:00</i><b>Ana</b></div>
+  <div id="g1" class="slot" style="left:340px;top:0"><i class="mono">10:00</i><b>Luis</b></div>
+  <div id="g2" class="slot" style="left:680px;top:0"><i class="mono">11:00</i><b>Marta</b></div>
+  <div id="g3" class="slot" style="left:0;top:200px"><i class="mono">2:00</i><b>Pedro</b></div>
+  <div id="g4" class="slot" style="left:340px;top:200px"><i class="mono">3:00</i><b>Sara</b></div>
+  <div id="g5" class="slot" style="left:680px;top:200px"><i class="mono">4:00</i><b>Juan</b></div>
+  <div id="h0" class="chp" style="left:0">✓ SIN DOBLES</div>
+  <div id="h1" class="chp" style="left:300px">✓ RECORDATORIO</div>
+  <div id="h2" class="chp" style="left:690px">✓ CONFIRMA</div>
+</div>
+<div id="plate">
+  <div id="pl1" class="titulo" style="font-size:112px">JDT<br>TECHNOLOGICS</div>
+  <div id="pl2" class="titulo clave" style="margin-top:36px;font-size:62px">Apps móviles<br>de reservas</div>
+</div>
+<div id="sub"></div>
+<div id="cierre" class="capa" style="z-index:6;opacity:0;background:#0A0E27">
+  <img id="logo" src="../recursos/logo.jpeg" style="position:absolute;left:340px;top:380px;width:400px;border-radius:84px">
+  <div id="c1t" class="abs titulo" style="left:0;right:0;text-align:center;top:890px;font-size:112px">Hablemos<br>de tu <span class="oro">proyecto</span></div>
+  <div id="c2t" class="abs" style="left:0;right:0;text-align:center;top:1270px"><span class="pildora">@technologicsjdt</span></div>
+  <div id="c3t" class="abs titulo" style="left:0;right:0;text-align:center;top:1420px;font-size:44px;color:#94A3B8;opacity:0">GUÁRDALO PARA<br>CUANDO LO NECESITES</div>
+</div>
+<div id="fl" class="capa" style="background:#fff;opacity:0;z-index:9"></div>
+
+<script>
+const {seg, E, clamp, lerp} = JDT; const $ = id => document.getElementById(id);
+window.DURACION = 24.0;
+const bg = JDT.lienzo(0);
+const FOND = (t) => {
+  bg.fillStyle = "#0A0E27"; bg.fillRect(0, 0, JDT.W, JDT.H);
+  [[.15, .2, 800, "42,52,96", .55], [.9, .6, 900, "250,204,21", .06], [.4, 1, 900, "42,52,96", .5]].forEach(([x, y, r, c, a], i) => {
+    const cx = JDT.W * x + Math.sin(t * .25 + i * 2) * 60, cy = JDT.H * y + Math.cos(t * .2 + i) * 70, g = bg.createRadialGradient(cx, cy, 0, cx, cy, r);
+    g.addColorStop(0, `rgba(${c},${a})`); g.addColorStop(1, `rgba(${c},0)`); bg.fillStyle = g; bg.fillRect(0, 0, JDT.W, JDT.H);
+  });
+  bg.fillStyle = "rgba(255,255,255,.05)";
+  for (let x = 30; x < JDT.W; x += 60) for (let y = 30; y < JDT.H; y += 60) bg.fillRect(x, y, 3, 3);
+};
+document.getElementById("e0").remove();
+(function(){ let s=""; for(let i=0;i<12;i++){const a=i*Math.PI/6; s+=`<line x1="${200+150*Math.sin(a)}" y1="${200-150*Math.cos(a)}" x2="${200+166*Math.sin(a)}" y2="${200-166*Math.cos(a)}" stroke="#94A3B8" stroke-width="8" stroke-linecap="round"/>`;} $("ticks").innerHTML=s; })();
+
+const CH = [
+  [0, 2.2, "¿TU AGENDA VIVE<br>EN UN *CHAT*?", 104], [2.2, 4.47, "GUARDA ESTAS<br>*3 SEÑALES*", 120],
+  [4.47, 6.3, "MISMA HORA,<br>*DOS CLIENTES*", 104], [6.3, 8.13, "Y TÚ,<br>*EN MEDIO*", 130],
+  [8.13, 10.0, "NADIE *CONFIRMA*", 110], [10.0, 11.56, "EL CLIENTE<br>*NO LLEGA*", 120],
+  [11.56, 13.4, "SON LAS<br>*11 DE LA NOCHE*", 100], [13.4, 15.03, "RESPONDES<br>*A MANO*", 130],
+  [17.5, 20.32, "AGENDA CON<br>*CONFIRMACIONES*", 100]
+];
+const NUM = [[0, 2.2, "?"], [2.2, 4.47, "3"], [4.47, 8.13, "1"], [8.13, 11.56, "2"], [11.56, 15.03, "3"]];
+const html = s => s.replace(/\*([^*]+)\*/g, '<span class="clave">$1</span>');
+let chAct = -1, nAct = -1;
+function subs(t) {
+  const i = CH.findIndex(([a, b]) => t >= a && t < b), el = $("sub");
+  if (i < 0) { el.style.opacity = 0; chAct = -1; return; }
+  const [a, b, tx, fs] = CH[i];
+  if (i !== chAct) { el.innerHTML = "<div>" + html(tx) + "</div>"; el.style.fontSize = fs + "px"; chAct = i; }
+  const k = i === 0 ? 1 : seg(t, a, a + .28, "outBack"), sal = 1 - seg(t, b - .1, b, "lineal");
+  el.style.opacity = clamp(k * 1.6) * sal; el.style.transform = `translateY(${lerp(50, 0, k)}px) scale(${lerp(.82, 1, k)})`;
+}
+function numero(t) {
+  const i = NUM.findIndex(([a, b]) => t >= a && t < b), el = $("num");
+  if (i < 0) { el.style.opacity = 0; nAct = -1; return; }
+  const [a, b, tx] = NUM[i];
+  if (i !== nAct) { el.textContent = tx; nAct = i; }
+  const k = i === 0 ? 1 : seg(t, a, a + .4, "outBack");
+  el.style.opacity = clamp(k * 2) * (1 - seg(t, b - .12, b, "lineal")); el.style.transform = `scale(${lerp(1.5, 1, k)})`;
+}
+const vis = (id, on, op) => { const e = $(id); e.style.opacity = on ? (op === undefined ? 1 : op) : 0; };
+const pop = (id, t, a, b, dx = 0, dy = 0) => { const e = $(id), k = seg(t, a, a + .4, "outBack"); const sal = b ? 1 - seg(t, b - .12, b, "lineal") : 1; e.style.opacity = t < a ? 0 : clamp(k * 2) * sal; e.style.transform = `translate(${lerp(dx, 0, k)}px,${lerp(dy, 0, k)}px) scale(${lerp(.85, 1, k)})`; };
+const part = (s, k) => s.slice(0, Math.floor(clamp(k) * s.length));
+
+window.render = (t) => {
+  FOND(t); subs(t); numero(t);
+  /* 0–2.2 gancho: chat ya lleno desde el cuadro 0 */
+  const chatFin = 1 - seg(t, 2.05, 2.3, "lineal");
+  pop("c0", t < .05 ? 1 : 0, 0, 0); $("c0").style.opacity = chatFin; $("c1").style.opacity = chatFin;
+  $("c0").style.transform = "none"; $("c1").style.transform = "none";
+  pop("c2", t, .55, 2.3, -120, 0); pop("c3", t, 1.1, 2.3, 120, 0);
+  /* 2.2–4.47 tres señales */
+  pop("p0", t, 2.45, 4.47, -200, 0); pop("p1", t, 3.0, 4.47, -200, 0); pop("p2", t, 3.55, 4.47, -200, 0);
+  /* 4.47–8.13 señal 1 */
+  pop("a0", t, 4.55, 8.13, -300, 0); pop("a1", t, 5.2, 8.13, 300, 0);
+  $("eq").style.opacity = seg(t, 5.9, 6.2, "outBack") * (1 - seg(t, 8.0, 8.13, "lineal"));
+  pop("fg", t, 6.35, 8.13, 0, 60); $("fg").style.marginLeft = "-290px";
+  if (t >= 6.3 && t < 6.7) JDT.glitch($("stg"), 1 - (t - 6.3) / .4, Math.floor(t * 30)); else { $("stg").style.clipPath = ""; $("stg").style.filter = "none"; }
+  /* 8.13–11.56 señal 2 */
+  pop("b0", t, 8.2, 10.0, -300, 0);
+  $("b1").style.opacity = seg(t, 8.9, 9.2, "lineal") * (1 - seg(t, 9.9, 10.0, "lineal"));
+  pop("b2", t, 10.05, 11.56, 0, 60); pop("b3", t, 10.7, 11.56, 0, 50); $("b3").style.marginLeft = "-170px";
+  /* 11.56–15.03 señal 3 */
+  const kk = seg(t, 11.56, 11.96, "outBack");
+  $("k").style.opacity = t < 11.56 ? 0 : clamp(kk * 2) * (1 - seg(t, 13.25, 13.4, "lineal")); $("k").style.transform = `scale(${lerp(.7, 1, kk)})`;
+  $("hh").style.transform = `rotate(${lerp(-90, -30, seg(t, 11.6, 12.8, "inOutCubic"))}deg)`;
+  $("hh").style.transformOrigin = "200px 200px";
+  $("kt").style.opacity = seg(t, 12.2, 12.5, "lineal") * (1 - seg(t, 13.25, 13.4, "lineal"));
+  pop("n0", t, 13.45, 15.03, -200, 0); pop("n1", t, 13.7, 15.03, -200, 0); pop("n2", t, 13.95, 15.03, -200, 0);
+  pop("n3", t, 14.0, 15.03, 200, 0); $("ty").textContent = part("Sí, hay cupo a las 4.", seg(t, 14.1, 14.8, "lineal"));
+  $("cu").style.opacity = Math.floor(t * 4) % 2 ? 0 : 1;
+  pop("n4", t, 14.45, 15.03, 0, 40); $("n4").style.marginLeft = "-260px";
+  /* 15.03 giro: destello y placa JDT */
+  const placa = seg(t, 15.03, 15.5, "outExpo") * (1 - seg(t, 17.6, 17.75, "lineal"));
+  $("plate").style.opacity = placa;
+  if (t >= 15.03 && t < 17.8) {
+    JDT.revelar($("pl1"), seg(t, 15.03, 15.7, "outExpo")); $("pl2").style.opacity = seg(t, 15.7, 16.1, "lineal");
+    const up = seg(t, 16.5, 17.0, "inOutCubic");
+    $("plate").style.transform = `translateY(${lerp(0, -330, up)}px) scale(${lerp(1, .62, up)})`;
+  }
+  /* 17.5–20.32 agenda que se arma */
+  for (let i = 0; i < 6; i++) {
+    const a = 17.5 + i * .3, k = seg(t, a, a + .35, "outBack"), e = $("g" + i), on = t >= a + .2;
+    e.style.opacity = t < 17.5 ? 0 : (t < a ? .55 : 1) * (1 - seg(t, 20.15, 20.32, "lineal"));
+    e.style.background = on ? "#FACC15" : "#131A3A"; e.style.borderColor = on ? "#FACC15" : "#2A3460";
+    e.firstChild.style.color = on ? "#0A0E27" : "#94A3B8";
+    const b = e.querySelector("b"); b.style.opacity = on ? 1 : 0; b.style.color = "#0A0E27"; e.style.transform = `scale(${lerp(.9, 1, k)})`;
+  }
+  [0, 1, 2].forEach(i => { const a = 18.6 + i * .3; pop("h" + i, t, a, 20.32, 0, 30); });
+  /* cierre */
+  const c0 = 20.32, ck = seg(t, c0, c0 + .9, "outQuart");
+  $("cierre").style.opacity = ck;
+  $("logo").style.filter = `blur(${lerp(14, 0, ck)}px)`; $("logo").style.transform = `scale(${lerp(.9, 1, ck)})`;
+  $("c1t").style.opacity = seg(t, c0 + .3, c0 + .8, "lineal"); $("c1t").style.transform = `translateY(${lerp(40, 0, seg(t, c0 + .3, c0 + 1))}px)`;
+  $("c2t").style.opacity = seg(t, c0 + .7, c0 + 1.2, "lineal");
+  $("c3t").style.opacity = seg(t, 20.9, 21.4, "lineal");
+  const pulso = t > 22.3 ? 1 + .06 * Math.sin((t - 22.3) * 8) * (1 - seg(t, 22.3, 24, "lineal")) : 1; $("c2t").style.transform = `scale(${pulso})`;
+  JDT.flash($("fl"), t > 15.03 && t < 15.28 ? .7 * (1 - (t - 15.03) / .25) : 0);
+};
+</script></body></html>

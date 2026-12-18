@@ -1,0 +1,77 @@
+{
+  "concepto": "Eficiencia operativa y seguridad con software propio",
+  "escenas": [
+    {
+      "frases": [
+        "¿Perdiendo",
+        "ventas?",
+        "*POR FRICCIÓN*"
+      ],
+      "tipo": "palabras",
+      "transicion": "zoom",
+      "voz": "¿Perdiendo ventas por fricción en tu negocio?",
+      "look": "amarillo",
+      "duracion": 3.163
+    },
+    {
+      "etiquetas": [
+        "Herramientas genéricas",
+        "Flujo automatizado"
+      ],
+      "iconos": [
+        "alerta",
+        "check"
+      ],
+      "rotulos": [
+        "FUERA DE CONTROL",
+        "EN PUNTO"
+      ],
+      "tipo": "dividida",
+      "transicion": "desliza-izq",
+      "voz": "Evita errores manuales y recupera el control total de tu operación hoy mismo.",
+      "duracion": 4.853
+    },
+    {
+      "camara": "empuja",
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "mueve": "late",
+          "nombre": "check",
+          "tam": 32,
+          "x": 50,
+          "y": 50
+        },
+        {
+          "el": "texto",
+          "tam": "m",
+          "texto": "Datos *seguros*",
+          "x": 50,
+          "y": 72
+        }
+      ],
+      "texto": "Tu negocio, *sin fricción*",
+      "tipo": "libre",
+      "transicion": "fundido",
+      "voz": "Construimos software a la medida que protege tus datos y optimiza tu tiempo.",
+      "duracion": 4.589
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "transicion": "circulo",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.4
+    }
+  ],
+  "formato": "comparativo",
+  "produccion": "look:amarillo",
+  "salida": "videos/2026-12-07-1527-dejar-datos-externos-brechas.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-07-1527-dejar-datos-externos-brechas.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

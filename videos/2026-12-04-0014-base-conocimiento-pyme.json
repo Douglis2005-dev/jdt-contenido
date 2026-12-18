@@ -1,0 +1,174 @@
+{
+  "concepto": "Checklist para crear una base de conocimiento real",
+  "escenas": [
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "alerta",
+          "tam": 30,
+          "x": 30,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "*Guardar ≠ Organizar*",
+          "x": 50,
+          "y": 75
+        },
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "campana",
+          "tam": 30,
+          "x": 70,
+          "y": 60
+        }
+      ],
+      "tipo": "libre",
+      "voz": "¡Caos! Pestañas, chats y PDFs sin orden roban tiempo.",
+      "duracion": 4.65
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "engranaje",
+          "tam": 30,
+          "x": 40,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "*Auditoría*",
+          "x": 50,
+          "y": 75
+        },
+        {
+          "color": "azul",
+          "el": "icono",
+          "nombre": "carpeta",
+          "tam": 30,
+          "x": 60,
+          "y": 60
+        }
+      ],
+      "tipo": "libre",
+      "voz": "Paso 1: Audita y exporta favoritos y docs.",
+      "transicion": "barrido",
+      "duracion": 4.049
+    },
+    {
+      "elementos": [
+        {
+          "color": "amarillo",
+          "el": "icono",
+          "nombre": "bombilla",
+          "tam": 30,
+          "x": 35,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "*Categorizar*",
+          "x": 50,
+          "y": 75
+        },
+        {
+          "color": "blanco",
+          "el": "icono",
+          "nombre": "documento",
+          "tam": 30,
+          "x": 65,
+          "y": 60
+        }
+      ],
+      "look": "amarillo",
+      "tipo": "libre",
+      "voz": "Paso 2: Etiqueta FAQs y agrupa por tema.",
+      "duracion": 3.389
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "caja",
+          "tam": 30,
+          "x": 40,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "*Estructurar*",
+          "x": 50,
+          "y": 75
+        },
+        {
+          "color": "azul",
+          "el": "icono",
+          "nombre": "lupa",
+          "tam": 30,
+          "x": 60,
+          "y": 60
+        }
+      ],
+      "tipo": "libre",
+      "voz": "Paso 3: Jerarquiza y controla versiones.",
+      "transicion": "desliza-izq",
+      "duracion": 3.176
+    },
+    {
+      "elementos": [
+        {
+          "color": "gris",
+          "el": "icono",
+          "nombre": "cohete",
+          "tam": 30,
+          "x": 35,
+          "y": 60
+        },
+        {
+          "el": "texto",
+          "tam": "l",
+          "texto": "*Publicar*",
+          "x": 50,
+          "y": 75
+        },
+        {
+          "color": "azul",
+          "el": "icono",
+          "nombre": "grafica",
+          "tam": 30,
+          "x": 65,
+          "y": 60
+        }
+      ],
+      "tipo": "libre",
+      "voz": "Paso 4: Publica y mide búsquedas.",
+      "transicion": "zoom",
+      "duracion": 3.248
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Crea tu base a medida. Hablemos de tu proyecto.",
+      "duracion": 3.846
+    }
+  ],
+  "formato": "narrativo",
+  "produccion": "look amarillo en paso 2, transiciones fluidas",
+  "salida": "videos/2026-12-04-0014-base-conocimiento-pyme.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-04-0014-base-conocimiento-pyme.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local"
+}

@@ -1,0 +1,492 @@
+"""Motor 3 de JDT: Reels que Lia escribe en HTML + GSAP y se renderizan con HyperFrames (pedido del dueño, 2026-12-16).
+
+Lia manda en el guion de la propuesta un documento HTML ("hyperframes": "<!doctype html>...") con:
+  - un elemento raíz  data-composition-id="main"  (el lienzo de 1080x1920);
+  - una escena por cada escena del guion MENOS el cierre, marcada con  data-escena="1", "2", ...;
+  - una línea de tiempo GSAP en pausa registrada en  window.__timelines["main"].
+Ella NO escribe tiempos fijos, audio, marca ni cierre: este script los pone.
+  - Tiempos: cuando ya existe la voz, cada escena dura lo que dura su frase. Se escriben data-start / data-duration
+    en cada data-escena y se publica  window.JDT = {escenas: [{inicio, duracion}, ...], duracion}  antes de su código,
+    para que posicione los tweens con  JDT.escenas[i].inicio + x.
+  - Cierre: se monta siempre compositions/cierre.html (el mismo para todos los Reels) con el texto del guion.
+  - Audio: la mezcla de voz + música (oficina_render.poner_musica) o, si no hay, la voz sola.
+  - GSAP y sus plugins vienen del repo (hyperframes/plantilla/assets): la página no descarga nada de internet.
+
+Revisión antes de renderizar (sus errores vuelven a Lia, como los de la caja de Python):
+  - nada de red (http/https, fetch, XMLHttpRequest, WebSocket, iframes, <link>, scripts de fuera);
+  - determinista (sin Date, Math.random, setTimeout, requestAnimationFrame);
+  - colores de la marca (azul marino, amarillo/dorado, blancos y grises);
+  - estructura (raíz, escenas, línea de tiempo registrada), y luego `hyperframes lint`;
+  - que cada KIT.algo exista en el KIT (uno inventado rompe el script y se cae el video entero, cierre incluido).
+
+Uso:
+    python3 hyperframes_render.py guion.json [--salida video.mp4] [--sin-audio]   -> renderiza
+    python3 hyperframes_render.py guion.json --revisar                           -> {"ok":..., "errores":[...]}
+"""
+from __future__ import annotations
+
+import colorsys
+import difflib
+import html as html_mod
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+CARPETA = Path(__file__).resolve().parent
+PLANTILLA = CARPETA / "hyperframes" / "plantilla"
+VERSION = "0.10.46"
+W, H, FPS = 1080, 1920, 30
+MAX_HTML = 32_000          # el HTML viaja en el client_payload de GitHub (tope ~60 000 en total)
+PLUGINS = ["SplitText", "DrawSVGPlugin", "MorphSVGPlugin", "MotionPathPlugin", "Physics2DPlugin", "TextPlugin",
+           "ScrambleTextPlugin", "CustomEase", "CustomWiggle", "CustomBounce", "Flip"]
+
+# (patrón, motivo) — lo que el HTML de Lia no puede traer
+PROHIBIDO = [
+    (r"https?://", "no uses direcciones de internet (http/https): todo lo que necesitas ya está en assets/"),
+    (r"""(?:src|href)\s*=\s*["']\s*//""", "no uses direcciones de internet (//...)"),
+    (r"url\(\s*['\"]?\s*//", "no uses direcciones de internet en url(...)"),
+    (r"\bfetch\s*\(", "fetch() no está permitido (la página no puede usar la red)"),
+    (r"XMLHttpRequest|WebSocket|EventSource|sendBeacon|importScripts", "la página no puede usar la red"),
+    (r"\bimport\s*\(|<script[^>]*type\s*=\s*[\"']module", "no se pueden importar módulos"),
+    (r"<\s*(iframe|object|embed|frame|base|meta\s+http-equiv)\b", "no uses iframe/object/embed/base"),
+    (r"<\s*link\b", "no uses <link>: las fuentes y estilos de la marca ya vienen cargados"),
+    (r"<\s*(audio|video)\b", "no pongas audio ni video: la voz y la música las pone el sistema"),
+    (r"\bsrcdoc\b|document\.cookie|localStorage|sessionStorage|indexedDB|navigator\.", "esa API del navegador no está permitida"),
+    (r"\beval\s*\(|new\s+Function\s*\(|\bFunction\s*\(", "eval/Function no están permitidos"),
+    (r"Date\.now|new\s+Date\b|performance\.now", "nada de relojes reales (Date, performance.now): usa la línea de tiempo"),
+    (r"Math\.random", "nada de Math.random: usa una semilla fija (por ejemplo Math.sin(i * 12.9898) * 43758.5 % 1)"),
+    (r"\bsetTimeout\b|\bsetInterval\b|requestAnimationFrame", "nada de temporizadores: todo se anima con la línea de tiempo GSAP"),
+    (r"""\b(?:gsap|tl)\s*\.\s*(?:to|from|fromTo)\s*\([^;]*\brepeat\s*:\s*-1""", "repeat: -1 (infinito) no está permitido: usa un número de repeticiones"),
+    (r"\bgsap\s*\.\s*(?:to|from|fromTo)\s*\(", "gsap.to/from/fromTo fuera de la línea de tiempo NO se mueve en el video: usa tl.to(...) / tl.from(...) con su segundo"),
+]
+
+
+# ---------------------------------------------------------------- colores
+def _color_ok(r: float, g: float, b: float) -> bool:
+    """Misma regla que render_html.fuera_de_paleta: vale lo gris/blanco/negro, el azul marino y el amarillo/dorado."""
+    h, s, v = colorsys.rgb_to_hsv(r / 255, g / 255, b / 255)
+    if s <= 0.38 or v <= 0.30:
+        return True
+    grados = h * 360
+    return 28 <= grados <= 62 or 200 <= grados <= 252
+
+
+def colores_fuera(html: str) -> list[str]:
+    malos = []
+    # «#d2a» puede ser un id (selector o querySelector), no un color: esos no cuentan.
+    ids = {x.lower() for x in re.findall(r"""(?:\bid\s*=\s*|\.id\s*=\s*)["'`]([\w-]+)""", html)}
+    for m in re.finditer(r"#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})\b", html):
+        hx = m.group(1)
+        antes, despues = html[max(0, m.start() - 30):m.start()], html[m.end():m.end() + 3]
+        if (hx.lower() in ids or re.match(r"\s*\{", despues) or re.match(r"[-\w]", despues)
+                or re.search(r"""(?:\$\$?|querySelector(?:All)?|getElementById|closest|matches|\.(?:to|from|fromTo|set|create|toArray))\(\s*\[?\s*["'`][^"'`]*$""", antes)):
+            continue
+        if len(hx) == 3:
+            hx = "".join(c * 2 for c in hx)
+        r, g, b = (int(hx[i:i + 2], 16) for i in (0, 2, 4))
+        if not _color_ok(r, g, b):
+            malos.append("#" + m.group(1))
+    for m in re.finditer(r"rgba?\(\s*(\d{1,3})\s*,\s*(\d{1,3})\s*,\s*(\d{1,3})", html):
+        r, g, b = (int(x) for x in m.groups())
+        if not _color_ok(r, g, b):
+            malos.append(m.group(0) + ")")
+    for m in re.finditer(r"hsla?\(\s*(-?\d+(?:\.\d+)?)", html):
+        grados = float(m.group(1)) % 360
+        if not (28 <= grados <= 62 or 200 <= grados <= 252):
+            malos.append(m.group(0) + "…)")
+    nombres = re.findall(r"(?<![\w-])(red|green|blue|purple|violet|orange|pink|cyan|magenta|lime|teal|indigo|crimson|tomato)(?![\w-])", html)
+    malos += sorted(set(n for n in nombres if re.search(rf"[:,(]\s*{n}\b", html)))
+    return sorted(set(malos))
+
+
+# ---------------------------------------------------------------- revisión
+def componentes_kit() -> set[str]:
+    """Nombres que exporta el KIT (window.KIT = {...} en jdt-kit.js y Object.assign(K, {...}) en las tandas)."""
+    nombres: set[str] = set()
+    for k in KITS:
+        texto = (PLANTILLA / "assets" / k).read_text(encoding="utf-8")
+        for bloque in re.findall(r"(?:window\.KIT\s*=|Object\.assign\(\s*K\s*,)\s*\{([^}]*)\}", texto):
+            nombres.update(re.findall(r"[A-Za-z_$][\w$]*", bloque))
+    return nombres
+
+
+def kit_inexistente(codigo: str) -> list[str]:
+    """KIT.algo que Lia usa y no existe: si llega al render, el script revienta y se cae todo el video (cierre incluido)."""
+    validos = componentes_kit()
+    errores = []
+    for nombre in sorted(set(re.findall(r"\bKIT\s*\.\s*([A-Za-z_$][\w$]*)", codigo)) - validos):
+        parecidos = difflib.get_close_matches(nombre, sorted(validos), n=3, cutoff=.5)
+        pista = f"¿quisiste decir {', '.join('KIT.' + p for p in parecidos)}?" if parecidos else \
+            "usa uno de la lista del KIT o arma ese elemento tú misma con HTML y CSS"
+        errores.append(f"KIT.{nombre} no existe en el KIT: {pista}")
+    return errores
+
+
+def escenas_de(guion: dict) -> tuple[list[dict], dict]:
+    escenas = guion.get("escenas") or []
+    return escenas[:-1], (escenas[-1] if escenas else {})
+
+
+def animables(guion: dict) -> int:
+    """Escenas que anima Lia: todas menos la de tipo «cierre» (igual que cuenta el worker)."""
+    return sum(1 for e in (guion.get("escenas") or []) if (e or {}).get("tipo") != "cierre")
+
+
+def revisar(html: str, n_escenas: int) -> list[str]:
+    """Errores del HTML de Lia sin ejecutarlo. n_escenas = escenas del guion SIN el cierre."""
+    if not isinstance(html, str) or not html.strip():
+        return ["no trae el HTML de HyperFrames"]
+    errores: list[str] = []
+    if len(html) > MAX_HTML:
+        errores.append(f"el HTML mide {len(html)} caracteres; el máximo es {MAX_HTML}. Hazlo más corto")
+    sin_comentarios = re.sub(r"<!--.*?-->", "", html, flags=re.S)
+    for patron, motivo in PROHIBIDO:
+        m = re.search(patron, sin_comentarios, flags=re.I if patron.startswith(("<", "(?:src", "url")) or "<" in patron[:6] else 0)
+        if m:
+            linea = sin_comentarios[:m.start()].count("\n") + 1
+            errores.append(f"línea ~{linea}: {motivo} («{m.group(0)[:40]}»)")
+    for m in re.finditer(r"<script\b[^>]*\bsrc\s*=\s*[\"']([^\"']+)", sin_comentarios, flags=re.I):
+        errores.append(f"no cargues scripts ({m.group(1)}): GSAP y sus plugins ya vienen cargados")
+    for m in re.finditer(r"(?:src|href)\s*=\s*[\"']([^\"']+)", sin_comentarios, flags=re.I):
+        ruta = m.group(1).strip()
+        if ruta.startswith(("#", "data:image/svg")):
+            continue
+        if ruta not in ("assets/logo.jpeg",) and not re.fullmatch(r"assets/[\w.-]+\.(?:png|jpe?g|svg|webp)", ruta):
+            errores.append(f"«{ruta}»: solo puedes usar archivos de assets/ (por ejemplo assets/logo.jpeg)")
+    if not re.search(r"data-composition-id\s*=\s*[\"']main[\"']", html):
+        errores.append('falta el elemento raíz con data-composition-id="main"')
+    if not re.search(r"""__timelines\s*\[\s*["']main["']\s*\]\s*=""", html):
+        errores.append('falta registrar la línea de tiempo: window.__timelines["main"] = tl')
+    if re.search(r"gsap\.timeline\s*\(\s*\)", html) or (re.search(r"gsap\.timeline\s*\(", html) and not re.search(r"paused\s*:\s*true", html)):
+        errores.append("la línea de tiempo debe crearse en pausa: gsap.timeline({ paused: true })")
+    marcas = re.findall(r"data-escena\s*=\s*[\"'](\d+)[\"']", html)
+    esperadas = [str(i) for i in range(1, n_escenas + 1)]
+    for e in esperadas:
+        if marcas.count(e) == 0:
+            errores.append(f'falta la escena {e}: marca su contenedor con data-escena="{e}"')
+        elif marcas.count(e) > 1:
+            errores.append(f'data-escena="{e}" aparece {marcas.count(e)} veces; debe ser una sola')
+    extra = sorted(set(marcas) - set(esperadas), key=int)
+    if extra:
+        errores.append(f"sobran escenas {', '.join(extra)}: el guion tiene {n_escenas} escenas antes del cierre (el cierre lo pone el sistema)")
+    errores += kit_inexistente(sin_comentarios)
+    fuera = colores_fuera(sin_comentarios)
+    if fuera:
+        errores.append("colores fuera de la marca: " + ", ".join(fuera[:6]) +
+                       ". Usa solo azul marino (#0A0E27, #131A3A, #2A3460), amarillo/dorado (#FACC15, #EAB308), blanco y gris (#94A3B8)")
+    return errores[:12]
+
+
+# ---------------------------------------------------------------- armado
+def _poner_attrs(etiqueta: str, attrs: dict) -> str:
+    """Quita de una etiqueta de apertura los atributos dados y los vuelve a poner con su nuevo valor."""
+    for k in attrs:
+        etiqueta = re.sub(rf"\s{k}\s*=\s*(\"[^\"]*\"|'[^']*'|[^\s>]+)", "", etiqueta)
+    extra = "".join(f' {k}="{html_mod.escape(str(v), quote=True)}"' for k, v in attrs.items())
+    return re.sub(r"\s*(/?)>$", lambda m: extra + m.group(1) + ">", etiqueta, count=1)
+
+
+def _con_clase_clip(etiqueta: str) -> str:
+    m = re.search(r"\sclass\s*=\s*([\"'])(.*?)\1", etiqueta)
+    if not m:
+        return re.sub(r"\s*>$", ' class="clip">', etiqueta, count=1)
+    if "clip" in m.group(2).split():
+        return etiqueta
+    return etiqueta[:m.start(2)] + m.group(2) + " clip" + etiqueta[m.end(2):]
+
+
+def raiz_primero(html: str) -> str:
+    """HyperFrames toma como composición raíz el PRIMER elemento del <body>. Si Lia puso algo antes (un canvas, un
+    contenedor que envuelve todo...), se envuelve todo el cuerpo en un raíz propio y su elemento queda como un div normal."""
+    cuerpo = re.search(r"<body[^>]*>", html, flags=re.I)
+    if not cuerpo:
+        return html
+    resto = html[cuerpo.end():]
+    sin_ruido = re.sub(r"^(?:\s+|<!--.*?-->|<script\b.*?</script>|<style\b.*?</style>)*", "", resto, flags=re.S | re.I)
+    if re.match(r"<[a-zA-Z][\w-]*\b[^>]*data-composition-id\s*=\s*[\"']main[\"']", sin_ruido):
+        return html
+    fin = re.search(r"</body\s*>", html, flags=re.I)
+    adentro = html[cuerpo.end():fin.start() if fin else len(html)]
+    adentro = re.sub(r"""\sdata-composition-id\s*=\s*["']main["']""", ' data-jdt-raiz-de-lia="1"', adentro, count=1)
+    envoltura = '<div id="jdt-raiz" data-composition-id="main" style="position:relative;width:1080px;height:1920px;overflow:hidden">'
+    return html[:cuerpo.end()] + envoltura + adentro + "</div>" + (html[fin.start():] if fin else "")
+
+
+def tiempos(durs: list[float]) -> list[dict]:
+    out, t = [], 0.0
+    for d in durs:
+        out.append({"inicio": round(t, 3), "duracion": round(d, 3)})
+        t += d
+    return out
+
+
+# Kits de componentes: primero el base y luego las tandas (jdt-kit-2.js, jdt-kit-3.js...).
+KITS = ["jdt-kit.js"] + sorted((p.name for p in (PLANTILLA / "assets").glob("jdt-kit-*.js")),
+                               key=lambda n: int(re.sub(r"\D", "", n) or 0))
+
+
+def armar(html: str, durs: list[float], cierre: dict, audio: str | None) -> str:
+    """Pone en el HTML de Lia los tiempos reales, GSAP local, la marca, el audio y el cierre fijo."""
+    t = tiempos(durs)
+    total = round(sum(durs), 3)
+    plugins = "".join(f'<script src="assets/{p}.min.js"></script>' for p in PLUGINS)
+    cabeza = (
+        '<meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />'
+        '<script src="assets/gsap.min.js"></script>' + plugins +
+        f"<script>gsap.registerPlugin({', '.join(PLUGINS)});"
+        f"window.JDT = {json.dumps({'escenas': t[:-1], 'cierre': t[-1], 'duracion': total})};"
+        "window.__timelines = window.__timelines || {};</script>"
+        + "".join(f'<script src="assets/{k}"></script>' for k in KITS) +
+        "<style>@font-face{font-family:\"Montserrat\";src:url(\"assets/Montserrat-Bold.ttf\");font-weight:700 900}"
+        "@font-face{font-family:\"Montserrat\";src:url(\"assets/Montserrat-Regular.ttf\");font-weight:400}"
+        "html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A0E27}"
+        ".clip{position:absolute;inset:0}"
+        "#jdt-marca{position:absolute;left:80px;top:132px;z-index:60;display:flex;align-items:center;gap:16px;"
+        "font:800 34px Montserrat,sans-serif;color:#fff}"
+        "#jdt-marca i{width:24px;height:24px;border-radius:50%;background:#FACC15;box-shadow:0 0 24px rgba(250,204,21,.8)}"
+        "#jdt-cierre{z-index:50}</style>"
+    )
+    html = re.sub(r"^\s*(?:<!--.*?-->\s*)*", "", html, flags=re.S)       # HyperFrames exige que empiece por <!doctype>
+    if not re.match(r"<!doctype", html, flags=re.I) and re.match(r"<html", html, flags=re.I):
+        html = "<!doctype html>" + html
+    if re.search(r"<head[^>]*>", html, flags=re.I):
+        html = re.sub(r"<head[^>]*>", lambda m: m.group(0) + cabeza, html, count=1, flags=re.I)
+    elif re.search(r"<html[^>]*>", html, flags=re.I):
+        html = re.sub(r"<html[^>]*>", lambda m: m.group(0) + "<head>" + cabeza + "</head>", html, count=1, flags=re.I)
+    else:
+        html = "<!doctype html><html lang=\"es\"><head>" + cabeza + "</head><body>" + html + "</body></html>"
+    html = re.sub(r"<html(?![^>]*data-resolution)", '<html data-resolution="portrait"', html, count=1, flags=re.I)
+
+    html = raiz_primero(html)
+    raiz = re.search(r"<[a-zA-Z][\w-]*\b[^>]*data-composition-id\s*=\s*[\"']main[\"'][^>]*>", html)
+    nueva = _poner_attrs(raiz.group(0), {"data-start": 0, "data-duration": total, "data-width": W, "data-height": H})
+    # El cierre es SIEMPRE el mismo (regla del dueño): no se toma el texto que traiga el guion.
+    variables = {"texto": "Hablemos de tu *proyecto*", "subtexto": "@technologicsjdt", "pie": "Te respondemos en menos de 24 horas"}
+    fijo = (f'<div id="jdt-marca"><i></i>JDT TECHNOLOGICS</div>'
+            f'<div id="jdt-cierre" class="clip" data-composition-id="cierre" data-composition-src="compositions/cierre.html" '
+            f'data-start="{t[-1]["inicio"]}" data-duration="{t[-1]["duracion"]}" data-track-index="8" '
+            f"data-variable-values='{html_mod.escape(json.dumps(variables, ensure_ascii=False), quote=False)}'></div>")
+    if audio:
+        fijo += f'<audio id="jdt-audio" src="{audio}" data-start="0" data-duration="{total}" data-track-index="9"></audio>'
+    html = html[:raiz.start()] + nueva + fijo + html[raiz.end():]
+
+    def escena(m):
+        i = int(re.search(r"data-escena\s*=\s*[\"'](\d+)", m.group(0)).group(1)) - 1
+        if not 0 <= i < len(t) - 1:
+            return m.group(0)
+        return _con_clase_clip(_poner_attrs(m.group(0), {"data-start": t[i]["inicio"], "data-duration": t[i]["duracion"], "data-track-index": 1}))
+    html = re.sub(r"<[a-zA-Z][\w-]*\b[^>]*data-escena\s*=\s*[\"']\d+[\"'][^>]*>", escena, html)
+    # Antes del primer <script> de Lia en el cuerpo: achicar los textos que no caben (con el DOM ya armado).
+    cuerpo = re.search(r"<body[^>]*>", html, flags=re.I)
+    if cuerpo:
+        m = re.search(r"<script\b", html[cuerpo.end():], flags=re.I)
+        if m:
+            pos = cuerpo.end() + m.start()
+            html = html[:pos] + "<script>KIT.ajustarTodo();</script>" + html[pos:]
+    return html
+
+
+def duraciones(guion: dict, audio: Path | None) -> list[float]:
+    """Con voz: las mismas del motor Pillow (render_video.repartir). Sin voz: estimadas por el largo de cada frase."""
+    escenas = guion.get("escenas") or []
+    if audio and audio.exists():
+        sys.path.insert(0, str(CARPETA))
+        import render_video
+        return render_video.repartir(guion, audio)
+    durs = [float(e["duracion"]) if e.get("duracion") else max(1.8, len(str(e.get("voz", ""))) / 15 + 0.4) for e in escenas]
+    if durs:
+        durs[-1] = max(durs[-1], 3.2)
+    return durs
+
+
+def proyecto(guion: dict, destino: Path, audio: Path | None) -> tuple[Path, list[float]]:
+    """Arma la carpeta del proyecto HyperFrames (plantilla + recursos + audio + index.html)."""
+    if destino.exists():
+        shutil.rmtree(destino)
+    shutil.copytree(PLANTILLA, destino, ignore=shutil.ignore_patterns("node_modules", ".hyperframes", "renders"))
+    assets = destino / "assets"
+    for f in ("logo.jpeg",):
+        shutil.copy2(CARPETA / "recursos" / f, assets / f)
+    for f in (CARPETA / "recursos" / "fuentes").glob("Montserrat-*.ttf"):
+        shutil.copy2(f, assets / f.name)
+    rel = None
+    if audio and audio.exists():
+        rel = f"assets/audio{audio.suffix.lower()}"
+        shutil.copy2(audio, destino / rel)
+    durs = duraciones(guion, audio)
+    _, cierre = escenas_de(guion)
+    (destino / "index.html").write_text(armar(guion["hyperframes"], durs, cierre, rel), encoding="utf-8")
+    return destino, durs
+
+
+# ---------------------------------------------------------------- CLI de HyperFrames
+def binario() -> list[str]:
+    propio = PLANTILLA / "node_modules" / ".bin" / "hyperframes"
+    if os.environ.get("HYPERFRAMES_BIN"):
+        return [os.environ["HYPERFRAMES_BIN"]]
+    if propio.exists():
+        return [str(propio)]
+    if shutil.which("npx"):
+        return ["npx", "--yes", f"hyperframes@{VERSION}"]
+    raise RuntimeError("No hay Node/HyperFrames instalado: corre `npm ci --prefix hyperframes/plantilla`")
+
+
+def _entorno() -> dict:
+    env = dict(os.environ, HYPERFRAMES_SKIP_SKILLS="1", HYPERFRAMES_NO_TELEMETRY="1", DO_NOT_TRACK="1", CI="1")
+    for c in ("/usr/bin/google-chrome", "/usr/bin/google-chrome-stable", "/usr/bin/chromium"):
+        if Path(c).exists():
+            env.setdefault("PUPPETEER_EXECUTABLE_PATH", c)
+            env.setdefault("CHROME_PATH", c)
+            break
+    return env
+
+
+def lint(carpeta: Path) -> list[str]:
+    r = subprocess.run(binario() + ["lint", "--json"], cwd=carpeta, capture_output=True, text=True, errors="replace", env=_entorno(), timeout=240)
+    try:
+        datos = json.loads(r.stdout[r.stdout.index("{"):])
+    except Exception:
+        return [] if r.returncode == 0 else [f"hyperframes lint no respondió: {(r.stderr or r.stdout)[-300:]}"]
+    return [f"{f.get('message', '')}" + (f" Arreglo: {f['fixHint']}" if f.get("fixHint") else "")
+            for f in datos.get("findings", []) if f.get("severity") == "error"][:8]
+
+
+CODIGOS_GRAVES = {"text_box_overflow", "canvas_overflow"}
+
+
+def revisar_visual(carpeta: Path, durs: list[float]) -> list[str]:
+    """Con Chrome: textos que se salen (hyperframes check) y escenas casi vacías (se mira un cuadro a la mitad de cada una)."""
+    errores: list[str] = []
+    r = subprocess.run(binario() + ["check", "--json"], cwd=carpeta, capture_output=True, text=True, errors="replace", env=_entorno(), timeout=300)
+    try:
+        datos = json.loads(r.stdout[r.stdout.index("{"):])
+    except Exception:
+        datos = {}
+    vistos = set()
+    def recorrer(o):
+        if isinstance(o, dict):
+            sobra = max([float(v) for v in (o.get("overflow") or {}).values() if isinstance(v, (int, float))] or [99])
+            texto = re.sub(r"\s+", " ", str(o.get("text") or ""))[:60]
+            if (o.get("code") in CODIGOS_GRAVES and o.get("severity") in ("error", "warning")
+                    and len(texto.strip()) > 2 and sobra > 12):          # letras sueltas de SplitText o rasantes de 6 px no cuentan
+                clave = (o["code"], texto)
+                if clave not in vistos and "JDT TECHNOLOGICS" not in texto:
+                    vistos.add(clave)
+                    errores.append(f"un texto se sale del cuadro{f' («{texto}»)' if texto else ''}: hazlo más pequeño o en varias líneas (máx. 920 px de ancho)")
+            for v in o.values():
+                recorrer(v)
+        elif isinstance(o, list):
+            for v in o:
+                recorrer(v)
+    recorrer({k: v for k, v in datos.items() if k in ("layout", "craft", "runtime")})
+    # Escenas casi vacías: porcentaje de la pantalla con algo dibujado (sin contar el fondo ni la marca).
+    t, momentos = 0.0, []
+    for d in durs[:-1]:
+        momentos.append(round(t + d * .6, 2))
+        t += d
+    if momentos:
+        r = subprocess.run(binario() + ["snapshot", "--at", ",".join(str(x) for x in momentos)], cwd=carpeta,
+                           capture_output=True, text=True, errors="replace", env=_entorno(), timeout=300)
+        fotos = sorted((carpeta / ".hyperframes" / "artifacts" / "snapshots").glob("*/frame-*-at-*.png"),
+                       key=lambda f: float(re.search(r"-at-([\d.]+)s", f.name).group(1)))
+        from PIL import Image
+        import numpy as np
+        for i, f in enumerate(fotos[:len(momentos)], 1):
+            a = np.asarray(Image.open(f).convert("RGB").resize((270, 480)), dtype=np.int16)[50:420]
+            dif = np.abs(a - np.array([10, 14, 39])).sum(axis=2)
+            lleno = float((dif > 90).mean())
+            if lleno < 0.07:
+                errores.append(f"la escena {i} se ve casi vacía (solo el {lleno * 100:.0f} % de la pantalla tiene algo): llénala con el producto en uso "
+                               "(KIT.telefono, KIT.anillo, KIT.buscador, KIT.notas...) y un titular grande")
+    return errores[:8]
+
+
+def _ffmpeg() -> str:
+    return shutil.which("ffmpeg") or __import__("imageio_ffmpeg").get_ffmpeg_exe()
+
+
+def control_paleta(video: Path, durs: list[float]) -> list[str]:
+    """Mira un cuadro a la mitad de cada escena con la regla de render_html (colores fuera de la marca)."""
+    sys.path.insert(0, str(CARPETA))
+    from PIL import Image
+    import render_html
+    malos, t = [], 0.0
+    with tempfile.TemporaryDirectory() as tmp:
+        for i, d in enumerate(durs, 1):
+            png = Path(tmp) / f"{i}.png"
+            subprocess.run([_ffmpeg(), "-loglevel", "error", "-y", "-ss", f"{t + d / 2:.2f}", "-i", str(video), "-frames:v", "1", str(png)], check=False)
+            if png.exists() and render_html.fuera_de_paleta(Image.open(png)) > 0.006:
+                malos.append(f"escena {i}: hay colores fuera de la marca en pantalla")
+            t += d
+    return malos
+
+
+def renderizar(guion: dict, salida: Path, audio: Path | None = None, trabajo: Path | None = None) -> dict:
+    """Renderiza el Reel y lo deja en `salida` (MP4 H.264, <= ~8 MB para Google Drive)."""
+    _, cierre = escenas_de(guion)
+    errores = revisar(guion.get("hyperframes", ""), animables(guion))
+    if errores:
+        raise SystemExit("animador: HyperFrames: " + " | ".join(errores))
+    trabajo = trabajo or Path(tempfile.mkdtemp(prefix="jdt-hf-"))
+    carpeta, durs = proyecto(guion, trabajo / "proyecto", audio)
+    errores = lint(carpeta) or revisar_visual(carpeta, durs)
+    if errores:
+        raise SystemExit("animador: HyperFrames: " + " | ".join(errores))
+    crudo = trabajo / "crudo.mp4"
+    r = subprocess.run(binario() + ["render", "-o", str(crudo), "--quality", "looks", "--quiet"], cwd=carpeta,
+                       capture_output=True, text=True, errors="replace", env=_entorno(), timeout=1500)
+    if r.returncode != 0 or not crudo.exists():
+        raise SystemExit("animador: HyperFrames render: " + (r.stderr or r.stdout)[-700:])
+    total = sum(durs)
+    kbps = int(min(4200, 6.8 * 8 * 1024 / max(total, 1)))
+    salida.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run([_ffmpeg(), "-loglevel", "error", "-y", "-i", str(crudo), "-c:v", "libx264", "-preset", "slow", "-b:v", f"{kbps}k",
+                    "-maxrate", f"{int(kbps * 1.3)}k", "-bufsize", f"{kbps * 2}k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
+                    "-movflags", "+faststart", str(salida)], check=True)
+    malos = control_paleta(salida, durs)
+    if malos:
+        raise SystemExit("animador: HyperFrames paleta: " + " | ".join(malos))
+    return {"video": str(salida), "duracion_s": round(total, 2), "cuadros": int(total * FPS), "con_audio": bool(audio),
+            "motor": "hyperframes", "peso_mb": round(salida.stat().st_size / 1e6, 2), "escenas_s": [round(d, 2) for d in durs]}
+
+
+def revisar_guion(guion: dict, con_lint: bool = True) -> list[str]:
+    """Errores del HTML de Lia (estáticos y, si hay Node, los de `hyperframes lint`), sin renderizar."""
+    errores = revisar(guion.get("hyperframes", ""), animables(guion))
+    if errores or not con_lint:
+        return errores
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            carpeta, durs = proyecto(guion, Path(tmp) / "proyecto", None)
+            return lint(carpeta) or revisar_visual(carpeta, durs)
+    except RuntimeError as err:                       # sin Node en este entorno: solo la revisión estática
+        print(f"AVISO: {err}", file=sys.stderr)
+        return []
+
+
+def main() -> None:
+    sys.stdout.reconfigure(encoding="utf-8")
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if not args:
+        raise SystemExit(__doc__)
+    ruta = Path(args[0])
+    guion = json.loads(ruta.read_text(encoding="utf-8"))
+    if "--revisar" in sys.argv:
+        errores = revisar_guion(guion)
+        print(json.dumps({"ok": not errores, "errores": errores}, ensure_ascii=False))
+        return
+    audio = None
+    if "--sin-audio" not in sys.argv:
+        clave = guion.get("audio_mezcla") or guion.get("audio")
+        audio = (CARPETA / clave) if clave and not Path(clave).is_absolute() else (Path(clave) if clave else None)
+    salida = Path(sys.argv[sys.argv.index("--salida") + 1]) if "--salida" in sys.argv else CARPETA / (guion.get("salida") or f"videos/{ruta.stem}.mp4")
+    print(json.dumps(renderizar(guion, salida, audio), ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()
