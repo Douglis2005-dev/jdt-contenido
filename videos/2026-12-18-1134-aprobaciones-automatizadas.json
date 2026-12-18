@@ -1,0 +1,51 @@
+{
+  "concepto": "Aprobaciones atrapadas en correos que JDT Technologics automatiza para ahorrar tiempo",
+  "escenas": [
+    {
+      "escena": "Fondo oscuro con destellos dorados. Texto gigante \"¡Correos lentos!\" aparece y hace zoom rápido mientras la cámara vibra al ritmo de la voz.",
+      "texto": "¿Correos lentos?",
+      "tipo": "hyperframes",
+      "voz": "¿Correos lentos arruinan tu negocio?",
+      "duracion": 2.543
+    },
+    {
+      "escena": "Pantalla dividida mostrando una bandeja llena de íconos de correo rojos que se amontonan. La cámara se desplaza lateralmente revelando el embotellamiento digital.",
+      "texto": "Bandeja atrapada",
+      "tipo": "hyperframes",
+      "voz": "Tus solicitudes quedan atrapadas en la bandeja del negocio.",
+      "duracion": 3.051
+    },
+    {
+      "escena": "Interfaz limpia donde flujos de datos se transforman en líneas azules que cruzan la pantalla. Aparece el logo de JDT mientras la luz se expande.",
+      "texto": "Sistema a medida",
+      "tipo": "hyperframes",
+      "voz": "Analizamos tu flujo y diseñamos un sistema a la medida del negocio.",
+      "duracion": 3.631
+    },
+    {
+      "escena": "Reloj de arena digital se vacía en segundos. Partículas doradas forman una barra continua que indica cero demoras.",
+      "texto": "Cero demoras",
+      "tipo": "hyperframes",
+      "voz": "Automatizamos todo el proceso y eliminamos demoras del negocio.",
+      "duracion": 5.093
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 4.082
+    }
+  ],
+  "formato": "problema-solucion",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><meta charset=\"utf-8\"><style>*{margin:0;padding:0;box-sizing:border-box}body{width:1080px;height:1920px;background:#0A0E27;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,sans-serif}#root{width:100%;height:100%;position:relative;overflow:hidden}</style></head><body><div id=\"root\" data-composition-id=\"main\"><div data-escena=\"1\" id=\"e1\"></div><div data-escena=\"2\" id=\"e2\"></div><div data-escena=\"3\" id=\"e3\"></div><div data-escena=\"4\" id=\"e4\"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);KIT.titular(tl,1,\"¿Correos *lentos*?\",E[0].inicio,{top:250,tam:115});KIT.notas(tl,1,[\"Revisar #104\",\"¿Aprobado?\",\"Pendiente\"],E[0].inicio+0.25,E[0].duracion-0.4);KIT.sacudir(tl,\"#e1\",E[0].inicio+0.5);KIT.titular(tl,2,\"Bandeja *atrapada*\",E[1].inicio,{top:240,tam:110});KIT.telefono(tl,2,E[1].inicio+0.15,{app:\"Bandeja\",filas:[[\"Solicitud #102\",\"Atrapada\"],[\"Aprobación #88\",\"Demorada\"],[\"Contrato #34\",\"En espera\"]],top:560});KIT.notificacion(tl,2,E[1].inicio+0.8,{titulo:\"+48 Correos\",texto:\"Solicitudes sin procesar\",top:1250});KIT.transicion(tl,E[2].inicio,\"barrido\");KIT.titular(tl,3,\"Sistema a la *medida*\",E[2].inicio,{top:240,tam:105});KIT.despiece(tl,3,E[2].inicio+0.25,[[\"Flujo\",\"datos\"],[\"Lógica\",\"engranaje\"],[\"Tu App\",\"telefono\"]]);KIT.transicion(tl,E[3].inicio,\"iris\");KIT.titular(tl,4,\"*Cero* demoras\",E[3].inicio,{top:240,tam:115});KIT.anillo(tl,4,E[3].inicio+0.25,{lleno:1.4,etiqueta:\"Automatización total\"});KIT.pildora(tl,4,\"Software a medida · *JDT*\",E[3].inicio+1.1,{top:1360});KIT.destello(tl,E[3].inicio+1.3);window.__timelines[\"main\"]=tl;</script></body></html>",
+  "produccion": "look oscuro y azul con tipografía cinética y contraste en dorado",
+  "salida": "videos/2026-12-18-1134-aprobaciones-automatizadas.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-18-1134-aprobaciones-automatizadas.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-18-1134-aprobaciones-automatizadas-mezcla.mp3"
+}
