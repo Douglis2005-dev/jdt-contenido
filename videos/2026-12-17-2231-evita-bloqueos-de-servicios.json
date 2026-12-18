@@ -1,0 +1,51 @@
+{
+  "concepto": "Guía de respaldo y conexiones propias para evitar que un bloqueo de terceros paralice la operación",
+  "escenas": [
+    {
+      "escena": "Un panel móvil de alerta en rojo aparece de golpe sobre fondo oscuro con partículas flotantes y líneas de pulso eléctrico. La tarjeta vibra y muestra un aviso de cuenta bloqueada. La cámara hace zoom digital rápido hacia el centro de la interfaz para revelar el problema crítico.",
+      "texto": "*Alerta* de bloqueo",
+      "tipo": "hyperframes",
+      "voz": "¡Cuidado con la suspensión de tus cuentas de facturación!",
+      "duracion": 2.68
+    },
+    {
+      "escena": "El fondo cambia a un tono gris oscuro con una red de nodos flotando. Aparecen tres tarjetas numeradas que se desplazan desde la izquierda con iconos de conexiones de API. Una línea con pulso cruza la pantalla para mostrar el flujo de datos.",
+      "texto": "Respalda tus *datos*",
+      "tipo": "hyperframes",
+      "voz": "Revisa tus accesos externos y respalda cada dato.",
+      "duracion": 4.747
+    },
+    {
+      "escena": "Se abre un panel flotante central con tarjetas apiladas que representan un sistema a la medida. Un cursor virtual simula la conexión directa de servicios para romper la dependencia de plataformas externas. La cámara rota suavemente alrededor del nodo central.",
+      "texto": "Usa sistemas *propios*",
+      "tipo": "hyperframes",
+      "voz": "Conecta pasarelas propias para asegurar la operación.",
+      "duracion": 2.876
+    },
+    {
+      "escena": "Aparece una pantalla dividida en dos columnas con indicadores de estado en verde y un contador dinámico que marca cero fallos. Los elementos giran suavemente simulando un entorno seguro.",
+      "texto": "Cero *interrupciones*",
+      "tipo": "hyperframes",
+      "voz": "Mantén el control total de tu negocio sin sorpresas.",
+      "duracion": 2.899
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu *proyecto*",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "lista de pasos",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><meta charset=\"UTF-8\"><title>JDT Reel</title><style>body{margin:0;background:#0A0E27;overflow:hidden;font-family:Inter,system-ui,sans-serif;color:#FFFFFF}#root{width:1080px;height:1920px;position:relative} .scene{position:absolute;inset:0;pointer-events:none} .card{background:rgba(19,26,58,0.9);border:1px solid #2A3460;border-radius:16px;padding:24px;box-shadow:0 8px 32px rgba(0,0,0,0.4)} .badge{background:#FACC15;color:#0A0E27;padding:4px 12px;border-radius:999px;font-weight:700;font-size:14px} .row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #2A3460} .row:last-child{border:none} .icon{width:24px;height:24px;fill:#FACC15} .pulse{animation:pulse 1.5s ease-in-out infinite} @keyframes pulse{0%,100%{opacity:0.4}50%{opacity:1}} .glow{filter:drop-shadow(0 0 12px #FACC15)}</style></head><body><div id=\"root\" data-composition-id=\"main\"><div data-escena=\"1\" id=\"e1\" class=\"scene\"></div><div data-escena=\"2\" id=\"e2\" class=\"scene\"></div><div data-escena=\"3\" id=\"e3\" class=\"scene\"></div><div data-escena=\"4\" id=\"e4\" class=\"scene\"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);\n// ESCENA 1 - Alerta de bloqueo\nKIT.titular(tl,1,\"¡Cuidado con la *suspensión*!\",E[0].inicio,{top:210,tam:115,entrada:\"glitch\"});\nconst notif1=KIT.notificacion(tl,1,E[0].inicio+0.15,{titulo:\"Alerta de bloqueo\",texto:\"Cuenta de facturación suspendida\",top:560,estilo:\"vidrio\"});\nKIT.sacudir(tl,notif1.el,E[0].inicio+0.2);\nKIT.destello(tl,E[0].inicio+0.6);\nKIT.profundidad(tl,1,E[0].inicio+0.1);\n// ESCENA 2 - Respalda tus datos\nKIT.transicion(tl,E[1].inicio,\"barrido\");\nKIT.titular(tl,2,\"Respalda tus *datos*\",E[1].inicio,{top:210,tam:115,entrada:\"sube\"});\nKIT.carrusel(tl,2,[[\"Nube\",\"nube\"],[\"Base de datos\",\"datos\"],[\"Escudo\",\"escudo\"]],E[1].inicio+0.2,{paso:0.5,top:620,estilo:\"vidrio\"});\nKIT.profundidad(tl,2,E[1].inicio+0.1);\n// ESCENA 3 - Sistemas propios\nKIT.transicion(tl,E[2].inicio,\"persiana\");\nKIT.titular(tl,3,\"Usa sistemas *propios*\",E[2].inicio,{top:210,tam:115,entrada:\"zoom\"});\nconst tel=KIT.telefono(tl,3,E[2].inicio+0.15,{app:\"Integraciones\",filas:[[\"Pasarela A\",\"Conectado\"],[\"Pasarela B\",\"Conectado\"],[\"Pasarela C\",\"Conectado\"]],top:540});\nconst toque=KIT.toca(tl,tel.filas[0],E[2].inicio+0.7,{llegada:0.7});\nKIT.estado(tl,tel.filas[0],toque+0.1,\"Conectado\");\nKIT.exito(tl,tel.pantalla,toque+0.3,\"Conexión directa activada\");\nKIT.destello(tl,toque+0.5);\nKIT.profundidad(tl,3,E[2].inicio+0.1);\n// ESCENA 4 - Cero interrupciones\nKIT.transicion(tl,E[3].inicio,\"boton\");\nKIT.titular(tl,4,\"Cero *interrupciones*\",E[3].inicio,{top:210,tam:115,entrada:\"cae\"});\nconst anillo=KIT.anillo(tl,4,E[3].inicio+0.2,{lleno:0,etiqueta:\"Fallos\",top:620});\nKIT.exito(tl,anillo.el,E[3].inicio+0.6,\"0 fallos\");\nKIT.destello(tl,E[3].inicio+0.8);\nKIT.profundidad(tl,4,E[3].inicio+0.1);\nwindow.__timelines[\"main\"]=tl;</script></body></html>",
+  "produccion": "look azul",
+  "salida": "videos/2026-12-17-2231-evita-bloqueos-de-servicios.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-17-2231-evita-bloqueos-de-servicios.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-17-2231-evita-bloqueos-de-servicios-mezcla.mp3"
+}
