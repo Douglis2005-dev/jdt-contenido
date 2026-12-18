@@ -1,0 +1,92 @@
+{
+  "base": "2026-12-17-2119-evita-bloqueos-de-servicios",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¡Cuidado con la suspensión de tus cuentas de facturación!",
+      "palabras": 9,
+      "textos": [
+        "Un panel móvil de alerta en rojo aparece de golpe sobre fondo oscuro con partículas flotantes y líneas de pulso eléctrico. La tarjeta vibra y muestra un aviso de cuenta bloqueada. La cámara hace zoom digital rápido hacia el centro de la interfaz para revelar el problema crítico.",
+        "*Alerta* de bloqueo"
+      ]
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Revisa tus accesos externos y respalda cada dato.",
+      "palabras": 8,
+      "textos": [
+        "El fondo cambia a un tono gris oscuro con una red de nodos flotando. Aparecen tres tarjetas numeradas que se desplazan desde la izquierda con iconos de conexiones de API. Una línea con pulso cruza la pantalla para mostrar el flujo de datos.",
+        "Respalda tus *datos*"
+      ]
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Conecta pasarelas propias para asegurar la operación.",
+      "palabras": 7,
+      "textos": [
+        "Se abre un panel flotante central con tarjetas apiladas que representan un sistema a la medida. Un cursor virtual simula la conexión directa de servicios para romper la dependencia de plataformas externas. La cámara rota suavemente alrededor del nodo central.",
+        "Usa sistemas *propios*"
+      ]
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Mantén el control total de tu negocio sin sorpresas.",
+      "palabras": 9,
+      "textos": [
+        "Aparece una pantalla dividida en dos columnas con indicadores de estado en verde y un contador dinámico que marca cero fallos. Los elementos giran suavemente simulando un entorno seguro.",
+        "Cero *interrupciones*"
+      ]
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu *proyecto*"
+      ]
+    }
+  ],
+  "avisos_del_informe": [
+    "No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
+  ],
+  "transcripcion": "Cuidado con la suspensión de tus cuentas de facturación, reviza tus accesos externos y ves pa la cada dato. Le conecta pasaré las propias para asegurar la operación. Mantén el control total de tu negocio sin sorpresas. Tení más sentad y dino, hablemos de tu proyecto.",
+  "coincide_con_guion": 0.92,
+  "audio": {
+    "duracion_s": 20.71,
+    "habla_s": 20.56,
+    "inicio_habla_s": 0.0,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "tono": {
+      "mediana_hz": 190,
+      "variacion_st": 7.55,
+      "rango_st": 22.53
+    },
+    "silencio_total": false,
+    "palabras_por_min": 108
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-17-2119-evita-bloqueos-de-servicios.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 20.71 s, 108 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 7.55 st, mediana 190 Hz.\n- Lo que se oye coincide 92% con el guion. Transcripcion: «Cuidado con la suspensión de tus cuentas de facturación, reviza tus accesos externos y ves pa la cada dato. Le conecta pasaré las propias para asegurar la operación. Mantén el control total de tu negocio sin sorpresas. Tení más sentad y dino, hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro ? s — Un panel móvil de alerta en rojo aparece de golpe sobre fondo oscuro c; 2) hyperframes/oscuro ? s — El fondo cambia a un tono gris oscuro con una red de nodos flotando. A; 3) hyperframes/oscuro ? s — Se abre un panel flotante central con tarjetas apiladas que representa; 4) hyperframes/oscuro ? s — Aparece una pantalla dividida en dos columnas con indicadores de estad; 5) cierre/oscuro ? s — @technologicsjdt, Hablemos de tu *proyecto*\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

@@ -1,0 +1,51 @@
+{
+  "base": "2026-12-17-2119-evita-bloqueos-de-servicios",
+  "video": "videos/2026-12-17-2119-evita-bloqueos-de-servicios.mp4",
+  "guion": "videos/2026-12-17-2119-evita-bloqueos-de-servicios.json",
+  "banner": "banners/2026-12-17-2119-evita-bloqueos-de-servicios.png",
+  "audio": "videos/2026-12-17-2119-evita-bloqueos-de-servicios.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-17-2119-evita-bloqueos-de-servicios-mezcla.mp3",
+      "cortes": 4
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "cromo-dorado",
+  "duracion_s": 20.7,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):\n- Voz: 20.71 s, 108 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 7.55 st, mediana 190 Hz.\n- Lo que se oye coincide 92% con el guion. Transcripcion: «Cuidado con la suspensión de tus cuentas de facturación, reviza tus accesos externos y ves pa la cada dato. Le conecta pasaré las propias para asegurar la operación. Mantén el control total de tu negocio sin sorpresas. Tení más sentad y dino, hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro ? s — Un panel móvil de alerta en rojo aparece de golpe sobre fondo oscuro c; 2) hyperframes/oscuro ? s — El fondo cambia a un tono gris oscuro con una red de nodos flotando. A; 3) hyperframes/oscuro ? s — Se abre un panel flotante central con tarjetas apiladas que representa; 4) hyperframes/oscuro ? s — Aparece una pantalla dividida en dos columnas con indicadores de estad; 5) cierre/oscuro ? s — @technologicsjdt, Hablemos de tu *proyecto*\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": null,
+    "coincide_con_guion": 0.92,
+    "audio": {
+      "duracion_s": 20.71,
+      "palabras_por_min": 108,
+      "pausas": 0,
+      "pausa_mas_larga_s": 0.0,
+      "tono": {
+        "mediana_hz": 190,
+        "variacion_st": 7.55,
+        "rango_st": 22.53
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-17-2119-evita-bloqueos-de-servicios.caption.txt",
+    "banners/2026-12-17-2119-evita-bloqueos-de-servicios.json",
+    "banners/2026-12-17-2119-evita-bloqueos-de-servicios.png",
+    "borradores/2026-12-17-2119-evita-bloqueos-de-servicios.informe.json",
+    "borradores/2026-12-17-2119-evita-bloqueos-de-servicios.informe.md",
+    "borradores/2026-12-17-2119-evita-bloqueos-de-servicios.md",
+    "html/2026-12-17-2119-evita-bloqueos-de-servicios-hyperframes.html",
+    "videos/2026-12-17-2119-evita-bloqueos-de-servicios-mezcla.mp3",
+    "videos/2026-12-17-2119-evita-bloqueos-de-servicios.caption.txt",
+    "videos/2026-12-17-2119-evita-bloqueos-de-servicios.json",
+    "videos/2026-12-17-2119-evita-bloqueos-de-servicios.mp3",
+    "videos/2026-12-17-2119-evita-bloqueos-de-servicios.mp4"
+  ],
+  "propuesta": "UPTlG5jpvxiRmP4juAsR"
+}
