@@ -1,0 +1,51 @@
+{
+  "concepto": "Del caos al orden en tus aprobaciones",
+  "escenas": [
+    {
+      "escena": "caos con tarjetas de papel volando en un plano tres de inclinado que muestran correos acumulados y notificaciones en rojo",
+      "texto": "correos atascados sin control",
+      "tipo": "hyperframes",
+      "voz": "Tus aprobaciones quedan atrapadas en largas cadenas de correos.",
+      "duracion": 5.42
+    },
+    {
+      "escena": "divida con dos columnas donde el panel izquierdo muestra alertas de error y el derecho se limpia con un movimiento fluido de camara",
+      "texto": "frena la operacion diaria",
+      "tipo": "hyperframes",
+      "voz": "Cada retraso operativo frena el crecimiento de tu negocio.",
+      "duracion": 3.685
+    },
+    {
+      "escena": "marquesina de izquierda a derecha con tres pasos de automatizacion en tarjetas doradas sobre fondo oscuro",
+      "texto": "detecta fallas a tiempo",
+      "tipo": "hyperframes",
+      "voz": "Revisa cada registro de actividad y protege tu dinero.",
+      "duracion": 5.357
+    },
+    {
+      "escena": "libre con un telefono central flotante que recibe un aviso verde de aprobado mientras la camara hace un acercamiento suave",
+      "texto": "centraliza permisos clave",
+      "tipo": "hyperframes",
+      "voz": "Centraliza tus permisos y elimina las demoras del proceso.",
+      "duracion": 3.84
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "automatiza tus *aprobaciones*",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "duracion": 3.349
+    }
+  ],
+  "formato": "lista de pasos",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><meta charset=\"UTF-8\"><style>body,html{margin:0;padding:0;overflow:hidden;background:#0A0E27;height:100%;width:100%;font-family:sans-serif}#root{position:relative;width:1080px;height:1920px;margin:auto;overflow:hidden}</style></head><body><div id=\"root\" data-composition-id=\"main\"><div data-escena=\"1\" id=\"e1\"></div><div data-escena=\"2\" id=\"e2\"></div><div data-escena=\"3\" id=\"e3\"></div><div data-escena=\"4\" id=\"e4\"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);\n// Escena 1\nKIT.titular(tl,1,\"correos *atascados* sin control\",E[0].inicio,{top:200,tam:110});\nKIT.notas(tl,1,[\"Correo 1\",\"Correo 2\",\"Correo 3\",\"Correo 4\",\"Correo 5\",\"Correo 6\"],E[0].inicio+0.3,E[0].duracion-0.6);\nKIT.profundidad(tl,1,E[0].inicio+0.2);\nKIT.transicion(tl,E[1].inicio,\"iris\");\n// Escena 2\nKIT.titular(tl,2,\"bucle de *reintentos* ocultos\",E[1].inicio,{top:200,tam:110});\nKIT.rejilla(tl,2,E[1].inicio+0.3,{dur:E[1].duracion-0.6,figura:\"check\"});\nKIT.profundidad(tl,2,E[1].inicio+0.2);\nKIT.transicion(tl,E[2].inicio,\"barrido\");\n// Escena 3\nKIT.titular(tl,3,\"paso uno: revisar *registros*\",E[2].inicio,{top:180,tam:110});\nKIT.carrusel(tl,3,E[2].inicio+0.4,[[\"Paso 1\",\"documento\"],[\"Paso 2\",\"engranaje\"],[\"Paso 3\",\"check\"]],{paso:0.5,top:900});\nKIT.profundidad(tl,3,E[2].inicio+0.2);\nKIT.transicion(tl,E[3].inicio,\"persiana\");\n// Escena 4\nKIT.titular(tl,4,\"paso dos: centralizar *permisos*\",E[3].inicio,{top:180,tam:110});\nconst tel=KIT.telefono(tl,4,E[3].inicio,{app:\"Aprobaciones\",filas:[[\"Permiso\",\"Pendiente\"]],top:560});\nconst toque=KIT.toca(tl,tel.filas[0],E[3].inicio+0.7,{llegada:0.8});\nKIT.estado(tl,tel.filas[0],toque+0.1,\"Aprobado\");\nKIT.notificacion(tl,4,toque+0.8,{titulo:\"Aprobado\",texto:\"Permiso actualizado\"});\nKIT.profundidad(tl,4,E[3].inicio+0.2);\nwindow.__timelines[\"main\"]=tl;</script></body></html>",
+  "produccion": "look azul marino con acentos dorados y transicion de camara cenital",
+  "salida": "videos/2026-12-17-2240-debugging-the-on-call-agent-how-sentry-agent-tra.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-17-2240-debugging-the-on-call-agent-how-sentry-agent-tra.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-17-2240-debugging-the-on-call-agent-how-sentry-agent-tra-mezcla.mp3"
+}
