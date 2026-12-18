@@ -1103,5 +1103,10 @@
     "url": "jdt:integrar-sin-copiar-y-pegar",
     "titulo": "¿Sigues copiando y pegando datos entre herramientas cada día?",
     "fecha": "2026-12-18T04:03:53.941432+00:00"
+  },
+  {
+    "url": "jdt:2026-12-17-2240-debugging-the-on-call-agent-how-sentry-agent-tra",
+    "titulo": "Debugging the On-Call Agent: How Sentry Agent Tracing Caught a 99% Token Explosion and Silent Retry Loop + Aprobaciones que se quedan atascadas en una cadena de correos\",\"url\":\"https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7\",\"servicio\":\"Automatización de procesos (aprobaciones y notificaciones)\"},",
+    "fecha": "2026-12-18T04:05:37.892776+00:00"
   }
 ]
