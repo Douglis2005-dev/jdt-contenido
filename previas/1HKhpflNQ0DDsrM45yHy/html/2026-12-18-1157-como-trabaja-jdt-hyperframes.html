@@ -1,0 +1,28 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Del papel a los datos - JDT</title><style>*{box-sizing:border-box;margin:0;padding:0}body{background:#0A0E27;color:#FFFFFF;font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;overflow:hidden;width:1080px;height:1920px}#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0A0E27}.escena-wrap{position:absolute;inset:0;width:1080px;height:1920px;overflow:hidden} .texto{color:#FFFFFF;font-size:120px;line-height:1.2;max-width:960px;margin:0 auto;position:absolute;left:50%;transform:translateX(-50%)} .texto .clave{color:#FACC15} .fondo-oscuro{background:rgba(0,0,0,0.6);position:absolute;inset:0;z-index:1}</style></head><body><div id="root" data-composition-id="main"><div data-escena="1" id="e1" class="escena-wrap"><div class="fondo-oscuro"></div><div class="texto" style="top:240px"><span class="clave">*Papel a datos*</span></div></div><div data-escena="2" id="e2" class="escena-wrap"><div class="fondo-oscuro"></div><div class="texto" style="top:240px"><span class="clave">*Primera cita*</span></div></div><div data-escena="3" id="e3" class="escena-wrap"><div class="fondo-oscuro"></div><div class="texto" style="top:230px"><span class="clave">*Mejor método*</span></div></div><div data-escena="4" id="e4" class="escena-wrap"><div class="fondo-oscuro"></div><div class="texto" style="top:230px"><span class="clave">*Sistema seguro*</span></div></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);
+// Escena 1 – papel a datos
+KIT.titular(tl,1,"*Papel a datos*",E[0].inicio,{top:240,tam:110});
+KIT.notas(tl,1,["Papeles sueltos","Control manual","Horas perdidas"],E[0].inicio+0.3,E[0].duracion-0.5);
+const tel1=KIT.telefono(tl,1,E[0].inicio+0.8,{app:"Control Digital JDT",filas:[["Registro 01","ok:Digitalizado"],["Inventario","ok:En línea"],["Procesos","ok:Al día"]],top:760});
+KIT.destello(tl,E[0].inicio+1.6);
+// Transición a escena 2
+KIT.transicion(tl,E[1].inicio,"barrido");
+// Escena 2 – primera cita
+KIT.titular(tl,2,"*Primera cita*",E[1].inicio+0.1,{top:240,tam:115});
+KIT.subtitulo(tl,2,E[1].inicio+0.2,"Revisamos cada *proceso* clave.",{resalte:"oro"});
+KIT.tareas(tl,2,E[1].inicio+0.5,"Diagnóstico Operativo","Medición · *Resultados*",["Auditoría de tiempos","Control de pérdidas","Métricas en tiempo real"]);
+// Transición a escena 3
+KIT.transicion(tl,E[2].inicio,"persiana");
+// Escena 3 – mejor método
+KIT.titular(tl,3,"*Mejor método*",E[2].inicio+0.1,{top:230,tam:115});
+KIT.pantallas(tl,3,E[2].inicio+0.35,{app:"App Operaciones",web:"plataforma.jdt.co"});
+KIT.carrusel(tl,3,E[2].inicio+0.8,[["Plataforma Web","documento"],["App Móvil","telefono"],["Automatización","rayo"]],{paso:0.45,top:1240});
+// Transición a escena 4
+KIT.transicion(tl,E[3].inicio,"iris");
+// Escena 4 – sistema seguro
+KIT.titular(tl,4,"*Sistema seguro*",E[3].inicio+0.1,{top:230,tam:115});
+KIT.terminal(tl,4,E[3].inicio+0.35,"despliegue seguro --prod",["Cifrado integral de datos","Rendimiento validado","Arquitectura protegida"],{pruebas:100,top:520});
+KIT.anillo(tl,4,E[3].inicio+0.8,{lleno:1.4,etiqueta:"Datos 100% seguros",top:1040});
+// Tag JDT (cierre)
+tl.fromTo("#tag-jdt",{opacity:0,y:30,scale:0.9},{opacity:1,y:0,scale:1,duration:0.6,ease:"back.out(1.7)"},E[3].inicio+0.5);
+KIT.destello(tl,E[3].inicio+1.2);
+window.__timelines["main"]=tl;</script></body></html>

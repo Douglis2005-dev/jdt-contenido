@@ -3,11 +3,11 @@
 - Origen: oficina de agentes (propuesta 1HKhpflNQ0DDsrM45yHy), aprobada por el dueño en /admin.
 - Tipo de pieza: detras · Nota del revisor: 8/10
 - Fuente: jdt:como-trabaja-jdt · Servicio: Software a medida (sistemas de gestión internos), Automatización con IA (con revisión humana), Desarrollo web (SEO)
-- Voz: local (Chatterbox) · Banner: motor html, estilo bento
+- Voz: local (Chatterbox) · Banner: motor html, estilo amarillo-total
 - Banner sobre: ¿Una IA que responde por ti sin que nadie revise?
 
 ## Quién hizo qué
-- animador: Lía · gemini:gemini-3.8-flash
+- animador: Lía · groq:openai/gpt-oss-120b
 - disenador: Pablo · gemini:gemini-3.5-flash-lite
 - guionista: Victoria · gemini:gemini-3.5-flash-lite
 - investigador: Andrés · groq:openai/gpt-oss-120b
