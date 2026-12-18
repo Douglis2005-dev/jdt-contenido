@@ -189,6 +189,8 @@
 
   /* Notas adhesivas que vuelan en 3D hacia la cámara (caos, desorden, cosas perdidas). */
   function notas(tl, donde, palabras, t, dur = 2.6) {
+    if (!Array.isArray(palabras) && Array.isArray(t)) [palabras, t] = [t, palabras];   // Lia a veces las pone como el resto del KIT: (tl, n, t, lista)
+    if (!Array.isArray(palabras)) throw new Error("KIT.notas(tl, n, palabras, t, dur): «palabras» debe ser una lista, por ejemplo [\"Debe\",\"¿Pagó?\"]");
     const caja = escena(donde);
     const capa = nuevo(caja, `<div data-layout-allow-overflow style="position:absolute;inset:0;perspective:1200px;z-index:2"></div>`);
     return palabras.map((p, i) => {
@@ -236,6 +238,8 @@
 
   /* Píldora carrusel: cambia texto e ícono al ritmo. items = [["Pagos","moneda"], ...]. Devuelve el segundo en que termina. */
   function carrusel(tl, donde, items, t, { paso = .45, top = 1080 } = {}) {
+    if (!Array.isArray(items) && Array.isArray(t)) [items, t] = [t, items];            // Lia a veces las pone como el resto del KIT: (tl, n, t, lista)
+    if (!Array.isArray(items)) throw new Error("KIT.carrusel(tl, n, items, t, opciones): «items» debe ser una lista, por ejemplo [[\"Pagos\",\"moneda\"]]");
     const pil = nuevo(escena(donde), `<div class="k-pil" style="top:${top}px"><div class="k-ic"></div><span></span></div>`);
     const ic = pil.querySelector(".k-ic"), tx = pil.querySelector("span");
     ic.innerHTML = items.map(([, i], k) => `<div class="k-i${k}" style="position:absolute">${icono(i, 64)}</div>`).join("");
