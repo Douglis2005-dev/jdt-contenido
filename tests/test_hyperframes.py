@@ -116,7 +116,7 @@ def test_ejemplo_con_kit_pasa_y_gsap_suelto_no():
 
 
 def test_kits_en_orden():
-    assert hf.KITS[:4] == ["jdt-kit.js", "jdt-kit-2.js", "jdt-kit-3.js", "jdt-kit-4.js"]
+    assert hf.KITS[:5] == ["jdt-kit.js", "jdt-kit-2.js", "jdt-kit-3.js", "jdt-kit-4.js", "jdt-kit-5.js"]
     for k in hf.KITS:
         assert (hf.PLANTILLA / "assets" / k).exists()
 
@@ -137,3 +137,10 @@ def test_kit_tolera_lista_y_segundo_invertidos_en_carrusel_y_notas():
         cuerpo = kit[kit.index(f"function {nombre}("):][:700]
         assert f"!Array.isArray({arg}) && Array.isArray(t)" in cuerpo
         assert f"!Array.isArray({arg})) throw new Error" in cuerpo
+
+
+def test_ejemplo_tanda4_pasa_y_usa_componentes_existentes():
+    html = (CARPETA / "hyperframes" / "ejemplo-tanda4.html").read_text(encoding="utf-8")
+    assert hf.revisar(html, 7) == []
+    for k in ("claro", "subtitulo", "etiqueta", "cubo", "kanban", "confirmado", "flujo", "documentos", "pantallas"):
+        assert k in hf.componentes_kit()

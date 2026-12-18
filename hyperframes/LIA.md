@@ -72,5 +72,15 @@ Opciones comunes: `entrada` ("sube" "zoom" "mascara" "glitch" "giro" "cae" "dese
 - `KIT.menu3d(tl, n, t, [["Pedidos","carrito"]], {titulo, elegir})` · `KIT.chat(tl, n, t, "pregunta", ["línea 1","línea 2"], {saludo})`
 - `KIT.radial(tl, n, t, ["vende","cobra"])` · `KIT.galaxia(tl, n, t)` · `KIT.celular(tl, n, t, {valores, minutos})`
 
+### Tanda 4 (assets/jdt-kit-5.js): isométrico claro (cubos, tableros y tarjetas en perspectiva)
+Escena clara: llama primero `KIT.claro(tl, n, t, {cubitos})` (piso crema con baldosas, cubitos flotando; la marca se pone azul sola). En estas escenas el titular va con `KIT.subtitulo`.
+- `KIT.subtitulo(tl, n, t, "tus *oportunidades* comerciales.", {top, tam, resalte:"seleccion"|"oro"})` píldora blanca, palabras que se encienden y la *clave* en caja de selección · `KIT.etiqueta(tl, n, t, "CRM", {tono:"azul"|"oro"|"marino"})`
+- `KIT.cubo(tl, n, t, "CRM", {x, y, tam, tono, entrada:"cuelga"|"cae"|"sube"|"gira"})` cubo 3D con rótulo → `{arriba, abajo}`
+- `KIT.kanban(tl, n, t, {columnas:[["Prospectos",[["Lucía Méndez","$4.200"]]]], cubo:"CRM", mover})` tablero isométrico, el cubo se conecta a las tarjetas y una avanza de columna
+- `KIT.confirmado(tl, n, t, {nombre, texto, monto})` acercamiento a una tarjeta con check · `KIT.flujo(tl, n, t, [["Formulario","documento"],["IA","engranaje"],["WhatsApp","chat"]], {cubo:"n8n"})` nodos tipo n8n que un paquete recorre
+- `KIT.documentos(tl, n, t, {cubo:"ERP", factura:["F-2087","$18.500"], registros:["REG-1076","REG-1042 · Grupo Andes"]})` centro ERP con factura, inventario, registros y sello
+- `KIT.pantallas(tl, n, t, {app, web, cubo, filas})` celular y ventana web en perspectiva conectados a un cubo
+Ejemplo: `hyperframes/ejemplo-tanda4.html`. Mezcla escenas claras con las oscuras del resto del KIT; no las uses todas en un mismo video.
+
 Cada escena usa al menos un componente grande y un titular; encima van tus propios elementos. No repitas los mismos componentes del video anterior: combina y cambia entradas y estilos.
 Ejemplo completo: `hyperframes/ejemplo-kit.html`. Los textos que no caben se achican solos; si una escena queda casi vacía o un texto se sale, la validación lo devuelve.
