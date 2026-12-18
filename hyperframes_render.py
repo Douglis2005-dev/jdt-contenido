@@ -63,6 +63,7 @@ PROHIBIDO = [
     (r"\bsetTimeout\b|\bsetInterval\b|requestAnimationFrame", "nada de temporizadores: todo se anima con la línea de tiempo GSAP"),
     (r"""\b(?:gsap|tl)\s*\.\s*(?:to|from|fromTo)\s*\([^;]*\brepeat\s*:\s*-1""", "repeat: -1 (infinito) no está permitido: usa un número de repeticiones"),
     (r"\bgsap\s*\.\s*(?:to|from|fromTo)\s*\(", "gsap.to/from/fromTo fuera de la línea de tiempo NO se mueve en el video: usa tl.to(...) / tl.from(...) con su segundo"),
+    (r"data-layout-(?:allow|ignore|check)|layout(?:Allow|Ignore)", "no marques tus elementos con data-layout-*: si un texto queda tapado o encimado, muévelo a su propia zona"),
 ]
 
 
@@ -359,10 +360,51 @@ def lint(carpeta: Path) -> list[str]:
 CODIGOS_GRAVES = {"text_box_overflow", "canvas_overflow"}
 
 
+CONTRASTE_ILEGIBLE = 1.5      # blanco sobre crema da 1,2: se rechaza aunque salga en un solo cuadro; lo demás, si se repite en 2 cuadros
+
+
+def legibilidad(datos: dict, momentos: list[float] | None = None) -> list[str]:
+    """Textos que no se leen: poco contraste con su fondo, o tapados / encimados por otro elemento (auditor de `hyperframes check`).
+    Los tapados que solo aparecen en una muestra (entradas y salidas) ya vienen como «info» y no cuentan."""
+    errores, vistos = [], set()
+    def hallazgos(sec):
+        v = datos.get(sec) or {}
+        fs = v.get("findings", []) if isinstance(v, dict) else (v if isinstance(v, list) else [])
+        if not momentos:
+            return fs
+        # Solo cuenta lo visto con la escena ya armada (los cuadros pedidos), no el primer cuadro ni entradas a medias.
+        return [f for f in fs if any(abs(float(x) - m) < .06 for x in (f.get("times") or [f.get("time", -9)]) for m in momentos)]
+    for f in hallazgos("contrast"):
+        texto = re.sub(r"\s+", " ", str(f.get("text") or "")).strip()[:50]
+        ratio = float(f.get("ratio") or 99)
+        if (f.get("code") != "contrast_aa_failure" or len(texto) < 3 or "JDT TECHNOLOGICS" in texto
+                or not (ratio < CONTRASTE_ILEGIBLE or len(f.get("times") or []) >= 2) or ("c", texto) in vistos):
+            continue
+        vistos.add(("c", texto))
+        errores.append(f"el texto «{texto}» no se lee (contraste {ratio:.1f}:1, letra {f.get('fg')} sobre fondo {f.get('bg')}, en el segundo {f.get('time')}): "
+                       "en escenas claras el texto va en azul marino #0A0E27, sobre fondos oscuros en blanco o amarillo")
+    for f in hallazgos("layout"):
+        if f.get("code") not in ("text_occluded", "content_overlap") or f.get("severity") != "error":
+            continue
+        texto = re.sub(r"\s+", " ", str(f.get("text") or "")).strip()[:50]
+        if len(texto) < 3 or "JDT TECHNOLOGICS" in texto or ("o", texto) in vistos:
+            continue
+        vistos.add(("o", texto))
+        que = "queda tapado por otro elemento" if f["code"] == "text_occluded" else "se encima con otro texto o componente"
+        errores.append(f"el texto «{texto}» {que} en el segundo {f.get('time')}: dale su propia zona (otro top o una escena aparte), "
+                       "no pongas dos componentes en el mismo sitio")
+    return errores
+
+
 def revisar_visual(carpeta: Path, durs: list[float]) -> list[str]:
     """Con Chrome: textos que se salen (hyperframes check) y escenas casi vacías (se mira un cuadro a la mitad de cada una)."""
     errores: list[str] = []
-    r = subprocess.run(binario() + ["check", "--json"], cwd=carpeta, capture_output=True, text=True, errors="replace", env=_entorno(), timeout=300)
+    # Dos cuadros por escena ya armada (55 % y 85 %): ahí se mide contraste y textos tapados, no en entradas a medias.
+    t0, quietos = 0.0, []
+    for d in durs[:-1]:
+        quietos += [round(t0 + d * .55, 2), round(t0 + d * .85, 2)]
+        t0 += d
+    r = subprocess.run(binario() + ["check", "--json"] + (["--at", ",".join(map(str, quietos))] if quietos else []), cwd=carpeta, capture_output=True, text=True, errors="replace", env=_entorno(), timeout=420)
     try:
         datos = json.loads(r.stdout[r.stdout.index("{"):])
     except Exception:
@@ -384,6 +426,7 @@ def revisar_visual(carpeta: Path, durs: list[float]) -> list[str]:
             for v in o:
                 recorrer(v)
     recorrer({k: v for k, v in datos.items() if k in ("layout", "craft", "runtime")})
+    errores += legibilidad(datos, quietos)
     # Escenas casi vacías: porcentaje de la pantalla con algo dibujado (sin contar el fondo ni la marca).
     t, momentos = 0.0, []
     for d in durs[:-1]:
