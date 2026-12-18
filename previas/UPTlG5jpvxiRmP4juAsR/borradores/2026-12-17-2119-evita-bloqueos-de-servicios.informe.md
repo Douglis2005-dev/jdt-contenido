@@ -1,5 +1,0 @@
-INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado):
-- Voz: 20.71 s, 108 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 7.55 st, mediana 190 Hz.
-- Lo que se oye coincide 92% con el guion. Transcripcion: «Cuidado con la suspensión de tus cuentas de facturación, reviza tus accesos externos y ves pa la cada dato. Le conecta pasaré las propias para asegurar la operación. Mantén el control total de tu negocio sin sorpresas. Tení más sentad y dino, hablemos de tu proyecto.»
-- Escenas: 1) hyperframes/oscuro ? s — Un panel móvil de alerta en rojo aparece de golpe sobre fondo oscuro c; 2) hyperframes/oscuro ? s — El fondo cambia a un tono gris oscuro con una red de nodos flotando. A; 3) hyperframes/oscuro ? s — Se abre un panel flotante central con tarjetas apiladas que representa; 4) hyperframes/oscuro ? s — Aparece una pantalla dividida en dos columnas con indicadores de estad; 5) cierre/oscuro ? s — @technologicsjdt, Hablemos de tu *proyecto*
-- Sin alertas: las medidas estan dentro de lo comodo.

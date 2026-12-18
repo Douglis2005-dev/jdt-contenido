@@ -1,0 +1,29 @@
+<!doctype html><html lang="es"><head><meta charset="UTF-8"><title>JDT Reel</title><style>body{margin:0;background:#0A0E27;overflow:hidden;font-family:Inter,system-ui,sans-serif;color:#FFFFFF}#root{width:1080px;height:1920px;position:relative} .scene{position:absolute;inset:0;pointer-events:none} .card{background:rgba(19,26,58,0.9);border:1px solid #2A3460;border-radius:16px;padding:24px;box-shadow:0 8px 32px rgba(0,0,0,0.4)} .badge{background:#FACC15;color:#0A0E27;padding:4px 12px;border-radius:999px;font-weight:700;font-size:14px} .row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #2A3460} .row:last-child{border:none} .icon{width:24px;height:24px;fill:#FACC15} .pulse{animation:pulse 1.5s ease-in-out infinite} @keyframes pulse{0%,100%{opacity:0.4}50%{opacity:1}} .glow{filter:drop-shadow(0 0 12px #FACC15)}</style></head><body><div id="root" data-composition-id="main"><div data-escena="1" id="e1" class="scene"></div><div data-escena="2" id="e2" class="scene"></div><div data-escena="3" id="e3" class="scene"></div><div data-escena="4" id="e4" class="scene"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);
+// ESCENA 1 - Alerta de bloqueo
+KIT.titular(tl,1,"¡Cuidado con la *suspensión*!",E[0].inicio,{top:210,tam:115,entrada:"glitch"});
+const notif1=KIT.notificacion(tl,1,E[0].inicio+0.15,{titulo:"Alerta de bloqueo",texto:"Cuenta de facturación suspendida",top:560,estilo:"vidrio"});
+KIT.sacudir(tl,notif1.el,E[0].inicio+0.2);
+KIT.destello(tl,E[0].inicio+0.6);
+KIT.profundidad(tl,1,E[0].inicio+0.1);
+// ESCENA 2 - Respalda tus datos
+KIT.transicion(tl,E[1].inicio,"barrido");
+KIT.titular(tl,2,"Respalda tus *datos*",E[1].inicio,{top:210,tam:115,entrada:"sube"});
+KIT.carrusel(tl,2,[["Nube","nube"],["Base de datos","datos"],["Escudo","escudo"]],E[1].inicio+0.2,{paso:0.5,top:620,estilo:"vidrio"});
+KIT.profundidad(tl,2,E[1].inicio+0.1);
+// ESCENA 3 - Sistemas propios
+KIT.transicion(tl,E[2].inicio,"persiana");
+KIT.titular(tl,3,"Usa sistemas *propios*",E[2].inicio,{top:210,tam:115,entrada:"zoom"});
+const tel=KIT.telefono(tl,3,E[2].inicio+0.15,{app:"Integraciones",filas:[["Pasarela A","Conectado"],["Pasarela B","Conectado"],["Pasarela C","Conectado"]],top:540});
+const toque=KIT.toca(tl,tel.filas[0],E[2].inicio+0.7,{llegada:0.7});
+KIT.estado(tl,tel.filas[0],toque+0.1,"Conectado");
+KIT.exito(tl,tel.pantalla,toque+0.3,"Conexión directa activada");
+KIT.destello(tl,toque+0.5);
+KIT.profundidad(tl,3,E[2].inicio+0.1);
+// ESCENA 4 - Cero interrupciones
+KIT.transicion(tl,E[3].inicio,"boton");
+KIT.titular(tl,4,"Cero *interrupciones*",E[3].inicio,{top:210,tam:115,entrada:"cae"});
+const anillo=KIT.anillo(tl,4,E[3].inicio+0.2,{lleno:0,etiqueta:"Fallos",top:620});
+KIT.exito(tl,anillo.el,E[3].inicio+0.6,"0 fallos");
+KIT.destello(tl,E[3].inicio+0.8);
+KIT.profundidad(tl,4,E[3].inicio+0.1);
+window.__timelines["main"]=tl;</script></body></html>

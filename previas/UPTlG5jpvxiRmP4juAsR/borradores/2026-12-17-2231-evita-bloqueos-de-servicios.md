@@ -3,7 +3,7 @@
 - Origen: oficina de agentes (propuesta UPTlG5jpvxiRmP4juAsR), aprobada por el dueño en /admin.
 - Tipo de pieza: util · Nota del revisor: 8/10
 - Fuente: https://news.ycombinator.com/item?id=50936177 · Servicio: Software a medida (integraciones por API)
-- Voz: local (Chatterbox) · Banner: motor html, estilo cromo-dorado
+- Voz: local (Chatterbox) · Banner: motor html, estilo vidrio-liquido
 - Banner sobre: ¿Sigues copiando y pegando datos entre herramientas cada día?
 
 ## Quién hizo qué
@@ -11,7 +11,7 @@
 - disenador: Pablo · gemini:gemini-3.5-flash-lite
 - guionista: Victoria · gemini:gemini-3.5-flash-lite
 - investigador: Andrés · gemini:gemini-3.5-flash-lite
-- jefe: Teno · openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
+- jefe: Teno · cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast
 - revisor: Tomás · cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast
 
 ## Concepto
