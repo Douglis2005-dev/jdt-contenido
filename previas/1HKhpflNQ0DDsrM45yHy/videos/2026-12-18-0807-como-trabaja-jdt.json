@@ -1,0 +1,51 @@
+{
+  "concepto": "Del papel a los datos",
+  "escenas": [
+    {
+      "escena": "Una hoja de papel arrugada y sucia aparece en el centro de la pantalla sobre un fondo azul oscuro, y al agitarse se convierte de golpe en filas de datos digitales ordenados con un movimiento rápido de cámara tres de.",
+      "texto": "*Papel a datos*",
+      "tipo": "hyperframes",
+      "voz": "¿Cintas sueltas en tu oficina que roban tiempo?",
+      "duracion": 2.716
+    },
+    {
+      "escena": "Una lista vertical de preguntas clave desciende lentamente en una interfaz minimalista de color gris claro, donde cada elemento se ilumina con un trazo blanco.",
+      "texto": "*Primera cita*",
+      "tipo": "hyperframes",
+      "voz": "En la primera cita revisamos cada proceso y medimos resultados.",
+      "duracion": 5.179
+    },
+    {
+      "escena": "Tres tarjetas flotantes con bordes brillantes se desplazan de izquierda a derecha en un entorno limpio, mostrando esquemas de aplicación y web.",
+      "texto": "*Mejor método*",
+      "tipo": "hyperframes",
+      "voz": "Elegimos el mejor método para tu negocio y lo adaptamos.",
+      "duracion": 4.996
+    },
+    {
+      "escena": "Una terminal de código oscura muestra líneas verdes que se desplazan a gran velocidad mientras un contador numérico sube hasta cien con un zoom sutil de cámara.",
+      "texto": "*Sistema seguro*",
+      "tipo": "hyperframes",
+      "voz": "Construimos un sistema veloz y seguro que protege datos.",
+      "duracion": 4.66
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "problema-solucion",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><meta charset=\"utf-8\"><title>Del papel a los datos - JDT</title><style>*{box-sizing:border-box;margin:0;padding:0}body{background:#0A0E27;color:#FFFFFF;font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;overflow:hidden;width:1080px;height:1920px}#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0A0E27}.escena-wrap{position:absolute;inset:0;width:1080px;height:1920px;overflow:hidden}.jdt-tag{position:absolute;bottom:260px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;background:rgba(19,26,58,0.85);border:1px solid rgba(250,204,21,0.35);padding:14px 28px;border-radius:999px;font-size:26px;font-weight:700;letter-spacing:1px;color:#FACC15;text-transform:uppercase;box-shadow:0 12px 30px rgba(0,0,0,0.5);backdrop-filter:blur(10px);z-index:40}</style></head><body><div id=\"root\" data-composition-id=\"main\"><div data-escena=\"1\" id=\"e1\" class=\"escena-wrap\"></div><div data-escena=\"2\" id=\"e2\" class=\"escena-wrap\"></div><div data-escena=\"3\" id=\"e3\" class=\"escena-wrap\"></div><div data-escena=\"4\" id=\"e4\" class=\"escena-wrap\"><div class=\"jdt-tag\" id=\"tag-jdt\">Software a medida · JDT</div></div></div><script>const tl = gsap.timeline({ paused: true });const E = JDT.escenas;KIT.fondo(tl);KIT.titular(tl, 1, \"Del *papel a datos*\", E[0].inicio, { top: 240, tam: 110 });KIT.notas(tl, 1, [\"Papeles sueltos\", \"Control manual\", \"Horas perdidas\"], E[0].inicio + 0.3, E[0].duracion - 0.5);const tel1 = KIT.telefono(tl, 1, E[0].inicio + 0.8, { app: \"Control Digital JDT\", filas: [[\"Registro 01\", \"ok:Digitalizado\"], [\"Inventario\", \"ok:En línea\"], [\"Procesos\", \"ok:Al día\"]], top: 760 });KIT.destello(tl, E[0].inicio + 1.6);KIT.transicion(tl, E[1].inicio, \"barrido\");KIT.claro(tl, 2, E[1].inicio);KIT.titular(tl, 2, \"*Primera cita*\", E[1].inicio + 0.1, { top: 240, tam: 115 });KIT.subtitulo(tl, 2, E[1].inicio + 0.2, \"Revisamos cada *proceso* clave.\", { resalte: \"oro\" });KIT.tareas(tl, 2, E[1].inicio + 0.5, \"Diagnóstico Operativo\", \"Medición · *Resultados*\", [\"Auditoría de tiempos\", \"Control de pérdidas\", \"Métricas en tiempo real\"]);KIT.transicion(tl, E[2].inicio, \"persiana\");KIT.titular(tl, 3, \"El *mejor método*\", E[2].inicio + 0.1, { top: 230, tam: 115 });KIT.pantallas(tl, 3, E[2].inicio + 0.35, { app: \"App Operaciones\", web: \"plataforma.jdt.co\" });KIT.carrusel(tl, 3, [[\"Plataforma Web\", \"documento\"], [\"App Móvil\", \"telefono\"], [\"Automatización\", \"rayo\"]], E[2].inicio + 0.8, { paso: 0.45, top: 1240 });KIT.transicion(tl, E[3].inicio, \"iris\");KIT.titular(tl, 4, \"*Sistema seguro*\", E[3].inicio + 0.1, { top: 230, tam: 115 });KIT.terminal(tl, 4, E[3].inicio + 0.35, \"despliegue seguro --prod\", [\"Cifrado integral de datos\", \"Rendimiento validado\", \"Arquitectura protegida\"], { pruebas: 100, top: 520 });KIT.anillo(tl, 4, E[3].inicio + 0.8, { lleno: 1.4, etiqueta: \"Datos 100% seguros\", top: 1040 });tl.fromTo(\"#tag-jdt\", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: \"back.out(1.7)\" }, E[3].inicio + 0.5);KIT.destello(tl, E[3].inicio + 1.2);window.__timelines[\"main\"] = tl;</script></body></html>",
+  "produccion": "look azul y blanco",
+  "salida": "videos/2026-12-18-0807-como-trabaja-jdt.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-18-0807-como-trabaja-jdt.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-18-0807-como-trabaja-jdt-mezcla.mp3"
+}
