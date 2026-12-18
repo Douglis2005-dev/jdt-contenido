@@ -19,7 +19,7 @@
   css.textContent = `
   .k-vidrio{background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.04));border:2px solid rgba(255,255,255,.22);box-shadow:0 40px 120px rgba(0,0,0,.55),inset 0 2px 0 rgba(255,255,255,.25);backdrop-filter:blur(22px)}
   .k-oro{background:linear-gradient(145deg,rgba(250,204,21,.22),rgba(250,204,21,.05));border-color:rgba(250,204,21,.5)}
-  .k-t{position:absolute;left:80px;right:80px;text-align:center;font-weight:900;letter-spacing:-.035em;line-height:1.12;color:#fff}
+  .k-t{position:absolute;left:80px;right:80px;text-align:center;font-weight:900;letter-spacing:-.035em;line-height:1.12;color:#fff;z-index:40}
   .k-tel{position:absolute;width:680px;height:1060px;border-radius:92px;background:linear-gradient(160deg,#2A3460,#0D1230);padding:18px;box-shadow:0 80px 160px rgba(0,0,0,.65),inset 0 2px 0 rgba(255,255,255,.25)}
   .k-pant{position:relative;width:100%;height:100%;border-radius:76px;background:linear-gradient(180deg,#131A3A,#0A0E27);overflow:hidden}
   .k-fila{position:absolute;left:30px;right:30px;height:118px;border-radius:30px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.10);display:flex;align-items:center;padding:0 26px;gap:22px;color:#fff}
@@ -114,7 +114,7 @@
   function telefono(tl, donde, t, { app = "App", filas = [], top = 560, x = 200, girar = true } = {}) {
     const tel = nuevo(escena(donde), `<div class="k-tel" style="left:${x}px;top:${top}px"><div class="k-pant">
       <div style="position:absolute;left:50%;top:22px;width:170px;height:46px;margin-left:-85px;border-radius:23px;background:#05081a"></div>
-      <div style="position:absolute;left:44px;top:110px;font-size:54px;font-weight:900;color:#fff">${claves(app)}</div>
+      <div style="position:absolute;left:44px;right:140px;top:110px;height:80px;line-height:80px;font-size:${Math.min(54, Math.floor(460 / Math.max(1, String(app).replace(/\*/g, "").length * .62)))}px;font-weight:900;color:#fff;white-space:nowrap;overflow:hidden">${claves(app)}</div>
       <img src="assets/logo.jpeg" style="position:absolute;right:40px;top:100px;width:80px;height:80px;border-radius:22px"></div></div>`);
     const pant = tel.firstElementChild;
     const els = filas.slice(0, 6).map(([nom, est], i) => {
@@ -156,7 +156,7 @@
   function exito(tl, dentro, t, texto = "¡Listo!") {
     const caja = elDe(dentro) || escena(dentro);
     const id = uid("chk");
-    const el = nuevo(caja, `<div style="position:absolute;left:30px;right:30px;bottom:40px;height:120px;border-radius:36px;background:#FACC15;color:#0A0E27;font-size:40px;font-weight:900;display:flex;align-items:center;gap:24px;padding:0 34px;z-index:5">
+    const el = nuevo(caja, `<div data-layout-allow-occlusion style="position:absolute;left:30px;right:30px;bottom:40px;height:120px;border-radius:36px;background:#FACC15;color:#0A0E27;font-size:40px;font-weight:900;display:flex;align-items:center;gap:24px;padding:0 34px;z-index:5">
       <svg width="64" height="64" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#0A0E27"/><path id="${id}" d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#FACC15" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>${claves(texto)}</span></div>`);
     tl.fromTo(el, { y: 220, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: .45, ease: "back.out(1.7)" }, t);
     tl.fromTo("#" + id, { drawSVG: "0%" }, { drawSVG: "100%", duration: .3 }, t + .2);

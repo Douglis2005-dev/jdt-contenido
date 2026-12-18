@@ -1108,5 +1108,15 @@
     "url": "jdt:2026-12-17-2240-debugging-the-on-call-agent-how-sentry-agent-tra",
     "titulo": "Debugging the On-Call Agent: How Sentry Agent Tracing Caught a 99% Token Explosion and Silent Retry Loop + Aprobaciones que se quedan atascadas en una cadena de correos\",\"url\":\"https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7\",\"servicio\":\"Automatización de procesos (aprobaciones y notificaciones)\"},",
     "fecha": "2026-12-18T04:05:37.892776+00:00"
+  },
+  {
+    "url": "jdt:aprobaciones-por-correo",
+    "titulo": "Aprobaciones atrapadas en la cadena de correos: automatiza y ahorra tiempo",
+    "fecha": "2026-12-18T16:48:30.119349+00:00"
+  },
+  {
+    "url": "jdt:aprobaciones-por-correo",
+    "titulo": "Aprobaciones que se quedan atascadas en una cadena de correos",
+    "fecha": "2026-12-18T16:48:30.190922+00:00"
   }
 ]

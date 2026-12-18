@@ -1,0 +1,108 @@
+{
+  "base": "2026-12-18-1134-aprobaciones-automatizadas",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Correos lentos arruinan tu negocio?",
+      "palabras": 5,
+      "textos": [
+        "Fondo oscuro con destellos dorados. Texto gigante \"¡Correos lentos!\" aparece y hace zoom rápido mientras la cámara vibra al ritmo de la voz.",
+        "¿Correos lentos?"
+      ],
+      "dur_s": 2.54,
+      "oido": "¿Correos lentos arruinan tu negocio?"
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Tus solicitudes quedan atrapadas en la bandeja del negocio.",
+      "palabras": 9,
+      "textos": [
+        "Pantalla dividida mostrando una bandeja llena de íconos de correo rojos que se amontonan. La cámara se desplaza lateralmente revelando el embotellamiento digital.",
+        "Bandeja atrapada"
+      ],
+      "dur_s": 3.05,
+      "oido": "Tus solicitudes que eran atrapadas en la bandeja del negocio."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Analizamos tu flujo y diseñamos un sistema a la medida del negocio.",
+      "palabras": 12,
+      "textos": [
+        "Interfaz limpia donde flujos de datos se transforman en líneas azules que cruzan la pantalla. Aparece el logo de JDT mientras la luz se expande.",
+        "Sistema a medida"
+      ],
+      "dur_s": 3.63,
+      "oido": "Analizamos tu flujo y diseñamos un sistema a la medida del negocio."
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Automatizamos todo el proceso y eliminamos demoras del negocio.",
+      "palabras": 9,
+      "textos": [
+        "Reloj de arena digital se vacía en segundos. Partículas doradas forman una barra continua que indica cero demoras.",
+        "Cero demoras"
+      ],
+      "dur_s": 5.09,
+      "oido": "Automatizamos todo el proceso y eliminamos demóres del negocio. Hablemos"
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 4.08,
+      "oido": "de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [
+    "No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
+  ],
+  "audio_medido": "voz sola",
+  "transcripcion": "¿Correos lentos arruinan tu negocio? Tus solicitudes que eran atrapadas en la bandeja del negocio. Analizamos tu flujo y diseñamos un sistema a la medida del negocio. Automatizamos todo el proceso y eliminamos demóres del negocio. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.97,
+  "sobra_en_la_voz": [
+    "que",
+    "eran"
+  ],
+  "audio": {
+    "duracion_s": 18.4,
+    "habla_s": 17.78,
+    "inicio_habla_s": 0.14,
+    "pausas": 3,
+    "pausa_mas_larga_s": 1.02,
+    "respiros": 7,
+    "tono": {
+      "mediana_hz": 143,
+      "variacion_st": 4.89,
+      "rango_st": 13.23
+    },
+    "silencio_total": false,
+    "palabras_por_min": 132
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-18-1134-aprobaciones-automatizadas.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 18.4 s, 132 palabras/min, 3 pausas (la mayor 1.02 s), tono variacion 4.89 st, mediana 143 Hz.\n- Lo que se oye coincide 97% con el guion; sobran 2 palabras que no estan en el guion. Transcripcion: «¿Correos lentos arruinan tu negocio? Tus solicitudes que eran atrapadas en la bandeja del negocio. Analizamos tu flujo y diseñamos un sistema a la medida del negocio. Automatizamos todo el proceso y eliminamos demóres del negocio. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 2.54 s — Fondo oscuro con destellos dorados. Texto gigante \"¡Correos lentos!\" a; 2) hyperframes/oscuro 3.05 s — Pantalla dividida mostrando una bandeja llena de íconos de correo rojo; 3) hyperframes/oscuro 3.63 s — Interfaz limpia donde flujos de datos se transforman en líneas azules ; 4) hyperframes/oscuro 5.09 s — Reloj de arena digital se vacía en segundos. Partículas doradas forman; 5) cierre/oscuro 4.08 s — @technologicsjdt, Hablemos de tu proyecto\n- Ojo, el informe esta incompleto: No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
+}

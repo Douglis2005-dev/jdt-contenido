@@ -22,6 +22,9 @@ ScrambleTextPlugin, CustomEase, CustomWiggle, CustomBounce y Flip (ya registrado
 (logo, "Hablemos de tu proyecto", @technologicsjdt) en la última escena.
 
 ## Prohibido (la revisión lo rechaza)
+- Textos que no se leen: blanco o amarillo sobre fondo claro (en escenas con `KIT.claro` tus textos van en #0A0E27; los componentes del KIT ya se adaptan solos).
+- Textos tapados o encimados: cada texto y cada componente con su propia zona (otro `top` o una escena aparte). `hyperframes check` mide contraste y textos tapados en dos cuadros de cada escena (al 55 % y al 85 %).
+- Marcar tus elementos con `data-layout-*` para saltarte esa revisión.
 - Red: `http://`, `https://`, `//…`, `fetch`, `XMLHttpRequest`, `WebSocket`, `<iframe>`, `<link>`, `<script src>`, `import()`.
 - Azar y relojes: `Math.random`, `Date`, `performance.now`, `setTimeout`, `setInterval`, `requestAnimationFrame`, `repeat: -1`.
   Para "aleatorio" usa una semilla: `const rnd = s => { const x = Math.sin(s * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };`

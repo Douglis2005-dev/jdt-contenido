@@ -3,7 +3,13 @@
    Todo determinista, en `tl`, con colores de la marca (azul, dorado, blanco y grises sobre crema). */
 (() => {
   const K = window.KIT, C = K.C, rnd = K.rnd, escena = K.escena, icono = K.icono;
-  const nuevo = (p, h, c) => { const e = K.nuevo(p, h, c); if (e.style) e.style.boxSizing = "border-box"; return e; };
+  /* En los planos isométricos la caja de un texto inclinado es más grande que el texto y el auditor de HyperFrames lo cree
+     tapado por su propia tarjeta: esos textos se marcan como capa intencional (el contraste se sigue revisando). */
+  const marcarPlano = e => {
+    if (!e.closest || !e.closest("[data-k5-plano]")) return;
+    [e, ...e.querySelectorAll("*")].forEach(x => { if ([...x.childNodes].some(n => n.nodeType === 3 && n.textContent.trim())) x.setAttribute("data-layout-allow-occlusion", ""); });
+  };
+  const nuevo = (p, h, c) => { const e = K.nuevo(p, h, c); if (e.style) e.style.boxSizing = "border-box"; marcarPlano(e); return e; };
   const esc = s => String(s).replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
   let n = 0; const uid = p => p + "-k5-" + (++n);
   const durEsc = (donde, def) => { const i = Number(donde) - 1; return (window.JDT && JDT.escenas && JDT.escenas[i]) ? JDT.escenas[i].duracion : def; };
@@ -26,7 +32,7 @@
   /* Plano isométrico: `caja` se puede animar (x, y, autoAlpha); dentro, `pl` usa coordenadas del plano (u a la derecha-abajo, v a la izquierda-abajo). */
   function plano(padre, ox, oy, { w = 1000, h = 1000, z = 0, cara = "suelo", zi = 2 } = {}) {
     const caja = nuevo(padre, `<div style="position:absolute;left:${ox}px;top:${oy - z}px;width:0;height:0;z-index:${zi}"></div>`);
-    const pl = nuevo(caja, `<div style="position:absolute;left:0;top:0;width:${w}px;height:${h}px;transform-origin:0 0;transform:${MATRIZ[cara] || MATRIZ.suelo}"></div>`);
+    const pl = nuevo(caja, `<div data-k5-plano data-layout-allow-overlap style="position:absolute;left:0;top:0;width:${w}px;height:${h}px;transform-origin:0 0;transform:${MATRIZ[cara] || MATRIZ.suelo}"></div>`);
     return { caja, pl };
   }
 
@@ -57,7 +63,14 @@
   .k5-barra i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:#3F64A0}
   .k5-sel{position:absolute;left:-8px;right:-8px;top:-4px;bottom:-4px;border:3px solid #3F64A0;pointer-events:none}
   .k5-sel b{position:absolute;width:13px;height:13px;background:#fff;border:3px solid #3F64A0;box-sizing:border-box}
-  .k5-pil{position:absolute;white-space:nowrap;border-radius:24px;font-family:Montserrat,sans-serif;font-weight:900}`;
+  .k5-pil{position:absolute;white-space:nowrap;border-radius:24px;font-family:Montserrat,sans-serif;font-weight:900}
+  /* Escena clara (KIT.claro): los componentes oscuros del KIT pasan a tarjeta blanca con texto marino, para que nada quede blanco sobre crema. */
+  .k-claro .k-t,.k-claro .k-vidrio,.k-claro .k2-solido{color:#0A0E27!important}
+  .k-claro .k-vidrio,.k-claro .k2-solido{background:#FFFFFF!important;border-color:#D9D2C4!important;box-shadow:0 24px 60px rgba(10,14,39,.14)!important;backdrop-filter:none!important}
+  .k-claro .k-oro{background:#FACC15!important;border-color:#EAB308!important}
+  .k-claro .k-oro [style*="FACC15"],.k-claro .k-oro[style*="FACC15"]{color:#0A0E27!important}
+  .k-claro .k-t [style*="FACC15"],.k-claro .k-vidrio [style*="FACC15"],.k-claro .k2-solido [style*="FACC15"]{color:#0A0E27!important;background:#FACC15;border-radius:10px;padding:0 .15em}
+  .k-claro .k-vidrio [style*="94A3B8"],.k-claro .k2-solido [style*="94A3B8"]{color:#2A3460!important}`;
   document.head.appendChild(css);
 
   /* ---------- Fondo y textos ---------- */
@@ -65,7 +78,8 @@
   /* Escena clara: piso crema con baldosas isométricas que se desliza despacio, cubitos flotando y la marca en azul. */
   function claro(tl, donde, t, { cubitos = 8, baldosas = true, dur } = {}) {
     const caja = escena(donde), d = dur || resto(donde, t, 4), ini = iniEsc(donde, t);
-    const capa = nuevo(caja, `<div style="position:absolute;inset:0;overflow:hidden;z-index:0;background:radial-gradient(circle at 50% 45%,#FBF8F2,${P.crema} 60%,#E9E2D4)"></div>`);
+    caja.classList.add("k-claro");
+    const capa = nuevo(caja, `<div data-layout-ignore data-layout-allow-occlusion style="position:absolute;inset:0;overflow:hidden;z-index:0;background:radial-gradient(circle at 50% 45%,#FBF8F2,${P.crema} 60%,#E9E2D4)"></div>`);
     if (baldosas) {
       const piso = plano(capa, 540, -700, { w: 2200, h: 2200, zi: 0 });
       piso.pl.style.background = `repeating-conic-gradient(${P.baldosa} 0 25%, rgba(0,0,0,0) 0 50%) 0 0/260px 260px`;
@@ -318,7 +332,7 @@
     const tel = plano(caja, 150, 760, { w: 300, h: 600, cara: "izq", zi: 6 });
     nuevo(tel.pl, `<div style="position:absolute;inset:0;border-radius:44px;background:#0A0E27;box-shadow:-14px 10px 0 #2A3460"></div>`);
     const pant = nuevo(tel.pl, `<div style="position:absolute;left:14px;top:14px;right:14px;bottom:14px;border-radius:32px;background:#F2EDE3;overflow:hidden">
-      <div style="margin:44px 22px 14px;font:900 34px Montserrat,sans-serif;color:#0A0E27">${esc(app)}</div></div>`);
+      <div style="margin:44px 22px 14px;height:44px;font:900 ${Math.min(34, Math.floor(236 / Math.max(1, String(app).length * .66)))}px/44px Montserrat,sans-serif;color:#0A0E27;white-space:nowrap;overflow:hidden">${esc(app)}</div></div>`);
     const fs = filas.slice(0, 4).map((f, i) => nuevo(pant, `<div class="k5-tarj" style="left:18px;right:18px;top:${110 + i * 92}px;height:76px;box-shadow:6px 6px 0 rgba(10,14,39,.08)">
       <div class="k5-av" style="left:12px;top:14px;width:46px;height:46px;font-size:16px">${icono("carrito", 26, "#FFFFFF", 2.6)}</div>
       <div style="position:absolute;left:70px;top:24px;font-weight:900;font-size:22px">${esc(f)}</div></div>`));
@@ -327,7 +341,7 @@
     nuevo(nav.pl, `<div style="position:absolute;inset:0;border-radius:24px;background:#FFFFFF;border:3px solid #D9D2C4;box-shadow:14px 10px 0 rgba(10,14,39,.12);overflow:hidden">
       <div style="height:50px;background:#E6DFD1;display:flex;align-items:center;gap:10px;padding:0 18px">${[0, 1, 2].map(() => '<i style="width:14px;height:14px;border-radius:50%;background:#94A3B8"></i>').join("")}
       <span style="margin-left:12px;flex:1;height:28px;border-radius:14px;background:#fff;font:700 16px Montserrat,sans-serif;color:#64748B;display:flex;align-items:center;padding:0 14px">${esc(web)}</span></div>
-      <div style="position:absolute;left:24px;top:72px;font:900 26px Montserrat,sans-serif;color:#0A0E27">Ventas</div></div>`);
+      <div style="position:absolute;right:28px;top:72px;font:900 26px Montserrat,sans-serif;color:#0A0E27">Ventas</div></div>`);
     const barras = [.35, .55, .5, .8, 1].map((v, i) => nuevo(nav.pl, `<div style="position:absolute;left:${40 + i * 80}px;bottom:30px;width:52px;height:${v * 200}px;border-radius:10px;background:${i === 4 ? TONOS.oro.izq : P.linea};transform-origin:50% 100%"></div>`));
     const cb = ponerCubo(caja, 600, 900, 95, "azul", rot, 7);
     tl.fromTo(tel.caja, { autoAlpha: 0, y: 200 }, { autoAlpha: 1, y: 0, duration: .6, ease: "back.out(1.6)" }, t);

@@ -191,7 +191,7 @@
   /* Texto gigante desenfocado que se desliza detrás y una frase nítida encima. */
   function gigante(tl, donde, t, fondoTexto = "Imagínalo", encima = "nosotros lo *construimos*", { cy = 960 } = {}) {
     const caja = escena(donde), d = resto(donde, t);
-    const g = nuevo(caja, `<div style="position:absolute;left:0;top:${cy - 260}px;font-size:420px;font-weight:900;letter-spacing:-.05em;line-height:1;white-space:nowrap;color:#2A3460;text-shadow:0 0 60px rgba(250,204,21,.35);filter:blur(5px);z-index:1">${claves(fondoTexto).replace(/color:#FACC15/g, "color:#EAB308")}</div>`);
+    const g = nuevo(caja, `<div data-layout-ignore style="position:absolute;left:0;top:${cy - 260}px;font-size:420px;font-weight:900;letter-spacing:-.05em;line-height:1;white-space:nowrap;color:#2A3460;text-shadow:0 0 60px rgba(250,204,21,.35);filter:blur(5px);z-index:1">${claves(fondoTexto).replace(/color:#FACC15/g, "color:#EAB308")}</div>`);
     const e = nuevo(caja, `<div class="k-t" style="top:${cy - 50}px;font-size:84px;z-index:3">${claves(encima)}</div>`);
     K.ajustar(e, 920);
     tl.fromTo(g, { x: 400, scale: 1.25, autoAlpha: 0 }, { x: -Math.max(400, g.scrollWidth - 900), scale: 1, autoAlpha: 1, duration: d, ease: "power1.inOut" }, t);
@@ -205,7 +205,7 @@
   function radial(tl, donde, t, palabras, { cy = 960 } = {}) {
     const caja = escena(donde), d = resto(donde, t), anillos = [[210, 8], [340, 12], [470, 16]];
     const grupos = anillos.map(([r, k], j) => {
-      const gr = nuevo(caja, `<div style="position:absolute;left:540px;top:${cy}px;width:0;height:0;z-index:3"></div>`);
+      const gr = nuevo(caja, `<div data-layout-allow-overlap style="position:absolute;left:540px;top:${cy}px;width:0;height:0;z-index:3"></div>`);
       for (let i = 0; i < k; i++) {
         const a = i / k * 360 + j * 11, p = palabras[(i + j * 5) % palabras.length];
         const w = nuevo(gr, `<div style="position:absolute;left:0;top:0;transform:rotate(${a}deg) translateX(${r}px) translateY(-50%);transform-origin:0 0;white-space:nowrap;font-size:${34 - j * 3}px;font-weight:${j ? 600 : 900};color:${j === 0 ? C.amarillo : j === 1 ? "#FFFFFF" : C.gris};padding:6px 16px;border-radius:30px;border:2px solid ${j === 0 ? "rgba(250,204,21,.5)" : "rgba(255,255,255,.15)"}">${claves(p)}</div>`);

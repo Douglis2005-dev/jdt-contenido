@@ -147,7 +147,7 @@ function hoja(el, filas, semilla) {
 hoja($("#h1"), 6, 1); hoja($("#h2"), 11, 7);
 const TXT = ["¿Pagó?", "Debe", "¿Cuánto?", "Abonó", "¿Cuándo?", "Pendiente", "¿Quién?", "Fiado", "¿Pagó?", "Debe", "Saldo", "¿Cuánto?", "Abonó", "Fiado", "¿Quién?", "Pendiente"];
 TXT.forEach((x, i) => { const d = document.createElement("div"); d.className = "nota"; d.textContent = x; d.style.background = ["#fff", "#FACC15", "#EAB308"][i % 3]; $("#notas").appendChild(d); });
-[["Cliente 01", 1], ["Cliente 02", 0], ["Cliente 03", 0], ["Cliente 04", 0], ["Cliente 05", 1], ["Cliente 06", 0]].forEach(([n, ok], i) => {
+[["Cliente 01", 1], ["Cliente 02", 0], ["Cliente 03", 0], ["Cliente 04", 0], ["Cliente 05", 1]].forEach(([n, ok], i) => {
   const f = document.createElement("div"); f.className = "fila"; f.style.top = `${220 + i * 136}px`;
   f.innerHTML = `<div class="av"></div><div class="nom">${n}</div><div class="est ${ok ? "ok" : ""}">${ok ? "Pagado" : "Pendiente"}</div>`; $("#filas").appendChild(f); });
 [[-120, 700, 340, 420], [820, 560, 360, 300], [-60, 1380, 300, 260], [840, 1300, 330, 380]].forEach((a, i) => {
