@@ -1,0 +1,18 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>html,body{margin:0;padding:0;width:1080px;height:1920px;overflow:hidden;background:#0A0E27;font-family:system-ui,-apple-system,sans-serif;color:#FFFFFF;}#root{position:relative;width:1080px;height:1920px;overflow:hidden;}</style></head><body><div id="root" data-composition-id="main"><div data-escena="1" id="e1"></div><div data-escena="2" id="e2"></div><div data-escena="3" id="e3"></div><div data-escena="4" id="e4"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);
+// Escena 1: texto grande centrado
+KIT.titular(tl,1,"¡*Correos* lentos!",E[0].inicio,{top:300,tam:110});
+KIT.rejilla(tl,1,E[0].inicio,{dur:E[0].duracion,figura:"check"});
+KIT.transicion(tl,E[1].inicio,"boton");
+// Escena 2: subtítulo con tamaño ajustado
+KIT.subtitulo(tl,2,E[1].inicio,"bandeja *atrapada*",{resalte:"oro",top:260,tam:90});
+KIT.eta(tl,2,E[1].inicio,{quien:"JDT",desde:20,hasta:2});
+KIT.transicion(tl,E[2].inicio,"persiana");
+// Escena 3: dividir texto "Sistema a la medida" en dos líneas y reducir tamaño
+KIT.titular(tl,3,"Sistema a la\n*medida*",E[2].inicio,{top:250,tam:100,align:"center",maxWidth:900});
+KIT.claro(tl,3,E[2].inicio);
+KIT.transicion(tl,E[3].inicio,"barrido");
+// Escena 4: contador dorado con partículas
+KIT.contador(tl,4,E[3].inicio,100,{tam:140,top:400,sufijo:"%",color:"#FACC15"});
+KIT.galaxia(tl,4,E[3].inicio);
+KIT.descarga(tl,4,E[3].inicio,{etiqueta:"Cero *demoras*",listo:"¡Listo!",boton:"Automatizar"});
+window.__timelines["main"]=tl;</script></body></html>

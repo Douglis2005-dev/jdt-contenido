@@ -1,0 +1,51 @@
+{
+  "base": "2026-12-18-0925-aprobaciones-automatizadas",
+  "video": "videos/2026-12-18-0925-aprobaciones-automatizadas.mp4",
+  "guion": "videos/2026-12-18-0925-aprobaciones-automatizadas.json",
+  "banner": "banners/2026-12-18-0925-aprobaciones-automatizadas.png",
+  "audio": "videos/2026-12-18-0925-aprobaciones-automatizadas.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-18-0925-aprobaciones-automatizadas-mezcla.mp3",
+      "cortes": 4
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "editorial",
+  "duracion_s": 21.41,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 21.16 s, 147 palabras/min, 4 pausas (la mayor 0.92 s), tono variacion 5.58 st, mediana 150 Hz.\n- Lo que se oye coincide 96% con el guion; sobran 1 palabras que no estan en el guion. Transcripcion: «Correos lentos arruinan tu proceso. Tus solicitudes quedan aprapadas en la bandeja y pierden ritmo del negocio. Analizamos carapazo para crear un sistema a la medida que optimiza tu sistema. Automatizamos el flujo completo para eliminar todas las demoras del negocio. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.39 s — Fondo oscuro profundo con destellos dorados sutiles. Un texto gigante ; 2) hyperframes/oscuro 5.1 s — Marquesina vertical con nombres de archivos y notificaciones en rojo q; 3) hyperframes/oscuro 5.58 s — Pantalla dividida con una línea de luz azul. Lado izquierdo con correo; 4) hyperframes/oscuro 3.89 s — Contador numérico gigante en color dorado que pasa de cero a cien por ; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu *proyecto*\n- Ojo, el informe esta incompleto: No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques",
+    "graves": [],
+    "avisos": [],
+    "hoja": null,
+    "coincide_con_guion": 0.96,
+    "audio": {
+      "duracion_s": 21.16,
+      "palabras_por_min": 147,
+      "pausas": 4,
+      "pausa_mas_larga_s": 0.92,
+      "tono": {
+        "mediana_hz": 150,
+        "variacion_st": 5.58,
+        "rango_st": 13.69
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-18-0925-aprobaciones-automatizadas.caption.txt",
+    "banners/2026-12-18-0925-aprobaciones-automatizadas.json",
+    "banners/2026-12-18-0925-aprobaciones-automatizadas.png",
+    "borradores/2026-12-18-0925-aprobaciones-automatizadas.informe.json",
+    "borradores/2026-12-18-0925-aprobaciones-automatizadas.informe.md",
+    "borradores/2026-12-18-0925-aprobaciones-automatizadas.md",
+    "html/2026-12-18-0925-aprobaciones-automatizadas-hyperframes.html",
+    "videos/2026-12-18-0925-aprobaciones-automatizadas-mezcla.mp3",
+    "videos/2026-12-18-0925-aprobaciones-automatizadas.caption.txt",
+    "videos/2026-12-18-0925-aprobaciones-automatizadas.json",
+    "videos/2026-12-18-0925-aprobaciones-automatizadas.mp3",
+    "videos/2026-12-18-0925-aprobaciones-automatizadas.mp4"
+  ],
+  "propuesta": "A9MrTO8FdObTjvx2TWZn"
+}

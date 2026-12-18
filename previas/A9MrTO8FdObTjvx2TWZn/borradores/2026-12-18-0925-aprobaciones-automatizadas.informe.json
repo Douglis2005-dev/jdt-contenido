@@ -1,0 +1,107 @@
+{
+  "base": "2026-12-18-0925-aprobaciones-automatizadas",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Correos lentos arruinan tu proceso.",
+      "palabras": 5,
+      "textos": [
+        "Fondo oscuro profundo con destellos dorados sutiles. Un texto gigante en el centro que dice '¡Correos lentos!' se expande con efecto de zoom rápido hacia la cámara y pulsa tres veces al ritmo del golpe de voz con movimiento de cámara frontal.",
+        "¿Correos lentos?"
+      ],
+      "dur_s": 3.39,
+      "oido": "Correos lentos arruinan tu proceso. Tus"
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Tus solicitudes quedan atrapadas en la bandeja y pierden ritmo del negocio.",
+      "palabras": 12,
+      "textos": [
+        "Marquesina vertical con nombres de archivos y notificaciones en rojo que suben rápidamente, simulando un embotellamiento digital en bucle continuo con movimiento de cámara lateral.",
+        "Bandeja atrapada"
+      ],
+      "dur_s": 5.1,
+      "oido": "solicitudes quedan aprapadas en la bandeja y pierden ritmo del negocio."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Analizamos cada paso para crear un sistema a la medida que optimiza tu sistema.",
+      "palabras": 14,
+      "textos": [
+        "Pantalla dividida con una línea de luz azul. Lado izquierdo con correos acumulados y lado derecho con flujos limpios que avanzan solos sin fricción gracias a JDT Technologics.",
+        "Sistema a la medida"
+      ],
+      "dur_s": 5.58,
+      "oido": "Analizamos carapazo para crear un sistema a la medida que optimiza tu sistema."
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Automatizamos el flujo completo para eliminar todas las demoras del negocio.",
+      "palabras": 11,
+      "textos": [
+        "Contador numérico gigante en color dorado que pasa de cero a cien por ciento en un segundo con cámara en zoom in, mientras partículas de luz forman una barra estable.",
+        "Cero demoras"
+      ],
+      "dur_s": 3.89,
+      "oido": "Automatizamos el flujo completo para eliminar todas las demoras del negocio."
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu *proyecto*"
+      ],
+      "dur_s": 3.2,
+      "oido": "Hablemos de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [
+    "No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
+  ],
+  "audio_medido": "voz sola",
+  "transcripcion": "Correos lentos arruinan tu proceso. Tus solicitudes quedan aprapadas en la bandeja y pierden ritmo del negocio. Analizamos carapazo para crear un sistema a la medida que optimiza tu sistema. Automatizamos el flujo completo para eliminar todas las demoras del negocio. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.96,
+  "sobra_en_la_voz": [
+    "carapazo"
+  ],
+  "audio": {
+    "duracion_s": 21.16,
+    "habla_s": 18.78,
+    "inicio_habla_s": 0.14,
+    "pausas": 4,
+    "pausa_mas_larga_s": 0.92,
+    "respiros": 10,
+    "tono": {
+      "mediana_hz": 150,
+      "variacion_st": 5.58,
+      "rango_st": 13.69
+    },
+    "silencio_total": false,
+    "palabras_por_min": 147
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-18-0925-aprobaciones-automatizadas.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 21.16 s, 147 palabras/min, 4 pausas (la mayor 0.92 s), tono variacion 5.58 st, mediana 150 Hz.\n- Lo que se oye coincide 96% con el guion; sobran 1 palabras que no estan en el guion. Transcripcion: «Correos lentos arruinan tu proceso. Tus solicitudes quedan aprapadas en la bandeja y pierden ritmo del negocio. Analizamos carapazo para crear un sistema a la medida que optimiza tu sistema. Automatizamos el flujo completo para eliminar todas las demoras del negocio. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.39 s — Fondo oscuro profundo con destellos dorados sutiles. Un texto gigante ; 2) hyperframes/oscuro 5.1 s — Marquesina vertical con nombres de archivos y notificaciones en rojo q; 3) hyperframes/oscuro 5.58 s — Pantalla dividida con una línea de luz azul. Lado izquierdo con correo; 4) hyperframes/oscuro 3.89 s — Contador numérico gigante en color dorado que pasa de cero a cien por ; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu *proyecto*\n- Ojo, el informe esta incompleto: No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
+}

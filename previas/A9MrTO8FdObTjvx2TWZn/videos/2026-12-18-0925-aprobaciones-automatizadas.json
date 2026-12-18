@@ -1,0 +1,51 @@
+{
+  "concepto": "Aprobaciones atrapadas en cadenas de correos que JDT Technologics automatiza para ahorrar tiempo",
+  "escenas": [
+    {
+      "escena": "Fondo oscuro profundo con destellos dorados sutiles. Un texto gigante en el centro que dice '¡Correos lentos!' se expande con efecto de zoom rápido hacia la cámara y pulsa tres veces al ritmo del golpe de voz con movimiento de cámara frontal.",
+      "texto": "¿Correos lentos?",
+      "tipo": "hyperframes",
+      "voz": "¿Correos lentos arruinan tu proceso.",
+      "duracion": 3.388
+    },
+    {
+      "escena": "Marquesina vertical con nombres de archivos y notificaciones en rojo que suben rápidamente, simulando un embotellamiento digital en bucle continuo con movimiento de cámara lateral.",
+      "texto": "Bandeja atrapada",
+      "tipo": "hyperframes",
+      "voz": "Tus solicitudes quedan atrapadas en la bandeja y pierden ritmo del negocio.",
+      "duracion": 5.104
+    },
+    {
+      "escena": "Pantalla dividida con una línea de luz azul. Lado izquierdo con correos acumulados y lado derecho con flujos limpios que avanzan solos sin fricción gracias a JDT Technologics.",
+      "texto": "Sistema a la medida",
+      "tipo": "hyperframes",
+      "voz": "Analizamos cada paso para crear un sistema a la medida que optimiza tu sistema.",
+      "duracion": 5.58
+    },
+    {
+      "escena": "Contador numérico gigante en color dorado que pasa de cero a cien por ciento en un segundo con cámara en zoom in, mientras partículas de luz forman una barra estable.",
+      "texto": "Cero demoras",
+      "tipo": "hyperframes",
+      "voz": "Automatizamos el flujo completo para eliminar todas las demoras del negocio.",
+      "duracion": 3.892
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu *proyecto*",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "problema-solucion",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><meta charset=\"utf-8\"><style>html,body{margin:0;padding:0;width:1080px;height:1920px;overflow:hidden;background:#0A0E27;font-family:system-ui,-apple-system,sans-serif;color:#FFFFFF;}#root{position:relative;width:1080px;height:1920px;overflow:hidden;}</style></head><body><div id=\"root\" data-composition-id=\"main\"><div data-escena=\"1\" id=\"e1\"></div><div data-escena=\"2\" id=\"e2\"></div><div data-escena=\"3\" id=\"e3\"></div><div data-escena=\"4\" id=\"e4\"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);\n// Escena 1: texto grande centrado\nKIT.titular(tl,1,\"¡*Correos* lentos!\",E[0].inicio,{top:300,tam:110});\nKIT.rejilla(tl,1,E[0].inicio,{dur:E[0].duracion,figura:\"check\"});\nKIT.transicion(tl,E[1].inicio,\"boton\");\n// Escena 2: subtítulo con tamaño ajustado\nKIT.subtitulo(tl,2,E[1].inicio,\"bandeja *atrapada*\",{resalte:\"oro\",top:260,tam:90});\nKIT.eta(tl,2,E[1].inicio,{quien:\"JDT\",desde:20,hasta:2});\nKIT.transicion(tl,E[2].inicio,\"persiana\");\n// Escena 3: dividir texto \"Sistema a la medida\" en dos líneas y reducir tamaño\nKIT.titular(tl,3,\"Sistema a la\\n*medida*\",E[2].inicio,{top:250,tam:100,align:\"center\",maxWidth:900});\nKIT.claro(tl,3,E[2].inicio);\nKIT.transicion(tl,E[3].inicio,\"barrido\");\n// Escena 4: contador dorado con partículas\nKIT.contador(tl,4,E[3].inicio,100,{tam:140,top:400,sufijo:\"%\",color:\"#FACC15\"});\nKIT.galaxia(tl,4,E[3].inicio);\nKIT.descarga(tl,4,E[3].inicio,{etiqueta:\"Cero *demoras*\",listo:\"¡Listo!\",boton:\"Automatizar\"});\nwindow.__timelines[\"main\"]=tl;</script></body></html>",
+  "produccion": "look oscuro y azul con tipografía cinética y contraste en dorado",
+  "salida": "videos/2026-12-18-0925-aprobaciones-automatizadas.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-18-0925-aprobaciones-automatizadas.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-18-0925-aprobaciones-automatizadas-mezcla.mp3"
+}
