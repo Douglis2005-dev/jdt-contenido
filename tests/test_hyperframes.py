@@ -128,3 +128,12 @@ def test_componente_del_kit_inventado_se_rechaza():
     errores = hf.revisar(malo, 4)
     assert any("KIT.panelWeb no existe" in e for e in errores)
     assert not any("KIT.fondo" in e for e in errores)
+
+
+def test_kit_tolera_lista_y_segundo_invertidos_en_carrusel_y_notas():
+    """Lia escribió KIT.carrusel(tl, n, t, lista) como el resto del KIT y tumbó el video con «items.map is not a function»."""
+    kit = (hf.PLANTILLA / "assets" / "jdt-kit.js").read_text(encoding="utf-8")
+    for nombre, arg in (("carrusel", "items"), ("notas", "palabras")):
+        cuerpo = kit[kit.index(f"function {nombre}("):][:700]
+        assert f"!Array.isArray({arg}) && Array.isArray(t)" in cuerpo
+        assert f"!Array.isArray({arg})) throw new Error" in cuerpo
