@@ -90,5 +90,49 @@ class AlertasTest(unittest.TestCase):
             self.assertIn("NO tiene audio", inf["resumen"])
 
 
+class VozDeMasTest(unittest.TestCase):
+    """2026-12-17: Chatterbox balbuceo 7 s tras «Hablemos de tu proyecto» y el informe dijo «sin alertas» (92 %)."""
+    GUION = "Revisa los registros de actividad y detecta fallas antes de perder dinero. Hablemos de tu proyecto."
+    OIDO = ("Beicha, el bucle de Beicha, revisa los registros de actividad y detecta fallas antes de perder dinero. "
+            "Hablemos de tu proyecto. Himos campayeres. De capasso, Himos campayeres. Del acero, Himos campayeres. Alaminista, Himos.")
+
+    def test_lo_que_sobra_cuenta(self):
+        c = inspeccion.comparar_palabras(self.GUION, self.OIDO)
+        self.assertEqual(c["recuerdo"], 1.0)              # antes solo se media esto: pasaba
+        self.assertLess(c["precision"], 0.7)
+        self.assertIn("campayeres", c["sobrantes"])
+        self.assertFalse(inspeccion.voz_sana(self.GUION, self.OIDO)[0])
+
+    def test_tolera_errores_menores_de_whisper(self):
+        self.assertTrue(inspeccion.voz_sana("El bucle de reintentos frena tu operacion diaria",
+                                            "el bucle de reintento frena tu operación diaria")[0])
+        # lo que se le manda al TTS («jota de te») no cuenta como inventado
+        self.assertTrue(inspeccion.voz_sana("Habla con JDT", "habla con jota de te", "Habla con jota de te")[0])
+
+    def test_marca_la_escena_del_balbuceo(self):
+        esc = [{"n": 1, "tipo": "pasos", "voz": "Revisa los registros de actividad y detecta fallas antes de perder dinero.", "dur_s": 5.0},
+               {"n": 2, "tipo": "cierre", "voz": "Hablemos de tu proyecto.", "dur_s": 3.2}]
+        oidas = [(w, 0.3 * i) for i, w in enumerate("revisa los registros de actividad y detecta fallas antes de perder dinero".split())]
+        oidas += [(w, 5.2 + 0.4 * i) for i, w in enumerate("hablemos de tu proyecto himos campayeres de capasso himos campayeres del acero".split())]
+        inspeccion.revisar_por_escena(esc, oidas)
+        self.assertNotIn("fallo_voz", esc[0])
+        self.assertIn("no estan en el texto", esc[1]["fallo_voz"])
+        g, _ = inspeccion.alertas_de(esc, {"duracion_s": 10, "habla_s": 9, "palabras_por_min": 150}, 8.2, 1.0)
+        self.assertIn("Escena 2", g[0])
+
+    def test_aviso_si_no_respira_nunca(self):
+        _, a = inspeccion.alertas_de([], {"duracion_s": 27, "habla_s": 26, "palabras_por_min": 150, "respiros": 0}, 27.6, None)
+        self.assertTrue(any("sin ningun respiro" in x for x in a))
+
+    def test_resumen_muestra_el_final_y_lo_incompleto(self):
+        inf = {"audio": {"duracion_s": 9}, "escenas": [], "graves": [], "avisos": [],
+               "transcripcion": "a " * 300 + "FINAL", "coincide_con_guion": 0.9, "sobra_en_la_voz": ["x"],
+               "avisos_del_informe": ["No se pudo sacar la hoja de contacto: boom"]}
+        r = inspeccion.resumen_texto(inf)
+        self.assertIn("FINAL", r)
+        self.assertIn("incompleto", r)
+        self.assertNotIn("Sin alertas", r)
+
+
 if __name__ == "__main__":
     unittest.main()
