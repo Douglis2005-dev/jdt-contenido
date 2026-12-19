@@ -1128,5 +1128,15 @@
     "url": "jdt:web-que-no-aparece",
     "titulo": "Tu página web existe, pero nadie la encuentra en Google",
     "fecha": "2026-12-19T12:43:33.771418+00:00"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50962809",
+    "titulo": "Wix te encierra y bloquea tu cuenta tras mover tu dominio: el peligro de depender de plataformas cerradas",
+    "fecha": "2026-12-19T19:37:15.683664+00:00"
+  },
+  {
+    "url": "jdt:ia-que-borra-tu-trabajo",
+    "titulo": "¿Una IA que responde por ti sin que nadie revise? Mejor con revisión humana",
+    "fecha": "2026-12-19T19:37:15.741725+00:00"
   }
 ]

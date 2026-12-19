@@ -2185,9 +2185,12 @@ def _verificar_elemento_dom(el):
         return True
     if isinstance(el, (str, int, float)):
         return False
-    if not hasattr(el, 'transform'):
-        setattr(el, 'transform', {})
-    return hasattr(el, 'offsetWidth')
+    try:
+        if not hasattr(el, 'transform'):
+            setattr(el, 'transform', {})
+        return getattr(el, 'offsetWidth', None) is not None
+    except Exception:
+        return False
 
 
 def _auto_escena(esc: dict, idx: int, ultima: bool) -> tuple:

@@ -1,0 +1,51 @@
+{
+  "concepto": "El control total de tus datos",
+  "escenas": [
+    {
+      "escena": "Interfaz de chat con burbuja de cliente emergiendo desde abajo, cámara girando lentamente",
+      "texto": "Bloqueo de *acceso*",
+      "tipo": "hyperframes",
+      "voz": "¿Perdiste el acceso y tus clientes están frustrados ahora mismo?",
+      "duracion": 4.265
+    },
+    {
+      "escena": "Pantalla de notificaciones con tarjetas de error que giran, cámara acercándose a detalle",
+      "texto": "Negocio *detenido*",
+      "tipo": "hyperframes",
+      "voz": "Los errores te detienen y pierdes mucho tiempo.",
+      "duracion": 4.885
+    },
+    {
+      "escena": "Palabras flotantes en blanco sobre fondo amarillo, transición fluida y desplazamiento lateral",
+      "texto": "Sistema *propio*",
+      "tipo": "hyperframes",
+      "voz": "Creamos un sistema propio que protege toda tu información.",
+      "duracion": 3.089
+    },
+    {
+      "escena": "Icono de servidor seguro en cubo dorado sobre fondo azul, cámara fija y rotación lenta",
+      "texto": "Mando *total*",
+      "tipo": "hyperframes",
+      "voz": "Recupera el control total y crece sin límites.",
+      "duracion": 2.736
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.434
+    }
+  ],
+  "formato": "conversacion",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box;margin:0;padding:0;}body{width:1080px;height:1920px;background:#0A0E27;font-family:'Inter',system-ui,sans-serif;overflow:hidden;color:#FFFFFF;position:relative;}#root{width:1080px;height:1920px;position:relative;}</style></head><body><div id=\"root\" data-composition-id=\"main\"><div data-escena=\"1\" id=\"e1\"></div><div data-escena=\"2\" id=\"e2\"></div><div data-escena=\"3\" id=\"e3\"></div><div data-escena=\"4\" id=\"e4\"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);KIT.titular(tl,1,\"Bloqueo de *acceso*\",E[0].inicio,{top:250,tam:110});KIT.notificacion(tl,1,E[0].inicio+.4,{titulo:\"Cliente frustrado\",texto:\"Sin acceso al sistema\"});KIT.transicion(tl,E[1].inicio,\"iris\");KIT.titular(tl,2,\"Negocio *detenido*\",E[1].inicio,{top:260,tam:110});KIT.despiece(tl,2,E[1].inicio+.3,[[\"Datos\",\"datos\"],[\"Lógica\",\"engranaje\"],[\"Sistema *propio*\",\"telefono\"]]);KIT.transicion(tl,E[2].inicio,\"boton\");KIT.claro(tl,3,E[2].inicio);KIT.subtitulo(tl,3,E[2].inicio+.2,\"Sistema *propio*\",{resalte:\"oro\"});KIT.pildora(tl,3,E[2].inicio+.5,\"protección de *datos*\");KIT.transicion(tl,E[3].inicio,\"barrido\");KIT.titular(tl,4,\"Mando *total*\",E[3].inicio,{top:280,tam:120});KIT.anillo(tl,4,E[3].inicio+.4,{lleno:2.4,etiqueta:\"Seguridad activa\"});KIT.destello(tl,E[3].inicio+.8);window.__timelines[\"main\"]=tl;</script></body></html>",
+  "produccion": "Look alternado entre fondo azul oscuro y amarillo brillante con movimiento de cámara dinámico",
+  "salida": "videos/2026-12-19-1313-evita-bloqueos-plataformas-cerradas.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-19-1313-evita-bloqueos-plataformas-cerradas.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-19-1313-evita-bloqueos-plataformas-cerradas-mezcla.mp3"
+}
