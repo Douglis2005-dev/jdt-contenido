@@ -1118,5 +1118,15 @@
     "url": "jdt:aprobaciones-por-correo",
     "titulo": "Aprobaciones que se quedan atascadas en una cadena de correos",
     "fecha": "2026-12-18T16:48:30.190922+00:00"
+  },
+  {
+    "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+    "titulo": "Lanzar la web es barato, que te encuentren es caro: el SEO que JDT sí controla",
+    "fecha": "2026-12-19T12:43:33.717632+00:00"
+  },
+  {
+    "url": "jdt:web-que-no-aparece",
+    "titulo": "Tu página web existe, pero nadie la encuentra en Google",
+    "fecha": "2026-12-19T12:43:33.771418+00:00"
   }
 ]
