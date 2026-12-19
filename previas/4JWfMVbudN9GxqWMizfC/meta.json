@@ -1,0 +1,51 @@
+{
+  "base": "2026-12-19-0028-seo-para-paginas",
+  "video": "videos/2026-12-19-0028-seo-para-paginas.mp4",
+  "guion": "videos/2026-12-19-0028-seo-para-paginas.json",
+  "banner": "banners/2026-12-19-0028-seo-para-paginas.png",
+  "audio": "videos/2026-12-19-0028-seo-para-paginas.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-19-0028-seo-para-paginas-mezcla.mp3",
+      "cortes": 4
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 18.19,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 17.94 s, 142 palabras/min, 5 pausas (la mayor 0.62 s), tono variacion 5.08 st, mediana 158 Hz.\n- Lo que se oye coincide 100% con el guion; sobran 1 palabras que no estan en el guion. Transcripcion: «Tu web está invisible pese a existir en la red. Analizamos la estructura técnica de tu sitio web completo. Desarrollamos contenidos con estrategia de posicionamiento efectivo. Háganos entregamos tráfico constante para tu propio negocio. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.15 s — Un plano cerrado muestra una maqueta de casa flotante sobre un fondo g; 2) hyperframes/oscuro 4.0 s — Una línea dorada traza el paso uno sobre una tarjeta con bordes limpio; 3) hyperframes/oscuro 4.38 s — La cámara rota sutilmente mientras bloques blancos muestran palabras c; 4) hyperframes/oscuro 3.2 s — Un panel muestra gráficos de tráfico orgánico ascendente con barras li; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Ojo, el informe esta incompleto: No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques",
+    "graves": [],
+    "avisos": [],
+    "hoja": null,
+    "coincide_con_guion": 1.0,
+    "audio": {
+      "duracion_s": 17.94,
+      "palabras_por_min": 142,
+      "pausas": 5,
+      "pausa_mas_larga_s": 0.62,
+      "tono": {
+        "mediana_hz": 158,
+        "variacion_st": 5.08,
+        "rango_st": 13.31
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-19-0028-seo-para-paginas.caption.txt",
+    "banners/2026-12-19-0028-seo-para-paginas.json",
+    "banners/2026-12-19-0028-seo-para-paginas.png",
+    "borradores/2026-12-19-0028-seo-para-paginas.informe.json",
+    "borradores/2026-12-19-0028-seo-para-paginas.informe.md",
+    "borradores/2026-12-19-0028-seo-para-paginas.md",
+    "html/2026-12-19-0028-seo-para-paginas-hyperframes.html",
+    "videos/2026-12-19-0028-seo-para-paginas-mezcla.mp3",
+    "videos/2026-12-19-0028-seo-para-paginas.caption.txt",
+    "videos/2026-12-19-0028-seo-para-paginas.json",
+    "videos/2026-12-19-0028-seo-para-paginas.mp3",
+    "videos/2026-12-19-0028-seo-para-paginas.mp4"
+  ],
+  "propuesta": "4JWfMVbudN9GxqWMizfC"
+}

@@ -1,0 +1,51 @@
+{
+  "concepto": "Un recorrido ordenado del proceso SEO en JDT para posicionar tu web.",
+  "escenas": [
+    {
+      "escena": "Un plano cerrado muestra una maqueta de casa flotante sobre un fondo gris oscuro. Tarjetas blancas emergen desde el suelo con animación suave para revelar el problema.",
+      "texto": "*Invisible* en la red",
+      "tipo": "hyperframes",
+      "voz": "Tu web está invisible pese a existir en la red.",
+      "duracion": 3.155
+    },
+    {
+      "escena": "Una línea dorada traza el paso uno sobre una tarjeta con bordes limpios. Íconos de lupa y engranajes entran desde la izquierda con escala fluida.",
+      "texto": "Paso uno *analizamos*",
+      "tipo": "hyperframes",
+      "voz": "Analizamos la estructura técnica de tu sitio web completo.",
+      "duracion": 4.004
+    },
+    {
+      "escena": "La cámara rota sutilmente mientras bloques blancos muestran palabras clave organizadas en filas limpias sin superposiciones.",
+      "texto": "Paso dos *desarrollamos*",
+      "tipo": "hyperframes",
+      "voz": "Desarrollamos contenidos con estrategia de posicionamiento efectivo.",
+      "duracion": 4.38
+    },
+    {
+      "escena": "Un panel muestra gráficos de tráfico orgánico ascendente con barras limpias y texto en azul marino sobre fondo blanco.",
+      "texto": "Paso tres *entregamos*",
+      "tipo": "hyperframes",
+      "voz": "Entregamos tráfico constante para tu propio negocio.",
+      "duracion": 3.203
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "lista de pasos",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{background-color:#131A3A;color:#0A0E27;font-family:Arial, sans-serif;}#root{width:100%;height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;}</style></head><body><div id=\"root\" data-composition-id=\"main\"><div data-escena=\"1\" id=\"e1\"></div><div data-escena=\"2\" id=\"e2\"></div><div data-escena=\"3\" id=\"e3\"></div><div data-escena=\"4\" id=\"e4\"></div></div><script>const tl = gsap.timeline({paused:true});const E = JDT.escenas;KIT.fondo(tl);KIT.titular(tl,1,\"*Invisible* en la red\",E[0].inicio);KIT.galaxia(tl,1,E[0].inicio+.1);KIT.transicion(tl,E[1].inicio,\"barrido\");KIT.claro(tl,2,E[1].inicio);KIT.titular(tl,2,\"Paso uno *analizamos*\",E[1].inicio);KIT.rejilla(tl,2,E[1].inicio+.1,{dur:2.6,figura:\"check\"});KIT.transicion(tl,E[2].inicio,\"iris\");KIT.claro(tl,3,E[2].inicio);KIT.titular(tl,3,\"Paso dos *desarrollamos*\",E[2].inicio);KIT.gigante(tl,3,E[2].inicio+.1,\"Desarrollamos\",\"contenidos con estrategia de posicionamiento.\");KIT.transicion(tl,E[3].inicio,\"persiana\");KIT.claro(tl,4,E[3].inicio);KIT.titular(tl,4,\"Paso tres *entregamos*\",E[3].inicio);KIT.descarga(tl,4,E[3].inicio+.1,{etiqueta:\"Entregamos tráfico constante para tu negocio.\",listo:\"¡Listo!\",boton:\"Descubre más\"});KIT.boton(tl,4,E[3].inicio+1.5,\"DESCÚBRALO\");window.__timelines[\"main\"] = tl;</script></body></html>",
+  "produccion": "Fondo gris oscuro con tarjetas blancas y tipografía en azul marino para alto contraste.",
+  "salida": "videos/2026-12-19-0028-seo-para-paginas.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-19-0028-seo-para-paginas.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-19-0028-seo-para-paginas-mezcla.mp3"
+}
