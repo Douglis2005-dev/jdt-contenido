@@ -1,0 +1,105 @@
+{
+  "base": "2026-12-19-1313-evita-bloqueos-plataformas-cerradas",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Perdiste el acceso y tus clientes están frustrados ahora mismo?",
+      "palabras": 10,
+      "textos": [
+        "Interfaz de chat con burbuja de cliente emergiendo desde abajo, cámara girando lentamente",
+        "Bloqueo de *acceso*"
+      ],
+      "dur_s": 4.26,
+      "oido": "¿perdiste el acceso y tus clientes están frustrados ahora mismo?"
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Los errores te detienen y pierdes mucho tiempo.",
+      "palabras": 8,
+      "textos": [
+        "Pantalla de notificaciones con tarjetas de error que giran, cámara acercándose a detalle",
+        "Negocio *detenido*"
+      ],
+      "dur_s": 4.88,
+      "oido": "Los errores te detienen y pierdes mucho tiempo. Creamos"
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Creamos un sistema propio que protege toda tu información.",
+      "palabras": 9,
+      "textos": [
+        "Palabras flotantes en blanco sobre fondo amarillo, transición fluida y desplazamiento lateral",
+        "Sistema *propio*"
+      ],
+      "dur_s": 3.09,
+      "oido": "un sistema propio que protege toda tu información,"
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Recupera el control total y crece sin límites.",
+      "palabras": 8,
+      "textos": [
+        "Icono de servidor seguro en cubo dorado sobre fondo azul, cámara fija y rotación lenta",
+        "Mando *total*"
+      ],
+      "dur_s": 2.74,
+      "oido": "recupera el control total y crece sin límites."
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.43,
+      "oido": "Hablemos de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [
+    "No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
+  ],
+  "audio_medido": "voz sola",
+  "transcripcion": "¿perdiste el acceso y tus clientes están frustrados ahora mismo? Los errores te detienen y pierdes mucho tiempo. Creamos un sistema propio que protege toda tu información, recupera el control total y crece sin límites. Hablemos de tu proyecto.",
+  "coincide_con_guion": 1.0,
+  "sobra_en_la_voz": [],
+  "audio": {
+    "duracion_s": 18.41,
+    "habla_s": 17.78,
+    "inicio_habla_s": 0.14,
+    "pausas": 4,
+    "pausa_mas_larga_s": 0.7,
+    "respiros": 9,
+    "tono": {
+      "mediana_hz": 155,
+      "variacion_st": 6.07,
+      "rango_st": 16.55
+    },
+    "silencio_total": false,
+    "palabras_por_min": 132
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-19-1313-evita-bloqueos-plataformas-cerradas.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 18.41 s, 132 palabras/min, 4 pausas (la mayor 0.7 s), tono variacion 6.07 st, mediana 155 Hz.\n- Lo que se oye coincide 100% con el guion. Transcripcion: «¿perdiste el acceso y tus clientes están frustrados ahora mismo? Los errores te detienen y pierdes mucho tiempo. Creamos un sistema propio que protege toda tu información, recupera el control total y crece sin límites. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 4.26 s — Interfaz de chat con burbuja de cliente emergiendo desde abajo, cámara; 2) hyperframes/oscuro 4.88 s — Pantalla de notificaciones con tarjetas de error que giran, cámara ace; 3) hyperframes/oscuro 3.09 s — Palabras flotantes en blanco sobre fondo amarillo, transición fluida y; 4) hyperframes/oscuro 2.74 s — Icono de servidor seguro en cubo dorado sobre fondo azul, cámara fija ; 5) cierre/oscuro 3.43 s — @technologicsjdt, Hablemos de tu proyecto\n- Ojo, el informe esta incompleto: No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
+}

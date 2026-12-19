@@ -1,0 +1,51 @@
+{
+  "base": "2026-12-19-1313-evita-bloqueos-plataformas-cerradas",
+  "video": "videos/2026-12-19-1313-evita-bloqueos-plataformas-cerradas.mp4",
+  "guion": "videos/2026-12-19-1313-evita-bloqueos-plataformas-cerradas.json",
+  "banner": "banners/2026-12-19-1313-evita-bloqueos-plataformas-cerradas.png",
+  "audio": "videos/2026-12-19-1313-evita-bloqueos-plataformas-cerradas.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-19-1313-evita-bloqueos-plataformas-cerradas-mezcla.mp3",
+      "cortes": 4
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "amarillo-total",
+  "duracion_s": 18.66,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 18.41 s, 132 palabras/min, 4 pausas (la mayor 0.7 s), tono variacion 6.07 st, mediana 155 Hz.\n- Lo que se oye coincide 100% con el guion. Transcripcion: «¿perdiste el acceso y tus clientes están frustrados ahora mismo? Los errores te detienen y pierdes mucho tiempo. Creamos un sistema propio que protege toda tu información, recupera el control total y crece sin límites. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 4.26 s — Interfaz de chat con burbuja de cliente emergiendo desde abajo, cámara; 2) hyperframes/oscuro 4.88 s — Pantalla de notificaciones con tarjetas de error que giran, cámara ace; 3) hyperframes/oscuro 3.09 s — Palabras flotantes en blanco sobre fondo amarillo, transición fluida y; 4) hyperframes/oscuro 2.74 s — Icono de servidor seguro en cubo dorado sobre fondo azul, cámara fija ; 5) cierre/oscuro 3.43 s — @technologicsjdt, Hablemos de tu proyecto\n- Ojo, el informe esta incompleto: No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques",
+    "graves": [],
+    "avisos": [],
+    "hoja": null,
+    "coincide_con_guion": 1.0,
+    "audio": {
+      "duracion_s": 18.41,
+      "palabras_por_min": 132,
+      "pausas": 4,
+      "pausa_mas_larga_s": 0.7,
+      "tono": {
+        "mediana_hz": 155,
+        "variacion_st": 6.07,
+        "rango_st": 16.55
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-19-1313-evita-bloqueos-plataformas-cerradas.caption.txt",
+    "banners/2026-12-19-1313-evita-bloqueos-plataformas-cerradas.json",
+    "banners/2026-12-19-1313-evita-bloqueos-plataformas-cerradas.png",
+    "borradores/2026-12-19-1313-evita-bloqueos-plataformas-cerradas.informe.json",
+    "borradores/2026-12-19-1313-evita-bloqueos-plataformas-cerradas.informe.md",
+    "borradores/2026-12-19-1313-evita-bloqueos-plataformas-cerradas.md",
+    "html/2026-12-19-1313-evita-bloqueos-plataformas-cerradas-hyperframes.html",
+    "videos/2026-12-19-1313-evita-bloqueos-plataformas-cerradas-mezcla.mp3",
+    "videos/2026-12-19-1313-evita-bloqueos-plataformas-cerradas.caption.txt",
+    "videos/2026-12-19-1313-evita-bloqueos-plataformas-cerradas.json",
+    "videos/2026-12-19-1313-evita-bloqueos-plataformas-cerradas.mp3",
+    "videos/2026-12-19-1313-evita-bloqueos-plataformas-cerradas.mp4"
+  ],
+  "propuesta": "Y376VdpnrCFf4N523cP6"
+}
