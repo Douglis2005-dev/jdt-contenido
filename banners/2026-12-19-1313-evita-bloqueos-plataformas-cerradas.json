@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "CONSEJO",
+  "icono": "candado",
+  "puntos": [
+    "Bloquea accesos externos",
+    "Cifra datos críticos",
+    "Audita usuarios activos"
+  ],
+  "subtitulo": "Protege los datos de tu empresa",
+  "titulo": "Evita hackeos en tu *software* hoy",
+  "salida": "banners/2026-12-19-1313-evita-bloqueos-plataformas-cerradas.png",
+  "estilo": "amarillo-total"
+}
