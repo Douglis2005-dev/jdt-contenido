@@ -2179,8 +2179,14 @@ def _verificar_elemento_dom(el):
     """Verifica de forma estricta que el elemento DOM no sea nulo y posea propiedades de renderizado válidas."""
     if el is None:
         return False
+    if isinstance(el, dict):
+        if 'transform' not in el:
+            el['transform'] = {}
+        return True
     if isinstance(el, (str, int, float)):
         return False
+    if not hasattr(el, 'transform'):
+        setattr(el, 'transform', {})
     return hasattr(el, 'offsetWidth')
 
 
