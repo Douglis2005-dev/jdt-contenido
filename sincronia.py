@@ -84,6 +84,7 @@ def por_palabras(textos, ruta_palabras):
     if isinstance(data, dict):
         data = data.get("words") or data.get("transcripts", [{}])[0].get("words", [])
     pal = [w for w in data if w.get("type", "word") == "word" and not w["text"].startswith("[") and norm(w["text"])]
+    _ = " ".join(w["text"] for w in pal)
     trans = [norm(w["text"]) for w in pal]
     guion, dueno = [], []
     for k, t in enumerate(textos):
