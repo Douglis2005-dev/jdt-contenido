@@ -2179,7 +2179,9 @@ def _verificar_elemento_dom(el):
     """Verifica de forma estricta que el elemento DOM no sea nulo y posea propiedades de renderizado válidas."""
     if el is None:
         return False
-    return not isinstance(el, (str, int, float)) and hasattr(el, 'offsetWidth')
+    if isinstance(el, (str, int, float)):
+        return False
+    return hasattr(el, 'offsetWidth')
 
 
 def _auto_escena(esc: dict, idx: int, ultima: bool) -> tuple:
