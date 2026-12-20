@@ -472,7 +472,7 @@ def control_paleta(video: Path, durs: list[float]) -> list[str]:
 def renderizar(guion: dict, salida: Path, audio: Path | None = None, trabajo: Path | None = None) -> dict:
     """Renderiza el Reel y lo deja en `salida` (MP4 H.264, <= ~8 MB para Google Drive)."""
     _, cierre = escenas_de(guion)
-    errores = revisar(guion.get("hyperframes", ""), animables(guion))
+    errores = revisar(guion.get("hyperframes", ""), animables(guion)) or ensayo(guion.get("hyperframes", ""), animables(guion))
     if errores:
         raise SystemExit("animador: HyperFrames: " + " | ".join(errores))
     trabajo = trabajo or Path(tempfile.mkdtemp(prefix="jdt-hf-"))
@@ -498,9 +498,93 @@ def renderizar(guion: dict, salida: Path, audio: Path | None = None, trabajo: Pa
             "motor": "hyperframes", "peso_mb": round(salida.stat().st_size / 1e6, 2), "escenas_s": [round(d, 2) for d in durs]}
 
 
+# ---------------------------------------------------------------- ensayo en seco del JavaScript de Lia
+# Corre cada <script> de Lia en Node con un "navegador de mentiras": document, gsap, KIT, los elementos... son un
+# objeto comodín que acepta cualquier cosa (leer, llamar, asignar), y JDT trae tiempos de verdad. Así, lo único que
+# puede fallar es el JavaScript mismo: errores de sintaxis o cosas como `"50%".style.left = ...` o E[9].inicio
+# con 4 escenas, que en el render real tumban la composición entera (cierre incluido) con "scriptThrew".
+_ENSAYO_JS = r"""
+const vm = require("vm");
+const { scripts, escenas } = JSON.parse(require("fs").readFileSync(0, "utf8"));
+const P = new Proxy(function () {}, {
+  get(t, k) {
+    if (k === Symbol.toPrimitive) return (h) => (h === "number" ? 1 : "");
+    if (k === Symbol.iterator) return function* () { for (let i = 0; i < 12; i++) yield P; };   // listas de 12 elementos comodín
+    if (k === "length") return 12;
+    if (k === "then") return undefined;
+    return P;
+  },
+  apply: () => P, construct: () => P, set: () => true, has: () => true, deleteProperty: () => true,
+});
+const JDT = { escenas, cierre: { inicio: escenas.length ? escenas[escenas.length - 1].inicio + escenas[escenas.length - 1].duracion : 0, duracion: 3 } };
+JDT.duracion = JDT.cierre.inicio + 3;
+const raiz = { JDT, KIT: P, gsap: P, document: P, console: { log() {}, warn() {}, error() {}, info() {} } };
+for (const n of ["SplitText", "DrawSVGPlugin", "MorphSVGPlugin", "MotionPathPlugin", "Physics2DPlugin", "TextPlugin",
+  "ScrambleTextPlugin", "CustomEase", "CustomWiggle", "CustomBounce", "Flip", "Element", "HTMLElement", "SVGElement", "Node",
+  "NodeList", "getComputedStyle", "matchMedia", "Image", "DOMParser", "CSS", "location", "history", "screen", "devicePixelRatio",
+  "innerWidth", "innerHeight", "Path2D", "OffscreenCanvas", "ResizeObserver", "IntersectionObserver", "MutationObserver"]) raiz[n] = P;
+raiz.window = raiz; raiz.self = raiz; raiz.globalThis = raiz; raiz.__timelines = {};
+const ctx = vm.createContext(raiz);
+const errores = [];
+scripts.forEach((codigo, i) => {
+  let script;
+  try { script = new vm.Script(codigo, { filename: "script" + (i + 1) }); }
+  catch (e) { errores.push({ i, tipo: "SyntaxError", msg: e.message, pila: String(e.stack || "") }); return; }
+  try { script.runInContext(ctx, { timeout: 1500 }); }
+  catch (e) {
+    const tipo = (e && e.constructor && e.constructor.name) || "Error";
+    if (tipo === "TypeError" || tipo === "SyntaxError" || tipo === "RangeError" || /Script execution timed out/.test(String(e && e.message)))
+      errores.push({ i, tipo, msg: String(e && e.message), pila: String((e && e.stack) || "") });
+  }
+});
+process.stdout.write(JSON.stringify(errores));
+"""
+
+
+def scripts_de_lia(html: str) -> list[str]:
+    """El código de los <script> en línea de Lia (los que traen src ya los rechaza la revisión estática)."""
+    sin_comentarios = re.sub(r"<!--.*?-->", "", html or "", flags=re.S)
+    return [m.group(1) for m in re.finditer(r"<script\b(?![^>]*\bsrc\s*=)[^>]*>(.*?)</script\s*>", sin_comentarios, flags=re.S | re.I)
+            if m.group(1).strip()]
+
+
+def ensayo(html: str, n_escenas: int) -> list[str]:
+    """Errores de JavaScript del código de Lia al ejecutarlo (sin navegador). Sin Node, no revisa nada."""
+    scripts = scripts_de_lia(html)
+    node = shutil.which("node")
+    if not scripts or not node:
+        return []
+    escenas = [{"inicio": round(i * 3.2, 3), "duracion": 3.2} for i in range(max(n_escenas, 0))]
+    try:
+        r = subprocess.run([node, "-e", _ENSAYO_JS], input=json.dumps({"scripts": scripts, "escenas": escenas}),
+                           capture_output=True, text=True, timeout=30)
+        fallos = json.loads(r.stdout or "[]")
+    except (subprocess.SubprocessError, ValueError, OSError):
+        return []
+    errores = []
+    for f in fallos[:3]:
+        codigo = scripts[f["i"]]
+        m = (re.search(rf"script{f['i'] + 1}:(\d+):(\d+)", f.get("pila", "")) or re.search(rf"script{f['i'] + 1}:(\d+)()", f.get("pila", "")))
+        donde = ""
+        if m:
+            linea, col = int(m.group(1)), int(m.group(2) or 1)
+            texto = (codigo.splitlines() or [""])[min(linea, len(codigo.splitlines())) - 1] if codigo.splitlines() else ""
+            trozo = texto[max(col - 70, 0):col + 50].strip()
+            donde = f" en la línea {linea} de tu <script>: «{trozo}»"
+        if "timed out" in f.get("msg", ""):
+            errores.append("tu código se queda en un ciclo infinito (while/for que nunca termina): reescríbelo con un número fijo de vueltas")
+            continue
+        errores.append(f"tu JavaScript se cae al ejecutarse ({f['tipo']}: {f['msg'][:160]}){donde}. "
+                       "Si tu código lanza un error, el video entero se cae (cierre incluido). Corrige esa línea: "
+                       "una asignación por línea (el.style.top = \"50%\"; el.style.left = \"50%\";), y no leas escenas que no existen en JDT.escenas")
+    return errores
+
+
 def revisar_guion(guion: dict, con_lint: bool = True) -> list[str]:
-    """Errores del HTML de Lia (estáticos y, si hay Node, los de `hyperframes lint`), sin renderizar."""
+    """Errores del HTML de Lia (estáticos, el ensayo en seco de su JavaScript y, si hay Node, `hyperframes lint`), sin renderizar."""
     errores = revisar(guion.get("hyperframes", ""), animables(guion))
+    if not errores:
+        errores = ensayo(guion.get("hyperframes", ""), animables(guion))
     if errores or not con_lint:
         return errores
     try:

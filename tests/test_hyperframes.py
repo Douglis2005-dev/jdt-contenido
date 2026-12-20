@@ -144,3 +144,42 @@ def test_ejemplo_tanda4_pasa_y_usa_componentes_existentes():
     assert hf.revisar(html, 7) == []
     for k in ("claro", "subtitulo", "etiqueta", "cubo", "kanban", "confirmado", "flujo", "documentos", "pantallas"):
         assert k in hf.componentes_kit()
+
+
+# ---- Ensayo en seco del JavaScript de Lia (2026-12-19): errores que en el render tumban la composición entera
+CAIDO = """<!doctype html><html><head></head><body><div id="root" data-composition-id="main"><div data-escena="1" id="e1"></div></div>
+<script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;
+KIT.icono("reloj",100,"#FACC15").style.top="50%".style.left="50%".style.transform="translate(-50%,-50%)";
+window.__timelines["main"]=tl;</script></body></html>"""
+
+
+@pytest.mark.skipif(not hf.shutil.which("node"), reason="sin Node")
+def test_ensayo_atrapa_el_codigo_que_se_cae_y_dice_la_linea():
+    errores = hf.ensayo(CAIDO, 1)
+    assert len(errores) == 1 and "TypeError" in errores[0] and "línea 2" in errores[0] and ".style.left" in errores[0]
+
+
+@pytest.mark.skipif(not hf.shutil.which("node"), reason="sin Node")
+@pytest.mark.parametrize("codigo, pista", [
+    ("const x = JDT.escenas[5].inicio;", "inicio"),
+    ("const a = ;", "SyntaxError"),
+    ("while (true) {}", "ciclo infinito"),
+])
+def test_ensayo_otros_fallos(codigo, pista):
+    html = f'<div data-composition-id="main"><div data-escena="1"></div></div><script>{codigo}</script>'
+    assert pista in " ".join(hf.ensayo(html, 2))
+
+
+@pytest.mark.skipif(not hf.shutil.which("node"), reason="sin Node")
+def test_ensayo_no_molesta_a_los_ejemplos_buenos():
+    for ruta in sorted((CARPETA / "hyperframes").glob("ejemplo*.html")):
+        h = ruta.read_text(encoding="utf-8")
+        n = len(set(re.findall(r'data-escena="(\d+)"', h)))
+        assert hf.ensayo(h, n) == [], ruta.name
+
+
+@pytest.mark.skipif(not hf.shutil.which("node"), reason="sin Node")
+def test_orbitas_tolera_lista_plana():
+    kit = (hf.PLANTILLA / "assets" / "jdt-kit-3.js").read_text(encoding="utf-8")
+    assert "Array.isArray(anillos)" in kit
+    assert "pal.join" in kit   # sigue armando el texto de cada anillo, ahora siempre con un arreglo

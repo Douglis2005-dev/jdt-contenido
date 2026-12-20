@@ -307,7 +307,12 @@
   /* Órbitas de palabras: anillos finos con verbos que giran alrededor del logo que brilla. anillos = [["imagina","diseña"], ["construye","prueba"]]. */
   function orbitas(tl, donde, t, anillos, { cy = 980, dur = null } = {}) {
     const caja = escena(donde), d = dur || Math.max(1.5, durEsc(donde, 3.5) - (t - iniEsc(donde, t)) - .2);
-    const aros = anillos.slice(0, 4).map((pal, i) => {
+    // Tolera lo que a veces manda Lia: ["imagina","diseña"] (sin anillos) o un anillo como texto suelto.
+    const lista = Array.isArray(anillos) ? anillos : [String(anillos || "")];
+    const norm = lista.every(x => !Array.isArray(x)) && lista.length > 1 && lista.every(x => typeof x === "string")
+      ? lista.reduce((acc, x, k) => (k % 2 ? acc[acc.length - 1].push(x) : acc.push([x]), acc), [])
+      : lista.map(x => (Array.isArray(x) ? x : [String(x)]));
+    const aros = norm.slice(0, 4).map((pal, i) => {
       const r = 220 + i * 110, el = aro(caja, 540, cy, r, pal.join("  ·  "), { banda: 2, fondoBanda: "rgba(255,255,255,.18)", colorTexto: i % 2 ? C.gris : C.blanco, tam: 34 - i * 2, z: 3 });
       el.querySelector("text").setAttribute("dy", "-26");
       tl.fromTo(el, { scale: .6, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: .7, ease: "expo.out" }, t + i * .08);
