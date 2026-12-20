@@ -356,7 +356,7 @@ body { background:var(--papel); color:var(--fondo); }
 """
     notas = "".join(f"<div><sup>{['¹', '²', '³'][i]}</sup>{_linea_fit(p, 20, 600)}</div>" for i, p in enumerate(b["puntos"]))
     circ = f"<div class='circ'><img src='{ico}'></div>" if ico else ""
-    sq = "<svg class='sq' viewBox='0 0 300 30'><path d='M4 18 Q 40 2 75 16 T 150 14 T 225 16 T 296 10' fill='none' stroke='#FACC15' stroke-width='9' stroke-linecap='round'/></svg>"
+    sq = "<svg class='sq' viewBox='0 0 300 30'><path d='M4 18 Q 40 2 75 16 T 150 14 T 225 16 T 296 10' fill='none' stroke='%23FACC15' stroke-width='9' stroke-linecap='round'/></svg>"
     h = f"""<div class='marca' style='left:70px;top:105px'><i></i>JDT TECHNOLOGICS</div>
 <div class='num mono'>{_esc(b.get('etiqueta') or 'EDICIÓN JDT')}</div><div class='vert mono'>SOFTWARE A MEDIDA · AUTOMATIZACIONES</div>
 <div class='linea' style='top:190px'></div>
