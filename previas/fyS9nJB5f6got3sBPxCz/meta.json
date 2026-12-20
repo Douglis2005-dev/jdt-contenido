@@ -1,0 +1,51 @@
+{
+  "base": "2026-12-20-1021-software-generico-cambio-proceso",
+  "video": "videos/2026-12-20-1021-software-generico-cambio-proceso.mp4",
+  "guion": "videos/2026-12-20-1021-software-generico-cambio-proceso.json",
+  "banner": "banners/2026-12-20-1021-software-generico-cambio-proceso.png",
+  "audio": "videos/2026-12-20-1021-software-generico-cambio-proceso.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-20-1021-software-generico-cambio-proceso-mezcla.mp3",
+      "cortes": 4
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "amarillo-total",
+  "duracion_s": 19.18,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 18.93 s, 134 palabras/min, 4 pausas (la mayor 0.7 s), tono variacion 5.19 st, mediana 152 Hz.\n- Lo que se oye coincide 98% con el guion; sobran 1 palabras que no estan en el guion. Transcripcion: «¿Pagarás más dinero por licencias que ya no sirven? Diseñamos un sistema exclusivo para optimizar cada proceso. Creamos una plataforma digital totalmente libre de errores. Tu negocio crece como una aplicación creada a tu medida. Hablemos de tu proyecto hoy mismo.»\n- Escenas: 1) hyperframes/oscuro 2.87 s — Un documento de papel con cláusulas tachadas en amarillo se desintegra; 2) hyperframes/oscuro 3.02 s — Filas de una lista manual sobre superficie gris se ordenan automáticam; 3) hyperframes/oscuro 3.79 s — Consola oscura con líneas de comando en blanco y amarillo que generan ; 4) hyperframes/oscuro 4.4 s — Piezas geométricas en azul marino y blanco encajan con precisión sobre; 5) cierre/oscuro 4.85 s — @technologicsjdt, Hablemos de tu proyecto\n- Ojo, el informe esta incompleto: No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques",
+    "graves": [],
+    "avisos": [],
+    "hoja": null,
+    "coincide_con_guion": 0.98,
+    "audio": {
+      "duracion_s": 18.93,
+      "palabras_por_min": 134,
+      "pausas": 4,
+      "pausa_mas_larga_s": 0.7,
+      "tono": {
+        "mediana_hz": 152,
+        "variacion_st": 5.19,
+        "rango_st": 14.06
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-20-1021-software-generico-cambio-proceso.caption.txt",
+    "banners/2026-12-20-1021-software-generico-cambio-proceso.json",
+    "banners/2026-12-20-1021-software-generico-cambio-proceso.png",
+    "borradores/2026-12-20-1021-software-generico-cambio-proceso.informe.json",
+    "borradores/2026-12-20-1021-software-generico-cambio-proceso.informe.md",
+    "borradores/2026-12-20-1021-software-generico-cambio-proceso.md",
+    "html/2026-12-20-1021-software-generico-cambio-proceso-hyperframes.html",
+    "videos/2026-12-20-1021-software-generico-cambio-proceso-mezcla.mp3",
+    "videos/2026-12-20-1021-software-generico-cambio-proceso.caption.txt",
+    "videos/2026-12-20-1021-software-generico-cambio-proceso.json",
+    "videos/2026-12-20-1021-software-generico-cambio-proceso.mp3",
+    "videos/2026-12-20-1021-software-generico-cambio-proceso.mp4"
+  ],
+  "propuesta": "fyS9nJB5f6got3sBPxCz"
+}

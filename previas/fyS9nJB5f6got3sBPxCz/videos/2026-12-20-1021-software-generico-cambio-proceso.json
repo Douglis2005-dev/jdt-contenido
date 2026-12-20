@@ -1,0 +1,54 @@
+{
+  "concepto": "Del papel a los datos: software a medida frente al cierre de código genérico",
+  "escenas": [
+    {
+      "escena": "Un documento de papel con cláusulas tachadas en amarillo se desintegra en partículas doradas y revela una tarjeta digital oscura con métricas de costo que suben.",
+      "look": "oscuro",
+      "texto": "Costos por licencias cerradas",
+      "tipo": "hyperframes",
+      "voz": "¿Pagaras más dinero por licencias que ya no sirven?",
+      "duracion": 2.873
+    },
+    {
+      "escena": "Filas de una lista manual sobre superficie gris se ordenan automáticamente convirtiéndose en bloques limpios con bordes azules y barras de progreso doradas.",
+      "texto": "Analizamos cada flujo operativo",
+      "tipo": "hyperframes",
+      "voz": "Diseñamos un sistema exclusivo para optimizar cada proceso.",
+      "duracion": 3.019
+    },
+    {
+      "escena": "Consola oscura con líneas de comando en blanco y amarillo que generan componentes modulares sin dependencias externas ni bloqueos de código.",
+      "look": "oscuro",
+      "texto": "Código propio y flexible",
+      "tipo": "hyperframes",
+      "voz": "Creamos una plataforma digital totalmente libre de errores.",
+      "duracion": 3.787
+    },
+    {
+      "escena": "Piezas geométricas en azul marino y blanco encajan con precisión sobre fondo amarillo creando una arquitectura a medida que se expande hacia los lados.",
+      "texto": "Software adaptado a tu empresa",
+      "tipo": "hyperframes",
+      "voz": "Tu negocio crece con una aplicación creada a tu medida.",
+      "duracion": 4.401
+    },
+    {
+      "look": "oscuro",
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "duracion": 4.85
+    }
+  ],
+  "formato": "problema-solucion",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{font-family:Arial;margin:0;background-color:#0A0E27;color:#94A3B8}#root{position:relative;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><div data-escena=\"1\" id=\"e1\"></div><div data-escena=\"2\" id=\"e2\"></div><div data-escena=\"3\" id=\"e3\"></div><div data-escena=\"4\" id=\"e4\"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);KIT.titular(tl,1,\"*Costos* por licencias *cerradas*\",E[0].inicio);KIT.orbitas(tl,1,E[0].inicio+.1,[\"Código\",\"Flexibilidad\"]);KIT.transicion(tl,E[1].inicio,\"iris\");KIT.claro(tl,2,E[1].inicio);KIT.subtitulo(tl,2,E[1].inicio+.1,\"*Analizamos* cada *flujo* operativo.\");KIT.flujo(tl,2,E[1].inicio+.2,[\"Análisis\",\"Diseño\",\"Construcción\"]);KIT.transicion(tl,E[2].inicio,\"barrido\");KIT.titular(tl,3,\"*Código* propio y *flexible*\",E[2].inicio);KIT.buscador(tl,3,E[2].inicio+.1,\"¿Qué necesitas?\",{resultado:\"Encontrado\"});KIT.radial(tl,3,E[2].inicio+.2,[\"Análisis\",\"Diseño\",\"Construcción\"]);KIT.transicion(tl,E[3].inicio,\"persiana\");KIT.titular(tl,4,\"Software *adaptado* a tu *empresa*\",E[3].inicio);KIT.globo(tl,4,E[3].inicio+.1,{pines:5,dur:E[3].duracion});window.__timelines[\"main\"]=tl;</script></body></html>",
+  "produccion": "Contraste entre fondo oscuro y acentos en azul y amarillo con animación de interfaces modulares",
+  "salida": "videos/2026-12-20-1021-software-generico-cambio-proceso.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-20-1021-software-generico-cambio-proceso.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-20-1021-software-generico-cambio-proceso-mezcla.mp3"
+}
