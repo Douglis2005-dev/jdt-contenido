@@ -1,0 +1,93 @@
+{
+  "base": "2026-12-20-0830-controla-costos-software",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Cansado de ver esa factura como una bomba de tiempo en tu negocio?",
+      "palabras": 13,
+      "textos": [
+        "Un contador numérico masivo en color dorado escala de cero a diez mil en la pantalla mientras la cámara realiza un zoom agresivo y vibraciones sutiles simulan una cuenta regresiva.",
+        "Factura de API como bomba"
+      ],
+      "dur_s": 4.5,
+      "oido": "cansado de ver esa factura como una bomba de tiempo en tu negocio. Cada"
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Cada consulta absurda destruye tu margen de ganancia mensual actual.",
+      "palabras": 10,
+      "textos": [
+        "Marquesinas gigantes con la palabra llamada desfilan en direcciones opuestas a gran velocidad ocupando todo el fondo azul con destellos blancos y paneo de cámara constante.",
+        "Cobros altos por cada consulta"
+      ],
+      "dur_s": 4.2,
+      "oido": "consulta absurda destruye tu margen de ganancia mensual actual."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Un sistema propio elimina cobros extra para tu empresa hoy.",
+      "palabras": 10,
+      "textos": [
+        "Una terminal limpia muestra código en color amarillo sobre fondo oscuro con comandos corriendo a alta velocidad y cursor preciso.",
+        "Codigo propio sin pagos extra"
+      ],
+      "dur_s": 3.9,
+      "oido": "Un sistema propio elimina covers extra para tu empresa hoy. Hoy hablemos"
+    },
+    {
+      "n": 4,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Guarda este post."
+      ],
+      "dur_s": 4.0,
+      "oido": "de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [
+    "No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
+  ],
+  "audio_medido": "voz sola",
+  "transcripcion": "cansado de ver esa factura como una bomba de tiempo en tu negocio. Cada consulta absurda destruye tu margen de ganancia mensual actual. Un sistema propio elimina covers extra para tu empresa hoy. Hoy hablemos de tu proyecto.",
+  "coincide_con_guion": 0.97,
+  "sobra_en_la_voz": [
+    "covers"
+  ],
+  "audio": {
+    "duracion_s": 16.6,
+    "habla_s": 16.02,
+    "inicio_habla_s": 0.14,
+    "pausas": 4,
+    "pausa_mas_larga_s": 1.12,
+    "respiros": 8,
+    "tono": {
+      "mediana_hz": 150,
+      "variacion_st": 6.38,
+      "rango_st": 16.6
+    },
+    "silencio_total": false,
+    "palabras_por_min": 139
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-20-0830-controla-costos-software.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 16.6 s, 139 palabras/min, 4 pausas (la mayor 1.12 s), tono variacion 6.38 st, mediana 150 Hz.\n- Lo que se oye coincide 97% con el guion; sobran 1 palabras que no estan en el guion. Transcripcion: «cansado de ver esa factura como una bomba de tiempo en tu negocio. Cada consulta absurda destruye tu margen de ganancia mensual actual. Un sistema propio elimina covers extra para tu empresa hoy. Hoy hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 4.5 s — Un contador numérico masivo en color dorado escala de cero a diez mil ; 2) hyperframes/oscuro 4.2 s — Marquesinas gigantes con la palabra llamada desfilan en direcciones op; 3) hyperframes/oscuro 3.9 s — Una terminal limpia muestra código en color amarillo sobre fondo oscur; 4) cierre/oscuro 4.0 s — @technologicsjdt, Guarda este post.\n- Ojo, el informe esta incompleto: No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
+}
