@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 20.28 s, 116 palabras/min, 5 pausas (la mayor 1.36 s), tono variacion 6.46 st, mediana 145 Hz.
+- Se oye el 95% de lo que dice el guion; ademas la voz dice 5 palabras que no estan en el guion («tiar jtt y hora muy»). Transcripcion: «Tiar desventas cuando nadie contesta el teléfono. JTT Technologics crea un portal web propio para cada cliente. El sistema avisa de cada avance sin pausas. Y ordena tu empresa con desarrollo de software a medida. Hora de muy, hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro 4.05 s — Un KIT.telefono flotante en el centro gira suavemente mientras muestra; 2) hyperframes/oscuro 4.3 s — Un anillo brillante KIT.anillo envuelve el KIT.telefono que ahora se t; 3) hyperframes/oscuro 4.22 s — El KIT.telefono muestra notificaciones verdes ordenadas sobre KIT.nota; 4) hyperframes/oscuro 3.88 s — Un KIT.telefono elegante junto a un KIT.anillo dorado muestra en panta; 5) cierre/oscuro 3.84 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.

@@ -1,55 +1,52 @@
 {
-  "base": "2026-12-20-1531-clientes-llaman-pedido",
-  "video": "videos/2026-12-20-1531-clientes-llaman-pedido.mp4",
-  "guion": "videos/2026-12-20-1531-clientes-llaman-pedido.json",
-  "banner": "banners/2026-12-20-1531-clientes-llaman-pedido.png",
-  "audio": "videos/2026-12-20-1531-clientes-llaman-pedido.mp3",
+  "base": "2026-12-20-1541-clientes-llaman-pedido",
+  "video": "videos/2026-12-20-1541-clientes-llaman-pedido.mp4",
+  "guion": "videos/2026-12-20-1541-clientes-llaman-pedido.json",
+  "banner": "banners/2026-12-20-1541-clientes-llaman-pedido.png",
+  "audio": "videos/2026-12-20-1541-clientes-llaman-pedido.mp3",
   "voz": {
     "motor": "local",
     "voz": "Chatterbox",
     "musica": {
-      "mezcla": "videos/2026-12-20-1531-clientes-llaman-pedido-mezcla.mp3",
+      "mezcla": "videos/2026-12-20-1541-clientes-llaman-pedido-mezcla.mp3",
       "cortes": 4
     }
   },
   "motor_banner": "html",
-  "estilo_banner": "cromo-dorado",
-  "duracion_s": 24.94,
+  "estilo_banner": "amarillo-total",
+  "duracion_s": 20.53,
   "informe": {
-    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 24.69 s, 127 palabras/min, 5 pausas (la mayor 1.06 s), tono variacion 5.16 st, mediana 155 Hz.\n- Se oye el 92% de lo que dice el guion; ademas la voz dice 6 palabras que no estan en el guion («diense streaming ora t techno loics»). Transcripcion: «Díense amadas perdidas de streaming el tiempo diario de trabajo. Pública un portal web propio para que cada cliente vea su avance sin marcar. El sistema avisa de cada cambio de fase sin que pierdas horas. Ora, Jota de T techno loics crea portales para clientes a medida para ordenar tu negocio. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 5.18 s — Un KIT.telefono flotante en el centro gira suavemente mientras muestra; 2) hyperframes/oscuro 5.1 s — Un anillo brillante KIT.anillo envuelve el KIT.telefono que ahora se t; 3) hyperframes/oscuro 4.54 s — El KIT.telefono muestra notificaciones verdes ordenadas sobre KIT.nota; 4) hyperframes/oscuro 5.94 s — Un KIT.telefono elegante junto a un KIT.anillo dorado muestra en panta; 5) cierre/oscuro 3.93 s — @technologicsjdt, Hablemos de tu proyecto\n- GRAVE: Escena 1 (hyperframes): la voz dice 3 palabras que no estan en el texto («diense streaming publica»). Hay que regenerar esa voz.\n- GRAVE: Escena 4 (hyperframes): la voz dice 4 palabras que no estan en el texto («t techno loics hablemos»). Hay que regenerar esa voz.",
-    "graves": [
-      "Escena 1 (hyperframes): la voz dice 3 palabras que no estan en el texto («diense streaming publica»). Hay que regenerar esa voz.",
-      "Escena 4 (hyperframes): la voz dice 4 palabras que no estan en el texto («t techno loics hablemos»). Hay que regenerar esa voz."
-    ],
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 20.28 s, 116 palabras/min, 5 pausas (la mayor 1.36 s), tono variacion 6.46 st, mediana 145 Hz.\n- Se oye el 95% de lo que dice el guion; ademas la voz dice 5 palabras que no estan en el guion («tiar jtt y hora muy»). Transcripcion: «Tiar desventas cuando nadie contesta el teléfono. JTT Technologics crea un portal web propio para cada cliente. El sistema avisa de cada avance sin pausas. Y ordena tu empresa con desarrollo de software a medida. Hora de muy, hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 4.05 s — Un KIT.telefono flotante en el centro gira suavemente mientras muestra; 2) hyperframes/oscuro 4.3 s — Un anillo brillante KIT.anillo envuelve el KIT.telefono que ahora se t; 3) hyperframes/oscuro 4.22 s — El KIT.telefono muestra notificaciones verdes ordenadas sobre KIT.nota; 4) hyperframes/oscuro 3.88 s — Un KIT.telefono elegante junto a un KIT.anillo dorado muestra en panta; 5) cierre/oscuro 3.84 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
     "avisos": [],
-    "hoja": "borradores/2026-12-20-1531-clientes-llaman-pedido.hoja.jpg",
-    "coincide_con_guion": 0.92,
+    "hoja": "borradores/2026-12-20-1541-clientes-llaman-pedido.hoja.jpg",
+    "coincide_con_guion": 0.95,
     "audio": {
-      "duracion_s": 24.69,
-      "palabras_por_min": 127,
+      "duracion_s": 20.28,
+      "palabras_por_min": 116,
       "pausas": 5,
-      "pausa_mas_larga_s": 1.06,
+      "pausa_mas_larga_s": 1.36,
       "tono": {
-        "mediana_hz": 155,
-        "variacion_st": 5.16,
-        "rango_st": 13.26
+        "mediana_hz": 145,
+        "variacion_st": 6.46,
+        "rango_st": 14.95
       }
     }
   },
   "archivos": [
-    "banners/2026-12-20-1531-clientes-llaman-pedido.caption.txt",
-    "banners/2026-12-20-1531-clientes-llaman-pedido.json",
-    "banners/2026-12-20-1531-clientes-llaman-pedido.png",
-    "borradores/2026-12-20-1531-clientes-llaman-pedido.hoja.jpg",
-    "borradores/2026-12-20-1531-clientes-llaman-pedido.informe.json",
-    "borradores/2026-12-20-1531-clientes-llaman-pedido.informe.md",
-    "borradores/2026-12-20-1531-clientes-llaman-pedido.md",
-    "html/2026-12-20-1531-clientes-llaman-pedido-hyperframes.html",
-    "videos/2026-12-20-1531-clientes-llaman-pedido-mezcla.mp3",
-    "videos/2026-12-20-1531-clientes-llaman-pedido.caption.txt",
-    "videos/2026-12-20-1531-clientes-llaman-pedido.json",
-    "videos/2026-12-20-1531-clientes-llaman-pedido.mp3",
-    "videos/2026-12-20-1531-clientes-llaman-pedido.mp4"
+    "banners/2026-12-20-1541-clientes-llaman-pedido.caption.txt",
+    "banners/2026-12-20-1541-clientes-llaman-pedido.json",
+    "banners/2026-12-20-1541-clientes-llaman-pedido.png",
+    "borradores/2026-12-20-1541-clientes-llaman-pedido.hoja.jpg",
+    "borradores/2026-12-20-1541-clientes-llaman-pedido.informe.json",
+    "borradores/2026-12-20-1541-clientes-llaman-pedido.informe.md",
+    "borradores/2026-12-20-1541-clientes-llaman-pedido.md",
+    "html/2026-12-20-1541-clientes-llaman-pedido-hyperframes.html",
+    "videos/2026-12-20-1541-clientes-llaman-pedido-mezcla.mp3",
+    "videos/2026-12-20-1541-clientes-llaman-pedido.caption.txt",
+    "videos/2026-12-20-1541-clientes-llaman-pedido.json",
+    "videos/2026-12-20-1541-clientes-llaman-pedido.mp3",
+    "videos/2026-12-20-1541-clientes-llaman-pedido.mp4"
   ],
   "propuesta": "hMT5cvykwMdlqKYRPnDs"
 }
