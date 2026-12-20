@@ -1,0 +1,116 @@
+{
+  "base": "2026-12-20-1531-clientes-llaman-pedido",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Diez llamadas perdidas destruyen el tiempo diario de trabajo.",
+      "palabras": 9,
+      "textos": [
+        "Un KIT.telefono flotante en el centro gira suavemente mientras muestra alertas en rojo y tarjetas KIT.notas caóticas apiladas alrededor.",
+        "Diez *llamadas* perdidas"
+      ],
+      "dur_s": 5.18,
+      "oido": "Díense amadas perdidas de streaming el tiempo diario de trabajo. Pública",
+      "fallo_voz": "dice 3 palabras que no estan en el texto («diense streaming publica»)"
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Publica un portal web propio para que cada cliente vea su avance sin marcar.",
+      "palabras": 14,
+      "textos": [
+        "Un anillo brillante KIT.anillo envuelve el KIT.telefono que ahora se transforma en una pantalla limpia con un portal web activo.",
+        "Portal *web* en vivo"
+      ],
+      "dur_s": 5.1,
+      "oido": "un portal web propio para que cada cliente vea su avance sin marcar. El"
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "El sistema avisa de cada cambio de fase sin que pierdas horas.",
+      "palabras": 12,
+      "textos": [
+        "El KIT.telefono muestra notificaciones verdes ordenadas sobre KIT.notas flotantes que se desplazan de arriba hacia abajo con fluidez.",
+        "Avisos *automaticos* sin estres"
+      ],
+      "dur_s": 4.54,
+      "oido": "sistema avisa de cada cambio de fase sin que pierdas horas. Ora,"
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "JDT Technologics crea Portales para clientes a medida para ordenar tu negocio.",
+      "palabras": 12,
+      "textos": [
+        "Un KIT.telefono elegante junto a un KIT.anillo dorado muestra en pantalla el logotipo de JDT Technologics y Portales para clientes.",
+        "JDT Technologics *Software*"
+      ],
+      "dur_s": 5.94,
+      "oido": "Jota de T techno loics crea portales para clientes a medida para ordenar tu negocio. Hablemos",
+      "fallo_voz": "dice 4 palabras que no estan en el texto («t techno loics hablemos»)"
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.93,
+      "oido": "de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-20-1531-clientes-llaman-pedido.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "Díense amadas perdidas de streaming el tiempo diario de trabajo. Pública un portal web propio para que cada cliente vea su avance sin marcar. El sistema avisa de cada cambio de fase sin que pierdas horas. Ora, Jota de T techno loics crea portales para clientes a medida para ordenar tu negocio. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.92,
+  "sobra_en_la_voz": [
+    "diense",
+    "streaming",
+    "ora",
+    "t",
+    "techno",
+    "loics"
+  ],
+  "audio": {
+    "duracion_s": 24.69,
+    "habla_s": 24.1,
+    "inicio_habla_s": 0.16,
+    "pausas": 5,
+    "pausa_mas_larga_s": 1.06,
+    "respiros": 9,
+    "tono": {
+      "mediana_hz": 155,
+      "variacion_st": 5.16,
+      "rango_st": 13.26
+    },
+    "silencio_total": false,
+    "palabras_por_min": 127
+  },
+  "graves": [
+    "Escena 1 (hyperframes): la voz dice 3 palabras que no estan en el texto («diense streaming publica»). Hay que regenerar esa voz.",
+    "Escena 4 (hyperframes): la voz dice 4 palabras que no estan en el texto («t techno loics hablemos»). Hay que regenerar esa voz."
+  ],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-20-1531-clientes-llaman-pedido.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 24.69 s, 127 palabras/min, 5 pausas (la mayor 1.06 s), tono variacion 5.16 st, mediana 155 Hz.\n- Se oye el 92% de lo que dice el guion; ademas la voz dice 6 palabras que no estan en el guion («diense streaming ora t techno loics»). Transcripcion: «Díense amadas perdidas de streaming el tiempo diario de trabajo. Pública un portal web propio para que cada cliente vea su avance sin marcar. El sistema avisa de cada cambio de fase sin que pierdas horas. Ora, Jota de T techno loics crea portales para clientes a medida para ordenar tu negocio. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 5.18 s — Un KIT.telefono flotante en el centro gira suavemente mientras muestra; 2) hyperframes/oscuro 5.1 s — Un anillo brillante KIT.anillo envuelve el KIT.telefono que ahora se t; 3) hyperframes/oscuro 4.54 s — El KIT.telefono muestra notificaciones verdes ordenadas sobre KIT.nota; 4) hyperframes/oscuro 5.94 s — Un KIT.telefono elegante junto a un KIT.anillo dorado muestra en panta; 5) cierre/oscuro 3.93 s — @technologicsjdt, Hablemos de tu proyecto\n- GRAVE: Escena 1 (hyperframes): la voz dice 3 palabras que no estan en el texto («diense streaming publica»). Hay que regenerar esa voz.\n- GRAVE: Escena 4 (hyperframes): la voz dice 4 palabras que no estan en el texto («t techno loics hablemos»). Hay que regenerar esa voz."
+}
