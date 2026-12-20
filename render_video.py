@@ -2186,9 +2186,10 @@ def _verificar_elemento_dom(el):
     if isinstance(el, (str, int, float)):
         return False
     try:
-        if not hasattr(el, 'transform'):
-            setattr(el, 'transform', {})
-        return getattr(el, 'offsetWidth', None) is not None
+        val = getattr(el, 'offsetWidth', None)
+        if val is None and hasattr(el, 'get'):
+            val = el.get('offsetWidth')
+        return val is not None
     except Exception:
         return False
 
