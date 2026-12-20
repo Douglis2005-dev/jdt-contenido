@@ -5,7 +5,8 @@
   const nuevo = (p, h, c) => { const e = K.nuevo(p, h, c); if (e.style) e.style.boxSizing = "border-box"; return e; };
   const raiz = () => document.querySelector('[data-composition-id="main"]');
   const elDe = x => (typeof x === "string" ? document.querySelector(x) : x);
-  const claves = s => String(s).replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c])).replace(/\*([^*]+)\*/g, '<span style="color:' + C.amarillo + '">$1</span>');
+  const aTexto = s => s == null ? "" : typeof s === "object" ? String(s.texto ?? s.text ?? s.titulo ?? s.label ?? s.nombre ?? Object.values(s).find(v => typeof v === "string") ?? "") : String(s);   // un objeto ya no sale como «[object Object]»
+  const claves = s => aTexto(s).replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c])).replace(/\*([^*]+)\*/g, '<span style="color:' + C.amarillo + '">$1</span>');
   let n = 0; const uid = p => p + "-k3-" + (++n);
   const durEsc = (donde, def) => { const i = Number(donde) - 1; return (window.JDT && JDT.escenas && JDT.escenas[i]) ? JDT.escenas[i].duracion : def; };
   const iniEsc = (donde, def) => { const i = Number(donde) - 1; return (window.JDT && JDT.escenas && JDT.escenas[i]) ? JDT.escenas[i].inicio : def; };
@@ -280,6 +281,9 @@
 
   /* Terminal que escribe un comando y suelta logs en vivo; termina con un contador de pruebas. */
   function terminal(tl, donde, t, comando, logs, { top = 620, pruebas = 32, paso = .28 } = {}) {
+    // Lia a veces pasa los logs como texto («a | b») o un solo objeto: antes «logs.slice is not a function» tumbaba el Reel entero.
+    logs = Array.isArray(logs) ? logs : logs == null ? [] : typeof logs === "string" ? logs.split(/\n|\|/).map(x => x.trim()).filter(Boolean) : [logs];
+    comando = aTexto(comando);
     const caja = escena(donde), k = Math.min(6, logs.length);
     const w = nuevo(caja, `<div class="k2-solido" style="position:absolute;left:70px;top:${top}px;width:940px;border-radius:40px;overflow:hidden;z-index:4;box-shadow:0 60px 140px rgba(0,0,0,.6)">
       <div style="height:80px;background:#131A3A;display:flex;align-items:center;gap:14px;padding:0 34px;border-bottom:2px solid #2A3460"><i style="width:22px;height:22px;border-radius:50%;background:#FACC15"></i><i style="width:22px;height:22px;border-radius:50%;background:#EAB308"></i><i style="width:22px;height:22px;border-radius:50%;background:#2A3460"></i>

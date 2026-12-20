@@ -6,10 +6,17 @@
   const C = { fondo: "#0A0E27", fondo2: "#0D1230", sup: "#131A3A", borde: "#2A3460", amarillo: "#FACC15", dorado: "#EAB308", blanco: "#FFFFFF", gris: "#94A3B8" };
   const rnd = s => { const x = Math.sin(s * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
   const raiz = () => document.querySelector('[data-composition-id="main"]');
-  const elDe = x => (typeof x === "string" ? document.querySelector(x) : x);
+  // Un string que es HTML (p. ej. lo que devuelve KIT.icono) no es un selector: querySelector lanzaba SyntaxError y tumbaba
+  // la composición entera. Se convierte en elemento y se pone en la raíz para que el Reel siga renderizando.
+  const elDe = x => {
+    if (typeof x !== "string") return x;
+    if (/^\s*</.test(x)) { const d = document.createElement("div"); d.innerHTML = x.trim(); const e = d.firstElementChild; if (e) (raiz() || document.body).appendChild(e); return e; }
+    try { return document.querySelector(x); } catch (err) { return null; }
+  };
   const escena = n => (typeof n === "number" ? document.querySelector("[data-escena=\"" + n + "\"]") : elDe(n));
   const nuevo = (padre, html, css = "") => { const d = document.createElement("div"); d.innerHTML = html.trim(); const e = d.firstElementChild; if (css) e.style.cssText += ";" + css; elDe(padre).appendChild(e); return e; };
-  const claves = s => String(s).replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c])).replace(/\*([^*]+)\*/g, `<span style="color:${C.amarillo}">$1</span>`);
+  const aTexto = s => s == null ? "" : typeof s === "object" ? String(s.texto ?? s.text ?? s.titulo ?? s.label ?? s.nombre ?? Object.values(s).find(v => typeof v === "string") ?? "") : String(s);   // un objeto ya no sale como «[object Object]»
+  const claves = s => aTexto(s).replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c])).replace(/\*([^*]+)\*/g, `<span style="color:${C.amarillo}">$1</span>`);
   let n = 0; const uid = p => `${p}-${++n}`;
   if (window.CustomWiggle) CustomWiggle.create("jdtSacude", { wiggles: 9, type: "easeOut" });
   /* Posición de un elemento en el lienzo SIN transformaciones (las animaciones aún no corren al armar). */

@@ -119,3 +119,41 @@ def test_secuencia_repetida_se_detecta_en_los_10_videos_anteriores(tmp_path, mon
         assert "es la misma de 2026-01-01-0100-viejo.json" in str(e)
     else:
         raise AssertionError("no detectó la secuencia repetida a 7 videos de distancia")
+
+
+class VozRespaldoSilenciosoTest(unittest.TestCase):
+    """ElevenLabs que falla pasa a la voz local sin avisos; solo si fallan las dos hay error (2026-12-20)."""
+
+    def setUp(self):
+        import tempfile
+        self.tmp = Path(tempfile.mkdtemp(dir=CARPETA / "videos"))
+        self.ruta = self.tmp / "prueba.json"
+        self.orig = (oficina_render.voz_elevenlabs, oficina_render.correr)
+
+    def tearDown(self):
+        import shutil
+        oficina_render.voz_elevenlabs, oficina_render.correr = self.orig
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def _eleven_falla(self, *_):
+        raise RuntimeError("HTTP Error 401: Unauthorized")
+
+    def test_eleven_falla_en_silencio(self):
+        import contextlib, io
+        oficina_render.voz_elevenlabs = self._eleven_falla
+        oficina_render.correr = lambda *a: None
+        err = io.StringIO()
+        with contextlib.redirect_stderr(err), contextlib.redirect_stdout(io.StringIO()):
+            r = oficina_render.poner_voz({"escenas": []}, self.ruta, True)
+        self.assertEqual(r["motor"], "local")
+        self.assertNotIn("ElevenLabs", err.getvalue())
+
+    def test_fallan_las_dos(self):
+        oficina_render.voz_elevenlabs = self._eleven_falla
+        def local(*_):
+            raise RuntimeError("piper roto")
+        oficina_render.correr = local
+        with self.assertRaises(RuntimeError) as c:
+            oficina_render.poner_voz({"escenas": []}, self.ruta, True)
+        self.assertIn("ElevenLabs falló", str(c.exception))
+        self.assertIn("piper roto", str(c.exception))

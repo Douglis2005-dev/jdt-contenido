@@ -261,10 +261,42 @@ def hoja_de_contacto(base: str, destino_jpg: Path) -> dict:
         r = subprocess.run([sys.executable, str(CARPETA / "render_video.py"), f"videos/{base}.json", "--hoja", str(hoja)],
                            capture_output=True, text=True, cwd=CARPETA, errors="replace")
         if r.returncode != 0 or not hoja.exists():
-            raise RuntimeError((r.stderr or r.stdout or "sin salida")[-300:])
+            # Escenas que render_video no sabe dibujar (HyperFrames, código): la hoja sale del mp4 ya renderizado.
+            try:
+                return hoja_desde_video(base, destino_jpg)
+            except Exception as err:                    # noqa: BLE001
+                raise RuntimeError(f"{(r.stderr or r.stdout or 'sin salida')[-200:]} / desde el video: {err}") from err
         datos = json.loads(r.stdout.strip().splitlines()[-1])
         Image.open(hoja).convert("RGB").save(destino_jpg, "JPEG", quality=78)
     return datos
+
+
+def hoja_desde_video(base: str, destino_jpg: Path) -> dict:
+    """Hoja de contacto sacada del mp4: dos cuadros por escena (al 30% y al 75% de cada una)."""
+    from PIL import Image
+    guion = json.loads((CARPETA / "videos" / f"{base}.json").read_text(encoding="utf-8"))
+    mp4 = CARPETA / "videos" / f"{base}.mp4"
+    durs = [float(e.get("duracion") or 0) for e in guion.get("escenas") or []]
+    if not mp4.exists() or not durs or not all(d > 0 for d in durs):
+        raise RuntimeError("no hay video o duraciones por escena")
+    cuadros, t = [], 0.0
+    with tempfile.TemporaryDirectory() as tmp:
+        for i, d in enumerate(durs):
+            fila = []
+            for k, frac in enumerate((0.3, 0.75)):
+                png = Path(tmp) / f"{i}_{k}.png"
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t + d * frac:.2f}", "-i", str(mp4),
+                                "-frames:v", "1", "-vf", "scale=216:-2", str(png)], check=True, capture_output=True)
+                fila.append(Image.open(png).convert("RGB"))
+            cuadros.append(fila)
+            t += d
+        w, h = cuadros[0][0].size
+        hoja = Image.new("RGB", (w * 2, h * len(cuadros)), "black")
+        for i, fila in enumerate(cuadros):
+            for k, im in enumerate(fila):
+                hoja.paste(im.resize((w, h)), (k * w, i * h))
+        hoja.save(destino_jpg, "JPEG", quality=78)
+    return {"escenas_s": [round(d, 2) for d in durs]}
 
 
 def _como_se_lee(texto: str) -> str:
@@ -378,8 +410,9 @@ def resumen_texto(inf: dict) -> str:
         tr = inf["transcripcion"]
         tr = tr if len(tr) <= 420 else f"{tr[:200]} … {tr[-200:]}"      # el final tambien: ahi suele estar el balbuceo
         sobra = inf.get("sobra_en_la_voz") or []
-        lineas.append(f"- Lo que se oye coincide {round(inf['coincide_con_guion'] * 100)}% con el guion"
-                      + (f"; sobran {len(sobra)} palabras que no estan en el guion" if sobra else "")
+        n_sobra = len(sobra)
+        lineas.append(f"- Se oye el {round(inf['coincide_con_guion'] * 100)}% de lo que dice el guion"
+                      + (f"; ademas la voz dice {n_sobra} {'palabra' if n_sobra == 1 else 'palabras'} que no estan en el guion («{' '.join(sobra[:8])}»)" if sobra else "")
                       + f". Transcripcion: «{tr}»")
     lineas.append("- Escenas: " + "; ".join(f"{e['n']}) {e['tipo']}/{e['look']}{('/' + e['camara']) if e['camara'] else ''} {e.get('dur_s', '?')} s"
                                             + (f" — {', '.join(e['textos'])[:70]}" if e["textos"] else "") for e in inf["escenas"]))

@@ -191,20 +191,26 @@ def voz_elevenlabs(guion: dict, ruta_json: Path) -> dict | None:
 
 
 def poner_voz(guion: dict, ruta_json: Path, permitir_elevenlabs: bool) -> dict:
+    # ElevenLabs que falla (clave vencida, sin créditos, red, 429…) NO es un error: se pasa en silencio a la voz local.
+    # Solo si tampoco sale la voz local (dos intentos) hay error, y ahí sí se cuenta por qué fallaron las dos.
+    fallo_eleven = None
     if permitir_elevenlabs:
         try:
             r = voz_elevenlabs(guion, ruta_json)
             if r:
                 ruta_json.write_text(json.dumps(guion, ensure_ascii=False, indent=2), encoding="utf-8")
                 return r
-        except Exception as err:                       # sin créditos, red, HTTP 429, límite o respuesta rara -> voz local
-            print(f"AVISO: ElevenLabs no disponible ({err}); uso la voz local.", file=sys.stderr)
+        except Exception as err:                       # sin créditos, red, HTTP 401/429, límite o respuesta rara -> voz local
+            fallo_eleven = err
     ruta_json.write_text(json.dumps(guion, ensure_ascii=False, indent=2), encoding="utf-8")
     try:
         correr("voz_local.py", str(ruta_json.relative_to(CARPETA)))
-    except Exception as err_local:
-        print(f"AVISO: Error en voz local, reintentando respaldo: {err_local}", file=sys.stderr)
-        correr("voz_local.py", str(ruta_json.relative_to(CARPETA)))
+    except Exception:
+        try:
+            correr("voz_local.py", str(ruta_json.relative_to(CARPETA)))   # segundo intento, también en silencio
+        except Exception as err_local:
+            antes = f"ElevenLabs falló ({fallo_eleven}) y " if fallo_eleven else ""
+            raise RuntimeError(f"No se pudo generar la voz: {antes}la voz local falló dos veces ({err_local}).") from err_local
     try:
         guion.update(json.loads(ruta_json.read_text(encoding="utf-8")))   # voz_local.py escribió audio y motor
     except (OSError, ValueError):
