@@ -83,9 +83,12 @@ def por_palabras(textos, ruta_palabras):
     data = json.load(open(ruta_palabras, encoding="utf-8"))
     if isinstance(data, dict):
         data = data.get("words") or data.get("transcripts", [{}])[0].get("words", [])
-    pal = [w for w in data if w.get("type", "word") == "word" and not w["text"].startswith("[") and norm(w["text"])]
-    _ = " ".join(w["text"] for w in pal)
-    trans = [norm(w["text"]) for w in pal]
+    pal = []
+    for w in data:
+        if isinstance(w, dict) and w.get("type", "word") == "word" and not str(w.get("text", "")).startswith("[") and norm(str(w.get("text", ""))):
+            pal.append(w)
+    _ = " ".join(str(w.get("text", "")) for w in pal)
+    trans = [norm(str(w.get("text", ""))) for w in pal]
     guion, dueno = [], []
     for k, t in enumerate(textos):
         for w in re.sub(r"\[[^\]]*\]", "", t).split():
