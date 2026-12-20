@@ -1,0 +1,53 @@
+{
+  "base": "2026-12-20-1130-software-generico-ia-pyme",
+  "video": "videos/2026-12-20-1130-software-generico-ia-pyme.mp4",
+  "guion": "videos/2026-12-20-1130-software-generico-ia-pyme.json",
+  "banner": "banners/2026-12-20-1130-software-generico-ia-pyme.png",
+  "audio": "videos/2026-12-20-1130-software-generico-ia-pyme.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Piper (respaldo)",
+    "musica": {
+      "mezcla": "videos/2026-12-20-1130-software-generico-ia-pyme-mezcla.mp3",
+      "cortes": 5
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 17.89,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 17.41 s, 137 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 3.17 st, mediana 198 Hz.\n- Lo que se oye coincide 86% con el guion; sobran 4 palabras que no estan en el guion. Transcripcion: «pierdes dinero cada vez que el sistema se congela. Paso 1. Programas que fallan. Paso 2. Integración por API. Paso 3. Procesos sin demoras. Paso 4. JotateTeTechnologics. Crea tu sistema. Hablemos de tu proyecto hoy mismo.»\n- Escenas: 1) hyperframes/oscuro 3.42 s — Fondo azul oscuro con cámara cenital que desciende lentamente; una tar; 2) hyperframes/oscuro 2.51 s — Fondo gris neutro con paneo lateral rápido; aparecen dos aplicaciones ; 3) hyperframes/oscuro 2.58 s — Fondo azul marino con líneas fluidas que conectan nodos y eliminan err; 4) hyperframes/oscuro 2.41 s — Fondo gris con tarjetas flotantes que organizan datos en tiempo real.,; 5) hyperframes/oscuro 3.29 s — Fondo azul marino con una pantalla central que despliega la interfaz c; 6) cierre/oscuro 3.2 s — Fondo amarillo brillante con tipografía blanca y limpia que muestra el\n- GRAVE: Escena 5 (hyperframes): la voz solo se oye el 71% del texto. Hay que regenerar esa voz.\n- Ojo, el informe esta incompleto: No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques",
+    "graves": [
+      "Escena 5 (hyperframes): la voz solo se oye el 71% del texto. Hay que regenerar esa voz."
+    ],
+    "avisos": [],
+    "hoja": null,
+    "coincide_con_guion": 0.86,
+    "audio": {
+      "duracion_s": 17.41,
+      "palabras_por_min": 137,
+      "pausas": 0,
+      "pausa_mas_larga_s": 0.0,
+      "tono": {
+        "mediana_hz": 198,
+        "variacion_st": 3.17,
+        "rango_st": 7.71
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-20-1130-software-generico-ia-pyme.caption.txt",
+    "banners/2026-12-20-1130-software-generico-ia-pyme.json",
+    "banners/2026-12-20-1130-software-generico-ia-pyme.png",
+    "borradores/2026-12-20-1130-software-generico-ia-pyme.informe.json",
+    "borradores/2026-12-20-1130-software-generico-ia-pyme.informe.md",
+    "borradores/2026-12-20-1130-software-generico-ia-pyme.md",
+    "html/2026-12-20-1130-software-generico-ia-pyme-hyperframes.html",
+    "videos/2026-12-20-1130-software-generico-ia-pyme-mezcla.mp3",
+    "videos/2026-12-20-1130-software-generico-ia-pyme.caption.txt",
+    "videos/2026-12-20-1130-software-generico-ia-pyme.json",
+    "videos/2026-12-20-1130-software-generico-ia-pyme.mp3",
+    "videos/2026-12-20-1130-software-generico-ia-pyme.mp4"
+  ],
+  "propuesta": "72jmDJBqEnZ1LWOOpGIZ"
+}
