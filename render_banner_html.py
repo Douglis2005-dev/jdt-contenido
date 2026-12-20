@@ -401,7 +401,7 @@ COLOR_ICONO = {"vidrio-liquido": AMARILLO, "tipografia-gigante": AMARILLO, "bent
 
 AJUSTAR_JS = """
 () => {
-  const malos = [];
+  let malos = [];
   const sobra = e => { const tol = Math.max(2, parseFloat(getComputedStyle(e).fontSize) * 0.09); return e.scrollHeight > e.clientHeight + tol || e.scrollWidth > e.clientWidth + 1; };
   document.querySelectorAll('[data-fit]').forEach(e => {
     const min = parseFloat(e.dataset.min || 24);
@@ -415,6 +415,7 @@ AJUSTAR_JS = """
     while (e.getBoundingClientRect().height > lim && s > min && n++ < 100) { s -= 2; e.style.fontSize = s + 'px'; }
     if (e.getBoundingClientRect().height > lim) malos.push((e.textContent || '').trim().slice(0, 40));
   });
+  malos = Array.isArray(malos) ? malos : Array.from(malos || []);
   return malos;
 }
 """
