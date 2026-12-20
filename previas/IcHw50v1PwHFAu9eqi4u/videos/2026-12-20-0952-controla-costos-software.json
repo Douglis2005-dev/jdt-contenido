@@ -1,0 +1,44 @@
+{
+  "concepto": "Elimina cobros excesivos por llamadas a plataformas con un sistema propio.",
+  "escenas": [
+    {
+      "escena": "Un contador numérico masivo en color dorado escala de cero a diez mil en la pantalla mientras la cámara realiza un zoom agresivo y vibraciones sutiles simulan una cuenta regresiva.",
+      "texto": "Factura de API como bomba",
+      "tipo": "hyperframes",
+      "voz": "¿Cansado de ver esa factura como una bomba de tiempo en tu negocio?",
+      "duracion": 4.715
+    },
+    {
+      "escena": "Marquesinas gigantes con la palabra llamada desfilan en direcciones opuestas a gran velocidad ocupando todo el fondo azul con destellos blancos y paneo de cámara constante.",
+      "texto": "Cobros altos por cada consulta",
+      "tipo": "hyperframes",
+      "voz": "Cada consulta absurda destruye tu margen de ganancia mensual actual.",
+      "duracion": 4.54
+    },
+    {
+      "escena": "Una terminal limpia muestra código en color amarillo sobre fondo oscuro con comandos corriendo a alta velocidad y cursor preciso.",
+      "texto": "Codigo propio sin pagos extra",
+      "tipo": "hyperframes",
+      "voz": "Un sistema propio elimina cobros extra para tu empresa hoy.",
+      "duracion": 4.46
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Guarda este post.",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "tipografia-cinetica",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box;margin:0;padding:0}body{width:1080px;height:1920px;background:#0A0E27;overflow:hidden;font-family:'Segoe UI',sans-serif;color:#FFFFFF}#root{position:relative;width:1080px;height:1920px} .subtexto{font-size:60px;color:#94A3B8;position:absolute;left:50%;transform:translateX(-50%);bottom:120px;text-align:center}</style></head><body><div id=\"root\" data-composition-id=\"main\"><div data-escena=\"1\" id=\"e1\"></div><div data-escena=\"2\" id=\"e2\"></div><div data-escena=\"3\" id=\"e3\"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);\n// Escena 1 – Texto fijo sin placeholders\nKIT.titular(tl,1,\"Factura de API como bomba\",E[0].inicio,{top:300,tam:110});\nKIT.frase(tl,1,E[0].inicio,{top:700});\nKIT.hielos(tl,1,E[0].inicio);\nKIT.transicion(tl,E[1].inicio,\"persiana\");\n// Escena 2\nKIT.titular(tl,2,\"Cobros altos por *cada* consulta\",E[1].inicio,{top:300,tam:110});\nKIT.arcos(tl,2,E[1].inicio);\nKIT.bombilla(tl,2,E[1].inicio,{top:850});\nKIT.transicion(tl,E[2].inicio,\"iris\");\n// Escena 3\nKIT.titular(tl,3,\"Código propio sin pagos extra\",E[2].inicio,{top:300,tam:110});\nKIT.planos(tl,3,E[2].inicio,{texto:\"Tu *sistema*\",ic:\"engranaje\"});\nwindow.__timelines[\"main\"]=tl;</script></body></html>",
+  "produccion": "Fondo oscuro con tipografía cinética gigante, acentos dorados y transiciones de cámara rápidas.",
+  "salida": "videos/2026-12-20-0952-controla-costos-software.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-20-0952-controla-costos-software.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-20-0952-controla-costos-software-mezcla.mp3"
+}

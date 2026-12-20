@@ -1,5 +1,0 @@
-INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
-- Voz: 16.6 s, 139 palabras/min, 4 pausas (la mayor 1.12 s), tono variacion 6.38 st, mediana 150 Hz.
-- Lo que se oye coincide 97% con el guion; sobran 1 palabras que no estan en el guion. Transcripcion: «cansado de ver esa factura como una bomba de tiempo en tu negocio. Cada consulta absurda destruye tu margen de ganancia mensual actual. Un sistema propio elimina covers extra para tu empresa hoy. Hoy hablemos de tu proyecto.»
-- Escenas: 1) hyperframes/oscuro 4.5 s — Un contador numérico masivo en color dorado escala de cero a diez mil ; 2) hyperframes/oscuro 4.2 s — Marquesinas gigantes con la palabra llamada desfilan en direcciones op; 3) hyperframes/oscuro 3.9 s — Una terminal limpia muestra código en color amarillo sobre fondo oscur; 4) cierre/oscuro 4.0 s — @technologicsjdt, Guarda este post.
-- Ojo, el informe esta incompleto: No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques

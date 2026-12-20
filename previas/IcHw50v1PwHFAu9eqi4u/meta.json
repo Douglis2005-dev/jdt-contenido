@@ -1,51 +1,53 @@
 {
-  "base": "2026-12-20-0830-controla-costos-software",
-  "video": "videos/2026-12-20-0830-controla-costos-software.mp4",
-  "guion": "videos/2026-12-20-0830-controla-costos-software.json",
-  "banner": "banners/2026-12-20-0830-controla-costos-software.png",
-  "audio": "videos/2026-12-20-0830-controla-costos-software.mp3",
+  "base": "2026-12-20-0952-controla-costos-software",
+  "video": "videos/2026-12-20-0952-controla-costos-software.mp4",
+  "guion": "videos/2026-12-20-0952-controla-costos-software.json",
+  "banner": "banners/2026-12-20-0952-controla-costos-software.png",
+  "audio": "videos/2026-12-20-0952-controla-costos-software.mp3",
   "voz": {
     "motor": "local",
     "voz": "Chatterbox",
     "musica": {
-      "mezcla": "videos/2026-12-20-0830-controla-costos-software-mezcla.mp3",
+      "mezcla": "videos/2026-12-20-0952-controla-costos-software-mezcla.mp3",
       "cortes": 3
     }
   },
   "motor_banner": "html",
-  "estilo_banner": "bento",
-  "duracion_s": 16.8,
+  "estilo_banner": "amarillo-total",
+  "duracion_s": 17.11,
   "informe": {
-    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 16.6 s, 139 palabras/min, 4 pausas (la mayor 1.12 s), tono variacion 6.38 st, mediana 150 Hz.\n- Lo que se oye coincide 97% con el guion; sobran 1 palabras que no estan en el guion. Transcripcion: «cansado de ver esa factura como una bomba de tiempo en tu negocio. Cada consulta absurda destruye tu margen de ganancia mensual actual. Un sistema propio elimina covers extra para tu empresa hoy. Hoy hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 4.5 s — Un contador numérico masivo en color dorado escala de cero a diez mil ; 2) hyperframes/oscuro 4.2 s — Marquesinas gigantes con la palabra llamada desfilan en direcciones op; 3) hyperframes/oscuro 3.9 s — Una terminal limpia muestra código en color amarillo sobre fondo oscur; 4) cierre/oscuro 4.0 s — @technologicsjdt, Guarda este post.\n- Ojo, el informe esta incompleto: No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques",
-    "graves": [],
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 16.91 s, 152 palabras/min, 2 pausas (la mayor 0.88 s), tono variacion 5.7 st, mediana 168 Hz.\n- Lo que se oye coincide 100% con el guion; sobran 1 palabras que no estan en el guion. Transcripcion: «¿Cansado de ver esa factura como una bomba de tiempo en tu negocio? Cada consulta absurda destruye tu margen de ganancia mensual actual. Un sistema propio elimina cobros extra para tu empresa hoy. ¡Tantes de Hablemos de tu proyecto!»\n- Escenas: 1) hyperframes/oscuro 4.71 s — Un contador numérico masivo en color dorado escala de cero a diez mil ; 2) hyperframes/oscuro 4.54 s — Marquesinas gigantes con la palabra llamada desfilan en direcciones op; 3) hyperframes/oscuro 4.46 s — Una terminal limpia muestra código en color amarillo sobre fondo oscur; 4) cierre/oscuro 3.2 s — @technologicsjdt, Guarda este post.\n- GRAVE: Escena 3 (hyperframes): la voz dice 3 palabras que no estan en el texto («tantes de hablemos»). Hay que regenerar esa voz.\n- Ojo, el informe esta incompleto: No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques",
+    "graves": [
+      "Escena 3 (hyperframes): la voz dice 3 palabras que no estan en el texto («tantes de hablemos»). Hay que regenerar esa voz."
+    ],
     "avisos": [],
     "hoja": null,
-    "coincide_con_guion": 0.97,
+    "coincide_con_guion": 1.0,
     "audio": {
-      "duracion_s": 16.6,
-      "palabras_por_min": 139,
-      "pausas": 4,
-      "pausa_mas_larga_s": 1.12,
+      "duracion_s": 16.91,
+      "palabras_por_min": 152,
+      "pausas": 2,
+      "pausa_mas_larga_s": 0.88,
       "tono": {
-        "mediana_hz": 150,
-        "variacion_st": 6.38,
-        "rango_st": 16.6
+        "mediana_hz": 168,
+        "variacion_st": 5.7,
+        "rango_st": 14.78
       }
     }
   },
   "archivos": [
-    "banners/2026-12-20-0830-controla-costos-software.caption.txt",
-    "banners/2026-12-20-0830-controla-costos-software.json",
-    "banners/2026-12-20-0830-controla-costos-software.png",
-    "borradores/2026-12-20-0830-controla-costos-software.informe.json",
-    "borradores/2026-12-20-0830-controla-costos-software.informe.md",
-    "borradores/2026-12-20-0830-controla-costos-software.md",
-    "html/2026-12-20-0830-controla-costos-software-hyperframes.html",
-    "videos/2026-12-20-0830-controla-costos-software-mezcla.mp3",
-    "videos/2026-12-20-0830-controla-costos-software.caption.txt",
-    "videos/2026-12-20-0830-controla-costos-software.json",
-    "videos/2026-12-20-0830-controla-costos-software.mp3",
-    "videos/2026-12-20-0830-controla-costos-software.mp4"
+    "banners/2026-12-20-0952-controla-costos-software.caption.txt",
+    "banners/2026-12-20-0952-controla-costos-software.json",
+    "banners/2026-12-20-0952-controla-costos-software.png",
+    "borradores/2026-12-20-0952-controla-costos-software.informe.json",
+    "borradores/2026-12-20-0952-controla-costos-software.informe.md",
+    "borradores/2026-12-20-0952-controla-costos-software.md",
+    "html/2026-12-20-0952-controla-costos-software-hyperframes.html",
+    "videos/2026-12-20-0952-controla-costos-software-mezcla.mp3",
+    "videos/2026-12-20-0952-controla-costos-software.caption.txt",
+    "videos/2026-12-20-0952-controla-costos-software.json",
+    "videos/2026-12-20-0952-controla-costos-software.mp3",
+    "videos/2026-12-20-0952-controla-costos-software.mp4"
   ],
   "propuesta": "IcHw50v1PwHFAu9eqi4u"
 }
