@@ -1,0 +1,51 @@
+{
+  "concepto": "software que se adapta al proceso",
+  "escenas": [
+    {
+      "escena": "Un teléfono flotante muestra una interfaz gris con datos que se atascan al intentar cambiar de pantalla.",
+      "texto": "¿Tu sistema actual te hace perder dinero?",
+      "tipo": "hyperframes",
+      "voz": "Cansado de perder dinero con un sistema lento.",
+      "duracion": 3.987
+    },
+    {
+      "escena": "Una cámara 3D gira hacia un panel web donde una lupa de luz dorada resalta y ajusta los campos según el flujo.",
+      "texto": "Analizamos tu empresa a fondo",
+      "tipo": "hyperframes",
+      "voz": "Analizamos tu empresa para crear tu plataforma.",
+      "duracion": 3.572
+    },
+    {
+      "escena": "Se despliegan engranajes dorados conectando bases de datos y módulos que automatizan tareas sin alterar tu rutina.",
+      "texto": "Creamos tu plataforma a medida",
+      "tipo": "hyperframes",
+      "voz": "Desarrollamos el programa exacto para tu negocio.",
+      "duracion": 4.22
+    },
+    {
+      "escena": "Un check verde ilumina la pantalla final mostrando la aplicación lista y funcionando con cero errores.",
+      "texto": "Operación sin errores desde el primer día",
+      "tipo": "hyperframes",
+      "voz": "Entregamos la solución lista para operar sin errores.",
+      "duracion": 4.54
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "duracion": 4.25
+    }
+  ],
+  "formato": "lista de pasos",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;padding:0;background-color:#0A0E27;font-family:Arial,sans-serif;color:#ffffff}#root{position:relative;width:1080px;height:1920px;overflow:hidden}.escena{position:absolute;top:0;left:0;width:100%;height:100%}</style></head><body><div id=\"root\" data-composition-id=\"main\"><div data-escena=\"1\" id=\"e1\" class=\"escena\"></div><div data-escena=\"2\" id=\"e2\" class=\"escena\"></div><div data-escena=\"3\" id=\"e3\" class=\"escena\"></div><div data-escena=\"4\" id=\"e4\" class=\"escena\"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);KIT.titular(tl,1,\"¿Tu sistema te hace *perder* dinero?\",E[0].inicio,{top:240,tam:100});KIT.telefono(tl,1,E[0].inicio,{app:\"Sistema\",filas:[[\"Cliente 01\",\"Error\"],[\"Cliente 02\",\"Lento\"]],top:560});KIT.transicion(tl,E[1].inicio,\"persiana\");KIT.claro(tl,2,E[1].inicio);KIT.subtitulo(tl,2,E[1].inicio+.1,\"Analizamos tu *empresa* a fondo.\",{resalte:\"oro\"});KIT.etiqueta(tl,2,E[1].inicio+.2,\"Diagnóstico\",{tono:\"oro\"});KIT.transicion(tl,E[2].inicio,\"barrido\");KIT.segmentos(tl,3,E[2].inicio,[\"Diseño\",\"Datos\",\"Automatización\"],{dur:1.5});KIT.caen(tl,3,E[2].inicio+1.5,[\"documento\",\"moneda\"],{etiqueta:\"JDT TECHNOLOGICS\"});KIT.transicion(tl,E[3].inicio,\"iris\");KIT.progreso(tl,4,E[3].inicio,\"Operación sin *errores*\",[\"Módulo 1\",\"Módulo 2\"]);KIT.exito(tl,document.querySelector(\"#e4\"),E[3].inicio+1.2,\"¡Listo!\");window.__timelines[\"main\"]=tl;</script></body></html>",
+  "produccion": "interfaz limpia con fondo oscuro y acentos dorados",
+  "salida": "videos/2026-12-20-1041-adaptar-proceso-no-al-reves.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-20-1041-adaptar-proceso-no-al-reves.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-20-1041-adaptar-proceso-no-al-reves-mezcla.mp3"
+}
