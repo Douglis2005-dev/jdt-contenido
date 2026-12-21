@@ -1,0 +1,8 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 23.79 s, 129 palabras/min, 5 pausas (la mayor 1.62 s), tono variacion 5.56 st, mediana 150 Hz.
+- Se oye el 88% de lo que dice el guion; ademas la voz dice 6 palabras que no estan en el guion («un aripeta el si toc pi»). Transcripcion: «¿Pierles tiempo anotando inventario en un Aripeta? El... cada registro manual duplica errores y retrasa tu negocio. Cada... nuestro sistema captura cada artículo y lo sincroniza en la nube. Si visualizas Toc en tiempo real y evitas faltantes costosos. Integramos a Pi, generamos reportes automáticos para tu gestión. Hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro 3.92 s — Cuadro inicial muestra una libreta abierta con anotaciones caóticas, r; 2) hyperframes/oscuro 3.83 s — Pantalla se divide para mostrar un flujo de datos desordenado con aler; 3) hyperframes/oscuro 3.64 s — Transición a una nube brillante donde los íconos de productos flotan y; 4) hyperframes/oscuro 4.56 s — Línea de flujo conecta la nube con una tablet que muestra el stock en ; 5) hyperframes/oscuro 4.45 s — Vista de terminal numérica procesando transacciones con una barra de p; 6) cierre/oscuro 3.4 s — @technologicsjdt, Hablemos de tu proyecto
+- GRAVE: Escena 1 (hyperframes): la voz solo se oye el 71% del texto. Hay que regenerar esa voz.
+- GRAVE: Escena 4 (hyperframes): la voz dice 3 palabras que no estan en el texto («si toc integramos»). Hay que regenerar esa voz.
+- GRAVE: Escena 5 (hyperframes): la voz solo se oye el 67% del texto. Hay que regenerar esa voz.
+- Aviso: Hay un silencio de 1.62 s en medio de la voz.

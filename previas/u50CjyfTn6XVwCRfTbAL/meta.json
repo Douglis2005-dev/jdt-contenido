@@ -1,0 +1,58 @@
+{
+  "base": "2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop",
+  "video": "videos/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop.mp4",
+  "guion": "videos/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop.json",
+  "banner": "banners/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop.png",
+  "audio": "videos/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop-mezcla.mp3",
+      "cortes": 5
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "amarillo-total",
+  "duracion_s": 24.09,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 23.79 s, 129 palabras/min, 5 pausas (la mayor 1.62 s), tono variacion 5.56 st, mediana 150 Hz.\n- Se oye el 88% de lo que dice el guion; ademas la voz dice 6 palabras que no estan en el guion («un aripeta el si toc pi»). Transcripcion: «¿Pierles tiempo anotando inventario en un Aripeta? El... cada registro manual duplica errores y retrasa tu negocio. Cada... nuestro sistema captura cada artículo y lo sincroniza en la nube. Si visualizas Toc en tiempo real y evitas faltantes costosos. Integramos a Pi, generamos reportes automáticos para tu gestión. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.92 s — Cuadro inicial muestra una libreta abierta con anotaciones caóticas, r; 2) hyperframes/oscuro 3.83 s — Pantalla se divide para mostrar un flujo de datos desordenado con aler; 3) hyperframes/oscuro 3.64 s — Transición a una nube brillante donde los íconos de productos flotan y; 4) hyperframes/oscuro 4.56 s — Línea de flujo conecta la nube con una tablet que muestra el stock en ; 5) hyperframes/oscuro 4.45 s — Vista de terminal numérica procesando transacciones con una barra de p; 6) cierre/oscuro 3.4 s — @technologicsjdt, Hablemos de tu proyecto\n- GRAVE: Escena 1 (hyperframes): la voz solo se oye el 71% del texto. Hay que regenerar esa voz.\n- GRAVE: Escena 4 (hyperframes): la voz dice 3 palabras que no estan en el texto («si toc integramos»). Hay que regenerar esa voz.\n- GRAVE: Escena 5 (hyperframes): la voz solo se oye el 67% del texto. Hay que regenerar esa voz.\n- Aviso: Hay un silencio de 1.62 s en medio de la voz.",
+    "graves": [
+      "Escena 1 (hyperframes): la voz solo se oye el 71% del texto. Hay que regenerar esa voz.",
+      "Escena 4 (hyperframes): la voz dice 3 palabras que no estan en el texto («si toc integramos»). Hay que regenerar esa voz.",
+      "Escena 5 (hyperframes): la voz solo se oye el 67% del texto. Hay que regenerar esa voz."
+    ],
+    "avisos": [
+      "Hay un silencio de 1.62 s en medio de la voz."
+    ],
+    "hoja": "borradores/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop.hoja.jpg",
+    "coincide_con_guion": 0.88,
+    "audio": {
+      "duracion_s": 23.79,
+      "palabras_por_min": 129,
+      "pausas": 5,
+      "pausa_mas_larga_s": 1.62,
+      "tono": {
+        "mediana_hz": 150,
+        "variacion_st": 5.56,
+        "rango_st": 14.49
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop.caption.txt",
+    "banners/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop.json",
+    "banners/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop.png",
+    "borradores/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop.hoja.jpg",
+    "borradores/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop.informe.json",
+    "borradores/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop.informe.md",
+    "borradores/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop.md",
+    "html/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop-hyperframes.html",
+    "videos/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop-mezcla.mp3",
+    "videos/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop.caption.txt",
+    "videos/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop.json",
+    "videos/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop.mp3",
+    "videos/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop.mp4"
+  ],
+  "propuesta": "u50CjyfTn6XVwCRfTbAL"
+}

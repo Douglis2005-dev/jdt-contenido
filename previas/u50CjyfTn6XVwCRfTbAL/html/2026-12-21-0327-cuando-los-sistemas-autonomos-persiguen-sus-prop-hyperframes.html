@@ -1,0 +1,26 @@
+<!doctype html><html lang="es"><head><meta charset="UTF-8"><style>body,html{margin:0;padding:0;overflow:hidden;background:#0A0E27;height:100%;width:100%;}#root{position:relative;width:100%;height:100%;font-family:sans-serif;}</style></head><body><div id="root" data-composition-id="main"><div data-escena="1" id="e1"></div><div data-escena="2" id="e2"></div><div data-escena="3" id="e3"></div><div data-escena="4" id="e4"></div><div data-escena="5" id="e5"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;/* fondo global */KIT.fondo(tl);
+/* Escena 1 – Libreta caótica */KIT.titular(tl,1,"¿Pierdes tiempo anotando *Inventario*?",E[0].inicio,{top:200,tam:120});
+KIT.telefono(tl,1,E[0].inicio+0.2,{app:"Inventario",filas:[["Item A","?"],["Item B","?"],["Item C","?"]],top:560});
+KIT.toca(tl,document.querySelector('#e1'),E[0].inicio+0.5,{llegada:0.8});
+KIT.exito(tl,document.querySelector('#e1'),E[0].inicio+E[0].duracion-0.3,"¡Datos capturados!");
+KIT.transicion(tl,E[1].inicio,"persiana");
+/* Escena 2 – Errores y retrasos */KIT.titular(tl,2,"*Errores* y retrasos",E[1].inicio,{top:200,tam:115});
+KIT.telefono(tl,2,E[1].inicio+0.2,{app:"Errores",filas:[["Registro 1","❌"],["Registro 2","❌"]],top:560});
+KIT.toca(tl,document.querySelector('#e2'),E[1].inicio+0.6,{llegada:0.7});
+KIT.exito(tl,document.querySelector('#e2'),E[1].inicio+E[1].duracion-0.3,"¡Sin errores!");
+KIT.transicion(tl,E[2].inicio,"barrido");
+/* Escena 3 – Nube de datos */KIT.titular(tl,3,"*Datos* en nube",E[2].inicio,{top:200,tam:118});
+KIT.telefono(tl,3,E[2].inicio+0.2,{app:"Nube",filas:[["Producto X","✔"],["Producto Y","✔"]],top:560});
+KIT.toca(tl,document.querySelector('#e3'),E[2].inicio+0.5,{llegada:0.8});
+KIT.exito(tl,document.querySelector('#e3'),E[2].inicio+E[2].duracion-0.3,"¡Sincronizado!");
+KIT.transicion(tl,E[3].inicio,"persiana");
+/* Escena 4 – Stock en tiempo real */KIT.titular(tl,4,"*Stock* real",E[3].inicio,{top:200,tam:120});
+KIT.telefono(tl,4,E[3].inicio+0.2,{app:"Stock",filas:[["Item A","120"],["Item B","85"]],top:560});
+KIT.toca(tl,document.querySelector('#e4'),E[3].inicio+0.6,{llegada:0.7});
+KIT.exito(tl,document.querySelector('#e4'),E[3].inicio+E[3].duracion-0.3,"¡Actualizado!");
+KIT.transicion(tl,E[4].inicio,"barrido");
+/* Escena 5 – Automatización */KIT.titular(tl,5,"*Automatización* completa",E[4].inicio,{top:200,tam:122});
+KIT.telefono(tl,5,E[4].inicio+0.2,{app:"Auto",filas:[["API","OK"],["Reporte","Listo"]],top:560});
+KIT.toca(tl,document.querySelector('#e5'),E[4].inicio+0.5,{llegada:0.8});
+KIT.exito(tl,document.querySelector('#e5'),E[4].inicio+E[4].duracion-0.3,"¡Todo listo!");
+window.__timelines["main"]=tl;</script></body></html>
