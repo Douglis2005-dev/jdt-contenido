@@ -1,54 +1,52 @@
 {
-  "base": "2026-12-21-0621-controla-costos-software",
-  "video": "videos/2026-12-21-0621-controla-costos-software.mp4",
-  "guion": "videos/2026-12-21-0621-controla-costos-software.json",
-  "banner": "banners/2026-12-21-0621-controla-costos-software.png",
-  "audio": "videos/2026-12-21-0621-controla-costos-software.mp3",
+  "base": "2026-12-21-0639-controla-costos-software",
+  "video": "videos/2026-12-21-0639-controla-costos-software.mp4",
+  "guion": "videos/2026-12-21-0639-controla-costos-software.json",
+  "banner": "banners/2026-12-21-0639-controla-costos-software.png",
+  "audio": "videos/2026-12-21-0639-controla-costos-software.mp3",
   "voz": {
     "motor": "local",
     "voz": "Chatterbox",
     "musica": {
-      "mezcla": "videos/2026-12-21-0621-controla-costos-software-mezcla.mp3",
+      "mezcla": "videos/2026-12-21-0639-controla-costos-software-mezcla.mp3",
       "cortes": 5
     }
   },
   "motor_banner": "html",
-  "estilo_banner": "editorial",
-  "duracion_s": 23.27,
+  "estilo_banner": "cromo-dorado",
+  "duracion_s": 20.88,
   "informe": {
-    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 22.97 s, 139 palabras/min, 5 pausas (la mayor 0.92 s), tono variacion 5.71 st, mediana 142 Hz.\n- Se oye el 96% de lo que dice el guion; ademas la voz dice 4 palabras que no estan en el guion («y cotale tech logix»). Transcripcion: «cansado de ver esa factura como una bomba en tu negocio? Y cada consulta absurda destruye tu margen de ganancia mensual. Pagas tarifas altas por conectar herramientas que no son tuyas. Cótale Tech -no -Logix. Crea software a medida para rescatar tu flujo. Montamos un sistema propio para eliminar cobros extra. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.71 s — Un contador numérico masivo en color dorado escala de cero a diez mil ; 2) hyperframes/oscuro 4.03 s — Marquesinas gigantes con la palabra llamada desfilan en direcciones op; 3) hyperframes/oscuro 3.4 s — Tarjetas grises con bordes dorados aparecen flotando en el espacio y m; 4) hyperframes/oscuro 4.97 s — Una interfaz limpia de JDT Technologics aparece dibujándose con líneas; 5) hyperframes/oscuro 2.81 s — Una terminal limpia muestra código en color amarillo sobre fondo oscur; 6) cierre/oscuro 4.05 s — @technologicsjdt, Hablemos de tu proyecto\n- GRAVE: Escena 4 (hyperframes): la voz dice 4 palabras que no estan en el texto («cotale tech no logix»). Hay que regenerar esa voz.",
-    "graves": [
-      "Escena 4 (hyperframes): la voz dice 4 palabras que no estan en el texto («cotale tech no logix»). Hay que regenerar esa voz."
-    ],
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 20.58 s, 151 palabras/min, 4 pausas (la mayor 1.26 s), tono variacion 5.32 st, mediana 139 Hz.\n- Se oye el 96% de lo que dice el guion; ademas la voz dice 2 palabras que no estan en el guion («design a»). Transcripcion: «¿Cansado de que esa factura explote en tu negocio? Cada consulta, sin sentido, destruye tu margen de ganancia. Pagas altos cargos por integrar herramientas externas. Jota de Tecnologics Design a Software propio para optimizar tu flujo. Montamos un sistema propio que elimina cobros innecesarios. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 4.01 s — Un contador numérico masivo en color dorado escala de cero a diez mil ; 2) hyperframes/oscuro 3.82 s — Marquesinas gigantes con la palabra llamada desfilan en direcciones op; 3) hyperframes/oscuro 3.37 s — Tarjetas grises con bordes dorados aparecen flotando en el espacio y m; 4) hyperframes/oscuro 3.26 s — Una interfaz limpia de JDT Technologics aparece dibujándose con líneas; 5) hyperframes/oscuro 2.92 s — Una terminal limpia muestra código en color amarillo sobre fondo oscur; 6) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
     "avisos": [],
-    "hoja": "borradores/2026-12-21-0621-controla-costos-software.hoja.jpg",
+    "hoja": "borradores/2026-12-21-0639-controla-costos-software.hoja.jpg",
     "coincide_con_guion": 0.96,
     "audio": {
-      "duracion_s": 22.97,
-      "palabras_por_min": 139,
-      "pausas": 5,
-      "pausa_mas_larga_s": 0.92,
+      "duracion_s": 20.58,
+      "palabras_por_min": 151,
+      "pausas": 4,
+      "pausa_mas_larga_s": 1.26,
       "tono": {
-        "mediana_hz": 142,
-        "variacion_st": 5.71,
-        "rango_st": 14.94
+        "mediana_hz": 139,
+        "variacion_st": 5.32,
+        "rango_st": 13.9
       }
     }
   },
   "archivos": [
-    "banners/2026-12-21-0621-controla-costos-software.caption.txt",
-    "banners/2026-12-21-0621-controla-costos-software.json",
-    "banners/2026-12-21-0621-controla-costos-software.png",
-    "borradores/2026-12-21-0621-controla-costos-software.hoja.jpg",
-    "borradores/2026-12-21-0621-controla-costos-software.informe.json",
-    "borradores/2026-12-21-0621-controla-costos-software.informe.md",
-    "borradores/2026-12-21-0621-controla-costos-software.md",
-    "html/2026-12-21-0621-controla-costos-software-hyperframes.html",
-    "videos/2026-12-21-0621-controla-costos-software-mezcla.mp3",
-    "videos/2026-12-21-0621-controla-costos-software.caption.txt",
-    "videos/2026-12-21-0621-controla-costos-software.json",
-    "videos/2026-12-21-0621-controla-costos-software.mp3",
-    "videos/2026-12-21-0621-controla-costos-software.mp4"
+    "banners/2026-12-21-0639-controla-costos-software.caption.txt",
+    "banners/2026-12-21-0639-controla-costos-software.json",
+    "banners/2026-12-21-0639-controla-costos-software.png",
+    "borradores/2026-12-21-0639-controla-costos-software.hoja.jpg",
+    "borradores/2026-12-21-0639-controla-costos-software.informe.json",
+    "borradores/2026-12-21-0639-controla-costos-software.informe.md",
+    "borradores/2026-12-21-0639-controla-costos-software.md",
+    "html/2026-12-21-0639-controla-costos-software-hyperframes.html",
+    "videos/2026-12-21-0639-controla-costos-software-mezcla.mp3",
+    "videos/2026-12-21-0639-controla-costos-software.caption.txt",
+    "videos/2026-12-21-0639-controla-costos-software.json",
+    "videos/2026-12-21-0639-controla-costos-software.mp3",
+    "videos/2026-12-21-0639-controla-costos-software.mp4"
   ],
   "propuesta": "IcHw50v1PwHFAu9eqi4u"
 }

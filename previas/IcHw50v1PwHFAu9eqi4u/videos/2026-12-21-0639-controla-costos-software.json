@@ -5,54 +5,54 @@
       "escena": "Un contador numérico masivo en color dorado escala de cero a diez mil en la pantalla mientras la cámara realiza un zoom agresivo.",
       "texto": "Factura como bomba",
       "tipo": "hyperframes",
-      "voz": "¿Cansado de ver esa factura como una bomba en tu negocio?",
-      "duracion": 3.713
+      "voz": "¿Cansado de que esa factura explote en tu negocio?",
+      "duracion": 4.008
     },
     {
       "escena": "Marquesinas gigantes con la palabra llamada desfilan en direcciones opuestas a gran velocidad ocupando todo el fondo azul con destellos blancos.",
       "texto": "Cobros por consulta",
       "tipo": "hyperframes",
-      "voz": "Cada consulta absurda destruye tu margen de ganancia mensual.",
-      "duracion": 4.031
+      "voz": "Cada consulta sin sentido destruye tu margen de ganancia.",
+      "duracion": 3.82
     },
     {
       "escena": "Tarjetas grises con bordes dorados aparecen flotando en el espacio y muestran iconos de plataformas externas que giran y se bloquean.",
       "texto": "Herramientas de terceros",
       "tipo": "hyperframes",
-      "voz": "Pagas tarifas altas por conectar herramientas que no son tuyas.",
-      "duracion": 3.399
+      "voz": "Pagas altos cargos por integrar herramientas externas.",
+      "duracion": 3.368
     },
     {
       "escena": "Una interfaz limpia de JDT Technologics aparece dibujándose con líneas blancas y bloques sólidos en color amarillo brillante.",
       "texto": "Software a medida",
       "tipo": "hyperframes",
-      "voz": "JDT Technologics crea software a medida para rescatar tu flujo.",
-      "duracion": 4.973
+      "voz": "JDT Technologics diseña software propio para optimizar tu flujo.",
+      "duracion": 3.264
     },
     {
       "escena": "Una terminal limpia muestra código en color amarillo sobre fondo oscuro con comandos corriendo a alta velocidad y cursor preciso.",
       "texto": "Sistema propio",
       "tipo": "hyperframes",
-      "voz": "Montamos un sistema propio para eliminar cobros extra.",
-      "duracion": 2.808
+      "voz": "Montamos un sistema propio que elimina cobros innecesarios.",
+      "duracion": 2.923
     },
     {
       "subtexto": "@technologicsjdt",
       "texto": "Hablemos de tu proyecto",
       "tipo": "cierre",
       "voz": "Hablemos de tu proyecto.",
-      "duracion": 4.05
+      "duracion": 3.2
     }
   ],
   "formato": "tipografia-cinetica",
   "hyperframes": "<!doctype html><html lang=\"es\"><head><meta charset=\"UTF-8\"><style>*{box-sizing:border-box;margin:0;padding:0}body{width:1080px;height:1920px;overflow:hidden;background:#0A0E27;font-family:'Segoe UI',system-ui,sans-serif;color:#fff}#root{position:relative;width:1080px;height:1920px}.escena{position:absolute;top:0;left:0;width:1080px;height:1920px;pointer-events:none}span{display:inline-block}</style></head><body><div id=\"root\" data-composition-id=\"main\"><div data-escena=\"1\" id=\"e1\" class=\"escena\"></div><div data-escena=\"2\" id=\"e2\" class=\"escena\"></div><div data-escena=\"3\" id=\"e3\" class=\"escena\"></div><div data-escena=\"4\" id=\"e4\" class=\"escena\"></div><div data-escena=\"5\" id=\"e5\" class=\"escena\"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);\n// Escena 1 – Factura como bomba\nKIT.titular(tl,1,\"*Factura* como bomba\",E[0].inicio,{top:300,tam:110});\nKIT.contador(tl,1,E[0].inicio,10000,{sufijo:\"$\"});\nKIT.transicion(tl,E[1].inicio,\"barrido\");\n// Escena 2 – Cobros por consulta\nKIT.subtitulo(tl,2,E[1].inicio,\"Cobros por *consulta*.\",{resalte:\"oro\",top:320});\nKIT.carrusel(tl,2,[[\"Llamada\",\"telefono\"],[\"Consulta\",\"datos\"],[\"Exceso\",\"alerta\"]],E[1].inicio,{paso:.45,top:750});\nKIT.transicion(tl,E[2].inicio,\"persiana\");\n// Escena 3 – Herramientas de terceros\nKIT.titular(tl,3,\"Herramientas de *terceros*\",E[2].inicio,{top:280,tam:100});\nKIT.notas(tl,3,[\"Tarifa alta\",\"Bloqueado\",\"Externo\"],E[2].inicio,E[2].duracion);\nKIT.transicion(tl,E[3].inicio,\"iris\");\n// Escena 4 – Software a medida\nKIT.titular(tl,4,\"Software a *medida*\",E[3].inicio,{top:280,tam:110});\nKIT.terminal(tl,4,\"JDT Technologics diseña software a medida\",[\"Cargando módulo\",\"Optimizando flujo\"],{pruebas:12});\nKIT.transicion(tl,E[4].inicio,\"barrido\");\n// Escena 5 – Sistema propio y cierre\nKIT.titular(tl,5,\"JDT Technologics · Sistema *propio*\",E[4].inicio,{top:280,tam:90});\nKIT.revelado(tl,5,E[4].inicio,{texto:\"JDT *TECHNOLOGICS*\",boton:\"Software a medida · JDT\"});\nwindow.__timelines[\"main\"]=tl;</script></body></html>",
   "produccion": "Fondo oscuro con tipografía cinética gigante, acentos dorados y transiciones de cámara rápidas.",
-  "salida": "videos/2026-12-21-0621-controla-costos-software.mp4",
+  "salida": "videos/2026-12-21-0639-controla-costos-software.mp4",
   "origen": "oficina de agentes",
   "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
-  "audio": "videos/2026-12-21-0621-controla-costos-software.mp3",
+  "audio": "videos/2026-12-21-0639-controla-costos-software.mp3",
   "sincronia": "exacta",
   "voz_motor": "local",
   "voz_local_motor": "chatterbox",
-  "audio_mezcla": "videos/2026-12-21-0621-controla-costos-software-mezcla.mp3"
+  "audio_mezcla": "videos/2026-12-21-0639-controla-costos-software-mezcla.mp3"
 }
