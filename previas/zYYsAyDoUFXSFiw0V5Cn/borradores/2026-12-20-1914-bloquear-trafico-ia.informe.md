@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 19.0 s, 136 palabras/min, 3 pausas (la mayor 1.28 s), tono variacion 5.51 st, mediana 132 Hz.
+- Se oye el 97% de lo que dice el guion. Transcripcion: «¿Tu web está segura? JDTecnologics bloquea bots que roban contenido privado de tu negocio. Luego filtramos accesos sospechosos para proteger tu base de datos. Finalmente, revisa reportes claros para mantener el control total. Hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro 2.4 s — Un robot metálico aparece extrayendo datos críticos en una pantalla os; 2) hyperframes/oscuro 5.03 s — Un candado digital en color dorado desciende y se cierra firmemente so; 3) hyperframes/oscuro 4.46 s — Una tarjeta flotante en color blanco muestra el tráfico bloqueado con ; 4) hyperframes/oscuro 3.91 s — Una cuadrícula gris organiza registros limpios de actividad reciente s; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.

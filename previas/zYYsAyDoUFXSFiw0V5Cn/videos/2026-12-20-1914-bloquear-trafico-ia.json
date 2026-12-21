@@ -1,0 +1,51 @@
+{
+  "concepto": "bloquear scrapers e IA",
+  "escenas": [
+    {
+      "escena": "Un robot metálico aparece extrayendo datos críticos en una pantalla oscura con trazos en gris y dorado.",
+      "texto": "*Robo de datos*",
+      "tipo": "hyperframes",
+      "voz": "¿Tu web está segura?",
+      "duracion": 2.4
+    },
+    {
+      "escena": "Un candado digital en color dorado desciende y se cierra firmemente sobre la página web mientras la sombra del robot se desvanece.",
+      "texto": "*Candado digital*",
+      "tipo": "hyperframes",
+      "voz": "JDT Technologics bloquea bots que roban contenido privado de tu negocio.",
+      "duracion": 5.032
+    },
+    {
+      "escena": "Una tarjeta flotante en color blanco muestra el tráfico bloqueado con un indicador verde y líneas estables.",
+      "texto": "*Tráfico seguro*",
+      "tipo": "hyperframes",
+      "voz": "Luego filtramos accesos sospechosos para proteger tu base de datos.",
+      "duracion": 4.463
+    },
+    {
+      "escena": "Una cuadrícula gris organiza registros limpios de actividad reciente sin alertas pendientes.",
+      "texto": "*Control total*",
+      "tipo": "hyperframes",
+      "voz": "Finalmente revisas reportes claros para mantener el control total.",
+      "duracion": 3.909
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "paso a paso operativo",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box;margin:0;padding:0;}body{width:1080px;height:1920px;background:#0A0E27;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#FFFFFF;overflow:hidden;position:relative;}#root{width:100%;height:100%;position:relative;}</style></head><body><div id=\"root\" data-composition-id=\"main\"><div data-escena=\"1\" id=\"e1\"></div><div data-escena=\"2\" id=\"e2\"></div><div data-escena=\"3\" id=\"e3\"></div><div data-escena=\"4\" id=\"e4\"></div></div><script>const tl = gsap.timeline({paused:true});const E = JDT.escenas;KIT.fondo(tl);KIT.titular(tl, 1, \"*Robo de datos*\", E[0].inicio, {top:180, tam:100});KIT.terminal(tl, 1, \"Analizando accesos\", [\"Scraper detectado\", \"Bloqueando IP\"], {pruebas:12});tl.set(\"#e1\", {y: 200});KIT.transicion(tl, E[1].inicio, \"persiana\");KIT.titular(tl, 2, \"*Candado digital*\", E[1].inicio, {top:180, tam:100});KIT.anillo(tl, 2, E[1].inicio + 0.3, {lleno:2.4, etiqueta: \"Blindaje activo\"});tl.set(\"#e2\", {y: 200});KIT.transicion(tl, E[2].inicio, \"barrido\");KIT.claro(tl, 3, E[2].inicio);KIT.subtitulo(tl, 3, E[2].inicio + 0.2, \"*Tráfico seguro*\", {resalte: \"oro\"});KIT.segmentos(tl, 3, E[2].inicio + 0.4, [\"Escaneo\", \"Filtro\", \"Protegido\"], {dur: E[2].duracion - 0.8});tl.set(\"#e3\", {y: 250});KIT.transicion(tl, E[3].inicio, \"iris\");KIT.titular(tl, 4, \"*Control total*\", E[3].inicio, {top:180, tam:100});KIT.buscador(tl, 4, E[3].inicio + 0.3, \"¿Registros limpios?\", {resultado: \"0 alertas\"});tl.set(\"#e4\", {y: 200});window.__timelines[\"main\"] = tl;</script></body></html>",
+  "produccion": "Fondo azul oscuro con tarjetas en gris corporativo y detalles en dorado y blanco, sin brillos excesivos.",
+  "salida": "videos/2026-12-20-1914-bloquear-trafico-ia.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-20-1914-bloquear-trafico-ia.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-20-1914-bloquear-trafico-ia-mezcla.mp3"
+}
