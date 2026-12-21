@@ -1,0 +1,21 @@
+<!doctype html><html lang="es"><head><meta charset="UTF-8"><style>*{box-sizing:border-box;margin:0;padding:0}body{width:1080px;height:1920px;overflow:hidden;background:#0A0E27;font-family:'Segoe UI',system-ui,sans-serif;color:#fff}#root{position:relative;width:1080px;height:1920px}.escena{position:absolute;top:0;left:0;width:1080px;height:1920px;pointer-events:none}span{display:inline-block}</style></head><body><div id="root" data-composition-id="main"><div data-escena="1" id="e1" class="escena"></div><div data-escena="2" id="e2" class="escena"></div><div data-escena="3" id="e3" class="escena"></div><div data-escena="4" id="e4" class="escena"></div><div data-escena="5" id="e5" class="escena"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);
+// Escena 1 – Factura como bomba
+KIT.titular(tl,1,"*Factura* como bomba",E[0].inicio,{top:300,tam:110});
+KIT.contador(tl,1,E[0].inicio,10000,{sufijo:"$"});
+KIT.transicion(tl,E[1].inicio,"barrido");
+// Escena 2 – Cobros por consulta
+KIT.subtitulo(tl,2,E[1].inicio,"Cobros por *consulta*.",{resalte:"oro",top:320});
+KIT.carrusel(tl,2,[["Llamada","telefono"],["Consulta","datos"],["Exceso","alerta"]],E[1].inicio,{paso:.45,top:750});
+KIT.transicion(tl,E[2].inicio,"persiana");
+// Escena 3 – Herramientas de terceros
+KIT.titular(tl,3,"Herramientas de *terceros*",E[2].inicio,{top:280,tam:100});
+KIT.notas(tl,3,["Tarifa alta","Bloqueado","Externo"],E[2].inicio,E[2].duracion);
+KIT.transicion(tl,E[3].inicio,"iris");
+// Escena 4 – Software a medida
+KIT.titular(tl,4,"Software a *medida*",E[3].inicio,{top:280,tam:110});
+KIT.terminal(tl,4,"JDT Technologics diseña software a medida",["Cargando módulo","Optimizando flujo"],{pruebas:12});
+KIT.transicion(tl,E[4].inicio,"barrido");
+// Escena 5 – Sistema propio y cierre
+KIT.titular(tl,5,"JDT Technologics · Sistema *propio*",E[4].inicio,{top:280,tam:90});
+KIT.revelado(tl,5,E[4].inicio,{texto:"JDT *TECHNOLOGICS*",boton:"Software a medida · JDT"});
+window.__timelines["main"]=tl;</script></body></html>
