@@ -10,7 +10,8 @@
     [e, ...e.querySelectorAll("*")].forEach(x => { if ([...x.childNodes].some(n => n.nodeType === 3 && n.textContent.trim())) x.setAttribute("data-layout-allow-occlusion", ""); });
   };
   const nuevo = (p, h, c) => { const e = K.nuevo(p, h, c); if (e.style) e.style.boxSizing = "border-box"; marcarPlano(e); return e; };
-  const esc = s => String(s).replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+  const aTexto = s => s == null ? "" : typeof s === "object" ? String(s.texto ?? s.text ?? s.titulo ?? s.label ?? s.nombre ?? Object.values(s).find(v => typeof v === "string") ?? "") : String(s);   // un objeto ya no sale como «[object Object]»
+  const esc = s => aTexto(s).replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
   let n = 0; const uid = p => p + "-k5-" + (++n);
   const durEsc = (donde, def) => { const i = Number(donde) - 1; return (window.JDT && JDT.escenas && JDT.escenas[i]) ? JDT.escenas[i].duracion : def; };
   const iniEsc = (donde, def) => { const i = Number(donde) - 1; return (window.JDT && JDT.escenas && JDT.escenas[i]) ? JDT.escenas[i].inicio : def; };
