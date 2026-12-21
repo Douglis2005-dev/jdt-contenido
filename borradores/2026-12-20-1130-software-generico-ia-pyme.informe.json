@@ -1,0 +1,128 @@
+{
+  "base": "2026-12-20-1130-software-generico-ia-pyme",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Pierdes dinero cada vez que el sistema se congela?",
+      "palabras": 9,
+      "textos": [
+        "Fondo azul oscuro con cámara cenital que desciende lentamente; una tarjeta central gris con borde dorado muestra un sistema lento.",
+        "Sistemas lentos y poco eficientes."
+      ],
+      "dur_s": 3.42,
+      "oido": "pierdes dinero cada vez que el sistema se congela."
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Paso uno. Programas que fallan.",
+      "palabras": 5,
+      "textos": [
+        "Fondo gris neutro con paneo lateral rápido; aparecen dos aplicaciones que no se comunican entre sí.",
+        "Paso uno: programas que fallan."
+      ],
+      "dur_s": 2.51,
+      "oido": "Paso 1. Programas que fallan."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Paso dos. Integración por API.",
+      "palabras": 5,
+      "textos": [
+        "Fondo azul marino con líneas fluidas que conectan nodos y eliminan errores operativos.",
+        "Paso dos: integración por API."
+      ],
+      "dur_s": 2.58,
+      "oido": "Paso 2. Integración por API."
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Paso tres. Procesos sin demoras.",
+      "palabras": 5,
+      "textos": [
+        "Fondo gris con tarjetas flotantes que organizan datos en tiempo real.",
+        "Paso tres: procesos sin demoras."
+      ],
+      "dur_s": 2.41,
+      "oido": "Paso 3. Procesos sin demoras."
+    },
+    {
+      "n": 5,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Paso cuatro. JDT Technologics crea tu sistema.",
+      "palabras": 7,
+      "textos": [
+        "Fondo azul marino con una pantalla central que despliega la interfaz corporativa de JDT Technologics.",
+        "Paso cuatro: desarrollo a medida."
+      ],
+      "dur_s": 3.29,
+      "oido": "Paso 4. JotateTeTechnologics. Crea tu sistema.",
+      "fallo_voz": "solo se oye el 71% del texto"
+    },
+    {
+      "n": 6,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "palabras": 6,
+      "textos": [
+        "Fondo amarillo brillante con tipografía blanca y limpia que muestra el botón de contacto.",
+        "@technologicsjdt",
+        "Paso cinco: *habla* con nosotros."
+      ],
+      "dur_s": 3.2,
+      "oido": "Hablemos de tu proyecto hoy mismo."
+    }
+  ],
+  "avisos_del_informe": [
+    "No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
+  ],
+  "audio_medido": "voz sola",
+  "transcripcion": "pierdes dinero cada vez que el sistema se congela. Paso 1. Programas que fallan. Paso 2. Integración por API. Paso 3. Procesos sin demoras. Paso 4. JotateTeTechnologics. Crea tu sistema. Hablemos de tu proyecto hoy mismo.",
+  "coincide_con_guion": 0.86,
+  "sobra_en_la_voz": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "audio": {
+    "duracion_s": 17.41,
+    "habla_s": 16.16,
+    "inicio_habla_s": 0.14,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "respiros": 6,
+    "tono": {
+      "mediana_hz": 198,
+      "variacion_st": 3.17,
+      "rango_st": 7.71
+    },
+    "silencio_total": false,
+    "palabras_por_min": 137
+  },
+  "graves": [
+    "Escena 5 (hyperframes): la voz solo se oye el 71% del texto. Hay que regenerar esa voz."
+  ],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-20-1130-software-generico-ia-pyme.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 17.41 s, 137 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 3.17 st, mediana 198 Hz.\n- Lo que se oye coincide 86% con el guion; sobran 4 palabras que no estan en el guion. Transcripcion: «pierdes dinero cada vez que el sistema se congela. Paso 1. Programas que fallan. Paso 2. Integración por API. Paso 3. Procesos sin demoras. Paso 4. JotateTeTechnologics. Crea tu sistema. Hablemos de tu proyecto hoy mismo.»\n- Escenas: 1) hyperframes/oscuro 3.42 s — Fondo azul oscuro con cámara cenital que desciende lentamente; una tar; 2) hyperframes/oscuro 2.51 s — Fondo gris neutro con paneo lateral rápido; aparecen dos aplicaciones ; 3) hyperframes/oscuro 2.58 s — Fondo azul marino con líneas fluidas que conectan nodos y eliminan err; 4) hyperframes/oscuro 2.41 s — Fondo gris con tarjetas flotantes que organizan datos en tiempo real.,; 5) hyperframes/oscuro 3.29 s — Fondo azul marino con una pantalla central que despliega la interfaz c; 6) cierre/oscuro 3.2 s — Fondo amarillo brillante con tipografía blanca y limpia que muestra el\n- GRAVE: Escena 5 (hyperframes): la voz solo se oye el 71% del texto. Hay que regenerar esa voz.\n- Ojo, el informe esta incompleto: No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
+}

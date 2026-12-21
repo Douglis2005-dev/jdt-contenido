@@ -1,0 +1,59 @@
+{
+  "concepto": "Contraste de software genérico frente al desarrollo a medida en cinco pasos clave",
+  "escenas": [
+    {
+      "escena": "Fondo azul oscuro con cámara cenital que desciende lentamente; una tarjeta central gris con borde dorado muestra un sistema lento.",
+      "texto": "Sistemas lentos y poco eficientes.",
+      "tipo": "hyperframes",
+      "voz": "¿Pierdes dinero cada vez que el sistema se congela?",
+      "duracion": 3.42
+    },
+    {
+      "escena": "Fondo gris neutro con paneo lateral rápido; aparecen dos aplicaciones que no se comunican entre sí.",
+      "texto": "Paso uno: programas que fallan.",
+      "tipo": "hyperframes",
+      "voz": "Paso uno. Programas que fallan.",
+      "duracion": 2.508
+    },
+    {
+      "escena": "Fondo azul marino con líneas fluidas que conectan nodos y eliminan errores operativos.",
+      "texto": "Paso dos: integración por API.",
+      "tipo": "hyperframes",
+      "voz": "Paso dos. Integración por API.",
+      "duracion": 2.576
+    },
+    {
+      "escena": "Fondo gris con tarjetas flotantes que organizan datos en tiempo real.",
+      "texto": "Paso tres: procesos sin demoras.",
+      "tipo": "hyperframes",
+      "voz": "Paso tres. Procesos sin demoras.",
+      "duracion": 2.408
+    },
+    {
+      "escena": "Fondo azul marino con una pantalla central que despliega la interfaz corporativa de JDT Technologics.",
+      "texto": "Paso cuatro: desarrollo a medida.",
+      "tipo": "hyperframes",
+      "voz": "Paso cuatro. JDT Technologics crea tu sistema.",
+      "duracion": 3.295
+    },
+    {
+      "escena": "Fondo amarillo brillante con tipografía blanca y limpia que muestra el botón de contacto.",
+      "subtexto": "@technologicsjdt",
+      "texto": "Paso cinco: *habla* con nosotros.",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "lista numerada de cinco pasos",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box;margin:0;padding:0;}body{background:#0A0E27;font-family:'Segoe UI',system-ui,sans-serif;color:#ffffff;overflow:hidden;width:1080px;height:1920px;position:relative;}#root{width:1080px;height:1920px;position:relative;}[data-escena]{position:absolute;inset:0;pointer-events:none;}.custom-bg-glow{position:absolute;width:100%;height:100%;top:0;left:0;background:radial-gradient(circle at 50% 30%, rgba(26,38,80,0.8) 0%, rgba(10,14,39,1) 70%);z-index:-1;pointer-events:none;}</style></head><body><div class=\"custom-bg-glow\"></div><div id=\"root\" data-composition-id=\"main\"><div data-escena=\"1\" id=\"e1\"></div><div data-escena=\"2\" id=\"e2\"></div><div data-escena=\"3\" id=\"e3\"></div><div data-escena=\"4\" id=\"e4\"></div><div data-escena=\"5\" id=\"e5\"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);KIT.titular(tl,1,\"Sistemas *lentos* y poco eficientes.\",E[0].inicio,{top:280,tam:95});KIT.rayos(tl,1,E[0].inicio,{tono:\"oro\"});KIT.transicion(tl,E[1].inicio,\"barrido\");KIT.claro(tl,2,E[1].inicio);KIT.subtitulo(tl,2,E[1].inicio+.1,\"Paso uno: programas que *fallan*.\",{resalte:\"seleccion\"});KIT.confirmado(tl,2,E[1].inicio+.3,{nombre:\"App v1\",texto:\"Error de conexión\"});KIT.transicion(tl,E[2].inicio,\"boton\");KIT.titular(tl,3,\"Paso dos: *integración* por API.\",E[2].inicio,{top:280,tam:95});KIT.galaxia(tl,3,E[2].inicio);KIT.transicion(tl,E[3].inicio,\"persiana\");KIT.titular(tl,4,\"Paso tres: procesos sin *demoras*.\",E[3].inicio,{top:280,tam:95});KIT.edificios(tl,4,E[3].inicio,[15,35,60,90],{etiquetas:[\"Fase 1\",\"Fase 2\",\"Fase 3\",\"Listo\"],sufijo:\"%\"});KIT.transicion(tl,E[4].inicio,\"iris\");KIT.claro(tl,5,E[4].inicio);KIT.subtitulo(tl,5,E[4].inicio+.1,\"JDT TECHNOLOGICS · *Software a medida*.\",{resalte:\"oro\"});KIT.revelado(tl,5,E[4].inicio+.4,{texto:\"JDT *TECHNOLOGICS*\",boton:\"Desarrollo a medida\"});window.__timelines[\"main\"]=tl;</script></body></html>",
+  "produccion": "Fondo azul marino #0A0E27 con tarjetas en superficie gris y acentos en amarillo para garantizar alto contraste.",
+  "salida": "videos/2026-12-20-1130-software-generico-ia-pyme.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-20-1130-software-generico-ia-pyme.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "piper",
+  "audio_mezcla": "videos/2026-12-20-1130-software-generico-ia-pyme-mezcla.mp3"
+}
