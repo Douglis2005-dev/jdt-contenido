@@ -1148,5 +1148,35 @@
     "url": "jdt:inventario-en-una-libreta",
     "titulo": "El inventario vive en una libreta o en la cabeza de una persona",
     "fecha": "2026-12-21T11:14:21.520936+00:00"
+  },
+  {
+    "url": "jdt:software-generico-se-queda-corto",
+    "titulo": "Software genérico vs IA: ¿por qué tu pyme pierde agilidad cuando el código no se adapta a ti?",
+    "fecha": "2026-12-21T11:18:10.032547+00:00"
+  },
+  {
+    "url": "jdt:sistemas-que-no-se-hablan",
+    "titulo": "Contabilidad, ERP y CRM que no se hablan: copiar y pegar todo el día",
+    "fecha": "2026-12-21T11:18:10.081542+00:00"
+  },
+  {
+    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "titulo": "New versions of CockroachDB are going to be closed source",
+    "fecha": "2026-12-21T11:19:56.658374+00:00"
+  },
+  {
+    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "titulo": "Cuando el software genérico te obliga a cambiar tu proceso",
+    "fecha": "2026-12-21T11:19:56.729916+00:00"
+  },
+  {
+    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "titulo": "Software a medida («se adapta a tu proceso, no al revés»)",
+    "fecha": "2026-12-21T11:22:38.934652+00:00"
+  },
+  {
+    "url": "jdt:web-que-no-aparece",
+    "titulo": "Tu página web existe, pero nadie la encuentra en Google",
+    "fecha": "2026-12-21T11:22:39.005239+00:00"
   }
 ]

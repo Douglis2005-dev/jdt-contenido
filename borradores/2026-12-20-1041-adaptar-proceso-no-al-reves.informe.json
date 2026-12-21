@@ -1,0 +1,108 @@
+{
+  "base": "2026-12-20-1041-adaptar-proceso-no-al-reves",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Cansado de perder dinero con un sistema lento.",
+      "palabras": 8,
+      "textos": [
+        "Un teléfono flotante muestra una interfaz gris con datos que se atascan al intentar cambiar de pantalla.",
+        "¿Tu sistema actual te hace perder dinero?"
+      ],
+      "dur_s": 3.99,
+      "oido": "cansado de perder dinero con un sistema lento."
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Analizamos tu empresa para crear tu plataforma.",
+      "palabras": 7,
+      "textos": [
+        "Una cámara 3D gira hacia un panel web donde una lupa de luz dorada resalta y ajusta los campos según el flujo.",
+        "Analizamos tu empresa a fondo"
+      ],
+      "dur_s": 3.57,
+      "oido": "Analizamos tu empresa para crear tu plataforma."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Desarrollamos el programa exacto para tu negocio.",
+      "palabras": 7,
+      "textos": [
+        "Se despliegan engranajes dorados conectando bases de datos y módulos que automatizan tareas sin alterar tu rutina.",
+        "Creamos tu plataforma a medida"
+      ],
+      "dur_s": 4.22,
+      "oido": "Desarrollamos el programa exacto para tu negocio. Tu negocio entregamos"
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Entregamos la solución lista para operar sin errores.",
+      "palabras": 8,
+      "textos": [
+        "Un check verde ilumina la pantalla final mostrando la aplicación lista y funcionando con cero errores.",
+        "Operación sin errores desde el primer día"
+      ],
+      "dur_s": 4.54,
+      "oido": "la solución lista para operar sin errores. Sin, hay es,"
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto hoy mismo.",
+      "palabras": 6,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 4.25,
+      "oido": "hablemos de tu proyecto hoy mismo."
+    }
+  ],
+  "avisos_del_informe": [
+    "No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
+  ],
+  "audio_medido": "voz sola",
+  "transcripcion": "cansado de perder dinero con un sistema lento. Analizamos tu empresa para crear tu plataforma. Desarrollamos el programa exacto para tu negocio. Tu negocio entregamos la solución lista para operar sin errores. Sin, hay es, hablemos de tu proyecto hoy mismo.",
+  "coincide_con_guion": 1.0,
+  "sobra_en_la_voz": [
+    "hay",
+    "es"
+  ],
+  "audio": {
+    "duracion_s": 20.57,
+    "habla_s": 19.96,
+    "inicio_habla_s": 0.16,
+    "pausas": 5,
+    "pausa_mas_larga_s": 1.08,
+    "respiros": 12,
+    "tono": {
+      "mediana_hz": 140,
+      "variacion_st": 5.44,
+      "rango_st": 13.9
+    },
+    "silencio_total": false,
+    "palabras_por_min": 108
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-20-1041-adaptar-proceso-no-al-reves.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 20.57 s, 108 palabras/min, 5 pausas (la mayor 1.08 s), tono variacion 5.44 st, mediana 140 Hz.\n- Lo que se oye coincide 100% con el guion; sobran 2 palabras que no estan en el guion. Transcripcion: «cansado de perder dinero con un sistema lento. Analizamos tu empresa para crear tu plataforma. Desarrollamos el programa exacto para tu negocio. Tu negocio entregamos la solución lista para operar sin errores. Sin, hay es, hablemos de tu proyecto hoy mismo.»\n- Escenas: 1) hyperframes/oscuro 3.99 s — Un teléfono flotante muestra una interfaz gris con datos que se atasca; 2) hyperframes/oscuro 3.57 s — Una cámara 3D gira hacia un panel web donde una lupa de luz dorada res; 3) hyperframes/oscuro 4.22 s — Se despliegan engranajes dorados conectando bases de datos y módulos q; 4) hyperframes/oscuro 4.54 s — Un check verde ilumina la pantalla final mostrando la aplicación lista; 5) cierre/oscuro 4.25 s — @technologicsjdt, Hablemos de tu proyecto\n- Ojo, el informe esta incompleto: No se pudo sacar la hoja de contacto: chat_caotico', 'cierre', 'cierre_proyecto', 'comparar', 'conexion', 'contador', 'contador_alertas', 'dividida', 'documento', 'flujo', 'libre', 'lista', 'marques"
+}
