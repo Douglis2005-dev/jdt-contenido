@@ -1,0 +1,104 @@
+{
+  "base": "2026-12-20-1914-bloquear-trafico-ia",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Tu web está segura?",
+      "palabras": 4,
+      "textos": [
+        "Un robot metálico aparece extrayendo datos críticos en una pantalla oscura con trazos en gris y dorado.",
+        "*Robo de datos*"
+      ],
+      "dur_s": 2.4,
+      "oido": "¿Tu web está segura?"
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "JDT Technologics bloquea bots que roban contenido privado de tu negocio.",
+      "palabras": 11,
+      "textos": [
+        "Un candado digital en color dorado desciende y se cierra firmemente sobre la página web mientras la sombra del robot se desvanece.",
+        "*Candado digital*"
+      ],
+      "dur_s": 5.03,
+      "oido": "JDTecnologics bloquea bots que roban contenido privado de tu negocio. Luego"
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Luego filtramos accesos sospechosos para proteger tu base de datos.",
+      "palabras": 10,
+      "textos": [
+        "Una tarjeta flotante en color blanco muestra el tráfico bloqueado con un indicador verde y líneas estables.",
+        "*Tráfico seguro*"
+      ],
+      "dur_s": 4.46,
+      "oido": "filtramos accesos sospechosos para proteger tu base de datos."
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Finalmente revisas reportes claros para mantener el control total.",
+      "palabras": 9,
+      "textos": [
+        "Una cuadrícula gris organiza registros limpios de actividad reciente sin alertas pendientes.",
+        "*Control total*"
+      ],
+      "dur_s": 3.91,
+      "oido": "Finalmente, revisa reportes claros para mantener el control total. Hablemos"
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.2,
+      "oido": "de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-20-1914-bloquear-trafico-ia.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "¿Tu web está segura? JDTecnologics bloquea bots que roban contenido privado de tu negocio. Luego filtramos accesos sospechosos para proteger tu base de datos. Finalmente, revisa reportes claros para mantener el control total. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.97,
+  "sobra_en_la_voz": [],
+  "audio": {
+    "duracion_s": 19.0,
+    "habla_s": 16.78,
+    "inicio_habla_s": 0.14,
+    "pausas": 3,
+    "pausa_mas_larga_s": 1.28,
+    "respiros": 7,
+    "tono": {
+      "mediana_hz": 132,
+      "variacion_st": 5.51,
+      "rango_st": 14.36
+    },
+    "silencio_total": false,
+    "palabras_por_min": 136
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-20-1914-bloquear-trafico-ia.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 19.0 s, 136 palabras/min, 3 pausas (la mayor 1.28 s), tono variacion 5.51 st, mediana 132 Hz.\n- Se oye el 97% de lo que dice el guion. Transcripcion: «¿Tu web está segura? JDTecnologics bloquea bots que roban contenido privado de tu negocio. Luego filtramos accesos sospechosos para proteger tu base de datos. Finalmente, revisa reportes claros para mantener el control total. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 2.4 s — Un robot metálico aparece extrayendo datos críticos en una pantalla os; 2) hyperframes/oscuro 5.03 s — Un candado digital en color dorado desciende y se cierra firmemente so; 3) hyperframes/oscuro 4.46 s — Una tarjeta flotante en color blanco muestra el tráfico bloqueado con ; 4) hyperframes/oscuro 3.91 s — Una cuadrícula gris organiza registros limpios de actividad reciente s; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
