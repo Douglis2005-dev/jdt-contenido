@@ -5,54 +5,54 @@
       "escena": "Cuadro inicial muestra una libreta abierta con anotaciones caóticas, reloj marcando minutos perdidos, zoom rápido al texto rojo en la esquina",
       "texto": "*Inventario* en libreta",
       "tipo": "hyperframes",
-      "voz": "¿Pierdes tiempo anotando inventario en una libreta?",
-      "duracion": 3.915
+      "voz": "Pierdes tiempo anotando inventario en papel.",
+      "duracion": 2.733
     },
     {
       "escena": "Pantalla se divide para mostrar un flujo de datos desordenado con alertas rojas parpadeando de forma constante",
       "texto": "*Errores* y retrasos",
       "tipo": "hyperframes",
       "voz": "Cada registro manual duplica errores y retrasa tu negocio.",
-      "duracion": 3.829
+      "duracion": 4.873
     },
     {
       "escena": "Transición a una nube brillante donde los íconos de productos flotan y se conectan con líneas verdes en perspectiva tridimensional",
       "texto": "*Datos* en nube",
       "tipo": "hyperframes",
       "voz": "Nuestro sistema captura cada artículo y lo sincroniza en la nube.",
-      "duracion": 3.637
+      "duracion": 4.355
     },
     {
       "escena": "Línea de flujo conecta la nube con una tablet que muestra el stock en tiempo real mientras la cámara sigue el movimiento",
       "texto": "*Stock* real",
       "tipo": "hyperframes",
-      "voz": "Así visualizas stock en tiempo real y evitas faltantes costosos.",
-      "duracion": 4.563
+      "voz": "Visualizas stock en tiempo real y evitas faltantes costosos.",
+      "duracion": 3.812
     },
     {
       "escena": "Vista de terminal numérica procesando transacciones con una barra de progreso que llega al cien por ciento con luz dorada",
       "texto": "*Automatización* completa",
       "tipo": "hyperframes",
-      "voz": "Integramos API y generamos reportes automáticos para tu gestión.",
-      "duracion": 4.447
+      "voz": "Creamos conexiones para generar reportes automáticos en la plataforma.",
+      "duracion": 3.544
     },
     {
       "subtexto": "@technologicsjdt",
       "texto": "Hablemos de tu proyecto",
       "tipo": "cierre",
       "voz": "Hablemos de tu proyecto.",
-      "duracion": 3.401
+      "duracion": 3.2
     }
   ],
   "formato": "paso a paso",
   "hyperframes": "<!doctype html><html lang=\"es\"><head><meta charset=\"UTF-8\"><style>body,html{margin:0;padding:0;overflow:hidden;background:#0A0E27;height:100%;width:100%;}#root{position:relative;width:100%;height:100%;font-family:sans-serif;}</style></head><body><div id=\"root\" data-composition-id=\"main\"><div data-escena=\"1\" id=\"e1\"></div><div data-escena=\"2\" id=\"e2\"></div><div data-escena=\"3\" id=\"e3\"></div><div data-escena=\"4\" id=\"e4\"></div><div data-escena=\"5\" id=\"e5\"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;/* fondo global */KIT.fondo(tl);\n/* Escena 1 – Libreta caótica */KIT.titular(tl,1,\"¿Pierdes tiempo anotando *Inventario*?\",E[0].inicio,{top:200,tam:120});\nKIT.telefono(tl,1,E[0].inicio+0.2,{app:\"Inventario\",filas:[[\"Item A\",\"?\"],[\"Item B\",\"?\"],[\"Item C\",\"?\"]],top:560});\nKIT.toca(tl,document.querySelector('#e1'),E[0].inicio+0.5,{llegada:0.8});\nKIT.exito(tl,document.querySelector('#e1'),E[0].inicio+E[0].duracion-0.3,\"¡Datos capturados!\");\nKIT.transicion(tl,E[1].inicio,\"persiana\");\n/* Escena 2 – Errores y retrasos */KIT.titular(tl,2,\"*Errores* y retrasos\",E[1].inicio,{top:200,tam:115});\nKIT.telefono(tl,2,E[1].inicio+0.2,{app:\"Errores\",filas:[[\"Registro 1\",\"❌\"],[\"Registro 2\",\"❌\"]],top:560});\nKIT.toca(tl,document.querySelector('#e2'),E[1].inicio+0.6,{llegada:0.7});\nKIT.exito(tl,document.querySelector('#e2'),E[1].inicio+E[1].duracion-0.3,\"¡Sin errores!\");\nKIT.transicion(tl,E[2].inicio,\"barrido\");\n/* Escena 3 – Nube de datos */KIT.titular(tl,3,\"*Datos* en nube\",E[2].inicio,{top:200,tam:118});\nKIT.telefono(tl,3,E[2].inicio+0.2,{app:\"Nube\",filas:[[\"Producto X\",\"✔\"],[\"Producto Y\",\"✔\"]],top:560});\nKIT.toca(tl,document.querySelector('#e3'),E[2].inicio+0.5,{llegada:0.8});\nKIT.exito(tl,document.querySelector('#e3'),E[2].inicio+E[2].duracion-0.3,\"¡Sincronizado!\");\nKIT.transicion(tl,E[3].inicio,\"persiana\");\n/* Escena 4 – Stock en tiempo real */KIT.titular(tl,4,\"*Stock* real\",E[3].inicio,{top:200,tam:120});\nKIT.telefono(tl,4,E[3].inicio+0.2,{app:\"Stock\",filas:[[\"Item A\",\"120\"],[\"Item B\",\"85\"]],top:560});\nKIT.toca(tl,document.querySelector('#e4'),E[3].inicio+0.6,{llegada:0.7});\nKIT.exito(tl,document.querySelector('#e4'),E[3].inicio+E[3].duracion-0.3,\"¡Actualizado!\");\nKIT.transicion(tl,E[4].inicio,\"barrido\");\n/* Escena 5 – Automatización */KIT.titular(tl,5,\"*Automatización* completa\",E[4].inicio,{top:200,tam:122});\nKIT.telefono(tl,5,E[4].inicio+0.2,{app:\"Auto\",filas:[[\"API\",\"OK\"],[\"Reporte\",\"Listo\"]],top:560});\nKIT.toca(tl,document.querySelector('#e5'),E[4].inicio+0.5,{llegada:0.8});\nKIT.exito(tl,document.querySelector('#e5'),E[4].inicio+E[4].duracion-0.3,\"¡Todo listo!\");\nwindow.__timelines[\"main\"]=tl;</script></body></html>",
   "produccion": "Fondo azul marino con elementos blancos y dorados, cámara rápida en pasos y lenta en flujo",
-  "salida": "videos/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop.mp4",
+  "salida": "videos/2026-12-21-0339-cuando-los-sistemas-autonomos-persiguen-sus-prop.mp4",
   "origen": "oficina de agentes",
   "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
-  "audio": "videos/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop.mp3",
+  "audio": "videos/2026-12-21-0339-cuando-los-sistemas-autonomos-persiguen-sus-prop.mp3",
   "sincronia": "exacta",
   "voz_motor": "local",
   "voz_local_motor": "chatterbox",
-  "audio_mezcla": "videos/2026-12-21-0327-cuando-los-sistemas-autonomos-persiguen-sus-prop-mezcla.mp3"
+  "audio_mezcla": "videos/2026-12-21-0339-cuando-los-sistemas-autonomos-persiguen-sus-prop-mezcla.mp3"
 }
