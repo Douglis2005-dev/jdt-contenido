@@ -1,0 +1,58 @@
+{
+  "concepto": "IA de Opus elimina errores de facturación manual en pymes colombianas",
+  "escenas": [
+    {
+      "escena": "Fondo azul marino. Texto blanco aparece desde el centro mientras una línea dorada dibuja la interfaz.",
+      "texto": "*errores* de facturación",
+      "tipo": "hyperframes",
+      "voz": "Cansado de errores manuales en la facturación del negocio.",
+      "duracion": 3.153
+    },
+    {
+      "escena": "Fondo azul marino. Iconos de documentos caen y se ordenan en una lista limpia mediante animación 3D.",
+      "texto": "captura *manual*",
+      "tipo": "hyperframes",
+      "voz": "Registras los cobros en papel y pierdes tiempo valioso.",
+      "duracion": 2.84
+    },
+    {
+      "escena": "Fondo azul marino. Gráficas rojas se transforman en barras verdes estables con un destello brillante.",
+      "texto": "*fallos* comunes",
+      "tipo": "hyperframes",
+      "voz": "Surgen duplicados y cuentas erróneas que dañan tu empresa.",
+      "duracion": 4.088
+    },
+    {
+      "escena": "Fondo azul marino. Un núcleo central emite pulsos dorados que escanean y conectan todos los registros.",
+      "texto": "escaneo *digital*",
+      "tipo": "hyperframes",
+      "voz": "Nuestra plataforma analiza documentos y corrige cada discrepancia.",
+      "duracion": 3.835
+    },
+    {
+      "escena": "Fondo azul marino. Datos fluyen con rapidez hacia un balance final que muestra el total ahorrado.",
+      "texto": "conciliación *total*",
+      "tipo": "hyperframes",
+      "voz": "Obtienes conciliación automática y ahorras horas de trabajo.",
+      "duracion": 4.156
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 4.107
+    }
+  ],
+  "formato": "lista de pasos",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><meta charset=\"utf-8\"><style>body{margin:0;background:#0A0E27;color:#FFFFFF;font-family:system-ui,-apple-system,sans-serif;overflow:hidden;width:1080px;height:1920px;position:relative;}div[data-escena]{position:absolute;top:0;left:0;width:1080px;height:1920px;box-sizing:border-box;}</style></head><body><div id=\"root\" data-composition-id=\"main\"><div data-escena=\"1\" id=\"e1\"></div><div data-escena=\"2\" id=\"e2\"></div><div data-escena=\"3\" id=\"e3\"></div><div data-escena=\"4\" id=\"e4\"></div><div data-escena=\"5\" id=\"e5\"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);KIT.titular(tl,1,\"*errores* de facturación\",E[0].inicio,{top:200,tam:110});KIT.frase(tl,1,E[0].inicio);KIT.transicion(tl,E[1].inicio,\"barrido\");KIT.titular(tl,2,\"captura *manual*\",E[1].inicio,{top:200,tam:110});KIT.caen(tl,2,E[1].inicio,[\"documento\",\"moneda\"],{etiqueta:\"Cobros\"});KIT.transicion(tl,E[2].inicio,\"persiana\");KIT.titular(tl,3,\"*fallos* comunes\",E[2].inicio,{top:200,tam:110});KIT.gigante(tl,3,E[2].inicio,\"fallos comunes\");KIT.transicion(tl,E[3].inicio,\"iris\");KIT.titular(tl,4,\"escaneo *digital*\",E[3].inicio,{top:200,tam:110});KIT.radial(tl,4,E[3].inicio,[\"escanear\",\"analizar\",\"corregir\"]);KIT.transicion(tl,E[4].inicio,\"boton\");KIT.titular(tl,5,\"conciliación *total*\",E[4].inicio,{top:200,tam:110});KIT.globo(tl,5,E[4].inicio,{pines:4,dur:E[4].duracion,texto:\"Conciliación\"});window.__timelines[\"main\"]=tl;</script></body></html>",
+  "produccion": "Escenas con fondo azul marino y texto en blanco; transiciones fluidas con cámara dinámica",
+  "salida": "videos/2026-12-21-1821-ia-facturacion-manual.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-21-1821-ia-facturacion-manual.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-21-1821-ia-facturacion-manual-mezcla.mp3"
+}
