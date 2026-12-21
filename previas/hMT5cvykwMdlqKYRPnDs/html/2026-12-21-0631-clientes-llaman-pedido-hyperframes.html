@@ -1,0 +1,27 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>*{box-sizing:border-box;margin:0;padding:0}body{width:1080px;height:1920px;background:#0A0E27;font-family:system-ui,-apple-system,sans-serif;color:#FFFFFF;overflow:hidden;position:relative}#root{width:100%;height:100%;position:relative}</style></head><body><div id="root" data-composition-id="main"><div data-escena="1" id="e1"></div><div data-escena="2" id="e2"></div><div data-escena="3" id="e3"></div><div data-escena="4" id="e4"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);
+// Escena 1 – Llamadas sin respuesta
+KIT.titular(tl,1,"Llamadas sin *respuesta*",E[0].inicio,{top:180,tam:110});
+KIT.telefono(tl,1,E[0].inicio+0.3,{app:"Llamadas",filas:[["Cliente 01","Perdida"],["Cliente 02","Perdida"],["Cliente 03","Perdida"]],top:540});
+KIT.notas(tl,1,["Nota 1","Nota 2","Nota 3"],E[0].inicio+0.7,1.2);
+// Transición 1 → 2
+KIT.transicion(tl,E[1].inicio,"barrido");
+// Escena 2 – Portal web propio
+KIT.titular(tl,2,"Portal *web* propio",E[1].inicio,{top:170,tam:105});
+KIT.anillo(tl,2,E[1].inicio+0.2,{lleno:1.9,etiqueta:"Saldos en vivo"});
+KIT.telefono(tl,2,E[1].inicio+0.4,{app:"Portal",filas:[["Cliente 01","Activo"],["Cliente 02","Activo"]],top:660});
+// Transición 2 → 3
+KIT.transicion(tl,E[2].inicio,"persiana");
+// Escena 3 – Avisos automáticos
+KIT.titular(tl,3,"Avisos *automáticos*",E[2].inicio,{top:190,tam:100});
+KIT.rejilla(tl,3,E[2].inicio+0.3,{dur:E[2].duracion-0.6,figura:"check"});
+KIT.notificacion(tl,3,E[2].inicio+0.6,{titulo:"Nuevo aviso",texto:"Cliente 03 actualizado"});
+// Transición 3 → 4
+KIT.transicion(tl,E[3].inicio,"iris");
+// Escena 4 – Software a medida (evitar superposición)
+KIT.titular(tl,4,"JDT *Technologics*",E[3].inicio,{top:150,tam:100});
+KIT.subtitulo(tl,4,E[3].inicio+0.1,"Software a medida",{resalte:"oro",top:260});
+// Separar componentes en vertical para no superponerse
+KIT.anillo(tl,4,E[3].inicio+0.3,{lleno:1.8,etiqueta:"Portales",top:420});
+KIT.telefono(tl,4,E[3].inicio+0.6,{app:"JDT",filas:[["Portal","Activo"]],top:720});
+KIT.descarga(tl,4,E[3].inicio+0.9,{etiqueta:"Portales",listo:"¡Activo!",boton:"Cotiza",top:960});
+window.__timelines["main"]=tl;</script></body></html>

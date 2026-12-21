@@ -7,14 +7,14 @@
 - Banner sobre: El inventario vive en una libreta o en la cabeza de una persona
 
 ## Quién hizo qué
-- agente:andrea-wiwn: Andrea · gemini:gemini-3.5-flash-lite
+- agente:andrea-wiwn: Andrea · cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast
 - agente:maria-9aho: Maria · gemini:gemini-3.5-flash-lite
-- animador: Lía · gemini:gemini-3.5-flash-lite
+- animador: Lía · groq:openai/gpt-oss-120b
 - disenador: Pablo · gemini:gemini-3.5-flash-lite
 - guionista: Victoria · gemini:gemini-3.5-flash-lite
 - investigador: Andrés · gemini:gemini-3.5-flash-lite
-- jefe: Teno · groq:openai/gpt-oss-120b
-- revisor: Tomás · gemini:gemini-3.5-flash-lite
+- jefe: Teno · cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast
+- revisor: Tomás · cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast
 
 ## Concepto
 Evita llamadas repetidas de clientes con un portal de seguimiento en tiempo real

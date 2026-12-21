@@ -1,0 +1,106 @@
+{
+  "base": "2026-12-21-0631-clientes-llaman-pedido",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Pierdes ventas cuando nadie contesta el teléfono.",
+      "palabras": 7,
+      "textos": [
+        "Un KIT.telefono flotante en el centro gira suavemente mientras muestra alertas en rojo y tarjetas KIT.notas caóticas apiladas alrededor.",
+        "Llamadas sin respuesta"
+      ],
+      "dur_s": 2.68,
+      "oido": "Pierdes ventas cuando nadie contesta el teléfono."
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "JDT Technologics crea un portal web propio para cada cliente.",
+      "palabras": 10,
+      "textos": [
+        "Un anillo brillante KIT.anillo envuelve el KIT.telefono que ahora se transforma en una pantalla limpia con un portal web activo.",
+        "Portal web propio"
+      ],
+      "dur_s": 3.38,
+      "oido": "Cotadt, Technologics crea un portal web propio para cada cliente."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "El sistema avisa de cada avance sin pausas.",
+      "palabras": 8,
+      "textos": [
+        "El KIT.telefono muestra notificaciones verdes ordenadas sobre KIT.notas flotantes que se desplazan de arriba hacia abajo con fluidez.",
+        "Avisos automáticos"
+      ],
+      "dur_s": 3.92,
+      "oido": "El sistema avisa de cada avance sin pausas. Orden"
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Ordena tu empresa con desarrollo de software a medida.",
+      "palabras": 9,
+      "textos": [
+        "Un KIT.telefono elegante junto a un KIT.anillo dorado muestra en pantalla el logotipo de JDT Technologics y Portales para clientes.",
+        "JDT Technologics"
+      ],
+      "dur_s": 3.29,
+      "oido": "a tu empresa con desarrollo de software a medida. Hablemos"
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.33,
+      "oido": "de tu proyecto. Hablemos de..."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-21-0631-clientes-llaman-pedido.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "Pierdes ventas cuando nadie contesta el teléfono. Cotadt, Technologics crea un portal web propio para cada cliente. El sistema avisa de cada avance sin pausas. Orden a tu empresa con desarrollo de software a medida. Hablemos de tu proyecto. Hablemos de...",
+  "coincide_con_guion": 0.97,
+  "sobra_en_la_voz": [
+    "cotadt"
+  ],
+  "audio": {
+    "duracion_s": 16.59,
+    "habla_s": 16.0,
+    "inicio_habla_s": 0.16,
+    "pausas": 3,
+    "pausa_mas_larga_s": 0.52,
+    "respiros": 10,
+    "tono": {
+      "mediana_hz": 152,
+      "variacion_st": 5.07,
+      "rango_st": 14.12
+    },
+    "silencio_total": false,
+    "palabras_por_min": 142
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-21-0631-clientes-llaman-pedido.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 16.59 s, 142 palabras/min, 3 pausas (la mayor 0.52 s), tono variacion 5.07 st, mediana 152 Hz.\n- Se oye el 97% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («cotadt»). Transcripcion: «Pierdes ventas cuando nadie contesta el teléfono. Cotadt, Technologics crea un portal web propio para cada cliente. El sistema avisa de cada avance sin pausas. Orden a tu empresa con desarrollo de software a medida. Hablemos de tu proyecto. Hablemos de...»\n- Escenas: 1) hyperframes/oscuro 2.68 s — Un KIT.telefono flotante en el centro gira suavemente mientras muestra; 2) hyperframes/oscuro 3.38 s — Un anillo brillante KIT.anillo envuelve el KIT.telefono que ahora se t; 3) hyperframes/oscuro 3.92 s — El KIT.telefono muestra notificaciones verdes ordenadas sobre KIT.nota; 4) hyperframes/oscuro 3.29 s — Un KIT.telefono elegante junto a un KIT.anillo dorado muestra en panta; 5) cierre/oscuro 3.33 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

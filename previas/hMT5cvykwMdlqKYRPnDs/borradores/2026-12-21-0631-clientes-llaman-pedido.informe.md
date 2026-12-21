@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 16.59 s, 142 palabras/min, 3 pausas (la mayor 0.52 s), tono variacion 5.07 st, mediana 152 Hz.
+- Se oye el 97% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («cotadt»). Transcripcion: «Pierdes ventas cuando nadie contesta el teléfono. Cotadt, Technologics crea un portal web propio para cada cliente. El sistema avisa de cada avance sin pausas. Orden a tu empresa con desarrollo de software a medida. Hablemos de tu proyecto. Hablemos de...»
+- Escenas: 1) hyperframes/oscuro 2.68 s — Un KIT.telefono flotante en el centro gira suavemente mientras muestra; 2) hyperframes/oscuro 3.38 s — Un anillo brillante KIT.anillo envuelve el KIT.telefono que ahora se t; 3) hyperframes/oscuro 3.92 s — El KIT.telefono muestra notificaciones verdes ordenadas sobre KIT.nota; 4) hyperframes/oscuro 3.29 s — Un KIT.telefono elegante junto a un KIT.anillo dorado muestra en panta; 5) cierre/oscuro 3.33 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.
