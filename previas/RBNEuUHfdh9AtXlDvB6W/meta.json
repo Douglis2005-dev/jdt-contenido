@@ -1,52 +1,52 @@
 {
-  "base": "2026-12-21-1821-ia-facturacion-manual",
-  "video": "videos/2026-12-21-1821-ia-facturacion-manual.mp4",
-  "guion": "videos/2026-12-21-1821-ia-facturacion-manual.json",
-  "banner": "banners/2026-12-21-1821-ia-facturacion-manual.png",
-  "audio": "videos/2026-12-21-1821-ia-facturacion-manual.mp3",
+  "base": "2026-12-21-2228-ia-facturacion-manual",
+  "video": "videos/2026-12-21-2228-ia-facturacion-manual.mp4",
+  "guion": "videos/2026-12-21-2228-ia-facturacion-manual.json",
+  "banner": "banners/2026-12-21-2228-ia-facturacion-manual.png",
+  "audio": "videos/2026-12-21-2228-ia-facturacion-manual.mp3",
   "voz": {
     "motor": "local",
     "voz": "Chatterbox",
     "musica": {
-      "mezcla": "videos/2026-12-21-1821-ia-facturacion-manual-mezcla.mp3",
-      "cortes": 5
+      "mezcla": "videos/2026-12-21-2228-ia-facturacion-manual-mezcla.mp3",
+      "cortes": 4
     }
   },
   "motor_banner": "html",
-  "estilo_banner": "cromo-dorado",
-  "duracion_s": 22.48,
+  "estilo_banner": "editorial",
+  "duracion_s": 18.9,
   "informe": {
-    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 22.18 s, 131 palabras/min, 5 pausas (la mayor 0.9 s), tono variacion 4.7 st, mediana 139 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «Cansado de errores manuales en la facturación del negocio, registras los cobros en papel y pierdes tiempo valioso, surgen duplicados y cuentas erróneas que dañan tu empresa. Nuestra plataforma analiza documentos y corrige cada discrepancia. Obtienes conciliación automática y ahora horas de trabajo. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.15 s — Fondo azul marino. Texto blanco aparece desde el centro mientras una l; 2) hyperframes/oscuro 2.84 s — Fondo azul marino. Iconos de documentos caen y se ordenan en una lista; 3) hyperframes/oscuro 4.09 s — Fondo azul marino. Gráficas rojas se transforman en barras verdes esta; 4) hyperframes/oscuro 3.83 s — Fondo azul marino. Un núcleo central emite pulsos dorados que escanean; 5) hyperframes/oscuro 4.16 s — Fondo azul marino. Datos fluyen con rapidez hacia un balance final que; 6) cierre/oscuro 4.11 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 18.64 s, 164 palabras/min, 1 pausas (la mayor 0.54 s), tono variacion 4.77 st, mediana 145 Hz.\n- Se oye el 98% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («di»). Transcripcion: «Pierdes horas por errores manuales en tu negocio, ya registras facturas en papel y pierdes valioso tiempo. Duplicados y cuentas erróneas dañan tu negocio. JotadeTeTechnologics crea un sistema de automatización que escanea y corrige al instante cada fallo del proceso. Di, hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.44 s — Fondo azul marino con rotación 3D de cámara. Texto blanco entra desde ; 2) hyperframes/oscuro 2.88 s — Fondo amarillo brillante con paneo lateral de cámara. Iconos de docume; 3) hyperframes/oscuro 2.54 s — Fondo oscuro con zoom in dinámico. Gráficas rojas se transforman en ba; 4) hyperframes/oscuro 6.58 s — Fondo azul marino con órbita de cámara. Un núcleo central emite ondas ; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
     "graves": [],
     "avisos": [],
-    "hoja": "borradores/2026-12-21-1821-ia-facturacion-manual.hoja.jpg",
-    "coincide_con_guion": 1.0,
+    "hoja": "borradores/2026-12-21-2228-ia-facturacion-manual.hoja.jpg",
+    "coincide_con_guion": 0.98,
     "audio": {
-      "duracion_s": 22.18,
-      "palabras_por_min": 131,
-      "pausas": 5,
-      "pausa_mas_larga_s": 0.9,
+      "duracion_s": 18.64,
+      "palabras_por_min": 164,
+      "pausas": 1,
+      "pausa_mas_larga_s": 0.54,
       "tono": {
-        "mediana_hz": 139,
-        "variacion_st": 4.7,
-        "rango_st": 12.57
+        "mediana_hz": 145,
+        "variacion_st": 4.77,
+        "rango_st": 11.77
       }
     }
   },
   "archivos": [
-    "banners/2026-12-21-1821-ia-facturacion-manual.caption.txt",
-    "banners/2026-12-21-1821-ia-facturacion-manual.json",
-    "banners/2026-12-21-1821-ia-facturacion-manual.png",
-    "borradores/2026-12-21-1821-ia-facturacion-manual.hoja.jpg",
-    "borradores/2026-12-21-1821-ia-facturacion-manual.informe.json",
-    "borradores/2026-12-21-1821-ia-facturacion-manual.informe.md",
-    "borradores/2026-12-21-1821-ia-facturacion-manual.md",
-    "html/2026-12-21-1821-ia-facturacion-manual-hyperframes.html",
-    "videos/2026-12-21-1821-ia-facturacion-manual-mezcla.mp3",
-    "videos/2026-12-21-1821-ia-facturacion-manual.caption.txt",
-    "videos/2026-12-21-1821-ia-facturacion-manual.json",
-    "videos/2026-12-21-1821-ia-facturacion-manual.mp3",
-    "videos/2026-12-21-1821-ia-facturacion-manual.mp4"
+    "banners/2026-12-21-2228-ia-facturacion-manual.caption.txt",
+    "banners/2026-12-21-2228-ia-facturacion-manual.json",
+    "banners/2026-12-21-2228-ia-facturacion-manual.png",
+    "borradores/2026-12-21-2228-ia-facturacion-manual.hoja.jpg",
+    "borradores/2026-12-21-2228-ia-facturacion-manual.informe.json",
+    "borradores/2026-12-21-2228-ia-facturacion-manual.informe.md",
+    "borradores/2026-12-21-2228-ia-facturacion-manual.md",
+    "html/2026-12-21-2228-ia-facturacion-manual-hyperframes.html",
+    "videos/2026-12-21-2228-ia-facturacion-manual-mezcla.mp3",
+    "videos/2026-12-21-2228-ia-facturacion-manual.caption.txt",
+    "videos/2026-12-21-2228-ia-facturacion-manual.json",
+    "videos/2026-12-21-2228-ia-facturacion-manual.mp3",
+    "videos/2026-12-21-2228-ia-facturacion-manual.mp4"
   ],
   "propuesta": "RBNEuUHfdh9AtXlDvB6W"
 }

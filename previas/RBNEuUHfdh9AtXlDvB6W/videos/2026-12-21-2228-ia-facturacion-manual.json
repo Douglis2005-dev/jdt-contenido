@@ -1,0 +1,51 @@
+{
+  "concepto": "Automatización general de facturación para eliminar errores manuales en pymes",
+  "escenas": [
+    {
+      "escena": "Fondo azul marino con rotación 3D de cámara. Texto blanco entra desde el centro con un zoom rápido y una línea dorada dibuja la interfaz.",
+      "texto": "*errores* manuales",
+      "tipo": "hyperframes",
+      "voz": "Pierdes horas por errores manuales en tu negocio ¡ya!",
+      "duracion": 3.441
+    },
+    {
+      "escena": "Fondo amarillo brillante con paneo lateral de cámara. Iconos de documentos caen en secuencia y se ordenan de forma limpia con animación 3D.",
+      "texto": "*facturas* papel",
+      "tipo": "hyperframes",
+      "voz": "Registras facturas en papel y pierdes valioso tiempo.",
+      "duracion": 2.876
+    },
+    {
+      "escena": "Fondo oscuro con zoom in dinámico. Gráficas rojas se transforman en barras verdes brillantes con un pulso de luz.",
+      "texto": "*duplicados* cuentas",
+      "tipo": "hyperframes",
+      "voz": "Duplicados y cuentas erróneas dañan tu negocio.",
+      "duracion": 2.541
+    },
+    {
+      "escena": "Fondo azul marino con órbita de cámara. Un núcleo central emite ondas doradas que escanean y corrigen al instante cada fallo del proceso.",
+      "texto": "JDT TECHNOLOGICS – Automatización de facturación",
+      "tipo": "hyperframes",
+      "voz": "JDT Technologics crea un sistema de automatización que escanea y corrige al instante cada fallo del proceso.",
+      "duracion": 6.58
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "formato": "lista de pasos",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A0E27;font-family:system-ui,-apple-system,sans-serif;color:#FFFFFF;}#root{position:relative;width:1080px;height:1920px;}</style></head><body><div id=\"root\" data-composition-id=\"main\"><div data-escena=\"1\" id=\"e1\"></div><div data-escena=\"2\" id=\"e2\"></div><div data-escena=\"3\" id=\"e3\"></div><div data-escena=\"4\" id=\"e4\"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);KIT.titular(tl,1,\"Pierdes horas por *errores* manuales\",E[0].inicio,{top:220,tam:90});KIT.terminal(tl,1,E[0].inicio+\".3\",\"revisa sistema\",[\"Error detectado\",\"Proceso detenido\"],{pruebas:12});KIT.transicion(tl,E[1].inicio,\"persiana\");KIT.claro(tl,2,E[1].inicio);KIT.titular(tl,2,\"Registras facturas en *papel*\",E[1].inicio,{top:220,tam:90,color:\"#0A0E27\"});KIT.documentos(tl,2,E[1].inicio+\".3\");KIT.transicion(tl,E[2].inicio,\"iris\");KIT.titular(tl,3,\"Duplicados y *cuentas* erróneas\",E[2].inicio,{top:220,tam:90});KIT.anillo(tl,3,E[2].inicio+\".3\",{lleno:1.5,etiqueta:\"Control de cuentas\"});KIT.transicion(tl,E[3].inicio,\"boton\");KIT.claro(tl,4,E[3].inicio);KIT.titular(tl,4,\"Sistema de *automatización* total\",E[3].inicio,{top:220,tam:90,color:\"#0A0E27\"});KIT.radial(tl,4,E[3].inicio+\".3\",[\"escanea\",\"corrige\",\"automatiza\"]);window.__timelines[\"main\"]=tl;</script></body></html>",
+  "produccion": "Fondo azul marino con elementos dorados y blancos usando transiciones fluidas",
+  "salida": "videos/2026-12-21-2228-ia-facturacion-manual.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-21-2228-ia-facturacion-manual.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-21-2228-ia-facturacion-manual-mezcla.mp3"
+}
