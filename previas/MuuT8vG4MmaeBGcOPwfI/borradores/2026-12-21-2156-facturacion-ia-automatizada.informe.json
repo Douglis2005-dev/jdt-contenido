@@ -1,0 +1,107 @@
+{
+  "base": "2026-12-21-2156-facturacion-ia-automatizada",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Cuántas horas se pierden al mes por culpa de la facturación manual?",
+      "palabras": 12,
+      "textos": [
+        "Un reloj minimalista en el centro de la pantalla gira sus manecillas con velocidad mientras se acumulan horas perdidas.",
+        "*¿Cuántas horas pierdes?*"
+      ],
+      "dur_s": 3.55,
+      "oido": "¿Cuántas horas se pierden al mes por culpa de la facturación manual?"
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Nuestra plataforma a la medida procesa cada pago con alta velocidad.",
+      "palabras": 11,
+      "textos": [
+        "Una terminal de código en tonos oscuros muestra líneas de texto y paneles dinámicos donde se procesa la información de forma nativa.",
+        "Plataforma a la medida"
+      ],
+      "dur_s": 5.04,
+      "oido": "Nuestra plataforma a la medida procesa cada pago con alta velocidad. El"
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "El nuevo sistema acelera las finanzas de tu negocio en segundos.",
+      "palabras": 11,
+      "textos": [
+        "Un contador digital en una superficie blanca avanza rápidamente sumando minutos recuperados para tu empresa.",
+        "Minutos recuperados"
+      ],
+      "dur_s": 5.18,
+      "oido": "nuevo sistema acelera las finanzas de tu negocio en segundos. Saipuno, Saipuno,"
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Tu compañía elimina errores y mejora el control operativo diario.",
+      "palabras": 10,
+      "textos": [
+        "Una cuadricula ordenada con tarjetas flotantes sobre fondo gris muestra datos limpios y sin errores operativos visibles en pantalla.",
+        "*Cero errores* operativos"
+      ],
+      "dur_s": 5.09,
+      "oido": "tu compañía elimina errores y mejora el control operativo diario. Hablemos"
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Descubre cómo"
+      ],
+      "dur_s": 3.95,
+      "oido": "de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-21-2156-facturacion-ia-automatizada.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "¿Cuántas horas se pierden al mes por culpa de la facturación manual? Nuestra plataforma a la medida procesa cada pago con alta velocidad. El nuevo sistema acelera las finanzas de tu negocio en segundos. Saipuno, Saipuno, tu compañía elimina errores y mejora el control operativo diario. Hablemos de tu proyecto.",
+  "coincide_con_guion": 1.0,
+  "sobra_en_la_voz": [
+    "saipuno",
+    "saipuno"
+  ],
+  "audio": {
+    "duracion_s": 22.81,
+    "habla_s": 22.22,
+    "inicio_habla_s": 0.16,
+    "pausas": 5,
+    "pausa_mas_larga_s": 0.7,
+    "respiros": 13,
+    "tono": {
+      "mediana_hz": 136,
+      "variacion_st": 5.53,
+      "rango_st": 14.28
+    },
+    "silencio_total": false,
+    "palabras_por_min": 130
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-21-2156-facturacion-ia-automatizada.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 22.81 s, 130 palabras/min, 5 pausas (la mayor 0.7 s), tono variacion 5.53 st, mediana 136 Hz.\n- Se oye el 100% de lo que dice el guion; ademas la voz dice 2 palabras que no estan en el guion («saipuno saipuno»). Transcripcion: «¿Cuántas horas se pierden al mes por culpa de la facturación manual? Nuestra plataforma a la medida procesa cada pago con alta velocidad. El nuevo sistema acelera las finanzas de tu negocio en segundos. Saipuno, Saipuno, tu compañía elimina errores y mejora el control operativo diario. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.55 s — Un reloj minimalista en el centro de la pantalla gira sus manecillas c; 2) hyperframes/oscuro 5.04 s — Una terminal de código en tonos oscuros muestra líneas de texto y pane; 3) hyperframes/oscuro 5.18 s — Un contador digital en una superficie blanca avanza rápidamente sumand; 4) hyperframes/oscuro 5.09 s — Una cuadricula ordenada con tarjetas flotantes sobre fondo gris muestr; 5) cierre/oscuro 3.95 s — @technologicsjdt, Descubre cómo\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

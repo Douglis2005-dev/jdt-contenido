@@ -1,0 +1,51 @@
+{
+  "concepto": "Automatiza la facturación y el procesamiento de pagos para tu empresa",
+  "escenas": [
+    {
+      "escena": "Un reloj minimalista en el centro de la pantalla gira sus manecillas con velocidad mientras se acumulan horas perdidas.",
+      "texto": "*¿Cuántas horas pierdes?*",
+      "tipo": "hyperframes",
+      "voz": "¿Cuántas horas se pierden al mes por culpa de la facturación manual?",
+      "duracion": 3.549
+    },
+    {
+      "escena": "Una terminal de código en tonos oscuros muestra líneas de texto y paneles dinámicos donde se procesa la información de forma nativa.",
+      "texto": "Plataforma a la medida",
+      "tipo": "hyperframes",
+      "voz": "Nuestra plataforma a la medida procesa cada pago con alta velocidad.",
+      "duracion": 5.036
+    },
+    {
+      "escena": "Un contador digital en una superficie blanca avanza rápidamente sumando minutos recuperados para tu empresa.",
+      "texto": "Minutos recuperados",
+      "tipo": "hyperframes",
+      "voz": "El nuevo sistema acelera las finanzas de tu negocio en segundos.",
+      "duracion": 5.18
+    },
+    {
+      "escena": "Una cuadricula ordenada con tarjetas flotantes sobre fondo gris muestra datos limpios y sin errores operativos visibles en pantalla.",
+      "texto": "*Cero errores* operativos",
+      "tipo": "hyperframes",
+      "voz": "Tu compañía elimina errores y mejora el control operativo diario.",
+      "duracion": 5.092
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Descubre cómo",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.949
+    }
+  ],
+  "formato": "Tiempo Ganado",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27;font-family:sans-serif;overflow:hidden;width:1080px;height:1920px;}</style></head><body><div id=\"root\" data-composition-id=\"main\"><div data-escena=\"1\" id=\"e1\"></div><div data-escena=\"2\" id=\"e2\"></div><div data-escena=\"3\" id=\"e3\"></div><div data-escena=\"4\" id=\"e4\"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);KIT.titular(tl,1,E[0].texto,E[0].inicio,{top:200,tam:95});KIT.celular(tl,1,E[0].inicio,{valores:[10,35,70,95],minutos:\"12h\",top:700});KIT.sacudir(tl,document.getElementById(\"e1\"),E[0].inicio+.8);KIT.transicion(tl,E[1].inicio,\"persiana\");KIT.titular(tl,2,E[1].texto,E[1].inicio,{top:200,tam:90});KIT.despiece(tl,2,E[1].inicio,[[\"Facturas\",\"documento\"],[\"Pagos\",\"moneda\"],[\"Claude Opus\",\"engranaje\"]]);KIT.destello(tl,E[1].inicio+.9);KIT.transicion(tl,E[2].inicio,\"barrido\");KIT.claro(tl,3,E[2].inicio);KIT.subtitulo(tl,3,E[2].inicio+.1,E[2].texto,{resalte:\"oro\",top:220});KIT.pantallas(tl,3,{app:\"Finanzas JDT\",web:\"jdt.com\"});KIT.transicion(tl,3.8,\"iris\");KIT.titular(tl,4,E[3].texto,E[3].inicio,{top:200,tam:90});KIT.repartidor(tl,4,E[3].inicio,{texto:\"CONTROL *TOTAL*\"});window.__timelines[\"main\"]=tl;</script></body></html>",
+  "produccion": "Fondo azul marino con paneles blancos, detalles en amarillo brillante y tipografía clara",
+  "salida": "videos/2026-12-21-2156-facturacion-ia-automatizada.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-21-2156-facturacion-ia-automatizada.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-21-2156-facturacion-ia-automatizada-mezcla.mp3"
+}

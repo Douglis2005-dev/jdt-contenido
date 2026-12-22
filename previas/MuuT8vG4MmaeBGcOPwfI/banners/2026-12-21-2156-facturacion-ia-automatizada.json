@@ -1,0 +1,14 @@
+{
+  "cta": "Descubre cómo →",
+  "etiqueta": "CONSEJO",
+  "icono": "correo",
+  "puntos": [
+    "Revisa correos automáticamente",
+    "Clasifica tus documentos PDF",
+    "Evita pagos duplicados"
+  ],
+  "subtitulo": "Integración por API de JDT TECHNOLOGICS",
+  "titulo": "¿Facturas perdidas en tu *buzón*?",
+  "salida": "banners/2026-12-21-2156-facturacion-ia-automatizada.png",
+  "estilo": "bento"
+}
