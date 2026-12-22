@@ -137,7 +137,7 @@
   /* Teclado que escribe `texto` en un campo (cada tecla se hunde a su tiempo). Devuelve el segundo en que termina. */
   function teclado(tl, donde, t, texto, { top = 980, campo = 640, estilo, entrada: ent } = {}) {
     const caja = escena(donde);
-    const fld = nuevo(caja, `<div class="${clase(estilo)}" style="position:absolute;left:90px;top:${campo}px;width:900px;min-height:150px;border-radius:40px;padding:34px 44px;font-size:52px;font-weight:800;color:#fff;z-index:4;line-height:1.2"><span></span><span style="display:inline-block;width:5px;height:56px;margin-left:6px;vertical-align:-8px;background:#FACC15"></span></div>`);
+    const fld = nuevo(caja, `<div class="${clase(estilo)}" style="position:absolute;left:90px;top:${campo}px;box-sizing:border-box;width:900px;min-height:150px;border-radius:40px;padding:34px 44px;font-size:52px;font-weight:800;color:#fff;z-index:4;line-height:1.2"><span></span><span style="display:inline-block;width:5px;height:56px;margin-left:6px;vertical-align:-8px;background:#FACC15"></span></div>`);
     const tablero = nuevo(caja, `<div class="k2-solido" style="position:absolute;left:60px;top:${top}px;width:960px;height:470px;border-radius:50px;z-index:3"></div>`);
     const filas = ["QWERTYUIOP", "ASDFGHJKLÑ", "ZXCVBNM"], teclas = {};
     filas.forEach((f, j) => [...f].forEach((l, i) => {
@@ -290,7 +290,7 @@
     tl.to(pr, { u: 1, duration: dur, ease: "power1.inOut", onUpdate: mover }, tr);
     tl.fromTo(cam, { scale: .82, rotation: -6, y: 80 }, { scale: 1.18, rotation: 0, y: -60, duration: dur + 1.6, ease: "power2.inOut", transformOrigin: fin[0] + "px " + (top + fin[1]) + "px" }, t);
     const pin = nuevo(cam, `<svg width="110" height="150" viewBox="0 0 110 150" style="position:absolute;left:${fin[0] - 55}px;top:${top + fin[1] - 150 - 230 * s}px;z-index:8;filter:drop-shadow(0 18px 20px rgba(0,0,0,.5))"><path d="M55 146C55 146 6 86 6 55a49 49 0 0 1 98 0c0 31-49 91-49 91z" fill="#FACC15"/><circle cx="55" cy="55" r="22" fill="#0A0E27"/></svg>`);
-    const tarj = nuevo(caja, `<div class="${clase(estilo)}" style="position:absolute;left:90px;top:${top + 760}px;width:900px;height:170px;border-radius:44px;display:flex;align-items:center;gap:30px;padding:0 40px;color:#fff;z-index:9">
+    const tarj = nuevo(caja, `<div class="${clase(estilo)}" style="position:absolute;left:90px;top:${top + 760}px;box-sizing:border-box;width:900px;height:170px;border-radius:44px;display:flex;align-items:center;gap:30px;padding:0 40px;color:#fff;z-index:9">
       <div style="width:96px;height:96px;border-radius:50%;background:#FACC15;display:flex;align-items:center;justify-content:center;flex:none">${icono("usuario", 56)}</div>
       <div><div style="font-size:46px;font-weight:900">${claves(destino)}</div><div style="font-size:32px;color:#94A3B8;margin-top:4px">${claves(detalle)}</div></div></div>`);
     tl.fromTo(pin, { y: -500, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: .7, ease: "bounce.out" }, tr + dur - .2);
@@ -320,7 +320,7 @@
   /* Estado por segmentos (como un pedido en camino). pasos = ["Pedido","Preparando","En camino","Entregado"]. */
   function segmentos(tl, donde, t, pasos, { top = 900, dur = 2.4, estilo, entrada: ent } = {}) {
     const caja = escena(donde), k = pasos.length, ancho = (800 - (k - 1) * 14) / k;
-    const card = nuevo(caja, `<div class="${clase(estilo)}" style="position:absolute;left:90px;top:${top}px;width:900px;height:340px;border-radius:50px;padding:50px;color:#fff;z-index:4">
+    const card = nuevo(caja, `<div class="${clase(estilo)}" style="position:absolute;left:90px;top:${top}px;box-sizing:border-box;width:900px;height:340px;border-radius:50px;padding:50px;color:#fff;z-index:4">
       <div class="k2-mono" style="font-size:24px;color:#94A3B8">Estado</div><div class="k2-est" style="font-size:64px;font-weight:900;margin-top:10px;white-space:nowrap">${claves(pasos[0])}</div>
       <div style="position:absolute;left:50px;right:50px;bottom:70px;height:22px">${pasos.map((_, i) => `<div style="position:absolute;left:${i * (ancho + 14)}px;width:${ancho}px;height:22px;border-radius:11px;background:#2A3460;overflow:hidden"><div class="k2-seg" style="width:100%;height:100%;background:#FACC15;transform-origin:0 50%;transform:scaleX(0)"></div></div>`).join("")}</div></div>`);
     entrada(tl, card, t, ent);
@@ -337,7 +337,7 @@
   /* Tarjeta de llegada: minutos que bajan, ruta que avanza y foto de quien llega. */
   function eta(tl, donde, t, { titulo = "Llega en", desde = 15, hasta = 3, quien = "JDT", top = 760, dur = 2, estilo, entrada: ent } = {}) {
     const caja = escena(donde);
-    const card = nuevo(caja, `<div class="${clase(estilo)}" style="position:absolute;left:90px;top:${top}px;width:900px;height:520px;border-radius:56px;padding:56px;color:#fff;z-index:4">
+    const card = nuevo(caja, `<div class="${clase(estilo)}" style="position:absolute;left:90px;top:${top}px;box-sizing:border-box;width:900px;height:520px;border-radius:56px;padding:56px;color:#fff;z-index:4">
       <div style="display:flex;align-items:center;gap:26px"><img src="assets/logo.jpeg" style="width:100px;height:100px;border-radius:50%;border:4px solid #FACC15"><div><div style="font-size:42px;font-weight:900">${claves(quien)}</div><div class="k2-mono" style="font-size:24px;color:#94A3B8;margin-top:4px">${claves(titulo)}</div></div></div>
       <div style="position:absolute;left:56px;top:210px;font-size:170px;font-weight:900;line-height:1;color:#FACC15"><span class="k2-min">${desde}</span><span style="font-size:60px;color:#fff;margin-left:16px">min</span></div>
       <div style="position:absolute;left:56px;right:56px;bottom:66px;height:12px;border-radius:6px;background:#2A3460"><div class="k2-av" style="width:100%;height:100%;border-radius:6px;background:#FACC15;transform-origin:0 50%;transform:scaleX(0)"></div>

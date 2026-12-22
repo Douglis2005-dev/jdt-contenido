@@ -184,7 +184,7 @@
   /* Buscador de vidrio que escribe una consulta y responde (p. ej. "0 resultados") con sacudida. */
   function buscador(tl, donde, t, consulta, { resultado = "0 resultados", top = 330 } = {}) {
     const caja = escena(donde);
-    const barra = nuevo(caja, `<div class="k-vidrio" style="position:absolute;left:90px;top:${top}px;width:900px;height:140px;border-radius:70px;padding:0 50px;display:flex;align-items:center;gap:30px;font-size:${Math.max(30, Math.min(48, Math.round(1300 / Math.max(1, consulta.length))))}px;font-weight:700;color:#fff;z-index:20;white-space:nowrap;overflow:hidden">${icono("lupa", 62, C.amarillo, 2.6)}<span></span></div>`);
+    const barra = nuevo(caja, `<div class="k-vidrio" style="position:absolute;left:90px;top:${top}px;box-sizing:border-box;width:900px;height:140px;border-radius:70px;padding:0 50px;display:flex;align-items:center;gap:30px;font-size:${Math.max(30, Math.min(48, Math.round(1300 / Math.max(1, consulta.length))))}px;font-weight:700;color:#fff;z-index:20;white-space:nowrap;overflow:hidden">${icono("lupa", 62, C.amarillo, 2.6)}<span></span></div>`);
     const res = nuevo(caja, `<div class="k-vidrio k-oro" style="position:absolute;left:140px;top:${top + 170}px;width:800px;height:110px;border-radius:30px;display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:800;color:#FACC15;z-index:20"><span>${claves(resultado)}</span></div>`);
     tl.fromTo(barra, { y: -220, autoAlpha: 0, scale: .9 }, { y: 0, autoAlpha: 1, scale: 1, duration: .5, ease: "back.out(1.8)" }, t);
     tl.to(barra.querySelector("span"), { text: consulta, duration: Math.min(1.2, .05 * consulta.length + .2), ease: "none" }, t + .3);
@@ -212,7 +212,7 @@
   /* Panel de vidrio con anillo que se llena, barras que crecen y al final núcleo + check + estallido de chispas. */
   function anillo(tl, donde, t, { lleno = 1.9, etiqueta = "En vivo", top = 520 } = {}) {
     const caja = escena(donde), id = uid("arco"), idn = uid("nuc"), idc = uid("chk");
-    const panel = nuevo(caja, `<div class="k-vidrio" style="position:absolute;left:90px;top:${top}px;width:900px;height:980px;border-radius:60px;padding:60px">
+    const panel = nuevo(caja, `<div class="k-vidrio" style="position:absolute;left:90px;top:${top}px;box-sizing:border-box;width:900px;height:980px;border-radius:60px;padding:60px">
       <div style="font-family:monospace;letter-spacing:.18em;text-transform:uppercase;font-size:26px;color:#94A3B8">${claves(etiqueta)}</div>
       <svg width="560" height="560" viewBox="0 0 560 560" style="position:absolute;left:170px;top:120px">
       <circle cx="280" cy="280" r="220" fill="none" stroke="rgba(255,255,255,.10)" stroke-width="46"/>

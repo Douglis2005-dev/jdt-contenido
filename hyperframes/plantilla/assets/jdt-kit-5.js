@@ -190,10 +190,16 @@
   }
 
   /* Tablero kanban isométrico (CRM): columnas que suben, tarjetas que caen, un cubo que las conecta y una tarjeta que avanza de columna. */
-  function kanban(tl, donde, t, { columnas, cubo: rot = "CRM", tono: tn = "azul", mover = true, ox = 470, oy = 900 } = {}) {
+  function kanban(tl, donde, t, { columnas, cubo: rot = "CRM", tono: tn = "azul", mover = true, ox = null, oy = 900 } = {}) {
     columnas = columnas || [["Prospectos", [["Lucía Méndez", "$4.200"], ["Diego Ríos", "$1.700"]]], ["Contactados", [["Café Norte", "$8.100"], ["Ana Paredes", "$3.400"]]], ["Propuesta", [["Grupo Andes", "$16.500"], ["Logística Sur", "$12.800"]]]];
-    const caja = escena(donde), col = columnas.slice(0, 3), CW = 240, GAP = 26, L = 600, TW = 212, TH = 100;
+    const caja = escena(donde), col = columnas.slice(0, 3), CW = 240, GAP = 26, TW = 212, TH = 100;
+    // El tablero entero (en diagonal mide ancho + alto) cabe en 1000 px: con las medidas fijas se salía por los dos lados.
+    const filas = Math.max(...col.map(([, tarj]) => Math.min(3, tarj.length))) + (mover && col.length > 1 ? 1 : 0);
+    const L = Math.max(420, 60 + filas * (TH + 22) + 6), AN = col.length * (CW + GAP) - GAP;
+    const e = Math.min(1, 1000 / ((AN + L) * CS)), izq = 40 + L * e * CS, der = 1040 - AN * e * CS;
+    ox = ox == null ? (izq + der) / 2 : Math.max(izq, Math.min(der, ox));
     const tab = plano(caja, ox, oy, { w: col.length * (CW + GAP), h: L, zi: 4 });
+    tab.pl.style.transform += ` scale(${e.toFixed(4)})`;
     const paneles = col.map(([titulo, tarj], i) => {
       const p = nuevo(tab.pl, `<div style="position:absolute;left:${i * (CW + GAP)}px;top:0;width:${CW}px;height:${L}px;border-radius:18px;background:rgba(255,255,255,.72);border:2px solid #D9D2C4;box-shadow:14px 14px 0 rgba(10,14,39,.08)">
         <div style="position:absolute;left:14px;top:12px;font:900 24px Montserrat,sans-serif;color:#0A0E27">${esc(titulo)}</div>
@@ -204,7 +210,7 @@
     col.forEach(([, tarj], i) => tarj.slice(0, 3).forEach(([nom, monto], j) => {
       const u = i * (CW + GAP) + 15, v = 60 + j * (TH + 22);
       const el = nuevo(tab.pl, `<div class="k5-tarj" style="left:${u}px;top:${v}px;width:${TW}px;height:${TH}px">${tarjetaHTML(nom, monto, TW, TH, .25 + rnd(i * 5 + j) * .7)}</div>`);
-      tarjetas.push({ el, i, j, u, v }); centros.push(iso(ox, oy, u + TW / 2, v + TH / 2));
+      tarjetas.push({ el, i, j, u, v }); centros.push(iso(ox, oy, (u + TW / 2) * e, (v + TH / 2) * e));
     }));
     const cb = ponerCubo(caja, 840, 700, 115, tn, rot, 9);
     tl.fromTo(tab.caja, { autoAlpha: 0, y: 120 }, { autoAlpha: 1, y: 0, duration: .6, ease: "power3.out" }, t);
@@ -223,7 +229,7 @@
       tl.to(m.el, { x: du - 50, y: dv - 50, duration: .6, ease: "power2.inOut" }, t2 + .3);
       tl.to(m.el, { x: du, y: dv, duration: .3, ease: "bounce.out" }, t2 + .9);
       tl.to(m.el, { borderColor: P.linea, duration: .2 }, t2 + 1.1);
-      const [cx, cy] = iso(ox, oy, m.u + du + TW + 40, m.v + dv + TH);
+      const [cx, cy] = iso(ox, oy, (m.u + du + TW + 40) * e, (m.v + dv + TH) * e);
       const ok = nuevo(caja, `<div style="position:absolute;left:${cx - 30}px;top:${cy - 120}px;width:60px;height:60px;border-radius:50%;background:${P.linea};display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(10,14,39,.25);z-index:12">${icono("check", 38, "#FFFFFF", 3.2)}</div>`);
       tl.fromTo(ok, { scale: 0, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: .4, ease: "back.out(3)" }, t2 + 1.15);
       fin = t2 + 1.6;
