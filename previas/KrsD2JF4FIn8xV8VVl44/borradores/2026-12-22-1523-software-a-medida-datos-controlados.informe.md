@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 23.26 s, 127 palabras/min, 8 pausas (la mayor 0.92 s), tono variacion 5.96 st, mediana 150 Hz.
+- Se oye el 100% de lo que dice el guion. Transcripcion: «Se pierden tus datos clave en hojas de cálculo lentas. El sistema actual registra fallas graves al capturar cada movimiento. El... Nuestro desarrollo a medida centraliza toda tu información de forma segura. La plataforma avisa cada cambio y protege cada archivo clave de tu negocio. Hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro 3.21 s — Pantalla dividida muestra mensaje de error de retención y hoja de cálc; 2) hyperframes/oscuro 5.2 s — Mapa de conexiones muestra líneas con pulso donde los datos viajan y q; 3) hyperframes/oscuro 5.55 s — Un tablero limpio en el celular organiza cada pieza en su sitio propio; 4) hyperframes/oscuro 5.6 s — Vista general de la oficina con una pantalla grande mostrando flujos s; 5) cierre/oscuro 3.71 s — @technologicsjdt, JDT *Technologics*
+- Sin alertas: las medidas estan dentro de lo comodo.

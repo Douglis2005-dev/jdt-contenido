@@ -1,0 +1,54 @@
+{
+  "base": "2026-12-22-1523-software-a-medida-datos-controlados",
+  "video": "videos/2026-12-22-1523-software-a-medida-datos-controlados.mp4",
+  "guion": "videos/2026-12-22-1523-software-a-medida-datos-controlados.json",
+  "banner": "banners/2026-12-22-1523-software-a-medida-datos-controlados.png",
+  "audio": "videos/2026-12-22-1523-software-a-medida-datos-controlados.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-22-1523-software-a-medida-datos-controlados-mezcla.mp3",
+      "cortes": 4
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 23.51,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 23.26 s, 127 palabras/min, 8 pausas (la mayor 0.92 s), tono variacion 5.96 st, mediana 150 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «Se pierden tus datos clave en hojas de cálculo lentas. El sistema actual registra fallas graves al capturar cada movimiento. El... Nuestro desarrollo a medida centraliza toda tu información de forma segura. La plataforma avisa cada cambio y protege cada archivo clave de tu negocio. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.21 s — Pantalla dividida muestra mensaje de error de retención y hoja de cálc; 2) hyperframes/oscuro 5.2 s — Mapa de conexiones muestra líneas con pulso donde los datos viajan y q; 3) hyperframes/oscuro 5.55 s — Un tablero limpio en el celular organiza cada pieza en su sitio propio; 4) hyperframes/oscuro 5.6 s — Vista general de la oficina con una pantalla grande mostrando flujos s; 5) cierre/oscuro 3.71 s — @technologicsjdt, JDT *Technologics*\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-22-1523-software-a-medida-datos-controlados.hoja.jpg",
+    "coincide_con_guion": 1.0,
+    "revision": "borradores/2026-12-22-1523-software-a-medida-datos-controlados.revision.jpg",
+    "audio": {
+      "duracion_s": 23.26,
+      "palabras_por_min": 127,
+      "pausas": 8,
+      "pausa_mas_larga_s": 0.92,
+      "tono": {
+        "mediana_hz": 150,
+        "variacion_st": 5.96,
+        "rango_st": 14.66
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-22-1523-software-a-medida-datos-controlados.caption.txt",
+    "banners/2026-12-22-1523-software-a-medida-datos-controlados.json",
+    "banners/2026-12-22-1523-software-a-medida-datos-controlados.png",
+    "borradores/2026-12-22-1523-software-a-medida-datos-controlados.hoja.jpg",
+    "borradores/2026-12-22-1523-software-a-medida-datos-controlados.informe.json",
+    "borradores/2026-12-22-1523-software-a-medida-datos-controlados.informe.md",
+    "borradores/2026-12-22-1523-software-a-medida-datos-controlados.md",
+    "borradores/2026-12-22-1523-software-a-medida-datos-controlados.revision.jpg",
+    "html/2026-12-22-1523-software-a-medida-datos-controlados-hyperframes.html",
+    "videos/2026-12-22-1523-software-a-medida-datos-controlados-mezcla.mp3",
+    "videos/2026-12-22-1523-software-a-medida-datos-controlados.caption.txt",
+    "videos/2026-12-22-1523-software-a-medida-datos-controlados.json",
+    "videos/2026-12-22-1523-software-a-medida-datos-controlados.mp3",
+    "videos/2026-12-22-1523-software-a-medida-datos-controlados.mp4"
+  ],
+  "propuesta": "KrsD2JF4FIn8xV8VVl44"
+}
