@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 17.04 s, 147 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 3.21 st, mediana 190 Hz.
+- Se oye el 95% de lo que dice el guion; ademas la voz dice 2 palabras que no estan en el guion («13 jtd»). Transcripcion: «13 años detendiendo de macros frágiles en Excel. Cada actualización rompe tu archivo y frena el negocio. JTD te reemplaza tu poja por un sistema estable. Tus datos quedan seguros y listos para crecer. Hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro 3.47 s — Un usuario mira con frustración la pantalla de un computador mientras ; 2) hyperframes/oscuro 4.18 s — El archivo de Excel se cierra solo y la pantalla muestra una celda dañ; 3) hyperframes/oscuro 3.32 s — Entra una animación con el KIT de JDT mostrando un sistema a medida fl; 4) hyperframes/oscuro 2.87 s — Un tablero moderno en pantalla muestra datos claros mientras el equipo; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.
