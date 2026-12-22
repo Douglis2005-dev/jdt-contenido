@@ -271,7 +271,7 @@
     const tiles = nodos.map(([nom, ic], i) => {
       const [u, v] = pos[i], dorado = i === 0;
       nuevo(pl.pl, `<div style="position:absolute;left:${u + 10}px;top:${v + 10}px;width:${S}px;height:${S}px;border-radius:28px;background:${dorado ? TONOS.oro.der : "#C9C1B0"}"></div>`);
-      const el = nuevo(pl.pl, `<div style="position:absolute;left:${u}px;top:${v}px;width:${S}px;height:${S}px;border-radius:28px;background:${dorado ? TONOS.oro.arriba : "#FFFFFF"};border:3px solid ${dorado ? TONOS.oro.der : "#D9D2C4"};display:flex;align-items:center;justify-content:center">${icono(i === 0 ? "rayo" : ic, 74, dorado ? P.tinta : P.linea, 2.4)}</div>`);
+      const el = nuevo(pl.pl, `<div style="position:absolute;left:${u}px;top:${v}px;width:${S}px;height:${S}px;border-radius:28px;background:${dorado ? TONOS.oro.arriba : "#FFFFFF"};border:3px solid ${dorado ? TONOS.oro.der : "#D9D2C4"};display:flex;align-items:center;justify-content:center">${icono(ic || "rayo", 74, dorado ? P.tinta : P.linea, 2.4)}</div>`);
       const [sx, sy] = iso(ox, oy, u + S / 2, v + S / 2);
       const lab = nuevo(caja, `<div class="k5-pil" style="left:${sx}px;top:${i % 2 ? sy + 95 : sy - 175}px;transform:translateX(-50%);padding:10px 20px;font-size:30px;background:#FFFFFF;color:${P.tinta};box-shadow:0 10px 24px rgba(10,14,39,.14);z-index:14;display:flex;align-items:center;gap:10px">${esc(nom)}<span class="k5-chk" style="width:34px;height:34px;border-radius:50%;background:${P.linea};display:inline-flex;align-items:center;justify-content:center">${icono("check", 22, "#FFFFFF", 3.4)}</span></div>`);
       return { el, lab, chk: lab.querySelector(".k5-chk") };
@@ -290,8 +290,8 @@
       tl.fromTo(x.chk, { scale: 0 }, { scale: 1, duration: .3, ease: "back.out(3)" }, ti + .1);
     });
     if (rot) {
-      const [ux, uy] = pos[k - 1]; const [sx, sy] = iso(ox, oy, ux + S / 2, uy + S + 260);
-      const cb = ponerCubo(caja, Math.max(130, Math.min(950, sx)), sy + 60, 100, "oro", rot, 9);
+      const [ux, uy] = pos[k - 1]; const [sx, sy] = iso(ox, oy, ux + S / 2, uy + S / 2);      // debajo del último nodo, sin tapar las etiquetas de los demás
+      const cb = ponerCubo(caja, Math.max(130, Math.min(950, sx)), sy + (k % 2 ? 250 : 330), 100, "oro", rot, 9);
       tl.fromTo(cb.sombra, { autoAlpha: 0 }, { autoAlpha: 1, duration: .4 }, t + .7 + d);
       tl.fromTo(cb.el, { scaleY: 0, autoAlpha: 0 }, { scaleY: 1, autoAlpha: 1, duration: .5, ease: "back.out(2)" }, t + .7 + d);
     }
