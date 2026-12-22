@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 17.97 s, 124 palabras/min, 5 pausas (la mayor 0.66 s), tono variacion 5.56 st, mediana 145 Hz.
+- Se oye el 94% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («contraer»). Transcripcion: «¿Pierdas dinero por procesos sin contraer tu empresa? Detectamos cada conexión vulnerable para proteger tu sistema. Creamos aplicaciones a medida que blindan tu negocio. Implementamos supervisión humana que garantiza control total. Hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro 3.61 s — Fondo azul oscuro con un panel central que parpadea en rojo mostrando ; 2) hyperframes/oscuro 4.44 s — Un mapa de conexiones con líneas doradas y nodos que pulsan para mostr; 3) hyperframes/oscuro 3.46 s — Una interfaz lateral limpia con código ordenado y una barra de progres; 4) hyperframes/oscuro 2.98 s — Una barra deslizante verde manejada por una mano digital que ajusta lo; 5) cierre/oscuro 3.48 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.

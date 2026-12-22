@@ -1,0 +1,106 @@
+{
+  "base": "2026-12-21-2120-software-a-medida-integraciones",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Pierdes dinero por procesos sin control en tu empresa?",
+      "palabras": 9,
+      "textos": [
+        "Fondo azul oscuro con un panel central que parpadea en rojo mostrando una brecha de seguridad y texto en la parte superior.",
+        "Pérdida de control"
+      ],
+      "dur_s": 3.61,
+      "oido": "¿Pierdas dinero por procesos sin contraer tu empresa?"
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Detectamos cada conexión vulnerable para proteger tu sistema.",
+      "palabras": 8,
+      "textos": [
+        "Un mapa de conexiones con líneas doradas y nodos que pulsan para mostrar cómo los sistemas hablan entre sí con seguridad.",
+        "Analizamos cada API"
+      ],
+      "dur_s": 4.44,
+      "oido": "Detectamos cada conexión vulnerable para proteger tu sistema. Creamos"
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Creamos aplicaciones a medida que blindan tu negocio.",
+      "palabras": 8,
+      "textos": [
+        "Una interfaz lateral limpia con código ordenado y una barra de progreso que indica el desarrollo a la medida.",
+        "Desarrollo seguro"
+      ],
+      "dur_s": 3.46,
+      "oido": "aplicaciones a medida que blindan tu negocio."
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Implementamos supervisión humana que garantiza control total.",
+      "palabras": 7,
+      "textos": [
+        "Una barra deslizante verde manejada por una mano digital que ajusta los permisos y garantiza la revisión humana constante.",
+        "Control humano"
+      ],
+      "dur_s": 2.98,
+      "oido": "Implementamos supervisión humana que garantiza control total."
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.48,
+      "oido": "Hablemos de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-21-2120-software-a-medida-integraciones.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "¿Pierdas dinero por procesos sin contraer tu empresa? Detectamos cada conexión vulnerable para proteger tu sistema. Creamos aplicaciones a medida que blindan tu negocio. Implementamos supervisión humana que garantiza control total. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.94,
+  "sobra_en_la_voz": [
+    "contraer"
+  ],
+  "audio": {
+    "duracion_s": 17.97,
+    "habla_s": 17.36,
+    "inicio_habla_s": 0.14,
+    "pausas": 5,
+    "pausa_mas_larga_s": 0.66,
+    "respiros": 11,
+    "tono": {
+      "mediana_hz": 145,
+      "variacion_st": 5.56,
+      "rango_st": 13.4
+    },
+    "silencio_total": false,
+    "palabras_por_min": 124
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-21-2120-software-a-medida-integraciones.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 17.97 s, 124 palabras/min, 5 pausas (la mayor 0.66 s), tono variacion 5.56 st, mediana 145 Hz.\n- Se oye el 94% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («contraer»). Transcripcion: «¿Pierdas dinero por procesos sin contraer tu empresa? Detectamos cada conexión vulnerable para proteger tu sistema. Creamos aplicaciones a medida que blindan tu negocio. Implementamos supervisión humana que garantiza control total. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.61 s — Fondo azul oscuro con un panel central que parpadea en rojo mostrando ; 2) hyperframes/oscuro 4.44 s — Un mapa de conexiones con líneas doradas y nodos que pulsan para mostr; 3) hyperframes/oscuro 3.46 s — Una interfaz lateral limpia con código ordenado y una barra de progres; 4) hyperframes/oscuro 2.98 s — Una barra deslizante verde manejada por una mano digital que ajusta lo; 5) cierre/oscuro 3.48 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

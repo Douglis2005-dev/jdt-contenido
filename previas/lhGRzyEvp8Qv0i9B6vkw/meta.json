@@ -1,0 +1,52 @@
+{
+  "base": "2026-12-21-2120-software-a-medida-integraciones",
+  "video": "videos/2026-12-21-2120-software-a-medida-integraciones.mp4",
+  "guion": "videos/2026-12-21-2120-software-a-medida-integraciones.json",
+  "banner": "banners/2026-12-21-2120-software-a-medida-integraciones.png",
+  "audio": "videos/2026-12-21-2120-software-a-medida-integraciones.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-21-2120-software-a-medida-integraciones-mezcla.mp3",
+      "cortes": 4
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "amarillo-total",
+  "duracion_s": 18.22,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 17.97 s, 124 palabras/min, 5 pausas (la mayor 0.66 s), tono variacion 5.56 st, mediana 145 Hz.\n- Se oye el 94% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («contraer»). Transcripcion: «¿Pierdas dinero por procesos sin contraer tu empresa? Detectamos cada conexión vulnerable para proteger tu sistema. Creamos aplicaciones a medida que blindan tu negocio. Implementamos supervisión humana que garantiza control total. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.61 s — Fondo azul oscuro con un panel central que parpadea en rojo mostrando ; 2) hyperframes/oscuro 4.44 s — Un mapa de conexiones con líneas doradas y nodos que pulsan para mostr; 3) hyperframes/oscuro 3.46 s — Una interfaz lateral limpia con código ordenado y una barra de progres; 4) hyperframes/oscuro 2.98 s — Una barra deslizante verde manejada por una mano digital que ajusta lo; 5) cierre/oscuro 3.48 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-21-2120-software-a-medida-integraciones.hoja.jpg",
+    "coincide_con_guion": 0.94,
+    "audio": {
+      "duracion_s": 17.97,
+      "palabras_por_min": 124,
+      "pausas": 5,
+      "pausa_mas_larga_s": 0.66,
+      "tono": {
+        "mediana_hz": 145,
+        "variacion_st": 5.56,
+        "rango_st": 13.4
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-21-2120-software-a-medida-integraciones.caption.txt",
+    "banners/2026-12-21-2120-software-a-medida-integraciones.json",
+    "banners/2026-12-21-2120-software-a-medida-integraciones.png",
+    "borradores/2026-12-21-2120-software-a-medida-integraciones.hoja.jpg",
+    "borradores/2026-12-21-2120-software-a-medida-integraciones.informe.json",
+    "borradores/2026-12-21-2120-software-a-medida-integraciones.informe.md",
+    "borradores/2026-12-21-2120-software-a-medida-integraciones.md",
+    "html/2026-12-21-2120-software-a-medida-integraciones-hyperframes.html",
+    "videos/2026-12-21-2120-software-a-medida-integraciones-mezcla.mp3",
+    "videos/2026-12-21-2120-software-a-medida-integraciones.caption.txt",
+    "videos/2026-12-21-2120-software-a-medida-integraciones.json",
+    "videos/2026-12-21-2120-software-a-medida-integraciones.mp3",
+    "videos/2026-12-21-2120-software-a-medida-integraciones.mp4"
+  ],
+  "propuesta": "lhGRzyEvp8Qv0i9B6vkw"
+}

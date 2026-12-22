@@ -1,0 +1,51 @@
+{
+  "concepto": "Integraciones seguras con supervisión humana y sin brechas",
+  "escenas": [
+    {
+      "escena": "Fondo azul oscuro con un panel central que parpadea en rojo mostrando una brecha de seguridad y texto en la parte superior.",
+      "texto": "Pérdida de control",
+      "tipo": "hyperframes",
+      "voz": "¿Pierdes dinero por procesos sin control en tu empresa?",
+      "duracion": 3.609
+    },
+    {
+      "escena": "Un mapa de conexiones con líneas doradas y nodos que pulsan para mostrar cómo los sistemas hablan entre sí con seguridad.",
+      "texto": "Analizamos cada API",
+      "tipo": "hyperframes",
+      "voz": "Detectamos cada conexión vulnerable para proteger tu sistema.",
+      "duracion": 4.437
+    },
+    {
+      "escena": "Una interfaz lateral limpia con código ordenado y una barra de progreso que indica el desarrollo a la medida.",
+      "texto": "Desarrollo seguro",
+      "tipo": "hyperframes",
+      "voz": "Creamos aplicaciones a medida que blindan tu negocio.",
+      "duracion": 3.461
+    },
+    {
+      "escena": "Una barra deslizante verde manejada por una mano digital que ajusta los permisos y garantiza la revisión humana constante.",
+      "texto": "Control humano",
+      "tipo": "hyperframes",
+      "voz": "Implementamos supervisión humana que garantiza control total.",
+      "duracion": 2.984
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.478
+    }
+  ],
+  "formato": "problema-solucion",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{background-color:#0A0E27;font-family:Arial,sans-serif;margin:0;overflow:hidden}</style></head><body><div id=\"root\" data-composition-id=\"main\"><div data-escena=\"1\" id=\"e1\"></div><div data-escena=\"2\" id=\"e2\"></div><div data-escena=\"3\" id=\"e3\"></div><div data-escena=\"4\" id=\"e4\"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);KIT.titular(tl,1,\"*Pérdida* de control\",E[0].inicio,{top:250,tam:100});KIT.hielos(tl,1,E[0].inicio+.2);KIT.transicion(tl,E[1].inicio,\"persiana\");KIT.claro(tl,2,E[1].inicio);KIT.subtitulo(tl,2,E[1].inicio+.1,\"*Analizamos* cada API\",{resalte:\"oro\",top:260});KIT.planos(tl,2,E[1].inicio+.4,{texto:\"Tu *app*\",ic:\"telefono\"});KIT.transicion(tl,E[2].inicio,\"boton\");KIT.titular(tl,3,\"*Desarrollo* seguro\",E[2].inicio,{top:250,tam:100});KIT.frase(tl,3,E[2].inicio+.2);KIT.edificios(tl,3,E[2].inicio+.4,[12,25,41,68],{etiquetas:[\"Ene\",\"Feb\",\"Mar\",\"Abr\"],sufijo:\"%\"});KIT.transicion(tl,E[3].inicio,\"iris\");KIT.titular(tl,4,\"*Control* humano\",E[3].inicio,{top:250,tam:100});KIT.progreso(tl,4,E[3].inicio+.2,\"Manos a la *obra*\",[\"Tarea 1\",\"Tarea 2\"]);window.__timelines[\"main\"]=tl;</script></body></html>",
+  "produccion": "Fondo oscuro con azul marino y dorado, tipografía limpia y sin superposiciones",
+  "salida": "videos/2026-12-21-2120-software-a-medida-integraciones.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-21-2120-software-a-medida-integraciones.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-21-2120-software-a-medida-integraciones-mezcla.mp3"
+}
