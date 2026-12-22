@@ -1,5 +1,0 @@
-INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
-- Voz: 18.64 s, 164 palabras/min, 1 pausas (la mayor 0.54 s), tono variacion 4.77 st, mediana 145 Hz.
-- Se oye el 98% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («di»). Transcripcion: «Pierdes horas por errores manuales en tu negocio, ya registras facturas en papel y pierdes valioso tiempo. Duplicados y cuentas erróneas dañan tu negocio. JotadeTeTechnologics crea un sistema de automatización que escanea y corrige al instante cada fallo del proceso. Di, hablemos de tu proyecto.»
-- Escenas: 1) hyperframes/oscuro 3.44 s — Fondo azul marino con rotación 3D de cámara. Texto blanco entra desde ; 2) hyperframes/oscuro 2.88 s — Fondo amarillo brillante con paneo lateral de cámara. Iconos de docume; 3) hyperframes/oscuro 2.54 s — Fondo oscuro con zoom in dinámico. Gráficas rojas se transforman en ba; 4) hyperframes/oscuro 6.58 s — Fondo azul marino con órbita de cámara. Un núcleo central emite ondas ; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto
-- Sin alertas: las medidas estan dentro de lo comodo.
