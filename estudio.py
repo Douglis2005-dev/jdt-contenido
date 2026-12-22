@@ -195,6 +195,13 @@ def _ejemplo(nombre: str) -> str:
     return json.dumps({"componente": nombre, "datos": CATALOGO[nombre]["datos"]}, ensure_ascii=False)
 
 
+def _cifras(texto: str) -> set[float]:
+    """Cifras que el espectador leería como un dato. «Cliente 02» solo numera una fila y «una app» es un artículo: no cuentan."""
+    import reglas_contenido as rc
+    sin_numerar = re.sub(r"(?<=[^\W\d_]) (?:n[.º°]+ ?|# ?)?0\d{1,3}(?![\d.,:%]| ?(?:%|h\b|min|mil))", "", str(texto or ""))
+    return rc.numeros_en(sin_numerar) - {1.0}
+
+
 def revisar(direccion: dict, guion: dict, n: int) -> list[str]:
     """Errores de contenido de una receta ya normalizada, cada uno con su arreglo. n = escenas del guion sin el cierre."""
     import reglas_contenido as rc
@@ -232,7 +239,7 @@ def revisar(direccion: dict, guion: dict, n: int) -> list[str]:
             errores.append(f"escena {i}: el título pasa de 40 letras; déjalo en 2 a 5 palabras")
         for t in _textos(e):
             errores += [f"escena {i}: el texto «{t[:60]}» {x}" for x in rc.promesas(t)]
-            raras = [x for x in rc.numeros_en(t) if x not in dichos]
+            raras = [x for x in _cifras(t) if x not in dichos]
             if raras:
                 errores.append(f"escena {i}: «{t[:60]}» muestra cifras que la voz no dice ({', '.join(map(str, raras))})")
     # Que el video cuente algo: ni todas las escenas iguales ni el protagonista haciendo siempre lo mismo.

@@ -96,6 +96,13 @@ class RecetaTest(unittest.TestCase):
         self.assertIn("escena 1", self.errores(lambda e: e[0].update(titulo="Tus ventas crecen hoy")))
         self.assertIn("una sola vez", self.errores(lambda e: e[1].update(kit=e[2]["kit"])))
 
+    def test_numerar_filas_no_es_inventar_cifras(self):
+        for t in ("Cliente 02", "Factura 03 cobrada", "Pedido #014", "Una sola app", "Cobro n.º 05"):
+            self.assertEqual(estudio._cifras(t), set(), t)
+        for t, v in (("Pedido 35", 35), ("Ahorra 05%", 5), ("Reunión 08:00", 8), ("Subió 0,5", .5), ("Dos horas", 2), ("Cobra $450.000", 450000)):
+            self.assertIn(float(v), estudio._cifras(t), t)
+        self.assertNotIn("cifras", self.errores(lambda e: e[2]["kit"]["datos"].update(app="Cliente 02")))
+
     def test_sin_montos_inventados(self):
         for nombre, dato in (("confirmado", '"monto":""'), ("terminal", '"pruebas":0'), ("documentos", '"Enviada"')):
             h = estudio.html({"escenas": arregla({"kit": {"componente": nombre, "datos": CATALOGO[nombre]["datos"]}})})
