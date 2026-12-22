@@ -77,6 +77,12 @@ def normalizar(p: dict) -> dict:
     sys.path.insert(0, str(CARPETA))
     import render_video as rv
     p = copy.deepcopy(p)
+    import reglas_contenido
+    if p.get("caption"):
+        p["caption"] = reglas_contenido.ajustar_hashtags(p["caption"], (p.get("tema") or {}).get("titulo", ""))
+    if p.get("caption_banner"):
+        p["caption_banner"] = reglas_contenido.ajustar_hashtags(
+            p["caption_banner"], (p.get("banner_tema") or {}).get("titulo", "") + " " + reglas_contenido.texto_banner(p.get("banner")))
     escenas = (p.get("guion") or {}).get("escenas") or []
     # Código del animador: nombres con "esc_" de más, función con otro nombre e "import math"/PIL se arreglan solos.
     guion_p = p.get("guion") or {}
@@ -388,6 +394,10 @@ def guardar_previa(p: dict, destino: Path, permitir_elevenlabs: bool) -> dict:
         import inspeccion
         inf = inspeccion.escribir(r["base"])
         r["informe"] = {k: inf.get(k) for k in ("resumen", "graves", "avisos", "hoja", "coincide_con_guion")}
+        try:                                            # la imagen que mira el revisor visual de la oficina antes de tu bandeja
+            r["informe"]["revision"] = inspeccion.hoja_de_revision(r["base"])
+        except Exception as err:                        # noqa: BLE001
+            print(f"AVISO: no se pudo armar la hoja del revisor visual ({err}).", file=sys.stderr)
         r["informe"]["audio"] = {k: (inf.get("audio") or {}).get(k) for k in ("duracion_s", "palabras_por_min", "pausas", "pausa_mas_larga_s", "tono")}
     except Exception as err:                            # noqa: BLE001
         print(f"AVISO: no se pudo generar el informe de inspeccion ({err}).", file=sys.stderr)
@@ -407,6 +417,8 @@ def publicar_previa(p: dict, origen: Path) -> dict:
     """Pasa al repo los archivos ya revisados de la vista previa (sin volver a renderizar) y registra el estado."""
     meta = json.loads((origen / "meta.json").read_text(encoding="utf-8"))
     for rel in meta["archivos"]:
+        if rel.endswith(".revision.jpg"):              # solo sirve para revisar la vista previa: no engorda main
+            continue
         destino = CARPETA / rel
         destino.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(origen / rel, destino)
@@ -493,7 +505,14 @@ def revisar_propuesta(p: dict) -> list[str]:
         import iconos
         if banner.get("icono") and banner["icono"] not in iconos.ICONOS:
             errores.append(f"banner: el icono '{banner['icono']}' no existe; usa uno de: {', '.join(iconos.NOMBRES)}.")
+    import reglas_contenido
+    dicho = " | ".join(f"{e.get('voz', '')} | {e.get('texto', '')}" for e in escenas if isinstance(e, dict))
+    errores += ["voz: " + e for e in reglas_contenido.promesas(dicho)]
+    errores += ["banner: " + e for e in reglas_contenido.promesas(reglas_contenido.texto_banner(banner))]
+    if not es_muestra(p):
+        errores += ["banner: " + e for e in reglas_contenido.tema_del_banner(banner, p.get("caption_banner", ""), p.get("banner_tema") or {})]
     for nombre in ("caption", "caption_banner"):
+        errores += [f"{nombre}: {e}" for e in reglas_contenido.promesas(p.get(nombre) or "")]
         for problema in caption.validar(str(p.get(nombre) or "")):
             errores.append(f"{nombre}: {problema}")
     return errores

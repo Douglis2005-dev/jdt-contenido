@@ -60,7 +60,7 @@ def validar(texto: str) -> list[str]:
     if genericos:
         problemas.append(
             "Hashtags genéricos que no atraen clientes: " + ", ".join(genericos)
-            + ". Cámbialos por uno del servicio o del nicho (p. ej. #SoftwareAMedida, #AppsParaRestaurantes)."
+            + ". Cámbialos por uno del servicio o del nicho (p. ej. #SoftwareAMedida, #AutomatizacionDeProcesos)."
         )
     if etiquetas and not any(any(l in n for l in LOCALES) for n in normales):
         problemas.append("Falta un hashtag local (p. ej. #Bogota o #SoftwareBogota).")
