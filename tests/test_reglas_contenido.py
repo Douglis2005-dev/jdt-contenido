@@ -139,3 +139,64 @@ def test_banner_con_textos_encimados_se_rechaza_y_el_estilo_quedo_arreglado(tmp_
     monkeypatch.setattr(rb, "pagina", lambda x: original(x).replace("top:900px; display:flex", "top:985px; display:flex"))
     with pytest.raises(SystemExit, match="Textos encimados"):
         rb.renderizar(b, tmp_path / "mal.png")
+
+
+# ---------------------------------------------------------------- Reel de facturación del 21 de diciembre: bordes, tildes y promesas
+def _panel(texto, times, severity="warning", **sobra):
+    return {"code": "panel_out_of_canvas", "severity": severity, "text": texto, "overflow": sobra, "times": times}
+
+
+def test_panel_cortado_se_rechaza_solo_si_se_queda_asi():
+    momentos = [2.0, 3.0, 5.0, 6.0]
+    def errores(*f):
+        return hf.cortados({"layout": {"findings": list(f)}}, momentos)
+    e = errores(_panel("COBRO AUTOMÁTICO", [5.0, 6.0], right=53.1))
+    assert len(e) == 1 and e[0].startswith("escena 2") and "derecha" in e[0]
+    assert "izquierda" in errores(_panel("Prospectos 2", [2.0, 3.0], left=49.6))[0]
+    assert errores(_panel("Entrando", [5.0], right=80),                      # todavía se está moviendo
+                   _panel("", [2.0, 3.0], right=120),                        # fondo sin texto
+                   _panel("Tarjeta vecina", [2.0, 3.0], "info", left=78),    # adorno que se asoma a propósito
+                   _panel("Teléfono", [2.0, 3.0], bottom=350),
+                   _panel("Banda", [2.0, 3.0], left=60, right=60),
+                   _panel("Rasante", [2.0, 3.0], right=14)) == []
+    assert hf.cortados({}, momentos) == []
+
+
+def test_tildes_que_siempre_van():
+    assert rc.poner_tildes("Envias cuentas y nadie responde jamas") == "Envías cuentas y nadie responde jamás"
+    assert rc.poner_tildes("FACTURACION automatica: mas rapido cada dia") == "FACTURACIÓN automática: más rápido cada día"
+    assert rc.poner_tildes("¿Cuantas facturas? ¿donde estan?") == "¿Cuántas facturas? ¿dónde estan?"
+
+
+@pytest.mark.parametrize("igual", [
+    "Esta practica solo la hace tu equipo, si quieres", "¿Cuando termina el mes sigues sumando?", "#AutomatizacionDeProcesos @dia",
+    "jdt.co/facturacion", "Claudia y Mario aprobaron el envio", "información, camión y día",
+])
+def test_tildes_no_toca_lo_dudoso(igual):
+    assert rc.poner_tildes(igual) == igual
+
+
+def test_tildes_en_el_html_respeta_nombres_de_iconos_y_codigo():
+    h = ('<style>.dia{color:red}</style><p class="dia">Cada dia</p><script>const dia=1;KIT.icono("telefono",dia);'
+         'KIT.titular(tl,2,"Envias cuentas",dia);KIT.flujo(tl,3,1,[["Facturacion","grafica"]]);document.querySelector("#dia .linea");</script>')
+    assert rc.tildes_en_html(h) == (h.replace("Cada dia<", "Cada día<").replace("Envias", "Envías").replace('"Facturacion"', '"Facturación"'))
+
+
+@pytest.mark.parametrize("texto", ["Tu flujo de caja *mejora* hoy", "Tu flujo de caja mejora desde el primer dia.", "Tus ventas crecen en 7 días",
+                                   "Duplica tus ventas"])
+def test_promesa_de_resultado_se_rechaza(texto):
+    assert rc.promesas(texto)
+
+
+@pytest.mark.parametrize("texto", ["Mejora tu flujo de caja", "Automatiza tus cobros hoy", "Tus clientes esperan respuesta hoy", "Hoy en día las ventas cambian",
+                                   "El sistema avisa al instante cuando un cliente no paga", "Tu negocio crece y el Excel ya no alcanza"])
+def test_invitaciones_y_hechos_no_son_promesas(texto):
+    assert rc.promesas(texto) == []
+
+
+@con_node
+def test_promesa_escrita_solo_en_la_animacion():
+    guion = {"hyperframes": html('KIT.titular(tl,1,"Tu flujo de caja *mejora* hoy",E[0].inicio);KIT.anillo(tl,1,E[0].inicio,{etiqueta:"Migración 100%"});'),
+             "escenas": [{"voz": "Cobra a tiempo", "texto": "Cobros"}, {"tipo": "cierre", "voz": "Hablemos"}]}
+    errores = hf.ensayo(guion["hyperframes"], 1, guion)
+    assert len(errores) == 1 and "mejora* hoy" in errores[0]

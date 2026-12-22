@@ -83,7 +83,24 @@ def normalizar(p: dict) -> dict:
     if p.get("caption_banner"):
         p["caption_banner"] = reglas_contenido.ajustar_hashtags(
             p["caption_banner"], (p.get("banner_tema") or {}).get("titulo", "") + " " + reglas_contenido.texto_banner(p.get("banner")))
+    # Tildes que siempre van («Envias», «facturacion»): salían mal escritas en pantalla y la voz las leía mal. Se ponen solas.
+    for campo in ("caption", "caption_banner"):
+        if isinstance(p.get(campo), str):
+            p[campo] = reglas_contenido.poner_tildes(p[campo])
+    banner_p = p.get("banner")
+    if isinstance(banner_p, dict):
+        for campo in ("titulo", "subtitulo", "cta", "etiqueta"):
+            if isinstance(banner_p.get(campo), str):
+                banner_p[campo] = reglas_contenido.poner_tildes(banner_p[campo])
+        if isinstance(banner_p.get("puntos"), list):
+            banner_p["puntos"] = [reglas_contenido.poner_tildes(x) if isinstance(x, str) else x for x in banner_p["puntos"]]
     escenas = (p.get("guion") or {}).get("escenas") or []
+    for e in escenas:
+        for campo in ("voz", "texto"):
+            if isinstance(e, dict) and isinstance(e.get(campo), str):
+                e[campo] = reglas_contenido.poner_tildes(e[campo])
+    if isinstance((p.get("guion") or {}).get("hyperframes"), str):
+        p["guion"]["hyperframes"] = reglas_contenido.tildes_en_html(p["guion"]["hyperframes"])
     # Código del animador: nombres con "esc_" de más, función con otro nombre e "import math"/PIL se arreglan solos.
     guion_p = p.get("guion") or {}
     if isinstance(guion_p.get("escenas_codigo"), dict):

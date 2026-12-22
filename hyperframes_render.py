@@ -404,6 +404,31 @@ def legibilidad(datos: dict, momentos: list[float] | None = None) -> list[str]:
     return errores
 
 
+CORTE_MAX = 24                # px que puede asomarse un panel por un lado; el anillo cortado de diciembre se salía 53
+
+
+def cortados(datos: dict, momentos: list[float]) -> list[str]:
+    """Paneles con texto que quedan cortados por la izquierda o la derecha con la escena ya quieta (en sus dos cuadros).
+    No cuentan los fondos sin texto, los teléfonos que se asoman por abajo ni las bandas que cruzan de lado a lado."""
+    errores, vistos = [], set()
+    capa = datos.get("layout") or {}
+    for f in (capa.get("findings") or []) if isinstance(capa, dict) else []:
+        texto = re.sub(r"\s+", " ", str(f.get("text") or "")).strip()[:50]
+        sobra = f.get("overflow") or {}
+        izq, der = float(sobra.get("left") or 0), float(sobra.get("right") or 0)
+        if (f.get("code") != "panel_out_of_canvas" or f.get("severity") not in ("warning", "error") or len(texto) < 3
+                or max(izq, der) <= CORTE_MAX or (izq and der) or texto in vistos):
+            continue
+        tiempos_f = [float(x) for x in (f.get("times") or [f.get("time", -9)])]
+        for i in range(0, len(momentos) - 1, 2):
+            if all(any(abs(x - m) < .06 for x in tiempos_f) for m in momentos[i:i + 2]):
+                vistos.add(texto)
+                errores.append(f"escena {i // 2 + 1}: el panel «{texto}» queda cortado por la {'derecha' if der else 'izquierda'} ({max(izq, der):.0f} px fuera): "
+                               "hazlo más angosto o muévelo para que quepa entre 40 y 1040 px")
+                break
+    return errores
+
+
 MOMENTOS_ESCENA = (.3, .6, .85)
 CONTENIDO_MINIMO = .05        # medido en 52 escenas reales de diciembre: las 8 vacías dan 0-3 %, las demás 7 % o más
 
@@ -450,6 +475,7 @@ def revisar_visual(carpeta: Path, durs: list[float]) -> list[str]:
                 recorrer(v)
     recorrer({k: v for k, v in datos.items() if k in ("layout", "craft", "runtime")})
     errores += legibilidad(datos, quietos)
+    errores += cortados(datos, quietos)
     # Escenas casi vacías: se miran tres momentos de cada una y cuenta el más lleno (hay componentes que entran tarde).
     t, momentos = 0.0, []
     for d in durs[:-1]:
@@ -692,6 +718,7 @@ def ensayo(html: str, n_escenas: int, guion: dict | None = None) -> list[str]:
     if guion:
         import reglas_contenido
         errores += reglas_contenido.cifras_inventadas(llamadas, guion)
+        errores += reglas_contenido.promesas_en_pantalla(llamadas)
     return errores[:8]
 
 
