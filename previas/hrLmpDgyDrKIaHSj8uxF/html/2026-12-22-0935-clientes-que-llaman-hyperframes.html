@@ -1,0 +1,9 @@
+<!doctype html><html lang="es"><head><style>*{margin:0;padding:0;box-sizing:border-box}body{overflow:hidden;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;overflow:hidden}</style></head><body><div id="root" data-composition-id="main"><div data-escena="1" id="e1"></div><div data-escena="2" id="e2"></div><div data-escena="3" id="e3"></div><div data-escena="4" id="e4"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;/* fondo común */KIT.fondo(tl);
+/* ESCENA 1 */KIT.titular(tl,1,"*Llamadas* sin parar",E[0].inicio+.2,{top:250,tam:100});KIT.globo(tl,1,E[0].inicio+.3,{pines:4,dur:E[0].duracion});KIT.toca(tl,document.querySelector('#e1'),E[0].inicio+.5,{llegada:.8});
+/* transición a escena 2 */KIT.transicion(tl,E[1].inicio,"iris");
+/* ESCENA 2 */KIT.titular(tl,2,"Pierdes *tiempo* valioso",E[1].inicio+.2,{top:240,tam:110});/* producto en uso */KIT.telefono(tl,2,E[1].inicio+.4,{app:"Chat",filas:[["Cliente A","En espera"],["Cliente B","Respondido"]],top:560});KIT.toca(tl,document.querySelector('#e2'),E[1].inicio+.7,{llegada:.8});
+/* transición a escena 3 */KIT.transicion(tl,E[2].inicio,"iris");
+/* ESCENA 3 */KIT.titular(tl,3,"Portal con *IA*",E[2].inicio+.2,{top:230,tam:120});KIT.descarga(tl,3,E[2].inicio+.4,{etiqueta:"Instalando",listo:"¡Lista!",boton:"Abrir"});KIT.toca(tl,document.querySelector('#e3'),E[2].inicio+.7,{llegada:.6});
+/* transición a escena 4 */KIT.transicion(tl,E[3].inicio,"iris");
+/* ESCENA 4 */KIT.titular(tl,4,"Respuesta *instantánea*",E[3].inicio+.2,{top:220,tam:130});/* producto en uso */KIT.anillo(tl,4,E[3].inicio+.4,{lleno:1.9,etiqueta:"Saldos en vivo"});KIT.exito(tl,document.querySelector('#e4'),E[3].inicio+.5,"¡Éxito!");KIT.notificacion(tl,4,E[3].inicio+.6,{titulo:"Respuesta",texto:"Cliente 03 al día"});
+window.__timelines["main"]=tl;</script></body></html>

@@ -1,0 +1,108 @@
+{
+  "base": "2026-12-22-0935-clientes-que-llaman",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "El teléfono suena todo el día con la misma pregunta.",
+      "palabras": 10,
+      "textos": [
+        "Primer plano de un teléfono sobre la mesa vibrando sin parar con notificaciones rojas acumuladas. Cámara hace zoom rápido al contador de mensajes.",
+        "*Llamadas* sin parar"
+      ],
+      "dur_s": 3.7,
+      "oido": "El teléfono suena todo el día con la misma pregunta. Pierdes"
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Pierdes horas valiosas explicando el estado de cada pedido.",
+      "palabras": 9,
+      "textos": [
+        "Interfaz de chat en pantalla dividida donde burbujas de texto suben rápidamente. Cámara panea lateralmente mostrando la lista de clientes esperando.",
+        "Pierdes *tiempo* valioso"
+      ],
+      "dur_s": 4.62,
+      "oido": "horas valiosas explicando el estado de cara pedido. Un"
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Un portal de clientes con inteligencia artificial responde por ti.",
+      "palabras": 10,
+      "textos": [
+        "Pantalla web de JDT Technologics donde un sistema inteligente procesa la consulta y redacta la respuesta en segundos. Cámara se acerca al texto generado.",
+        "Portal con *IA*"
+      ],
+      "dur_s": 4.48,
+      "oido": "portal de clientes con inteligencia artificial responde por tédos. Hay,"
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Tus clientes obtienen el dato al instante sin llamadas.",
+      "palabras": 9,
+      "textos": [
+        "Vista de notificación verde de éxito en el teléfono móvil mientras el dueño sonríe tranquilo. Cámara retrocede suavemente mostrando el espacio ordenado.",
+        "Respuesta *instantánea*"
+      ],
+      "dur_s": 2.96,
+      "oido": "tus clientes obtienen el dato en instante sin llamadas."
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.78,
+      "oido": "Hablemos de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-22-0935-clientes-que-llaman.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "El teléfono suena todo el día con la misma pregunta. Pierdes horas valiosas explicando el estado de cara pedido. Un portal de clientes con inteligencia artificial responde por tédos. Hay, tus clientes obtienen el dato en instante sin llamadas. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.95,
+  "sobra_en_la_voz": [
+    "tedos",
+    "hay",
+    "en"
+  ],
+  "audio": {
+    "duracion_s": 19.54,
+    "habla_s": 18.92,
+    "inicio_habla_s": 0.14,
+    "pausas": 5,
+    "pausa_mas_larga_s": 0.66,
+    "respiros": 9,
+    "tono": {
+      "mediana_hz": 157,
+      "variacion_st": 5.47,
+      "rango_st": 14.75
+    },
+    "silencio_total": false,
+    "palabras_por_min": 133
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-22-0935-clientes-que-llaman.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 19.54 s, 133 palabras/min, 5 pausas (la mayor 0.66 s), tono variacion 5.47 st, mediana 157 Hz.\n- Se oye el 95% de lo que dice el guion; ademas la voz dice 3 palabras que no estan en el guion («tedos hay en»). Transcripcion: «El teléfono suena todo el día con la misma pregunta. Pierdes horas valiosas explicando el estado de cara pedido. Un portal de clientes con inteligencia artificial responde por tédos. Hay, tus clientes obtienen el dato en instante sin llamadas. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.7 s — Primer plano de un teléfono sobre la mesa vibrando sin parar con notif; 2) hyperframes/oscuro 4.62 s — Interfaz de chat en pantalla dividida donde burbujas de texto suben rá; 3) hyperframes/oscuro 4.48 s — Pantalla web de JDT Technologics donde un sistema inteligente procesa ; 4) hyperframes/oscuro 2.96 s — Vista de notificación verde de éxito en el teléfono móvil mientras el ; 5) cierre/oscuro 3.78 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

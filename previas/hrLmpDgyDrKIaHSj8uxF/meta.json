@@ -1,0 +1,54 @@
+{
+  "base": "2026-12-22-0935-clientes-que-llaman",
+  "video": "videos/2026-12-22-0935-clientes-que-llaman.mp4",
+  "guion": "videos/2026-12-22-0935-clientes-que-llaman.json",
+  "banner": "banners/2026-12-22-0935-clientes-que-llaman.png",
+  "audio": "videos/2026-12-22-0935-clientes-que-llaman.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-22-0935-clientes-que-llaman-mezcla.mp3",
+      "cortes": 4
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 19.79,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 19.54 s, 133 palabras/min, 5 pausas (la mayor 0.66 s), tono variacion 5.47 st, mediana 157 Hz.\n- Se oye el 95% de lo que dice el guion; ademas la voz dice 3 palabras que no estan en el guion («tedos hay en»). Transcripcion: «El teléfono suena todo el día con la misma pregunta. Pierdes horas valiosas explicando el estado de cara pedido. Un portal de clientes con inteligencia artificial responde por tédos. Hay, tus clientes obtienen el dato en instante sin llamadas. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.7 s — Primer plano de un teléfono sobre la mesa vibrando sin parar con notif; 2) hyperframes/oscuro 4.62 s — Interfaz de chat en pantalla dividida donde burbujas de texto suben rá; 3) hyperframes/oscuro 4.48 s — Pantalla web de JDT Technologics donde un sistema inteligente procesa ; 4) hyperframes/oscuro 2.96 s — Vista de notificación verde de éxito en el teléfono móvil mientras el ; 5) cierre/oscuro 3.78 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-22-0935-clientes-que-llaman.hoja.jpg",
+    "coincide_con_guion": 0.95,
+    "revision": "borradores/2026-12-22-0935-clientes-que-llaman.revision.jpg",
+    "audio": {
+      "duracion_s": 19.54,
+      "palabras_por_min": 133,
+      "pausas": 5,
+      "pausa_mas_larga_s": 0.66,
+      "tono": {
+        "mediana_hz": 157,
+        "variacion_st": 5.47,
+        "rango_st": 14.75
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-22-0935-clientes-que-llaman.caption.txt",
+    "banners/2026-12-22-0935-clientes-que-llaman.json",
+    "banners/2026-12-22-0935-clientes-que-llaman.png",
+    "borradores/2026-12-22-0935-clientes-que-llaman.hoja.jpg",
+    "borradores/2026-12-22-0935-clientes-que-llaman.informe.json",
+    "borradores/2026-12-22-0935-clientes-que-llaman.informe.md",
+    "borradores/2026-12-22-0935-clientes-que-llaman.md",
+    "borradores/2026-12-22-0935-clientes-que-llaman.revision.jpg",
+    "html/2026-12-22-0935-clientes-que-llaman-hyperframes.html",
+    "videos/2026-12-22-0935-clientes-que-llaman-mezcla.mp3",
+    "videos/2026-12-22-0935-clientes-que-llaman.caption.txt",
+    "videos/2026-12-22-0935-clientes-que-llaman.json",
+    "videos/2026-12-22-0935-clientes-que-llaman.mp3",
+    "videos/2026-12-22-0935-clientes-que-llaman.mp4"
+  ],
+  "propuesta": "hrLmpDgyDrKIaHSj8uxF"
+}
