@@ -1,0 +1,107 @@
+{
+  "base": "2026-12-22-1051-facturacion-ia-automatizada",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Son las diez de la noche y la bandeja sigue llena.",
+      "palabras": 11,
+      "textos": [
+        "Fondo azul marino oscuro con una bandeja roja central desbordada de archivos. La cámara hace un zoom rápido y vibrante hacia el montón de documentos.",
+        "Pendientes: cuarenta"
+      ],
+      "dur_s": 5.07,
+      "oido": "Son las 10 de la noche y la bandeja sigue llena. El"
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "El portal agrupa cada archivo y los ordena en un sistema.",
+      "palabras": 11,
+      "textos": [
+        "Transición limpia a fondo amarillo vibrante con tarjetas flotantes que rotan tridimensionalmente y alinean cada documento.",
+        "Procesando datos"
+      ],
+      "dur_s": 4.44,
+      "oido": "portal agrupa cada archivo y los ordena en un sistema. La"
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "La conciliación automática cruza datos y brinda control diario.",
+      "palabras": 9,
+      "textos": [
+        "Superficie gris con dos columnas verticales separadas que se deslizan mediante animación suave para unirse en una línea exacta."
+      ],
+      "dur_s": 4.64,
+      "oido": "conciliación automática cruza datos y brinda control diario. El"
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "El tablero muestra el flujo real del negocio en pantalla.",
+      "palabras": 10,
+      "textos": [
+        "Dashboard financiero sobre fondo blanco con paneles azules y zoom suave al centro donde aparecen gráficas del flujo real.",
+        "Flujo en orden"
+      ],
+      "dur_s": 3.82,
+      "oido": "tablero muestra el flujo real del negocio en pantalla. En pantalla hablemos"
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.39,
+      "oido": "de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-22-1051-facturacion-ia-automatizada.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "Son las 10 de la noche y la bandeja sigue llena. El portal agrupa cada archivo y los ordena en un sistema. La conciliación automática cruza datos y brinda control diario. El tablero muestra el flujo real del negocio en pantalla. En pantalla hablemos de tu proyecto.",
+  "coincide_con_guion": 0.98,
+  "sobra_en_la_voz": [
+    "10"
+  ],
+  "audio": {
+    "duracion_s": 21.36,
+    "habla_s": 20.74,
+    "inicio_habla_s": 0.16,
+    "pausas": 6,
+    "pausa_mas_larga_s": 1.64,
+    "respiros": 13,
+    "tono": {
+      "mediana_hz": 160,
+      "variacion_st": 5.29,
+      "rango_st": 13.56
+    },
+    "silencio_total": false,
+    "palabras_por_min": 130
+  },
+  "graves": [],
+  "avisos": [
+    "Hay un silencio de 1.64 s en medio de la voz."
+  ],
+  "banner": {
+    "archivo": "banners/2026-12-22-1051-facturacion-ia-automatizada.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 21.36 s, 130 palabras/min, 6 pausas (la mayor 1.64 s), tono variacion 5.29 st, mediana 160 Hz.\n- Se oye el 98% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («10»). Transcripcion: «Son las 10 de la noche y la bandeja sigue llena. El portal agrupa cada archivo y los ordena en un sistema. La conciliación automática cruza datos y brinda control diario. El tablero muestra el flujo real del negocio en pantalla. En pantalla hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 5.07 s — Fondo azul marino oscuro con una bandeja roja central desbordada de ar; 2) hyperframes/oscuro 4.44 s — Transición limpia a fondo amarillo vibrante con tarjetas flotantes que; 3) hyperframes/oscuro 4.64 s — Superficie gris con dos columnas verticales separadas que se deslizan ; 4) hyperframes/oscuro 3.82 s — Dashboard financiero sobre fondo blanco con paneles azules y zoom suav; 5) cierre/oscuro 3.39 s — @technologicsjdt, Hablemos de tu proyecto\n- Aviso: Hay un silencio de 1.64 s en medio de la voz."
+}
