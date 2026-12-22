@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "CONSEJO",
+  "icono": "moneda",
+  "puntos": [
+    "Monitorea el consumo diario",
+    "Configura alertas de límite",
+    "Elimina llamadas innecesarias"
+  ],
+  "subtitulo": "Optimiza tu consumo y reduce gastos técnicos",
+  "titulo": "Controla tus *costos* y llamadas de API",
+  "salida": "banners/2026-12-21-0639-controla-costos-software.png",
+  "estilo": "cromo-dorado"
+}
