@@ -41,6 +41,24 @@ def test_segundos_calculados_y_orden_tolerado_pasan():
 
 
 @con_node
+def test_undefined_en_pantalla():
+    """21 de diciembre: el dueño rechazó dos Reels porque decían «undefined» (E[2].texto no existía)."""
+    guion = {"escenas": [{"voz": "Hola", "texto": "Tus *facturas*"}, {"voz": "Sin texto en pantalla"}, {"tipo": "cierre", "voz": "Hablemos"}]}
+    assert hf.ensayo(html("KIT.titular(tl,1,E[0].texto,E[0].inicio);"), 2, guion) == []
+    for js in ("KIT.titular(tl,2,E[1].texto,E[1].inicio);", "KIT.titular(tl,1,E[0].titulo,E[0].inicio);",
+               "KIT.titular(tl,1,`Hoy ${E[0].nada}`,E[0].inicio);", "KIT.telefono(tl,1,0,{app:E[0].app});", "KIT.frase(tl,1,E[0].inicio+.2);"):
+        assert "dato que no existe" in " ".join(hf.ensayo(html(js), 2, guion)), js
+    armado = hf.armar(html("") .replace("<body>", '<body><div data-composition-id="main"></div>'), [2.0, 2.0, 3.2], {}, None,
+                      [{"texto": "A</script>B", "voz": "x"}, {}])
+    assert '"texto": "A<\\/script>B"' in armado
+
+
+@con_node
+def test_segundo_pegado_como_texto():
+    assert "no trae su segundo" in hf.ensayo(html('KIT.anillo(tl,1,E[0].inicio+".3",{});'), 2)[0]
+
+
+@con_node
 def test_gancho_que_entra_tarde():
     assert "gancho llega tarde" in hf.ensayo(html('KIT.titular(tl,1,"Hola",0);KIT.anillo(tl,1,E[0].inicio+1.5,{});'), 2)[0]
     assert hf.ensayo(html('KIT.anillo(tl,1,E[0].inicio+.2,{});'), 2) == []

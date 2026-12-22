@@ -231,16 +231,24 @@ KITS = ["jdt-kit.js"] + sorted((p.name for p in (PLANTILLA / "assets").glob("jdt
                                key=lambda n: int(re.sub(r"\D", "", n) or 0))
 
 
-def armar(html: str, durs: list[float], cierre: dict, audio: str | None) -> str:
-    """Pone en el HTML de Lia los tiempos reales, GSAP local, la marca, el audio y el cierre fijo."""
+def con_textos(marcas: list[dict], escenas: list[dict] | None) -> list[dict]:
+    """Agrega a cada escena su texto y su voz: Lia escribe E[2].texto y, si no existe, en pantalla sale «undefined»."""
+    escenas = escenas or []
+    return [{**m, "texto": str((e or {}).get("texto") or ""), "voz": str((e or {}).get("voz") or "")}
+            for m, e in zip(marcas, [*escenas, *[{}] * max(0, len(marcas) - len(escenas))])]
+
+
+def armar(html: str, durs: list[float], cierre: dict, audio: str | None, escenas: list[dict] | None = None) -> str:
+    """Pone en el HTML de Lia los tiempos reales (y el texto de cada escena), GSAP local, la marca, el audio y el cierre fijo."""
     t = tiempos(durs)
     total = round(sum(durs), 3)
+    datos = json.dumps({"escenas": con_textos(t[:-1], escenas), "cierre": t[-1], "duracion": total}).replace("</", "<\\/")
     plugins = "".join(f'<script src="assets/{p}.min.js"></script>' for p in PLUGINS)
     cabeza = (
         '<meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />'
         '<script src="assets/gsap.min.js"></script>' + plugins +
         f"<script>gsap.registerPlugin({', '.join(PLUGINS)});"
-        f"window.JDT = {json.dumps({'escenas': t[:-1], 'cierre': t[-1], 'duracion': total})};"
+        f"window.JDT = {datos};"
         "window.__timelines = window.__timelines || {};</script>"
         + "".join(f'<script src="assets/{k}"></script>' for k in KITS) +
         "<style>@font-face{font-family:\"Montserrat\";src:url(\"assets/Montserrat-Bold.ttf\");font-weight:700 900}"
@@ -321,7 +329,7 @@ def proyecto(guion: dict, destino: Path, audio: Path | None) -> tuple[Path, list
         shutil.copy2(audio, destino / rel)
     durs = duraciones(guion, audio)
     _, cierre = escenas_de(guion)
-    (destino / "index.html").write_text(armar(guion["hyperframes"], durs, cierre, rel), encoding="utf-8")
+    (destino / "index.html").write_text(armar(guion["hyperframes"], durs, cierre, rel, escenas_de(guion)[0]), encoding="utf-8")
     return destino, durs
 
 
@@ -572,13 +580,14 @@ def scripts_de_lia(html: str) -> list[str]:
             if m.group(1).strip()]
 
 
-def firmas_kit() -> dict[str, list[str]]:
-    """Parámetros de cada componente del KIT, sin contar «tl»: {"terminal": ["donde", "t", "comando", "logs"], ...}."""
+def firmas_kit(obligatorios: bool = False) -> dict[str, list[str]]:
+    """Parámetros de cada componente del KIT, sin contar «tl»: {"terminal": ["donde", "t", "comando", "logs"], ...}.
+    Con obligatorios=True, solo los que no tienen valor por defecto."""
     firmas: dict[str, list[str]] = {}
     for k in KITS:
         texto = (PLANTILLA / "assets" / k).read_text(encoding="utf-8")
         for m in re.finditer(r"^\s*function (\w+)\(tl,\s*([^{)]*)", texto, flags=re.M):
-            firmas[m.group(1)] = [x.split("=")[0].strip() for x in m.group(2).split(",") if x.strip()]
+            firmas[m.group(1)] = [x.split("=")[0].strip() for x in m.group(2).split(",") if x.strip() and not (obligatorios and "=" in x)]
     return firmas
 
 
@@ -604,6 +613,27 @@ def mal_llamados(llamadas: list[dict]) -> list[str]:
         if error not in errores:
             errores.append(error)
     return errores
+
+
+def textos_rotos(llamadas: list[dict]) -> list[str]:
+    """Datos vacíos o «undefined» que terminarían escritos en pantalla."""
+    def roto(v, n=0):
+        if isinstance(v, str):
+            return bool(re.search(r"\bundefined\b|\bNaN\b|\[object Object\]", v))
+        if isinstance(v, dict):
+            return v.get("falta") is True or any(roto(x, n + 1) for x in v.values())
+        return isinstance(v, list) and any(roto(x, n + 1) for x in v)
+    firmas, faltables, errores = firmas_kit(), firmas_kit(obligatorios=True), []
+    for ll in llamadas:
+        params, args = firmas.get(ll["n"]) or [], ll.get("args") or []
+        args = args + [{"falta": True}] * (len([x for x in params if x in (faltables.get(ll["n"]) or [])]) - len(args))   # KIT.frase(tl,3,t) sin su texto
+        malos = [params[i] if i < len(params) else "opciones" for i, a in enumerate(args)
+                 if (params[i] if i < len(params) else "") != "t" and roto(a)]
+        textos = [i for i, x in enumerate(params) if x in ("texto", "comando", "consulta") and i < len(args) and args[i] == ""]
+        if malos or textos:
+            errores.append(f"KIT.{ll['n']} recibe un dato que no existe ({', '.join(malos or [params[i] for i in textos])}): en pantalla saldría «undefined» o vacío. "
+                           "Escribe el texto entre comillas; E[i] solo trae inicio, duracion, texto y voz")
+    return list(dict.fromkeys(errores))
 
 
 def gancho_tarde(llamadas: list[dict]) -> list[str]:
@@ -632,6 +662,7 @@ def ensayo(html: str, n_escenas: int, guion: dict | None = None) -> list[str]:
     if not scripts or not node:
         return []
     escenas = [{"inicio": round(i * 3.2, 3), "duracion": 3.2} for i in range(max(n_escenas, 0))]
+    escenas = con_textos(escenas, escenas_de(guion)[0] if guion else [{"texto": "Texto", "voz": "Voz"}] * len(escenas))
     try:
         r = subprocess.run([node, "-e", _ENSAYO_JS], input=json.dumps({"scripts": scripts, "escenas": escenas}),
                            capture_output=True, text=True, timeout=30)
@@ -657,7 +688,7 @@ def ensayo(html: str, n_escenas: int, guion: dict | None = None) -> list[str]:
                        "una asignación por línea (el.style.top = \"50%\"; el.style.left = \"50%\";), y no leas escenas que no existen en JDT.escenas")
     if errores:
         return errores
-    errores = mal_llamados(llamadas) + gancho_tarde(llamadas)
+    errores = mal_llamados(llamadas) + textos_rotos(llamadas) + gancho_tarde(llamadas)
     if guion:
         import reglas_contenido
         errores += reglas_contenido.cifras_inventadas(llamadas, guion)
