@@ -1188,5 +1188,15 @@
     "url": "jdt:inventario-en-una-libreta",
     "titulo": "El inventario vive en una libreta, no en la nube",
     "fecha": "2026-12-22T02:09:13.589000+00:00"
+  },
+  {
+    "url": "jdt:portal-de-clientes",
+    "titulo": "Deja de contestar '¿en qué va mi pedido?' con un portal de clientes y IA que responde al instante",
+    "fecha": "2026-12-22T14:52:29.208655+00:00"
+  },
+  {
+    "url": "jdt:proveedores-sin-portal",
+    "titulo": "Proveedores que mandan facturas por correo y nadie sabe cuál está aprobada",
+    "fecha": "2026-12-22T14:52:29.275998+00:00"
   }
 ]

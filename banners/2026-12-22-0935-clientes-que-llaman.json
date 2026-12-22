@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "CONSEJO",
+  "icono": "correo",
+  "puntos": [
+    "Crea bandeja única de facturas",
+    "Automatiza aprobación/rechazo",
+    "Notifica al proveedor al aprobar"
+  ],
+  "subtitulo": "Centraliza la aprobación y evita pagos duplicados",
+  "titulo": "*Facturas* de *proveedores* sin portal",
+  "salida": "banners/2026-12-22-0935-clientes-que-llaman.png",
+  "estilo": "vidrio-liquido"
+}

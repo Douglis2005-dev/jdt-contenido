@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 19.54 s, 133 palabras/min, 5 pausas (la mayor 0.66 s), tono variacion 5.47 st, mediana 157 Hz.
+- Se oye el 95% de lo que dice el guion; ademas la voz dice 3 palabras que no estan en el guion («tedos hay en»). Transcripcion: «El teléfono suena todo el día con la misma pregunta. Pierdes horas valiosas explicando el estado de cara pedido. Un portal de clientes con inteligencia artificial responde por tédos. Hay, tus clientes obtienen el dato en instante sin llamadas. Hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro 3.7 s — Primer plano de un teléfono sobre la mesa vibrando sin parar con notif; 2) hyperframes/oscuro 4.62 s — Interfaz de chat en pantalla dividida donde burbujas de texto suben rá; 3) hyperframes/oscuro 4.48 s — Pantalla web de JDT Technologics donde un sistema inteligente procesa ; 4) hyperframes/oscuro 2.96 s — Vista de notificación verde de éxito en el teléfono móvil mientras el ; 5) cierre/oscuro 3.78 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.
