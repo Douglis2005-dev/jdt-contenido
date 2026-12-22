@@ -231,16 +231,24 @@ KITS = ["jdt-kit.js"] + sorted((p.name for p in (PLANTILLA / "assets").glob("jdt
                                key=lambda n: int(re.sub(r"\D", "", n) or 0))
 
 
-def armar(html: str, durs: list[float], cierre: dict, audio: str | None) -> str:
-    """Pone en el HTML de Lia los tiempos reales, GSAP local, la marca, el audio y el cierre fijo."""
+def con_textos(marcas: list[dict], escenas: list[dict] | None) -> list[dict]:
+    """Agrega a cada escena su texto y su voz: Lia escribe E[2].texto y, si no existe, en pantalla sale «undefined»."""
+    escenas = escenas or []
+    return [{**m, "texto": str((e or {}).get("texto") or ""), "voz": str((e or {}).get("voz") or "")}
+            for m, e in zip(marcas, [*escenas, *[{}] * max(0, len(marcas) - len(escenas))])]
+
+
+def armar(html: str, durs: list[float], cierre: dict, audio: str | None, escenas: list[dict] | None = None) -> str:
+    """Pone en el HTML de Lia los tiempos reales (y el texto de cada escena), GSAP local, la marca, el audio y el cierre fijo."""
     t = tiempos(durs)
     total = round(sum(durs), 3)
+    datos = json.dumps({"escenas": con_textos(t[:-1], escenas), "cierre": t[-1], "duracion": total}).replace("</", "<\\/")
     plugins = "".join(f'<script src="assets/{p}.min.js"></script>' for p in PLUGINS)
     cabeza = (
         '<meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />'
         '<script src="assets/gsap.min.js"></script>' + plugins +
         f"<script>gsap.registerPlugin({', '.join(PLUGINS)});"
-        f"window.JDT = {json.dumps({'escenas': t[:-1], 'cierre': t[-1], 'duracion': total})};"
+        f"window.JDT = {datos};"
         "window.__timelines = window.__timelines || {};</script>"
         + "".join(f'<script src="assets/{k}"></script>' for k in KITS) +
         "<style>@font-face{font-family:\"Montserrat\";src:url(\"assets/Montserrat-Bold.ttf\");font-weight:700 900}"
@@ -321,7 +329,7 @@ def proyecto(guion: dict, destino: Path, audio: Path | None) -> tuple[Path, list
         shutil.copy2(audio, destino / rel)
     durs = duraciones(guion, audio)
     _, cierre = escenas_de(guion)
-    (destino / "index.html").write_text(armar(guion["hyperframes"], durs, cierre, rel), encoding="utf-8")
+    (destino / "index.html").write_text(armar(guion["hyperframes"], durs, cierre, rel, escenas_de(guion)[0]), encoding="utf-8")
     return destino, durs
 
 
@@ -396,6 +404,21 @@ def legibilidad(datos: dict, momentos: list[float] | None = None) -> list[str]:
     return errores
 
 
+MOMENTOS_ESCENA = (.3, .6, .85)
+CONTENIDO_MINIMO = .05        # medido en 52 escenas reales de diciembre: las 8 vacías dan 0-3 %, las demás 7 % o más
+
+
+def contenido_bajo_titular(imagen) -> float:
+    """Parte de la pantalla (0 a 1), debajo del titular, con bordes marcados: tarjetas, texto, iconos. Antes se contaban
+    píxeles distintos al azul marino, y un fondo claro o amarillo VACÍO daba casi 100 %."""
+    import numpy as np
+    a = np.asarray(imagen.convert("RGB").resize((270, 480)), dtype=np.int16)[150:430]
+    borde = (np.abs(np.diff(a, axis=1)).sum(axis=2)[:-1] + np.abs(np.diff(a, axis=0)).sum(axis=2)[:, :-1]) > 120
+    alto, ancho = (x // 14 for x in borde.shape)
+    celdas = borde[:alto * 14, :ancho * 14].reshape(alto, 14, ancho, 14).mean(axis=(1, 3))
+    return float((celdas > .05).mean())
+
+
 def revisar_visual(carpeta: Path, durs: list[float]) -> list[str]:
     """Con Chrome: textos que se salen (hyperframes check) y escenas casi vacías (se mira un cuadro a la mitad de cada una)."""
     errores: list[str] = []
@@ -427,10 +450,10 @@ def revisar_visual(carpeta: Path, durs: list[float]) -> list[str]:
                 recorrer(v)
     recorrer({k: v for k, v in datos.items() if k in ("layout", "craft", "runtime")})
     errores += legibilidad(datos, quietos)
-    # Escenas casi vacías: porcentaje de la pantalla con algo dibujado (sin contar el fondo ni la marca).
+    # Escenas casi vacías: se miran tres momentos de cada una y cuenta el más lleno (hay componentes que entran tarde).
     t, momentos = 0.0, []
     for d in durs[:-1]:
-        momentos.append(round(t + d * .6, 2))
+        momentos += [round(t + d * q, 2) for q in MOMENTOS_ESCENA]
         t += d
     if momentos:
         r = subprocess.run(binario() + ["snapshot", "--at", ",".join(str(x) for x in momentos)], cwd=carpeta,
@@ -438,14 +461,15 @@ def revisar_visual(carpeta: Path, durs: list[float]) -> list[str]:
         fotos = sorted((carpeta / ".hyperframes" / "artifacts" / "snapshots").glob("*/frame-*-at-*.png"),
                        key=lambda f: float(re.search(r"-at-([\d.]+)s", f.name).group(1)))
         from PIL import Image
-        import numpy as np
-        for i, f in enumerate(fotos[:len(momentos)], 1):
-            a = np.asarray(Image.open(f).convert("RGB").resize((270, 480)), dtype=np.int16)[50:420]
-            dif = np.abs(a - np.array([10, 14, 39])).sum(axis=2)
-            lleno = float((dif > 90).mean())
-            if lleno < 0.07:
-                errores.append(f"la escena {i} se ve casi vacía (solo el {lleno * 100:.0f} % de la pantalla tiene algo): llénala con el producto en uso "
-                               "(KIT.telefono, KIT.anillo, KIT.buscador, KIT.notas...) y un titular grande")
+        n = len(MOMENTOS_ESCENA)
+        if len(fotos) >= len(momentos):
+            for i in range(len(durs) - 1):
+                lleno = max(contenido_bajo_titular(Image.open(f)) for f in fotos[i * n:(i + 1) * n])
+                if lleno < CONTENIDO_MINIMO:
+                    errores.append(f"la escena {i + 1} se ve casi vacía (debajo del titular solo hay contenido en el {lleno * 100:.0f} % de la pantalla): "
+                                   "llénala con el producto en uso (KIT.telefono, KIT.anillo, KIT.terminal, KIT.kanban...); el fondo y los destellos no cuentan")
+        else:
+            print(f"AVISO: solo salieron {len(fotos)} de {len(momentos)} cuadros; no se midieron las escenas vacías.", file=sys.stderr)
     return errores[:8]
 
 
@@ -472,7 +496,7 @@ def control_paleta(video: Path, durs: list[float]) -> list[str]:
 def renderizar(guion: dict, salida: Path, audio: Path | None = None, trabajo: Path | None = None) -> dict:
     """Renderiza el Reel y lo deja en `salida` (MP4 H.264, <= ~8 MB para Google Drive)."""
     _, cierre = escenas_de(guion)
-    errores = revisar(guion.get("hyperframes", ""), animables(guion)) or ensayo(guion.get("hyperframes", ""), animables(guion))
+    errores = revisar(guion.get("hyperframes", ""), animables(guion)) or ensayo(guion.get("hyperframes", ""), animables(guion), guion)
     if errores:
         raise SystemExit("animador: HyperFrames: " + " | ".join(errores))
     trabajo = trabajo or Path(tempfile.mkdtemp(prefix="jdt-hf-"))
@@ -508,7 +532,7 @@ const vm = require("vm");
 const { scripts, escenas } = JSON.parse(require("fs").readFileSync(0, "utf8"));
 const P = new Proxy(function () {}, {
   get(t, k) {
-    if (k === Symbol.toPrimitive) return (h) => (h === "number" ? 1 : "");
+    if (k === Symbol.toPrimitive) return (h) => (h === "string" ? "" : 1);   // «toque + .2» debe dar un número
     if (k === Symbol.iterator) return function* () { for (let i = 0; i < 12; i++) yield P; };   // listas de 12 elementos comodín
     if (k === "length") return 12;
     if (k === "then") return undefined;
@@ -518,7 +542,15 @@ const P = new Proxy(function () {}, {
 });
 const JDT = { escenas, cierre: { inicio: escenas.length ? escenas[escenas.length - 1].inicio + escenas[escenas.length - 1].duracion : 0, duracion: 3 } };
 JDT.duracion = JDT.cierre.inicio + 3;
-const raiz = { JDT, KIT: P, gsap: P, document: P, console: { log() {}, warn() {}, error() {}, info() {} } };
+// El KIT de mentira apunta cada llamada: así se ve si falta el segundo de entrada (el componente no saldría nunca) y qué cifras muestra.
+const llamadas = [];
+const plano = (v, n = 0) => typeof v === "function" ? { comodin: true } : v === undefined ? { falta: true } : (typeof v === "number" && !Number.isFinite(v)) ? { falta: true }
+  : v === null || typeof v !== "object" ? v : n > 2 ? null : Array.isArray(v) ? v.slice(0, 12).map(x => plano(x, n + 1)) : Object.fromEntries(Object.entries(v).slice(0, 12).map(([k, x]) => [k, plano(x, n + 1)]));
+const KIT = new Proxy(function () {}, {
+  get: (t, k) => typeof k === "symbol" ? P[k] : (...args) => { if (llamadas.length < 200) llamadas.push({ n: String(k), args: args.slice(1).map(x => plano(x)) }); return P; },
+  apply: () => P, set: () => true, has: () => true,
+});
+const raiz = { JDT, KIT, gsap: P, document: P, console: { log() {}, warn() {}, error() {}, info() {} } };
 for (const n of ["SplitText", "DrawSVGPlugin", "MorphSVGPlugin", "MotionPathPlugin", "Physics2DPlugin", "TextPlugin",
   "ScrambleTextPlugin", "CustomEase", "CustomWiggle", "CustomBounce", "Flip", "Element", "HTMLElement", "SVGElement", "Node",
   "NodeList", "getComputedStyle", "matchMedia", "Image", "DOMParser", "CSS", "location", "history", "screen", "devicePixelRatio",
@@ -537,7 +569,7 @@ scripts.forEach((codigo, i) => {
       errores.push({ i, tipo, msg: String(e && e.message), pila: String((e && e.stack) || "") });
   }
 });
-process.stdout.write(JSON.stringify(errores));
+process.stdout.write(JSON.stringify({ errores, llamadas }));
 """
 
 
@@ -548,17 +580,94 @@ def scripts_de_lia(html: str) -> list[str]:
             if m.group(1).strip()]
 
 
-def ensayo(html: str, n_escenas: int) -> list[str]:
-    """Errores de JavaScript del código de Lia al ejecutarlo (sin navegador). Sin Node, no revisa nada."""
+def firmas_kit(obligatorios: bool = False) -> dict[str, list[str]]:
+    """Parámetros de cada componente del KIT, sin contar «tl»: {"terminal": ["donde", "t", "comando", "logs"], ...}.
+    Con obligatorios=True, solo los que no tienen valor por defecto."""
+    firmas: dict[str, list[str]] = {}
+    for k in KITS:
+        texto = (PLANTILLA / "assets" / k).read_text(encoding="utf-8")
+        for m in re.finditer(r"^\s*function (\w+)\(tl,\s*([^{)]*)", texto, flags=re.M):
+            firmas[m.group(1)] = [x.split("=")[0].strip() for x in m.group(2).split(",") if x.strip() and not (obligatorios and "=" in x)]
+    return firmas
+
+
+TOLERAN_ORDEN = {"carrusel", "notas"}      # el KIT acepta la lista y el segundo en cualquier orden
+SOLO_TEXTO = {"titular", "subtitulo", "etiqueta", "fondo", "claro", "profundidad", "rayos", "galaxia", "transicion", "destello", "icono", "rnd"}
+GANCHO_MAX_S = 0.6                         # el problema de la escena 1 se tiene que ver casi desde el primer cuadro
+
+
+def mal_llamados(llamadas: list[dict]) -> list[str]:
+    """Componentes del KIT sin su segundo de entrada. GSAP toma un texto como «etiqueta» y manda el componente al final del
+    video: no da error, simplemente nunca se ve (3 de 12 Reels de diciembre salieron con escenas vacías por esto)."""
+    firmas, errores = firmas_kit(), []
+    for ll in llamadas:
+        params, args = firmas.get(ll["n"]), ll.get("args") or []
+        if not params or "t" not in params or ll["n"] in TOLERAN_ORDEN:
+            continue
+        i = params.index("t")
+        t = args[i] if i < len(args) else {"falta": True}
+        if isinstance(t, (int, float)) and not isinstance(t, bool) or isinstance(t, dict) and t.get("comodin"):
+            continue
+        error = (f"KIT.{ll['n']} no trae su segundo de entrada, así que nunca aparece en el video: el orden es "
+                 f"KIT.{ll['n']}(tl, {', '.join('n' if p == 'donde' else p for p in params)}, ...) y t es un número como E[0].inicio + .3")
+        if error not in errores:
+            errores.append(error)
+    return errores
+
+
+def textos_rotos(llamadas: list[dict]) -> list[str]:
+    """Datos vacíos o «undefined» que terminarían escritos en pantalla."""
+    def roto(v, n=0):
+        if isinstance(v, str):
+            return bool(re.search(r"\bundefined\b|\bNaN\b|\[object Object\]", v))
+        if isinstance(v, dict):
+            return v.get("falta") is True or any(roto(x, n + 1) for x in v.values())
+        return isinstance(v, list) and any(roto(x, n + 1) for x in v)
+    firmas, faltables, errores = firmas_kit(), firmas_kit(obligatorios=True), []
+    for ll in llamadas:
+        params, args = firmas.get(ll["n"]) or [], ll.get("args") or []
+        args = args + [{"falta": True}] * (len([x for x in params if x in (faltables.get(ll["n"]) or [])]) - len(args))   # KIT.frase(tl,3,t) sin su texto
+        malos = [params[i] if i < len(params) else "opciones" for i, a in enumerate(args)
+                 if (params[i] if i < len(params) else "") != "t" and roto(a)]
+        textos = [i for i, x in enumerate(params) if x in ("texto", "comando", "consulta") and i < len(args) and args[i] == ""]
+        if malos or textos:
+            errores.append(f"KIT.{ll['n']} recibe un dato que no existe ({', '.join(malos or [params[i] for i in textos])}): en pantalla saldría «undefined» o vacío. "
+                           "Escribe el texto entre comillas; E[i] solo trae inicio, duracion, texto y voz")
+    return list(dict.fromkeys(errores))
+
+
+def gancho_tarde(llamadas: list[dict]) -> list[str]:
+    """La escena 1 trae componentes del KIT, pero todos entran tarde: el gancho arranca solo con un titular."""
+    firmas, entradas = firmas_kit(), []
+    for ll in llamadas:
+        params, args = firmas.get(ll["n"]) or [], ll.get("args") or []
+        if ll["n"] in SOLO_TEXTO or "t" not in params or not args or args[0] != 1:
+            continue
+        t = next((a for a in args[1:] if isinstance(a, (int, float)) and not isinstance(a, bool)), None) if ll["n"] in TOLERAN_ORDEN \
+            else (args[params.index("t")] if params.index("t") < len(args) else None)
+        if isinstance(t, (int, float)) and not isinstance(t, bool):
+            entradas.append((t, ll["n"]))
+    if not entradas or min(entradas)[0] <= GANCHO_MAX_S:
+        return []
+    t, nombre = min(entradas)
+    return [f"el gancho llega tarde: en la escena 1 lo primero que se ve además del titular es KIT.{nombre} en el segundo {t:.1f}; "
+            f"muestra el problema desde E[0].inicio (máximo {GANCHO_MAX_S} s)"]
+
+
+def ensayo(html: str, n_escenas: int, guion: dict | None = None) -> list[str]:
+    """Errores del código de Lia al ejecutarlo sin navegador: JavaScript que se cae, componentes sin segundo de entrada,
+    gancho tardío y (si se pasa el guion) cifras que el guion no dice. Sin Node, no revisa nada."""
     scripts = scripts_de_lia(html)
     node = shutil.which("node")
     if not scripts or not node:
         return []
     escenas = [{"inicio": round(i * 3.2, 3), "duracion": 3.2} for i in range(max(n_escenas, 0))]
+    escenas = con_textos(escenas, escenas_de(guion)[0] if guion else [{"texto": "Texto", "voz": "Voz"}] * len(escenas))
     try:
         r = subprocess.run([node, "-e", _ENSAYO_JS], input=json.dumps({"scripts": scripts, "escenas": escenas}),
                            capture_output=True, text=True, timeout=30)
-        fallos = json.loads(r.stdout or "[]")
+        datos = json.loads(r.stdout or "{}")
+        fallos, llamadas = datos.get("errores") or [], datos.get("llamadas") or []
     except (subprocess.SubprocessError, ValueError, OSError):
         return []
     errores = []
@@ -577,14 +686,20 @@ def ensayo(html: str, n_escenas: int) -> list[str]:
         errores.append(f"tu JavaScript se cae al ejecutarse ({f['tipo']}: {f['msg'][:160]}){donde}. "
                        "Si tu código lanza un error, el video entero se cae (cierre incluido). Corrige esa línea: "
                        "una asignación por línea (el.style.top = \"50%\"; el.style.left = \"50%\";), y no leas escenas que no existen en JDT.escenas")
-    return errores
+    if errores:
+        return errores
+    errores = mal_llamados(llamadas) + textos_rotos(llamadas) + gancho_tarde(llamadas)
+    if guion:
+        import reglas_contenido
+        errores += reglas_contenido.cifras_inventadas(llamadas, guion)
+    return errores[:8]
 
 
 def revisar_guion(guion: dict, con_lint: bool = True) -> list[str]:
     """Errores del HTML de Lia (estáticos, el ensayo en seco de su JavaScript y, si hay Node, `hyperframes lint`), sin renderizar."""
     errores = revisar(guion.get("hyperframes", ""), animables(guion))
     if not errores:
-        errores = ensayo(guion.get("hyperframes", ""), animables(guion))
+        errores = ensayo(guion.get("hyperframes", ""), animables(guion), guion)
     if errores or not con_lint:
         return errores
     try:

@@ -1178,5 +1178,15 @@
     "url": "jdt:web-que-no-aparece",
     "titulo": "Tu página web existe, pero nadie la encuentra en Google",
     "fecha": "2026-12-21T11:22:39.005239+00:00"
+  },
+  {
+    "url": "jdt:pagas-funciones-que-no-usas",
+    "titulo": "Controla costos: software a medida vs APIs caras",
+    "fecha": "2026-12-22T02:09:13.527971+00:00"
+  },
+  {
+    "url": "jdt:inventario-en-una-libreta",
+    "titulo": "El inventario vive en una libreta, no en la nube",
+    "fecha": "2026-12-22T02:09:13.589000+00:00"
   }
 ]

@@ -1,0 +1,121 @@
+{
+  "base": "2026-12-21-0639-controla-costos-software",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Cansado de que esa factura explote en tu negocio?",
+      "palabras": 9,
+      "textos": [
+        "Un contador numérico masivo en color dorado escala de cero a diez mil en la pantalla mientras la cámara realiza un zoom agresivo.",
+        "Factura como bomba"
+      ],
+      "dur_s": 4.01,
+      "oido": "¿Cansado de que esa factura explote en tu negocio? Cada"
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Cada consulta sin sentido destruye tu margen de ganancia.",
+      "palabras": 9,
+      "textos": [
+        "Marquesinas gigantes con la palabra llamada desfilan en direcciones opuestas a gran velocidad ocupando todo el fondo azul con destellos blancos.",
+        "Cobros por consulta"
+      ],
+      "dur_s": 3.82,
+      "oido": "consulta, sin sentido, destruye tu margen de ganancia."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Pagas altos cargos por integrar herramientas externas.",
+      "palabras": 7,
+      "textos": [
+        "Tarjetas grises con bordes dorados aparecen flotando en el espacio y muestran iconos de plataformas externas que giran y se bloquean.",
+        "Herramientas de terceros"
+      ],
+      "dur_s": 3.37,
+      "oido": "Pagas altos cargos por integrar herramientas externas. Jota"
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "JDT Technologics diseña software propio para optimizar tu flujo.",
+      "palabras": 9,
+      "textos": [
+        "Una interfaz limpia de JDT Technologics aparece dibujándose con líneas blancas y bloques sólidos en color amarillo brillante.",
+        "Software a medida"
+      ],
+      "dur_s": 3.26,
+      "oido": "de Tecnologics Design a Software propio para optimizar tu flujo."
+    },
+    {
+      "n": 5,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Montamos un sistema propio que elimina cobros innecesarios.",
+      "palabras": 8,
+      "textos": [
+        "Una terminal limpia muestra código en color amarillo sobre fondo oscuro con comandos corriendo a alta velocidad y cursor preciso.",
+        "Sistema propio"
+      ],
+      "dur_s": 2.92,
+      "oido": "Montamos un sistema propio que elimina cobros innecesarios."
+    },
+    {
+      "n": 6,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.2,
+      "oido": "Hablemos de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-21-0639-controla-costos-software.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "¿Cansado de que esa factura explote en tu negocio? Cada consulta, sin sentido, destruye tu margen de ganancia. Pagas altos cargos por integrar herramientas externas. Jota de Tecnologics Design a Software propio para optimizar tu flujo. Montamos un sistema propio que elimina cobros innecesarios. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.96,
+  "sobra_en_la_voz": [
+    "design",
+    "a"
+  ],
+  "audio": {
+    "duracion_s": 20.58,
+    "habla_s": 18.3,
+    "inicio_habla_s": 0.14,
+    "pausas": 4,
+    "pausa_mas_larga_s": 1.26,
+    "respiros": 8,
+    "tono": {
+      "mediana_hz": 139,
+      "variacion_st": 5.32,
+      "rango_st": 13.9
+    },
+    "silencio_total": false,
+    "palabras_por_min": 151
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-21-0639-controla-costos-software.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 20.58 s, 151 palabras/min, 4 pausas (la mayor 1.26 s), tono variacion 5.32 st, mediana 139 Hz.\n- Se oye el 96% de lo que dice el guion; ademas la voz dice 2 palabras que no estan en el guion («design a»). Transcripcion: «¿Cansado de que esa factura explote en tu negocio? Cada consulta, sin sentido, destruye tu margen de ganancia. Pagas altos cargos por integrar herramientas externas. Jota de Tecnologics Design a Software propio para optimizar tu flujo. Montamos un sistema propio que elimina cobros innecesarios. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 4.01 s — Un contador numérico masivo en color dorado escala de cero a diez mil ; 2) hyperframes/oscuro 3.82 s — Marquesinas gigantes con la palabra llamada desfilan en direcciones op; 3) hyperframes/oscuro 3.37 s — Tarjetas grises con bordes dorados aparecen flotando en el espacio y m; 4) hyperframes/oscuro 3.26 s — Una interfaz limpia de JDT Technologics aparece dibujándose con líneas; 5) hyperframes/oscuro 2.92 s — Una terminal limpia muestra código en color amarillo sobre fondo oscur; 6) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

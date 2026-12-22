@@ -299,6 +299,40 @@ def hoja_desde_video(base: str, destino_jpg: Path) -> dict:
     return {"escenas_s": [round(d, 2) for d in durs]}
 
 
+def hoja_de_revision(base: str, carpeta: Path = CARPETA) -> str | None:
+    """Una sola imagen liviana para el revisor visual: arriba el Reel (tres cuadros por escena, numerados) y abajo el banner."""
+    from PIL import Image, ImageDraw
+    guion = json.loads((carpeta / "videos" / f"{base}.json").read_text(encoding="utf-8"))
+    mp4, banner = carpeta / "videos" / f"{base}.mp4", carpeta / "banners" / f"{base}.png"
+    durs = [float(e.get("duracion") or 0) for e in guion.get("escenas") or []]
+    if not mp4.exists() or not durs or not all(d > 0 for d in durs):
+        return None
+    ancho, alto, rotulo = 230, 409, 22
+    cols = 6                                              # dos escenas por fila
+    filas = -(-len(durs) // 2)
+    im_banner = Image.open(banner).convert("RGB").resize((720, 900)) if banner.exists() else None
+    hoja = Image.new("RGB", (cols * ancho, filas * (alto + rotulo) + (900 + rotulo if im_banner else 0)), "white")
+    dibujo, t = ImageDraw.Draw(hoja), 0.0
+    with tempfile.TemporaryDirectory() as tmp:
+        for i, d in enumerate(durs):
+            for k, momento in enumerate((min(.5, d * .3), d * .6, d * .88)):
+                png = Path(tmp) / f"{i}_{k}.png"
+                subprocess.run([_ffmpeg(), "-v", "error", "-y", "-ss", f"{t + momento:.2f}", "-i", str(mp4), "-frames:v", "1",
+                                "-vf", f"scale={ancho}:{alto}", str(png)], check=True, capture_output=True)
+                x, y = (i % 2 * 3 + k) * ancho, i // 2 * (alto + rotulo)
+                hoja.paste(Image.open(png).convert("RGB"), (x, y + rotulo))
+                dibujo.text((x + 4, y + 5), f"ESCENA {i + 1} - {momento:.1f} s", fill="black")
+            t += d
+    if im_banner:
+        y = filas * (alto + rotulo)
+        dibujo.text((4, y + 5), "BANNER", fill="black")
+        hoja.paste(im_banner, (0, y + rotulo))
+    destino = carpeta / "borradores" / f"{base}.revision.jpg"
+    destino.parent.mkdir(exist_ok=True)
+    hoja.save(destino, "JPEG", quality=72)
+    return f"borradores/{base}.revision.jpg"
+
+
 def _como_se_lee(texto: str) -> str:
     """El texto tal como se le manda al TTS («jota de te» por «JDT»), para no contar eso como palabras inventadas."""
     try:

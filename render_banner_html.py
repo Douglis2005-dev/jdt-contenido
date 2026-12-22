@@ -180,7 +180,7 @@ def estilo_tipografia_gigante(b, logo, ico):
     fondo = ""
     for i in range(7):
         w = palabras[i % len(palabras)]
-        fondo += f"<div class='fila' style='top:{40 + i * 150}px;{'left:-140px' if i % 2 else 'left:-20px'};{'-webkit-text-stroke:3px rgba(148,163,184,.30);color:transparent' if i % 2 else 'color:rgba(255,255,255,.06)'}'>{_esc(w)} {_esc(w)} {_esc(w)}</div>"
+        fondo += f"<div class='fila decorado' style='top:{40 + i * 150}px;{'left:-140px' if i % 2 else 'left:-20px'};{'-webkit-text-stroke:3px rgba(148,163,184,.30);color:transparent' if i % 2 else 'color:rgba(255,255,255,.06)'}'>{_esc(w)} {_esc(w)} {_esc(w)}</div>"
     css = """
 .fila { position:absolute; white-space:nowrap; font-weight:900; font-size:190px; letter-spacing:-.04em; line-height:1; }
 .tit { position:absolute; left:60px; right:60px; top:215px; height:640px; font-size:150px; text-shadow:0 12px 50px rgba(10,14,39,.9); display:flex; align-items:center; }
@@ -322,8 +322,8 @@ body { background:linear-gradient(180deg,#0A0E27 0%,#131A3A 55%,#0A0E27 100%); }
 .tit .k { background:linear-gradient(180deg,#FFFFFF 0%,#F4F6FB 40%,#94A3B8 60%,#5466B4 100%); -webkit-background-clip:text; background-clip:text; color:transparent; }
 .sub { position:absolute; left:90px; right:90px; top:585px; height:80px; text-align:center; font-size:30px; color:#E2E8F0; font-weight:600; line-height:1.3; text-shadow:0 4px 20px #0A0E27; z-index:5; }
 .sub span { background:rgba(10,14,39,.72); padding:4px 18px; border-radius:14px; -webkit-box-decoration-break:clone; box-decoration-break:clone; line-height:1.6; }
-.chips { position:absolute; left:50px; right:50px; top:950px; display:flex; flex-direction:column; gap:12px; align-items:center; z-index:10; opacity:1; transition:opacity 0.5s ease-out; }
-.chip { padding:12px 48px; border-radius:999px; background:rgba(10,14,39,.82); border:3px solid var(--amarillo); color:#fff; font-weight:800; font-size:34px; box-shadow:0 0 30px rgba(250,204,21,.35); backdrop-filter:blur(6px); }
+.chips { position:absolute; left:50px; right:50px; top:900px; display:flex; flex-direction:column; gap:10px; align-items:center; z-index:10; opacity:1; transition:opacity 0.5s ease-out; }
+.chip { padding:8px 44px; line-height:1.25; border-radius:999px; background:rgba(10,14,39,.82); border:3px solid var(--amarillo); color:#fff; font-weight:800; font-size:34px; box-shadow:0 0 30px rgba(250,204,21,.35); backdrop-filter:blur(6px); }
 .ico { position:absolute; left:50%; top:680px; width:180px; height:180px; margin-left:-90px; z-index:4; filter:drop-shadow(0 0 30px rgba(250,204,21,.6)); }
 """
     chips = "".join(f"<div class='chip'>{_linea_fit(p, 22, 780)}</div>" for p in b["puntos"])
@@ -421,6 +421,32 @@ AJUSTAR_JS = """
 """
 
 
+# Textos encimados: se comparan los renglones reales (no las cajas) de bloques distintos. El banner del 21 de diciembre
+# salió con «Hablemos de tu proyecto» encima del tercer punto porque nada miraba esto.
+ENCIMADOS_JS = """
+() => {
+  const visibles = [];
+  const paseo = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  while (paseo.nextNode()) {
+    const n = paseo.currentNode, p = n.parentElement;
+    if (!n.textContent.trim() || p.closest('.decorado') || getComputedStyle(p).visibility === 'hidden' || +getComputedStyle(p).opacity < .3) continue;
+    const bloque = p.closest('.pie, .chip, .sub, .tit, .marca, [data-fit], [data-fit-inline]') || p;
+    const r = document.createRange(); r.selectNodeContents(n);
+    for (const c of r.getClientRects()) if (c.width > 8 && c.height > 8)
+      visibles.push({ bloque, t: n.textContent.trim().slice(0, 40), x0: c.left, x1: c.right, y0: c.top + c.height * .12, y1: c.bottom - c.height * .12 });
+  }
+  const malos = new Set();
+  for (let i = 0; i < visibles.length; i++) for (let j = i + 1; j < visibles.length; j++) {
+    const a = visibles[i], b = visibles[j];
+    if (a.bloque === b.bloque || a.bloque.contains(b.bloque) || b.bloque.contains(a.bloque)) continue;
+    const w = Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0), h = Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0);
+    if (w > 8 && h > 2) malos.add(`«${a.t}» con «${b.t}»`);
+  }
+  return [...malos];
+}
+"""
+
+
 def validar(b: dict) -> None:
     if not str(b.get("titulo", "")).strip():
         raise SystemExit("Falta 'titulo'.")
@@ -466,6 +492,7 @@ def renderizar(b: dict, salida: Path) -> None:
             pg.wait_for_timeout(150)
             malos = pg.evaluate(AJUSTAR_JS)
             pg.wait_for_timeout(100)
+            encimados = pg.evaluate(ENCIMADOS_JS)
             salida.parent.mkdir(parents=True, exist_ok=True)
             pg.screenshot(path=str(salida), type="png")
             nav.close()
@@ -473,6 +500,8 @@ def renderizar(b: dict, salida: Path) -> None:
         raise SystemExit("Errores de JavaScript en la pagina: " + "; ".join(errores[:3]))
     if malos:
         raise SystemExit(f"No caben estos textos aunque se reduzcan: {malos}. Acortalos y vuelve a ejecutar.")
+    if encimados:
+        raise SystemExit(f"Textos encimados en el estilo '{b['estilo']}': {'; '.join(encimados[:3])}.")
     sys.path.insert(0, str(CARPETA))
     try:
         from render_html import fuera_de_paleta
