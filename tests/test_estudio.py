@@ -18,60 +18,108 @@ GUIA = (CARPETA / "hyperframes" / "ESTUDIO.md").read_text(encoding="utf-8")
 DIRECCION = json.loads(re.search(r"```json\n(.*?)```", GUIA, re.S).group(1))
 
 
-def guion():
-    return {"escenas": [{"tipo": "hyperframes", "texto": "Llamadas", "voz": "El teléfono suena todo el día."},
-                        {"tipo": "hyperframes", "texto": "Portal", "voz": "Un portal responde por ti."},
-                        {"tipo": "cierre", "texto": "Hablemos de tu proyecto", "subtexto": "@technologicsjdt", "voz": "Hablemos de tu proyecto"}],
-            "estudio": copy.deepcopy(DIRECCION)}
+VOCES = ["El teléfono suena todo el día.", "Conectamos tus pedidos con tu WhatsApp.", "Tu app muestra cada pedido.", "Y tú sigues vendiendo."]
+CATALOGO = estudio.CATALOGO
 
 
-class DireccionTest(unittest.TestCase):
+def guion(fichas=None):
+    fichas = copy.deepcopy(DIRECCION["escenas"] if fichas is None else fichas)
+    return {"escenas": [{"tipo": "hyperframes", "texto": "Llamadas", "voz": VOCES[i % 4]} for i in range(len(fichas))] +
+                       [{"tipo": "cierre", "texto": "Hablemos de tu proyecto", "subtexto": "@technologicsjdt", "voz": "Hablemos de tu proyecto"}],
+            "estudio": {"escenas": fichas}}
+
+
+def arregla(*fichas):
+    g = guion(list(fichas))
+    return estudio.normalizar(g["estudio"], g["escenas"])["escenas"]
+
+
+class RecetaTest(unittest.TestCase):
     def errores(self, cambio=None):
         g = guion()
         if cambio:
             cambio(g["estudio"]["escenas"])
-        return " | ".join(estudio.revisar(estudio.normalizar(g["estudio"], g["escenas"]), g, 2))
+        g["estudio"] = estudio.normalizar(g["estudio"], g["escenas"])
+        return " | ".join(hf.revisar_codigo(g))
 
-    def test_el_ejemplo_de_la_guia_es_valido(self):
+    def test_el_ejemplo_de_la_guia_es_valido_y_usa_los_tres_modos(self):
         self.assertEqual(self.errores(), "")
+        self.assertEqual([(bool(e.get("personajes")), bool(e.get("kit"))) for e in DIRECCION["escenas"]], [(True, False), (False, True), (True, True), (True, False)])
+        self.assertEqual(estudio.modo(DIRECCION), "ambos")
 
-    def test_nombres_que_no_existen(self):
-        self.assertIn("lugar «playa»", self.errores(lambda e: e[0].update(lugar="playa")))
-        self.assertIn("personaje «marta»", self.errores(lambda e: e[0]["personajes"][0].update(quien="marta")))
-        self.assertIn("acción «vuela»", self.errores(lambda e: e[0]["personajes"][0].update(acciones=["vuela"])))
+    def test_los_ejemplos_del_catalogo_sirven_tal_cual(self):
+        firmas = hf.firmas_kit()
+        for nombre, ficha in CATALOGO.items():
+            self.assertIn(nombre, firmas)
+            for gente in ([], [{"quien": "leo"}]):
+                g = guion([{"titulo": "Todo en *orden*", "personajes": gente, "kit": {"componente": nombre, "datos": ficha["datos"]}}])
+                g["escenas"][0]["voz"] = "Pasa de 12 a 25 y a 41 en 24 horas."
+                g["estudio"] = estudio.normalizar(g["estudio"], g["escenas"])
+                self.assertEqual(hf.revisar_codigo(g), [], nombre)
 
-    def test_reglas_de_la_puesta_en_escena(self):
-        self.assertIn("van juntas", self.errores(lambda e: e[0]["personajes"][0].update(acciones=["entrega"])))
-        self.assertIn("camina", self.errores(lambda e: e[1]["personajes"][0].update(acciones=["camina"])))
-        self.assertIn("sin globos", self.errores(lambda e: e[1].update(globos=["Hola"])))
-        self.assertIn("deben ser las mismas", self.errores(lambda e: e.pop()))
+    def test_nombres_mal_escritos_se_arreglan_solos(self):
+        e = arregla({"lugar": "Almacén", "hora": "manana", "plano": "primer plano", "personajes": [{"quien": "Valé", "acciones": "Lleva caja, explica"}]})[0]
+        self.assertEqual((e["lugar"], e["hora"], e["plano"], e["titulo"]), ("bodega", "mañana", "cerca", "Llamadas"))
+        self.assertEqual(e["personajes"][0], {"quien": "vale", "acciones": ["lleva_caja", "habla"]})
+        self.assertEqual(arregla({"kit": "KIT.Telefono"})[0]["kit"]["componente"], "telefono")
+        self.assertEqual(arregla({"kit": {"chat": {"pregunta": "¿Hay?", "respuesta": ["Sí."]}}})[0]["kit"]["datos"]["pregunta"], "¿Hay?")
+        self.assertEqual(arregla({"kit": {"componente": "chat", "datos": {"pregunta": "¿Hay?", "respuesta": "Sí."}}})[0]["kit"]["datos"]["respuesta"], ["Sí."])
 
-    def test_cifras_y_promesas(self):
-        self.assertIn("cifras", self.errores(lambda e: e[1]["pantalla"].update(respuesta=["Llega en 35 minutos"])))
+    def test_puesta_en_escena_se_arregla_sola(self):
+        a, b, c, d = arregla({"personajes": [{"quien": "leo", "acciones": ["entrega"]}, {"quien": "dani"}]},
+                             {"personajes": [{"quien": "leo", "acciones": ["entrega"]}]},
+                             {"lugar": "tienda", "personajes": [{"quien": "nico", "acciones": ["camina"]}]},
+                             {"personajes": ["vale", "dani"], "pantalla": {"respuesta": "Va en camino."}, "globos": ["Hola"]})
+        self.assertIn("recibe", a["personajes"][1]["acciones"])
+        self.assertNotEqual(a["personajes"][0].get("donde", 0), a["personajes"][1].get("donde", 1))
+        self.assertEqual(b["personajes"][0]["acciones"], ["lleva_caja"])
+        self.assertEqual((c["lugar"], c["plano"]), ("calle", "entero"))
+        self.assertEqual((len(d["personajes"]), d["globos"], d["pantalla"]["respuesta"]), (1, [], ["Va en camino."]))
+
+    def test_chat_con_personaje_se_ve_en_un_celular(self):
+        e = arregla({"personajes": ["dani"], "kit": {"componente": "chat", "datos": CATALOGO["chat"]["datos"]}})[0]
+        self.assertNotIn("kit", e)
+        self.assertEqual(e["pantalla"]["pregunta"], CATALOGO["chat"]["datos"]["pregunta"])
+
+    def test_la_ficha_del_cierre_se_quita_y_las_que_faltan_se_piden(self):
+        g = guion()
+        sobra = {"escenas": g["estudio"]["escenas"] + [{"titulo": "Cierre"}]}
+        self.assertEqual(len(estudio.normalizar(sobra, g["escenas"])["escenas"]), 4)
+        self.assertIn("una ficha por cada una", self.errores(lambda e: e.pop()))
+
+    def test_errores_de_contenido_traen_el_arreglo(self):
+        self.assertIn("no existe; usa uno de", self.errores(lambda e: e[1].update(kit={"componente": "holograma"})))
+        self.assertIn('Va así: {"componente": "flujo"', self.errores(lambda e: e[1]["kit"].update(datos={})))
+        self.assertIn("«telefono» le falta filas", self.errores(lambda e: e[2].update(kit="telefono")))
+        self.assertIn("cifras", self.errores(lambda e: e[1].update(kit={"componente": "contador", "datos": {"hasta": 80, "sufijo": " ventas"}})))
+        self.assertIn("cifras", self.errores(lambda e: e[2]["kit"]["datos"].update(app="Pedido 35")))
         self.assertIn("escena 1", self.errores(lambda e: e[0].update(titulo="Tus ventas crecen hoy")))
+        self.assertIn("una sola vez", self.errores(lambda e: e[1].update(kit=e[2]["kit"])))
 
-    def test_direccion_mal_formada_no_se_cae(self):
-        for mala in ({}, {"escenas": "x"}, {"escenas": []}):
-            self.assertTrue(estudio.revisar(mala, guion(), 2))
+    def test_sin_montos_inventados(self):
+        for nombre, dato in (("confirmado", '"monto":""'), ("terminal", '"pruebas":0'), ("documentos", '"Enviada"')):
+            h = estudio.html({"escenas": arregla({"kit": {"componente": nombre, "datos": CATALOGO[nombre]["datos"]}})})
+            self.assertIn(dato, h)
 
-    def test_normalizar_arregla_lo_mecanico(self):
-        d = {"escenas": [{"lugar": "Tienda", "hora": "manana", "personajes": [{"quien": "Vale", "acciones": "Lleva caja"}]}]}
-        e = estudio.normalizar(d, [{"texto": "Llamadas"}])["escenas"][0]
-        self.assertEqual((e["lugar"], e["hora"], e["titulo"]), ("tienda", "mañana", "Llamadas"))
-        self.assertEqual(e["personajes"][0], {"quien": "vale", "acciones": ["lleva_caja"]})
+    def test_receta_mal_formada_no_se_cae(self):
+        for mala in ({}, {"escenas": "x"}, {"escenas": []}, [], {"escenas": [None, 3, {"personajes": 4, "kit": 7}, {"objetos": [None]}]}):
+            r = estudio.normalizar(mala, guion()["escenas"])
+            estudio.revisar(r, guion(), 4)
+            estudio.html(r)
 
 
 class IntegracionTest(unittest.TestCase):
     def test_la_oficina_arma_el_html(self):
         p = oficina_render.normalizar({"tema": {"titulo": "x"}, "guion": guion()})
-        self.assertIn("ESTUDIO.dirige", p["guion"]["hyperframes"])
+        h = p["guion"]["hyperframes"]
+        for x in ("ESTUDIO.dirige", "KIT.flujo(tl,2,", "KIT.telefono(tl,3,", "KIT.toca", 'KIT.transicion(tl,E[1].inicio,"iris")'):
+            self.assertIn(x, h)
         self.assertEqual(hf.revisar_codigo(p["guion"]), [])
 
     def test_solo_carga_las_caras_cuando_hay_estudio(self):
         cierre = guion()["escenas"][-1]
-        con = hf.armar(estudio.html(DIRECCION), [3, 3, 3], cierre, None, guion()["escenas"][:2], [])
+        con = hf.armar(estudio.html(DIRECCION), [3] * 5, cierre, None, guion()["escenas"][:4], [])
         self.assertTrue(all(a in con for a in estudio.ARCHIVOS))
-        self.assertNotIn("KIT.ajustarTodo", con)
         sin = hf.armar('<html><head></head><body><div id="root" data-composition-id="main"></div><script></script></body></html>', [3, 3, 3], cierre, None)
         self.assertNotIn("jdt-estudio", sin)
         self.assertIn("KIT.ajustarTodo", sin)
@@ -79,6 +127,7 @@ class IntegracionTest(unittest.TestCase):
     def test_un_texto_no_puede_cerrar_el_script(self):
         d = copy.deepcopy(DIRECCION)
         d["escenas"][0]["titulo"] = "</script><b>"
+        d["escenas"][1]["titulo"] = "</script><b>"
         self.assertEqual(estudio.html(d).count("</script>"), 1)
 
     @unittest.skipUnless(shutil.which("node"), "sin Node")
@@ -91,7 +140,7 @@ console.log(JSON.stringify([ESTUDIO.PERSONAJES,ESTUDIO.LUGARES,ESTUDIO.PLANOS,ES
         r = subprocess.run(["node", "-e", js, *[str(a / f) for f in estudio.ARCHIVOS]], capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stderr[-600:])
         self.assertEqual(json.loads(r.stdout), [sorted(x) for x in (estudio.PERSONAJES, estudio.LUGARES, estudio.PLANOS, estudio.ACCIONES)])
-        for nombre in estudio.PERSONAJES + estudio.LUGARES + estudio.ACCIONES + estudio.OBJETOS:
+        for nombre in estudio.PERSONAJES + estudio.LUGARES + estudio.ACCIONES + estudio.OBJETOS + estudio.CORTES + list(CATALOGO):
             self.assertIn(nombre, GUIA)
 
 
@@ -109,7 +158,8 @@ class SonidoTest(unittest.TestCase):
             self.assertAlmostEqual(len(v), 120, delta=2)
             self.assertGreater(v[30], .5)
             self.assertLess(v[90], .05)
-            mezcla = estudio.efectos(DIRECCION, [2, 2, 1], voz, Path(tmp) / "m.mp3")
+            receta = {"escenas": arregla({"personajes": ["vale"]}, {"personajes": ["nico"], "corte": "iris", "pantalla": {"pregunta": "¿Va?", "respuesta": ["Va en camino."]}})}
+            mezcla = estudio.efectos(receta, [2, 2, 1], voz, Path(tmp) / "m.mp3")
             y = estudio._pcm(mezcla, 9000)
             self.assertGreater(float(np.abs(y[int(2.3 * 9000):int(3.8 * 9000)]).max()), .02)   # en el silencio suenan los avisos del portal
 

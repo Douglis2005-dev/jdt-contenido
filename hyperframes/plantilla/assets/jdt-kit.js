@@ -20,6 +20,8 @@
   let n = 0; const uid = p => `${p}-${++n}`;
   if (window.CustomWiggle) CustomWiggle.create("jdtSacude", { wiggles: 9, type: "easeOut" });
   /* Posición de un elemento en el lienzo SIN transformaciones (las animaciones aún no corren al armar). */
+  /* Igual que posicion, pero en el cuadro completo: cuenta si la escena va encogida (data-marco="x,y,escala" de JDT Estudio). Para cursores y chispas. */
+  const enCuadro = el => { const r = posicion(el), m = el.closest && el.closest("[data-marco]"); if (!m) return r; const [x, y, k] = m.getAttribute("data-marco").split(",").map(Number); return { x: r.x * k + x, y: r.y * k + y, w: r.w * k, h: r.h * k }; };
   const posicion = el => { let x = 0, y = 0, e = el; const r = raiz(); while (e && e !== r && e !== document.body) { x += e.offsetLeft; y += e.offsetTop; e = e.offsetParent; } return { x, y, w: el.offsetWidth, h: el.offsetHeight }; };
 
   const css = document.createElement("style");
@@ -126,7 +128,7 @@
     const pant = tel.firstElementChild;
     const els = filas.slice(0, 6).map(([nom, est], i) => {
       const ok = String(est || "").startsWith("ok:"), txt = String(est || "").replace(/^ok:/, "");
-      return nuevo(pant, `<div class="k-fila" style="top:${220 + i * 136}px"><div class="k-av" ${ok ? 'style="background:#FACC15"' : ""}></div><div class="k-nom">${claves(nom)}</div>${txt ? `<div class="k-est ${ok ? "ok" : ""}">${claves(txt)}</div>` : ""}</div>`);
+      return nuevo(pant, `<div class="k-fila" style="top:${220 + i * 136}px"><div class="k-av" ${ok ? 'style="background:#FACC15"' : ""}></div><div class="k-nom" style="font-size:${Math.max(24, Math.min(36, Math.floor((440 - (txt ? txt.length * 17 + 66 : 0)) / Math.max(1, String(nom).replace(/\*/g, "").length * .58))))}px">${claves(nom)}</div>${txt ? `<div class="k-est ${ok ? "ok" : ""}">${claves(txt)}</div>` : ""}</div>`);
     });
     tl.fromTo(tel, { y: 1300, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: .8, ease: "back.out(1.3)" }, t);
     if (girar) tl.fromTo(tel, { rotationY: -30, rotationX: 14, transformPerspective: 1800 }, { rotationY: -8, rotationX: 4, duration: 3, ease: "sine.inOut" }, t);
@@ -137,7 +139,7 @@
   /* Cursor que llega en curva a `objetivo`, presiona (se hunde y rebota), deja una onda y se va. Devuelve el segundo del toque. */
   function toca(tl, objetivo, t, { llegada = .8, desde = [1150, 1900] } = {}) {
     objetivo = elDe(objetivo);
-    const r = posicion(objetivo), cx0 = /translateX\(-50%\)/.test(objetivo.getAttribute("style") || "") ? r.w / 2 : 0, x = r.x - cx0 + r.w * .72, y = r.y + r.h * .5;
+    const r = enCuadro(objetivo), cx0 = /translateX\(-50%\)/.test(objetivo.getAttribute("style") || "") ? r.w / 2 : 0, x = r.x - cx0 + r.w * .72, y = r.y + r.h * .5;
     const cur = nuevo(raiz(), CURSOR.flecha(160));
     const onda = nuevo(raiz(), `<div style="position:absolute;left:${x - 20}px;top:${y - 20}px;width:40px;height:40px;border-radius:50%;border:8px solid #FACC15;z-index:39"></div>`);
     gsap.set(cur, { x: desde[0], y: desde[1], autoAlpha: 0 }); gsap.set(onda, { autoAlpha: 0 });
@@ -203,8 +205,10 @@
     return palabras.map((p, i) => {
       const nota = nuevo(capa, `<div class="k-nota" data-layout-allow-overflow style="background:${["#fff", C.amarillo, C.dorado][i % 3]}">${claves(p)}</div>`);
       const x = (rnd(i + 21) - .5) * 1400, y = (rnd(i + 41) - .5) * 1500 + 120, r = (rnd(i + 61) - .5) * 70, z0 = -1900 + rnd(i + 11) * 1300;
-      tl.fromTo(nota, { x, y, z: z0, rotation: r, filter: "blur(10px)", autoAlpha: 0 },
-        { z: z0 + 1900 + rnd(i + 3) * 1400, rotation: r + (rnd(i) - .5) * 160, filter: "blur(0px)", autoAlpha: 1, duration: dur, ease: "power1.in" }, t + rnd(i + 8) * .25);
+      const ti = t + rnd(i + 8) * .25;
+      tl.fromTo(nota, { x, y, z: z0, rotation: r }, { z: z0 + 1900 + rnd(i + 3) * 1400, rotation: r + (rnd(i) - .5) * 160, duration: dur, ease: "power1.in" }, ti);
+      tl.fromTo(nota, { filter: "blur(10px)", autoAlpha: 0 }, { filter: "blur(0px)", autoAlpha: 1, duration: Math.min(.5, dur * .3), ease: "power2.out" }, ti);   // se leen desde el principio, no solo al final
+      tl.to(nota, { autoAlpha: 0, duration: dur * .14, ease: "none" }, ti + dur * .8);                    // y se van antes de tapar el título
       return nota;
     });
   }
@@ -227,7 +231,7 @@
     const fin = t + .3 + lleno;
     tl.fromTo("#" + idn, { attr: { r: 0 } }, { attr: { r: 150 }, duration: .45, ease: "back.out(2)" }, fin);
     tl.fromTo("#" + idc, { drawSVG: "0%" }, { drawSVG: "100%", duration: .3 }, fin + .2);
-    const r = posicion(panel);
+    const r = enCuadro(panel);
     chispas(tl, r.x + 450, r.y + 400, fin);
     destello(tl, fin, .3);
     return { el: panel, fin };
@@ -288,5 +292,5 @@
     return el;
   }
 
-  window.KIT = { C, CURSOR, rnd, icono, ajustar, ajustarTodo, posicion, fondo, titular, telefono, toca, estado, exito, notificacion, buscador, notas, anillo, chispas, carrusel, sacudir, destello, profundidad, contador, escena, nuevo };
+  window.KIT = { C, CURSOR, rnd, icono, ajustar, ajustarTodo, posicion, enCuadro, fondo, titular, telefono, toca, estado, exito, notificacion, buscador, notas, anillo, chispas, carrusel, sacudir, destello, profundidad, contador, escena, nuevo };
 })();

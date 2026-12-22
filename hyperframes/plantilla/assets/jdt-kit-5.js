@@ -242,7 +242,7 @@
     const caja = escena(donde);
     const pl = plano(caja, ox, oy, { w: 900, h: 900, zi: 6 });
     const vecinos = [[-330, 40, "Café Norte"], [40, 360, "Diego Ríos"], [380, -260, "Grupo Andes"]].map(([u, v, nom], i) =>
-      nuevo(pl.pl, `<div class="k5-tarj" style="left:${u}px;top:${v}px;width:300px;height:140px;opacity:.6">${tarjetaHTML(nom, "$" + (2 + i * 3) + ".100", 300, 140, .4 + i * .2)}</div>`));
+      nuevo(pl.pl, `<div class="k5-tarj" style="left:${u}px;top:${v}px;width:300px;height:140px;opacity:.6">${tarjetaHTML(nom, monto ? "$" + (2 + i * 3) + ".100" : "", 300, 140, .4 + i * .2)}</div>`));
     const t1 = nuevo(pl.pl, `<div class="k5-tarj" style="left:40px;top:40px;width:420px;height:180px;border:4px solid ${P.linea}">
       <div class="k5-av" style="left:18px;top:20px;width:60px;height:60px;font-size:24px">${esc(iniciales(nombre))}</div>
       <div style="position:absolute;left:92px;top:20px;font-weight:900;font-size:30px;white-space:nowrap">${esc(nombre)}</div>

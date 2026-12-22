@@ -252,7 +252,7 @@ def armar(html: str, durs: list[float], cierre: dict, audio: str | None, escenas
         f"<script>gsap.registerPlugin({', '.join(PLUGINS)});"
         f"window.JDT = {datos};"
         "window.__timelines = window.__timelines || {};</script>"
-        + "".join(f'<script src="assets/{k}"></script>' for k in (KITS if volumen is None else estudio.ARCHIVOS)) +
+        + "".join(f'<script src="assets/{k}"></script>' for k in (KITS if volumen is None else KITS + estudio.ARCHIVOS)) +
         "<style>@font-face{font-family:\"Montserrat\";src:url(\"assets/Montserrat-Bold.ttf\");font-weight:700 900}"
         "@font-face{font-family:\"Montserrat\";src:url(\"assets/Montserrat-Regular.ttf\");font-weight:400}"
         "html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A0E27}"
@@ -298,7 +298,7 @@ def armar(html: str, durs: list[float], cierre: dict, audio: str | None, escenas
         m = re.search(r"<script\b", html[cuerpo.end():], flags=re.I)
         if m:
             pos = cuerpo.end() + m.start()
-            html = html[:pos] + ("<script>KIT.ajustarTodo();</script>" if volumen is None else "") + html[pos:]
+            html = html[:pos] + "<script>KIT.ajustarTodo();</script>" + html[pos:]
     return html
 
 
@@ -733,7 +733,9 @@ def ensayo(html: str, n_escenas: int, guion: dict | None = None) -> list[str]:
 def revisar_codigo(guion: dict) -> list[str]:
     """Lo que escribió Lia: la dirección de JDT Estudio, o su HTML (revisión estática y ensayo en seco)."""
     if guion.get("estudio"):
-        return estudio.revisar(guion["estudio"], guion, animables(guion))
+        errores = estudio.revisar(guion["estudio"], guion, animables(guion))
+        kit = "" if errores else estudio.lineas_kit(guion["estudio"]["escenas"])
+        return errores or (ensayo(f"<script>const E=JDT.escenas;const tl=gsap.timeline({{paused:true}});{kit}</script>", animables(guion), guion) if kit else [])
     return revisar(guion.get("hyperframes", ""), animables(guion)) or ensayo(guion.get("hyperframes", ""), animables(guion), guion)
 
 

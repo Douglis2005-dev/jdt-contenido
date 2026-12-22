@@ -34,7 +34,7 @@
   /* Mano de caricatura (contorno grueso) que llega, toca `objetivo` y se va. Devuelve el segundo del toque. */
   function mano(tl, objetivo, t, { llegada = .6, desde = [900, 2100], z = 40 } = {}) {
     objetivo = elDe(objetivo);
-    const r = posicion(objetivo), cx0 = /translateX\(-50%\)/.test(objetivo.getAttribute("style") || "") ? r.w / 2 : 0, x = r.x - cx0 + r.w * .5, y = r.y + r.h * .5;
+    const r = K.enCuadro(objetivo), cx0 = /translateX\(-50%\)/.test(objetivo.getAttribute("style") || "") ? r.w / 2 : 0, x = r.x - cx0 + r.w * .5, y = r.y + r.h * .5;
     const m = nuevo(raiz(), K.CURSOR.mano(240)); m.style.zIndex = z;
     const tx = x - 87.5, ty = y - 52.5;                                    // punta del dedo
     gsap.set(m, { x: desde[0], y: desde[1], autoAlpha: 0, rotation: -14, transformOrigin: "87.5px 52.5px" });

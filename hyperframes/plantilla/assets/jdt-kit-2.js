@@ -368,7 +368,7 @@
       const izq = px > 470, id = uid("est");
       const card = nuevo(caja, `<div class="${clase(estilo)}" style="position:absolute;${izq ? "right:" + (1080 - x + 60) : "left:" + (x + 60)}px;top:${y - 190}px;width:390px;padding:24px 30px;border-radius:34px;color:#fff;z-index:7">
         <div style="font-size:36px;font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${claves(nom)}</div>
-        <div style="display:flex;align-items:center;gap:12px;margin-top:10px"><span style="font-size:34px;font-weight:900;color:#FACC15">${claves(nota || "5,0")}</span>
+        <div style="display:${nota === "" ? "none" : "flex"};align-items:center;gap:12px;margin-top:10px"><span style="font-size:34px;font-weight:900;color:#FACC15">${claves(nota || "5,0")}</span>
         <svg id="${id}" width="200" height="36" viewBox="0 0 200 36">${[0, 1, 2, 3, 4].map(k => `<polygon points="${estrella(18 + k * 40, 18, 17)}" fill="#FACC15"/>`).join("")}</svg></div></div>`);
       tl.fromTo(pin, { y: -380, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: .6, ease: "bounce.out" }, at);
       tl.fromTo(sombra, { scale: 0 }, { scale: 1, duration: .6, ease: "bounce.out" }, at);
@@ -400,7 +400,7 @@
     tl.fromTo("#" + idc, { drawSVG: "0%" }, { drawSVG: "100%", duration: .35 }, f + .25);
     tl.set(eti, { text: listo }, f + .2);
     tl.fromTo(btn, { scale: 0, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: .45, ease: "back.out(2.4)" }, f + .5);
-    const r = posicion(el); K.chispas(tl, r.x + 300, r.y + 300, f + .1);
+    const r = K.enCuadro(el); K.chispas(tl, r.x + r.w / 2, r.y + r.h / 2, f + .1);
     gsap.set(["#" + idc], { drawSVG: "0%" });
     return { el, boton: btn, fin: f + .9 };
   }

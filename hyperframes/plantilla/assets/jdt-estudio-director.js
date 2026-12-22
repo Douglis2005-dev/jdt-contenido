@@ -42,6 +42,7 @@
   const ACCION = {
     quieto: (k, t) => ({ ladeo: sen(t * 1.2) * .02, sonrisa: .7 }),
     habla: (k, t, v) => ({ manoD: [174 + sen(t * 3.1) * 16, 112 + sen(t * 4.3) * 20], codoD: [130, 206, 1], poseD: "gesto", rotD: .3 + sen(t * 4) * .2, manoI: [-52, 272 + sen(t * 2.4) * 8], abre: v, sonrisa: .55, ceja: .3 + v * .4, ladeo: sen(t * 2.6) * .045 }),
+    presenta: (k, t, v) => ({ manoD: [170, -46 + sen(t * 2.2) * 7], codoD: [156, 172, 1], poseD: "gesto", rotD: .12, manoI: [-52, 272], miraX: .5, miraY: -.7, abre: v, sonrisa: .8, ceja: .6, ladeo: -.03 + sen(t * 2) * .02 }),
     saluda: (k, t, v) => ({ manoD: [188, -22], codoD: [152, 188, 1], poseD: "saluda", rotD: .1 + sen(t * 11) * .28, sonrisa: 1, rubor: .6, ceja: .7, ladeo: -.05 }),
     contesta: (k, t, v) => ({ manoI: [-70, -84], poseI: "agarra", rotI: .1, objI: "oreja", manoD: [170 + sen(t * 3) * 14, 126 + sen(t * 4) * 14], codoD: [128, 208, 1], poseD: "gesto", rotD: .3, abre: v, sonrisa: .35, ceja: .3, miraX: .6, ladeo: -.05 + sen(t * 2.2) * .03 }),
     contesta_agobio: (k, t, v) => ({ manoI: [-70, -84], poseI: "agarra", objI: "oreja", manoD: [120, -134], poseD: "gesto", rotD: -.1, abre: v * .8, sonrisa: -.7, pena: 1, ojeras: 1, ceja: -.1, sudor: t + .2, miraX: sen(t * 1.7), ojo: .78, ladeo: .07 + sen(t * 1.6) * .05 }),
@@ -95,37 +96,37 @@
     else if (p.barras?.length) { const l = p.barras.slice(0, 5), m = yy, an = (w - 110) / l.length; en(x + 32, m, () => { c.fillStyle = "#231F27"; c.fill(caja(0, 0, w - 64, 330, 34)); l.forEach((z, i) => { const hh = lim(z / Math.max(...l)) * 230 * pista(t, [[a + .2 + i * .1, 0], [a + .8 + i * .1, 1, "rebote"]]); c.fillStyle = i === l.length - 1 ? ORO2 : "#5d5564"; c.fill(caja(24 + i * an, 290 - hh, an - 18, hh, 10)); }); }, { alfa: s(a, .3, "sale") }); }
     c.restore();
   }
-  function titulo(s, t) {
+  function titulo(s, t, una) {
     const g = c.createLinearGradient(0, 0, 0, 470); g.addColorStop(0, "rgba(12,9,13,.88)"); g.addColorStop(.62, "rgba(12,9,13,.5)"); g.addColorStop(1, "rgba(12,9,13,0)"); c.fillStyle = g; c.fillRect(0, 0, W, 470); if (!s) return;
     let oro = false; const pal = String(s).split(/(\*)/).flatMap(z => { if (z === "*") { oro = !oro; return []; } return [...z.matchAll(/(\s*)(\S+)/g)].map(m => [m[2], oro, !m[1]]); }).reduce((l, [w, o, junto], i) => { if (junto && i && /^[?!.,:;)]+$/.test(w)) l[l.length - 1][0] += w; else l.push([w, o]); return l; }, []);
-    let tam = 102, filas; do { c.font = `900 ${tam}px Montserrat,sans-serif`; c.letterSpacing = "-0.035em"; filas = [[]]; let an = 0; pal.forEach(p => { const w = c.measureText(p[0] + " ").width; if (an + w > 900 && filas[filas.length - 1].length) { filas.push([]); an = 0; } filas[filas.length - 1].push([...p, w]); an += w; }); tam -= 4; } while ((filas.length > 2 || filas.some(l => l.reduce((x, p) => x + p[2], 0) > 940)) && tam > 48); tam += 4;
-    if (pal.length > 1) {                                                // dos líneas parejas: se parte donde la más larga quede más corta
+    let tam = una ? 84 : 102, filas; do { c.font = `900 ${tam}px Montserrat,sans-serif`; c.letterSpacing = "-0.035em"; filas = [[]]; let an = 0; pal.forEach(p => { const w = c.measureText(p[0] + " ").width; if (an + w > 900 && filas[filas.length - 1].length) { filas.push([]); an = 0; } filas[filas.length - 1].push([...p, w]); an += w; }); tam -= 4; } while ((filas.length > (una && tam > 60 ? 1 : 2) || filas.some(l => l.reduce((x, p) => x + p[2], 0) > 940)) && tam > 48); tam += 4;
+    if (pal.length > 1 && !(una && filas.length === 1)) {                                                // dos líneas parejas: se parte donde la más larga quede más corta
       const l = filas.flat(), an = z => z.reduce((x, p) => x + p[2], 0); let mejor = 1; for (let i = 1; i < l.length; i++) if (Math.max(an(l.slice(0, i)), an(l.slice(i))) <= Math.max(an(l.slice(0, mejor)), an(l.slice(mejor)))) mejor = i;
       filas = [l.slice(0, mejor), l.slice(mejor)];
     }
     filas.forEach((l, j) => { const k = pista(t, [[.06 + j * .11, 0], [.5 + j * .11, 1, "sale"]]), y = 262 + j * tam * .97; c.save(); c.beginPath(); c.rect(0, y - tam * .57, W, tam * 1.12); c.clip(); const tot = l.reduce((x, p) => x + p[2], 0) - c.measureText(" ").width; let x = W / 2 - tot / 2; l.forEach(([w, o, an]) => { texto(w, x, y + (1 - k) * tam * 1.15, tam, o ? ORO2 : "#fff", { al: "left", esp: "-0.035em" }); x += an; }); c.restore(); });
   }
-  const barrido = k => { if (k <= 0 || k >= 1) return; const x = mz(-1700, 1500, k); c.fillStyle = ORO2; c.fill(P(`M${x},0H${x + 1300}L${x + 1000},1920H${x - 300}Z`)); c.fillStyle = TINTA; c.fill(P(`M${x + 1330},0H${x + 1390}L${x + 1090},1920H${x + 1030}Z`)); };
 
   /* ============================================================ MONTAJE */
-  const PLANO = { entero: { esc: 1.1, y: 700, x: [310, 540, 780], z: 1 }, medio: { esc: 1.62, y: 925, x: [330, 560, 790], z: 1 }, cerca: { esc: 2.35, y: 1130, x: [400, 540, 680], z: 1.25 } }, DONDE = { izquierda: 0, centro: 1, derecha: 2 };
+  const PLANO = { entero: { esc: 1.1, y: 700, x: [310, 540, 780], z: 1 }, medio: { esc: 1.62, y: 925, x: [330, 560, 790], z: 1 }, presenta: { esc: 1.42, y: 1420, x: [300, 540, 780], z: 1.1 }, cerca: { esc: 2.35, y: 1130, x: [400, 540, 680], z: 1.25 } }, DONDE = { izquierda: 0, centro: 1, derecha: 2 };
   const Q = 4, chico = [0, 1].map(() => { const k = document.createElement("canvas"); k.width = W / Q; k.height = H / Q; return k.getContext("2d"); });
   function dirige(dir, tiempos, volumen) {
     const lienzo = document.getElementById("jdt-pelicula"), principal = lienzo.getContext("2d"), escenas = dir.escenas;
     const vozDe = (ini, d) => t => { const T = ini + t; if (volumen?.length) return lim((volumen[Math.floor(T * 30)] || 0) * 1.15); return t > d - .25 ? 0 : lim(.1 + .9 * Math.abs(sen(t * 13) * sen(t * 5.3 + 1))); };
     function pinta(e, i, t, d) {
-      const L = LUGAR[e.lugar] || LUGAR.oficina, pl = PLANO[e.plano] || PLANO.medio, dia0 = HORAS[e.hora] ?? .04, dia = e.pasa_el_dia ? mz(.04, .97, lim(t / d)) : dia0, k = lim(t / d), mv = e.camara || "acerca", z = mv === "acerca" ? mz(1, 1.13, suave(k)) : mv === "aleja" ? mz(1.14, 1, suave(k)) : 1.03, cx = mv === "sigue" ? mz(470, 610, suave(k)) : 540, gira = mv === "tension" ? mz(-.012, .022, k) : 0, zz = mv === "tension" ? mz(1, 1.17, k) : z;
+      const L = LUGAR[e.lugar] || LUGAR.oficina, doble = !!(e.kit && (e.personajes || []).length), pl = doble ? PLANO.presenta : PLANO[e.plano] || PLANO.medio, dia0 = HORAS[e.hora] ?? .04, dia = e.pasa_el_dia ? mz(.04, .97, lim(t / d)) : dia0, k = lim(t / d), mv = e.camara || "acerca", z = mv === "acerca" ? mz(1, 1.13, suave(k)) : mv === "aleja" ? mz(1.14, 1, suave(k)) : 1.03, cx = mv === "sigue" ? mz(470, 610, suave(k)) : 540, gira = mv === "tension" ? mz(-.012, .022, k) : 0, zz = mv === "tension" ? mz(1, 1.17, k) : z;
       const cam = (fn, lejos) => { c.save(); c.translate(W / 2, H / 2); c.rotate(gira * lejos); const s = 1 + (zz - 1) * lejos; c.scale(s, s); c.translate(-W / 2 + (W / 2 - cx) * lejos, -H / 2); fn(); c.restore(); };
       const camina = (e.personajes || []).some(p => p.acciones[0] === "camina" && p.acciones.length === 1);
       const fondo = () => cam(() => en(540, 960, () => { c.translate(-540, -960); L.fondo(t, dia, camina ? t * 330 : 0); }, { esc: pl.z }), .8);
-      if (e.plano === "entero" || (e.plano || "medio") === "medio" && L.mesa) fondo(); else { const [a, b] = chico; a.setTransform(1 / Q, 0, 0, 1 / Q, 0, 0); a.globalAlpha = 1; usa(a); fondo(); usa(principal); b.setTransform(1, 0, 0, 1, 0, 0); b.filter = "blur(1.7px)"; b.drawImage(a.canvas, 0, 0); b.filter = "none"; c.imageSmoothingQuality = "high"; c.drawImage(b.canvas, -14, -25, W + 28, H + 50); }
-      const mesaY = L.mesa && e.plano !== "cerca" ? 1405 : null, n = (e.personajes || []).length;
+      if (!doble && (e.plano === "entero" || (e.plano || "medio") === "medio" && L.mesa)) fondo(); else { const [a, b] = chico; a.setTransform(1 / Q, 0, 0, 1 / Q, 0, 0); a.globalAlpha = 1; usa(a); fondo(); usa(principal); b.setTransform(1, 0, 0, 1, 0, 0); b.filter = "blur(1.7px)"; b.drawImage(a.canvas, 0, 0); b.filter = "none"; c.imageSmoothingQuality = "high"; c.drawImage(b.canvas, -14, -25, W + 28, H + 50); }
+      if (doble) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "rgba(10,14,39,.93)"); g.addColorStop(.55, "rgba(10,14,39,.78)"); g.addColorStop(1, "rgba(10,14,39,.35)"); c.fillStyle = g; c.fillRect(0, 0, W, H); }   // el componente manda: el lugar queda de fondo
+      const mesaY = L.mesa && e.plano !== "cerca" && !doble ? 1405 : null, n = (e.personajes || []).length;
       if (e.reloj || e.pasa_el_dia) cam(() => reloj(585, 520, e.pasa_el_dia ? mz(9, 21, k) : 10.2 + t * .01), .85);
       const figs = [];
       cam(() => {
         (e.personajes || []).slice(0, 3).forEach((p, j) => {
-          const s = estado(p.acciones, t, d, p.habla === false ? () => 0 : vozDe(tiempos[i].inicio, d)), pos = DONDE[p.donde] ?? (n === 1 ? 1 : j === 0 ? 0 : 2), entra = p.entra ? suave(t / .75) : 1, izq = p.entra === "izquierda", x = pl.x[pos] + (n > 1 ? (pos - 1) * 34 : 0) + (e.pantalla && n === 1 && p.donde == null ? -250 : 0) + (1 - entra) * (izq ? -900 : 900), and = s.paso || (entra < 1 ? 1 : 0), fz = t * 7.4;
-          const pest = Math.min(1, Math.abs(((t + rnd(j + i) * 2) % 2.7) - 1.2) / .08), mira = p.mira || (n > 1 ? (pos === 2 ? "izquierda" : "derecha") : "derecha");
+          const s = estado(p.acciones, t, d, p.habla === false ? () => 0 : vozDe(tiempos[i].inicio, d)), pos = DONDE[p.donde] ?? (doble && n === 1 ? i % 2 * 2 : n === 1 ? 1 : j === 0 ? 0 : 2), entra = p.entra ? suave(t / .75) : 1, izq = p.entra === "izquierda", x = pl.x[pos] + (n > 1 ? (pos - 1) * 34 : 0) + (e.pantalla && n === 1 && p.donde == null ? -250 : 0) + (1 - entra) * (izq ? -900 : 900), and = s.paso || (entra < 1 ? 1 : 0), fz = t * 7.4;
+          const pest = Math.min(1, Math.abs(((t + rnd(j + i) * 2) % 2.7) - 1.2) / .08), mira = p.mira || (doble && n === 1 ? (pos === 2 ? "izquierda" : "derecha") : n > 1 ? (pos === 2 ? "izquierda" : "derecha") : "derecha");
           const pie = (g) => { return [sen(g) * 118 * and, (-Math.max(0, Math.cos(g)) * 62 - Math.abs(sen(g)) * 10) * and]; }, pi = pie(fz), pd = pie(fz + PI), piernas = mesaY ? null : { I: pi, D: pd, rot: [and * -Math.cos(fz) * .16, and * Math.cos(fz) * .16] };
           figs.push({ p, s: { ...s, t: t + j * 1.7, ojo: s.ojo * (s.ojo > .2 ? pest : 1), x, y: pl.y + (and ? Math.abs(sen(fz)) * -9 : 0), esc: pl.esc, espejo: mira === "izquierda", piernas }, l: mira === "izquierda" ? -1 : 1 });
         });
@@ -144,15 +145,15 @@
       if (e.pantalla) { const q = pista(t, [[.25, 0], [.85, 1, "rebote"]]); if (q > 0) en(mz(560, 772, q), mz(1200, 1010, q), () => pantalla(e.pantalla, -245, -435, 490, 870, t), { esc: Math.max(.05, q), rot: .035 * q + (1 - q) * .3 }); }
       const gl = (e.globos || []).slice(0, 6); gl.forEach((g, j) => { const [x, y] = SITIOS[j]; globo(x, y, g, pista(t, [[.25 + j * (d - 1.1) / gl.length, 0], [.53 + j * (d - 1.1) / gl.length, 1, "rebote"]]), j % 2 ? ORO2 : "#fff", t, x > 540 ? -1 : 1); });
       const v = c.createRadialGradient(W / 2, H * .5, 620, W / 2, H * .5, 1260); v.addColorStop(0, "rgba(10,7,12,0)"); v.addColorStop(1, "rgba(10,7,12,.5)"); c.fillStyle = v; c.fillRect(0, 0, W, H);
-      titulo(e.titulo, t);
+      titulo(e.titulo, t, doble);
     }
     return T => {
       usa(principal); c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.clearRect(0, 0, W, H);
       let i = 0; while (i < escenas.length - 1 && T >= tiempos[i + 1].inicio) i++; const { inicio, duracion } = tiempos[i]; if (T >= inicio + duracion) return;
-      pinta(escenas[i], i, T - inicio, duracion); escenas.forEach((e, j) => { if (j && e.corte === "barrido") barrido((T - tiempos[j].inicio + .24) / .48); });
+      if ((escenas[i].personajes || []).length) pinta(escenas[i], i, T - inicio, duracion);   // las escenas que son solo KIT dejan el lienzo transparente; los cortes los pone KIT.transicion
     };
   }
   /* Un personaje suelto, para revisar poses y cambios de pose. */
   const prueba = (quien, acciones, t, d, x, y, esc) => { c = E.lienzo(); const ac = [].concat(acciones), s = estado(ac, t, d, () => .5), a = s.paso ? sen(t * 7.4) : 0, z = s.paso ? Math.cos(t * 7.4) : 0; persona(quien, { ...s, t, x, y, esc, piernas: { I: [a * 118, -Math.max(0, z) * 62], D: [-a * 118, -Math.max(0, -z) * 62], rot: [0, 0] }, objeto: objetos(s, t) }); };
-  window.ESTUDIO = { dirige, prueba, ACCIONES: Object.keys(ACCION), LUGARES: Object.keys(LUGAR), PLANOS: Object.keys(PLANO), PERSONAJES: Object.keys(E.ELENCO) };
+  window.ESTUDIO = { dirige, prueba, ACCIONES: Object.keys(ACCION), LUGARES: Object.keys(LUGAR), PLANOS: Object.keys(PLANO).filter(p => p !== "presenta"), PERSONAJES: Object.keys(E.ELENCO) };
 })();

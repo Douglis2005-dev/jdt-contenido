@@ -1,5 +1,8 @@
 # Motor 3 · HyperFrames + GSAP (lo que escribe Lia)
 
+> Desde 2026-12-22 lo normal es la **receta de JDT Estudio** (`ESTUDIO.md`): sin código, con personajes, KIT o los dos.
+> Lo de aquí abajo queda para piezas en HTML libre.
+
 Lia manda en el guion de la propuesta, junto a `escenas`, un campo `"hyperframes"` con **un documento HTML completo**.
 `hyperframes_render.py` lo revisa, le pone tiempos, audio, marca y cierre, y lo renderiza con HyperFrames.
 Ejemplo completo y probado: `hyperframes/ejemplo-lia.html` (guion "cobros en cuaderno").
