@@ -1,0 +1,109 @@
+{
+  "base": "2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Pierdes dinero por facturas sin cobro y retrasas tu flujo?",
+      "palabras": 10,
+      "textos": [
+        "Un teléfono móvil vibra sobre fondo azul oscuro mostrando una lista de facturas pendientes con marcas rojas. La cámara hace un paneo horizontal lento hacia la factura mayor.",
+        "Facturas *pendientes*"
+      ],
+      "dur_s": 3.55,
+      "oido": "Pierdes dinero por facturas sin cobro y retrasas tu flujo,"
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Una web a medida registra pagos y actualiza tu caja manualmente.",
+      "palabras": 11,
+      "textos": [
+        "Una laptop muestra una web a medida sobre fondo gris. Las tarjetas de pago se rellenan solas con datos nuevos y la cámara gira suavemente.",
+        "Web de *cobros*"
+      ],
+      "dur_s": 3.43,
+      "oido": "una web a medida registra pagos y actualiza tu caja manualmente."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Panel visualiza el flujo y envía avisos al instante para tu equipo.",
+      "palabras": 12,
+      "textos": [
+        "Un panel digital flotante sobre fondo amarillo despliega barras de progreso y notificaciones verdes con movimiento de zoom frontal.",
+        "Flujo de *caja*"
+      ],
+      "dur_s": 5.33,
+      "oido": "Paneo y visualiza el flujo y envíe avisos al instante para tu equipo. El"
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "El sistema avisa cada vez que entra saldo y muestra registro claro.",
+      "palabras": 12,
+      "textos": [
+        "Un chat interactivo con burbujas de texto confirma cada transacción exitosa sobre fondo azul claro mientras la cámara retrocede y separa el texto secundario abajo.",
+        "Avisos *claros*"
+      ],
+      "dur_s": 4.63,
+      "oido": "sistema avisa cada vez que entras al doy y muestra el registro claro. Hablemos",
+      "fallo_voz": "dice 3 palabras que no estan en el texto («al doy hablemos»)"
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.27,
+      "oido": "de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "Pierdes dinero por facturas sin cobro y retrasas tu flujo, una web a medida registra pagos y actualiza tu caja manualmente. Paneo y visualiza el flujo y envíe avisos al instante para tu equipo. El sistema avisa cada vez que entras al doy y muestra el registro claro. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.98,
+  "sobra_en_la_voz": [
+    "doy"
+  ],
+  "audio": {
+    "duracion_s": 20.21,
+    "habla_s": 19.6,
+    "inicio_habla_s": 0.14,
+    "pausas": 5,
+    "pausa_mas_larga_s": 1.26,
+    "respiros": 9,
+    "tono": {
+      "mediana_hz": 147,
+      "variacion_st": 5.09,
+      "rango_st": 12.46
+    },
+    "silencio_total": false,
+    "palabras_por_min": 150
+  },
+  "graves": [
+    "Escena 4 (hyperframes): la voz dice 3 palabras que no estan en el texto («al doy hablemos»). Hay que regenerar esa voz."
+  ],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 20.21 s, 150 palabras/min, 5 pausas (la mayor 1.26 s), tono variacion 5.09 st, mediana 147 Hz.\n- Se oye el 98% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («doy»). Transcripcion: «Pierdes dinero por facturas sin cobro y retrasas tu flujo, una web a medida registra pagos y actualiza tu caja manualmente. Paneo y visualiza el flujo y envíe avisos al instante para tu equipo. El sistema avisa cada vez que entras al doy y muestra el registro claro. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.55 s — Un teléfono móvil vibra sobre fondo azul oscuro mostrando una lista de; 2) hyperframes/oscuro 3.43 s — Una laptop muestra una web a medida sobre fondo gris. Las tarjetas de ; 3) hyperframes/oscuro 5.33 s — Un panel digital flotante sobre fondo amarillo despliega barras de pro; 4) hyperframes/oscuro 4.63 s — Un chat interactivo con burbujas de texto confirma cada transacción ex; 5) cierre/oscuro 3.27 s — @technologicsjdt, Hablemos de tu proyecto\n- GRAVE: Escena 4 (hyperframes): la voz dice 3 palabras que no estan en el texto («al doy hablemos»). Hay que regenerar esa voz."
+}

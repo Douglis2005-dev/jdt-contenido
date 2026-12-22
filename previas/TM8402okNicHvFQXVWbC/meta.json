@@ -1,0 +1,56 @@
+{
+  "base": "2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na",
+  "video": "videos/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.mp4",
+  "guion": "videos/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.json",
+  "banner": "banners/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.png",
+  "audio": "videos/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na-mezcla.mp3",
+      "cortes": 4
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "cromo-dorado",
+  "duracion_s": 20.46,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 20.21 s, 150 palabras/min, 5 pausas (la mayor 1.26 s), tono variacion 5.09 st, mediana 147 Hz.\n- Se oye el 98% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («doy»). Transcripcion: «Pierdes dinero por facturas sin cobro y retrasas tu flujo, una web a medida registra pagos y actualiza tu caja manualmente. Paneo y visualiza el flujo y envíe avisos al instante para tu equipo. El sistema avisa cada vez que entras al doy y muestra el registro claro. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.55 s — Un teléfono móvil vibra sobre fondo azul oscuro mostrando una lista de; 2) hyperframes/oscuro 3.43 s — Una laptop muestra una web a medida sobre fondo gris. Las tarjetas de ; 3) hyperframes/oscuro 5.33 s — Un panel digital flotante sobre fondo amarillo despliega barras de pro; 4) hyperframes/oscuro 4.63 s — Un chat interactivo con burbujas de texto confirma cada transacción ex; 5) cierre/oscuro 3.27 s — @technologicsjdt, Hablemos de tu proyecto\n- GRAVE: Escena 4 (hyperframes): la voz dice 3 palabras que no estan en el texto («al doy hablemos»). Hay que regenerar esa voz.",
+    "graves": [
+      "Escena 4 (hyperframes): la voz dice 3 palabras que no estan en el texto («al doy hablemos»). Hay que regenerar esa voz."
+    ],
+    "avisos": [],
+    "hoja": "borradores/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.hoja.jpg",
+    "coincide_con_guion": 0.98,
+    "revision": "borradores/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.revision.jpg",
+    "audio": {
+      "duracion_s": 20.21,
+      "palabras_por_min": 150,
+      "pausas": 5,
+      "pausa_mas_larga_s": 1.26,
+      "tono": {
+        "mediana_hz": 147,
+        "variacion_st": 5.09,
+        "rango_st": 12.46
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.caption.txt",
+    "banners/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.json",
+    "banners/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.png",
+    "borradores/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.hoja.jpg",
+    "borradores/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.informe.json",
+    "borradores/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.informe.md",
+    "borradores/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.md",
+    "borradores/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.revision.jpg",
+    "html/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na-hyperframes.html",
+    "videos/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na-mezcla.mp3",
+    "videos/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.caption.txt",
+    "videos/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.json",
+    "videos/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.mp3",
+    "videos/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.mp4"
+  ],
+  "propuesta": "TM8402okNicHvFQXVWbC"
+}
