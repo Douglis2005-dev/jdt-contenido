@@ -105,8 +105,11 @@
   function manoDe(q, l, M) { const i = l < 0 ? 0 : 1, S = q.hombros[i], k = (q.largo[0] + q.largo[1] + 30) / LARGO, u = suave((M[1] + 10) / 90); return [mz(M[0], S[0] + (M[0] - REF[i][0]) * k, u), mz(M[1], S[1] + (M[1] - REF[i][1]) * k, u)]; }
   const ejeDe = (m, l) => l === m.de ? m.eje : 180 - m.eje;
   /* De una pose (dónde va la mano y, si hace falta, el codo) a ángulos: a = brazo hacia afuera, b = doblez del codo, h = mano respecto al antebrazo. */
-  function angulos(q, l, M0, pose, giro = 0, guia) {
-    const m = MANO[pose] || MANO.suelta, S = q.hombros[l < 0 ? 0 : 1], e = q.mano || 1, M = manoDe(q, l, M0), pal = [m.palma[0] * (l === m.de ? 1 : -1) * e, m.palma[1] * e], [a, b] = q.largo; let W = M, H = Math.hypot(...pal);
+  /* Al levantar el brazo sube también el hombro (clavícula), y un poco hacia afuera. */
+  const hombro = (q, l, a) => { const [x, y] = q.hombros[l < 0 ? 0 : 1], u = suave((a - 50) / 85), m = q.mujer && l < 0; return [x + (m ? 13 : l * 7) * u, y - (m ? 12 : 24) * u]; };
+  function angulos(q, l, M0, pose, giro = 0, guia, sube) {
+    if (sube == null) return angulos(q, l, M0, pose, giro, guia, angulos(q, l, M0, pose, giro, guia, 0).a);
+    const m = MANO[pose] || MANO.suelta, S = hombro(q, l, sube), e = q.mano || 1, M = manoDe(q, l, M0), pal = [m.palma[0] * (l === m.de ? 1 : -1) * e, m.palma[1] * e], [a, b] = q.largo; let W = M, H = Math.hypot(...pal);
     if (m.fija) { const g = gira(pal, giro); W = [M[0] - g[0], M[1] - g[1]]; H = 0; }
     const T = a + b + H, k = lim(Math.hypot(W[0] - S[0], W[1] - S[1]) / (T * .94), .76, 1.03), E = guia && guia[2] > .5 ? manoDe(q, l, guia) : codo(S, W, a * k, b * k + H, W[1] < S[1] + 20 ? l : -l);
     const g1 = Math.atan2(E[1] - S[1], E[0] - S[0]) / RAD, g2 = Math.atan2(W[1] - E[1], W[0] - E[0]) / RAD, k1 = lim(Math.hypot(E[0] - S[0], E[1] - S[1]) / a, .74, 1.05), k2 = lim((Math.hypot(W[0] - E[0], W[1] - E[1]) - H) / b, .72, 1.05);
@@ -116,17 +119,18 @@
   function mezclaBrazo(A, B, k) { if (k <= 0) return A; if (k >= 1) return B; const v = n => mz(A[n], B[n], k), cruce = A.b * B.b < 0 ? Math.min(1, Math.abs(A.b - B.b) / 160) * .16 * Math.sin(Math.PI * k) : 0; return { a: v("a"), b: v("b"), h: v("h"), k1: v("k1") - cruce, k2: v("k2") - cruce, pose: k < .5 ? A.pose : B.pose }; }
   /* Coloca la articulación: codo, pulso y centro de la palma en pantalla. */
   function arma(q, l, r, z) {
-    const S0 = q.hombros[l < 0 ? 0 : 1], S = [S0[0], S0[1] + r], n = `${q.id}_b${l < 0 ? "I" : "D"}`, [xl, xr] = window.JDT_PIEZAS[n].codo, cx = (xl + xr) / 2, g1 = -l * z.a * RAD, g2 = g1 - l * z.b * RAD, [L1, L2] = q.largo;   // giros desde «colgando»
+    const S0 = hombro(q, l, z.a), S = [S0[0], S0[1] + r], n = `${q.id}_b${l < 0 ? "I" : "D"}`, [xl, xr] = window.JDT_PIEZAS[n].codo, cx = (xl + xr) / 2, g1 = -l * z.a * RAD, g2 = g1 - l * z.b * RAD, [L1, L2] = q.largo;   // giros desde «colgando»
     const E = (v => [S[0] + v[0], S[1] + v[1]])(gira([cx, L1 * z.k1], g1)), W = (v => [E[0] + v[0], E[1] + v[1]])(gira([-cx, L2 * z.k2], g2)), m = MANO[z.pose] || MANO.suelta, e = q.mano || 1, rot = g2 + (90 - ejeDe(m, l)) * RAD - l * z.h * RAD, pal = gira([m.palma[0] * (l === m.de ? 1 : -1) * e, m.palma[1] * e], rot);
     return { q, l, z, n, S, E, W, cx, R: (xr - xl) / 2, g1, g2, m, e, rot, P: [W[0] + pal[0], W[1] + pal[1]] };
   }
   /* Pieza sin su contorno: con ella se tapa la línea donde se juntan brazo y antebrazo. */
   function sinBorde(n) { if (memo["i" + n]) return memo["i" + n]; const q = pz(n), k = document.createElement("canvas"); k.width = q.k.width; k.height = q.k.height; const x = k.getContext("2d"); x.drawImage(q.k, 0, 0); x.globalCompositeOperation = "destination-in"; for (let i = 0; i < 16; i++) x.drawImage(q.k, Math.cos(i * Math.PI / 8) * 5.6 * q.M, Math.sin(i * Math.PI / 8) * 5.6 * q.M); return memo["i" + n] = { ...q, k }; }
-  function brazo(z, cosa) {                                              // cosa: lo que sostiene, entre el brazo y la mano
+  /* cosa: lo que sostiene, entre el brazo y la mano · soloAbajo: repite antebrazo y mano por delante de la cara cuando el resto del brazo va detrás del torso */
+  function brazo(z, cosa, soloAbajo) {
     const { q, l, n, S, E, W, cx, R, g1, g2, m, e, rot } = z, L1 = q.largo[0], todo = pz(n), dentro = sinBorde(n), col = window.JDT_PIEZAS[n].codo[2], x0 = todo.x - 4, w = todo.w + 8;
     const alto = f => { c.save(); c.translate(...S); c.rotate(g1); c.scale(1, z.z.k1); f(); c.restore(); }, bajo = f => { c.save(); c.translate(...E); c.rotate(g2); c.scale(1, z.z.k2); c.translate(-cx, -L1); f(); c.restore(); };
     const pinta = (p, y0, y1, hueco) => { c.save(); const r = new Path2D(); r.rect(x0, y0, w, y1 - y0); if (hueco) r.arc(cx, L1, hueco, 0, 7); c.clip(r, "evenodd"); c.imageSmoothingQuality = "high"; c.drawImage(p.k, p.x, p.y, p.w, p.h); c.restore(); }, disco = (P, r, f) => { c.fillStyle = f; c.fill(elipse(P[0], P[1], r)); };
-    alto(() => pinta(todo, todo.y - 2, L1 + 1)); disco(E, R - .5, TINTA); alto(() => pinta(dentro, todo.y - 2, L1 + 1)); disco(E, R - 5.8, col);
+    if (!soloAbajo) { alto(() => pinta(todo, todo.y - 2, L1 + 1)); disco(E, R - .5, TINTA); alto(() => pinta(dentro, todo.y - 2, L1 + 1)); disco(E, R - 5.8, col); }
     if (cosa) cosa("mano", z); disco(W, 18.5 * e, TINTA); pon("m_" + m.p, W[0], W[1], { rot, esc: e, ex: e * (l === m.de ? 1 : -1) });
     const fin = L1 + q.largo[1] - 2; bajo(() => pinta(todo, L1 - 1, fin, R * .82)); bajo(() => pinta(dentro, L1 - 1, fin)); bajo(() => { c.save(); c.beginPath(); c.rect(x0, fin - 3, w, 40); c.clip(); c.fillStyle = PIEL; c.fill(elipse(0, fin, 14.5 * e, 13 * e)); c.restore(); });
   }
@@ -143,21 +147,23 @@
     en(s.x, s.y + (q.baja || 0) * (s.esc || 1), () => {
       const T = s.trans || { a: s, b: s, k: 1 }, uno = (l, v) => l < 0 ? angulos(q, -1, v.manoI, v.poseI, v.rotI, v.codoI) : angulos(q, 1, v.manoD, v.poseD, v.rotD, v.codoD), lado = l => arma(q, l, r, T.k >= 1 ? uno(l, T.b) : mezclaBrazo(uno(l, T.a), uno(l, T.b), T.k)), bI = lado(-1), bD = lado(1);
       if (window.__revisa) window.__mano = { I: [bI.W[0], bI.W[1]], D: [bD.W[0], bD.W[1]] };
-      const v = T.k < .5 ? T.a : T.b, D = manoDe(q, 1, v.manoD), delante = v.lejosDelante ?? (D[0] < q.hombros[1][0] - 22 || D[1] < q.hombros[1][1] - 60);
+      // Brazo levantado: el hombro sale por detrás del torso (no se pega encima del pecho) y el antebrazo pasa por delante de la cara.
+      const v = T.k < .5 ? T.a : T.b, ID = bD.z.a > 68, II = bI.z.a > 68, alza = z => z.W[1] < z.S[1] + 40, delante = !ID && (v.lejosDelante ?? bD.P[0] < q.hombros[1][0] - 22), cerca = () => brazo(bI, s.objeto, II);
       const cuerpo = () => {
         if (s.piernas) { c.fillStyle = "rgba(40,30,60,.28)"; c.fill(elipse(q.pierna[0][2][0] * .5 + q.pierna[1][2][0] * .5 + 20, 850 - (q.baja || 0), 158, 17)); }
         en(0, -(s.salto || 0), () => {
-          if (id === "vale") pon("vale_abrigo", 0, r);
+          if (id === "vale") pon("vale_abrigo", 0, r); if (id === "nico") pon("nico_mochila", 0, r);
           if (!delante) brazo(bD, s.objeto);
+          if (II) brazo(bI, s.objeto);
           pierna(q, 1, p.D, p.rot[1]); pierna(q, -1, p.I, p.rot[0]);
           pon(id + "_c", 0, r);
           en(2 + (s.cabX || 0), -44 + r + (s.cabY || 0), () => cabeza(q, s), { rot: s.ladeo || 0 });
           if (s.objeto) s.objeto("medio", bI, bD);
-          if (delante) brazo(bD, s.objeto);
+          if (delante) brazo(bD, s.objeto); else if (alza(bD)) brazo(bD, s.objeto, true);
         });
       };
       if (s.parte !== "brazo") cuerpo();
-      if (s.parte !== "cuerpo") en(0, -(s.salto || 0), () => brazo(bI, s.objeto));       // el brazo de adelante se puede dibujar aparte, por encima de la caja
+      if (s.parte !== "cuerpo") en(0, -(s.salto || 0), cerca);              // el brazo de adelante se puede dibujar aparte, por encima de la caja
     }, { esc: s.esc || 1, ex: (s.esc || 1) * (s.espejo ? -1 : 1), rot: s.rot || 0 });
   }
   window.JDTE = { W, H, ORO, ORO2, TINTA, mz, lim, suave, pista, CURVA, rnd, tono, caja, elipse, en, traza, curva, texto, pieza, persona, P, ELENCO, NEGRO, AMBAR, CREMA, BLANCO, KAKI, PIEL, usa: x => { c = x; }, lienzo: () => c };
