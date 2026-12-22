@@ -2186,6 +2186,21 @@ def _verificar_elemento_dom(el):
     if isinstance(el, (str, int, float)):
         return False
     try:
+        if not hasattr(el, 'offsetWidth') and not hasattr(el, 'get'):
+            return False
+        val = getattr(el, 'offsetWidth', None)
+        if val is None and hasattr(el, 'get'):
+            val = el.get('offsetWidth')
+        return val is not None
+    except Exception:
+        return False
+    if isinstance(el, dict):
+        if 'transform' not in el:
+            el['transform'] = {}
+        return True
+    if isinstance(el, (str, int, float)):
+        return False
+    try:
         val = getattr(el, 'offsetWidth', None)
         if val is None and hasattr(el, 'get'):
             val = el.get('offsetWidth')
