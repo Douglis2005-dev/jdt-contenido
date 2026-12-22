@@ -54,7 +54,7 @@
     const m = i => [((B[i] - A[i]) * (d[1] - a[1]) - (D[i] - A[i]) * (b[1] - a[1])) / den, ((D[i] - A[i]) * (b[0] - a[0]) - (B[i] - A[i]) * (d[0] - a[0])) / den], [p, r] = m(0), [u, v] = m(1);
     // el recorte crece .9 px por cada lado para que no se vean las uniones entre franjas
     const V = [A, B, D], N = V.map((z, i) => { const w = V[(i + 1) % 3], h = Math.hypot(w[0] - z[0], w[1] - z[1]) || 1; let n = [(w[1] - z[1]) / h, (z[0] - w[0]) / h]; if ((gx - z[0]) * n[0] + (gy - z[1]) * n[1] > 0) n = [-n[0], -n[1]]; return n; });
-    c.save(); c.beginPath(); V.forEach((z, i) => { const n = N[i], m = N[(i + 2) % 3], x = n[0] + m[0], y = n[1] + m[1], e = .7 * Math.min(2, 2 / Math.max(.05, x * x + y * y)); c[i ? "lineTo" : "moveTo"](z[0] + x * e, z[1] + y * e); }); c.clip();
+    c.save(); c.beginPath(); V.forEach((z, i) => { const n = N[i], m = N[(i + 2) % 3], x = n[0] + m[0], y = n[1] + m[1], e = 1.3 * Math.min(2, 2 / Math.max(.05, x * x + y * y)); c[i ? "lineTo" : "moveTo"](z[0] + x * e, z[1] + y * e); }); c.clip();
     c.transform(p, u, r, v, A[0] - p * a[0] - r * a[1], A[1] - u * a[0] - v * a[1]); c.drawImage(q.k, q.x, q.y, q.w, q.h); c.restore();
   }
   function malla(q, filas) {                                             // cada franja se parte en columnas (más finas donde se dobla) para que los pliegues no salgan dentados
@@ -94,29 +94,41 @@
   }
 
   /* ------------------------------------------------------------ manos y brazos
-     eje: hacia dónde apunta la mano en su pieza · palma: del pulso al centro de la mano · fija: siempre derecha, venga de donde venga el brazo · de: lado para el que está dibujada */
-  const MANO = { suelta: { p: "suelta", eje: Math.PI / 2, palma: [2, 32], de: -1 }, agarra: { p: "agarra", eje: 0, palma: [38, -14], de: -1 }, pulgar: { p: "pulgar", eje: 0, palma: [38, -14], de: -1, fija: 1 }, puño: { p: "puno", eje: -Math.PI / 2, palma: [8, -28], de: 1 }, señala: { p: "indice", eje: -Math.PI / 2, palma: [8, -28], de: 1 }, paz: { p: "paz", eje: -Math.PI / 2, palma: [8, -28], de: 1, fija: 1 }, saluda: { p: "abierta", eje: -Math.PI / 2, palma: [0, -26], de: 1, fija: 1 } };
-  const gira = ([x, y], g) => [x * Math.cos(g) - y * Math.sin(g), x * Math.sin(g) + y * Math.cos(g)];
-  function mano(W, rot, pose, l, e = 1) { const m = MANO[pose] || MANO.suelta; pon("m_" + m.p, W[0], W[1], { rot, esc: e, ex: e * (l === m.de ? 1 : -1) }); }
+     Cada brazo es una articulación: hombro, codo y muñeca. Las poses se guardan como ÁNGULOS y al cambiar de una a otra se mezclan los ángulos,
+     así el brazo gira y nunca se encoge ni se parte.
+     eje: hacia dónde apunta la mano en su pieza · palma: del pulso al centro de la mano · fija: siempre derecha · de: lado para el que está dibujada */
+  const MANO = { suelta: { p: "suelta", eje: 90, palma: [2, 32], de: -1 }, agarra: { p: "agarra", eje: 0, palma: [38, -14], de: -1 }, pulgar: { p: "pulgar", eje: 0, palma: [38, -14], de: -1, fija: 1 }, puño: { p: "puno", eje: -90, palma: [8, -28], de: 1 }, señala: { p: "indice", eje: -90, palma: [8, -28], de: 1 }, paz: { p: "paz", eje: -90, palma: [8, -28], de: 1, fija: 1 }, saluda: { p: "abierta", eje: -90, palma: [0, -30], de: 1, fija: 1 }, gesto: { p: "gesto", eje: -90, palma: [0, -30], de: 1 } };
+  const RAD = Math.PI / 180, gira = ([x, y], g) => [x * Math.cos(g) - y * Math.sin(g), x * Math.sin(g) + y * Math.cos(g)], env = (g, a) => { while (g < a) g += 360; while (g >= a + 360) g -= 360; return g; };
   const codo = (S, M, a, b, dir) => { const dx = M[0] - S[0], dy = M[1] - S[1], D = Math.max(20, Math.min(Math.hypot(dx, dy), a + b - .5)), g = Math.acos(lim((a * a + D * D - b * b) / (2 * a * D), -1, 1)), t = Math.atan2(dy, dx) + dir * g; return [S[0] + Math.cos(t) * a, S[1] + Math.sin(t) * a]; };
   const REF = [[-70, 52], [84, 74]], LARGO = 315;
   /* Las poses se escriben para un cuerpo de referencia; aquí se pasan a las medidas de cada uno (cerca de la cara no se escalan). */
-  function manoDe(id, l, M) { const q = ELENCO[id], i = l < 0 ? 0 : 1, S = q.hombros[i], k = (q.largo[0] + q.largo[1] + 30) / LARGO, u = suave((M[1] + 10) / 90); return [mz(M[0], S[0] + (M[0] - REF[i][0]) * k, u), mz(M[1], S[1] + (M[1] - REF[i][1]) * k, u)]; }
-  function brazo(q, l, M, pose, giro = 0, r = 0, guia) {
-    const i = l < 0 ? 0 : 1, S = [q.hombros[i][0], q.hombros[i][1] + r], m = MANO[pose] || MANO.suelta, e = q.mano || 1, pal = [m.palma[0] * (l === m.de ? 1 : -1) * e, m.palma[1] * e]; let [a, b] = q.largo, W = M, H = 0;
-    if (m.fija) { const g = gira(pal, giro); W = [M[0] - g[0], M[1] - g[1]]; } else H = Math.hypot(...pal);
-    const D = Math.hypot(W[0] - S[0], W[1] - S[1]), T = a + b + H, k = lim(D / (T * .92), .74, 1.04); a *= k; b *= k;   // escorzo: el brazo recogido se ve algo más corto
-    const fuera = l * (W[0] - S[0]), u = Math.max(suave((S[1] - 10 - W[1]) / 110), suave((fuera - 10) / 60) * suave((S[1] + 190 - W[1]) / 80)), A = codo(S, W, a, b + H, -l), B = codo(S, W, a, b + H, l), z = guia ? guia[2] : 0, E = [mz(mz(A[0], B[0], u), guia?.[0], z), mz(mz(A[1], B[1], u), guia?.[1], z)].map((v, n) => z ? v : mz([A, B][0][n], B[n], u));
-    const g = Math.atan2(W[1] - E[1], W[0] - E[0]), d2 = [Math.cos(g), Math.sin(g)], d1 = (h => [(E[0] - S[0]) / h, (E[1] - S[1]) / h])(Math.hypot(E[0] - S[0], E[1] - S[1]) || 1); const bb = Math.max(b * .72, Math.hypot(W[0] - E[0], W[1] - E[1]) - H); W = [E[0] + d2[0] * bb, E[1] + d2[1] * bb];
-    // cinta: el brazo recto de la pieza sigue la línea hombro-codo-pulso con el codo redondeado
-    const [L1, L2] = q.largo, rr = Math.min(60, Math.hypot(E[0] - S[0], E[1] - S[1]) * .8, bb * .8), rz = 60, pie = pz(`${q.id}_b${l < 0 ? "I" : "D"}`), P1 = [E[0] - d1[0] * rr, E[1] - d1[1] * rr], P2 = [E[0] + d2[0] * rr, E[1] + d2[1] * rr], ys = [pie.y, -4, L1 - rz]; for (let z = 1; z <= 26; z++) ys.push(L1 - rz + z * rz / 13); ys.push(L1 + L2, pie.y + pie.h);
-    const g1 = Math.atan2(d1[1], d1[0]), giro12 = Math.atan2(d1[0] * d2[1] - d1[1] * d2[0], d1[0] * d2[0] + d1[1] * d2[1]);
-    const ka = Math.hypot(E[0] - S[0], E[1] - S[1]) / L1, eje = ys.map(y => { if (y <= L1 - rz) { const z = y < 0 ? y : y * (Math.max(1, ka * L1 - rr) / (L1 - rz)); return [S[0] + d1[0] * z, S[1] + d1[1] * z, ...d1]; } if (y >= L1 + rz) { const z = rr + (y - L1 - rz) * (bb - rr) / (L2 - rz); return [E[0] + d2[0] * z, E[1] + d2[1] * z, ...d2]; } const t = (y - L1 + rz) / (2 * rz), u = 1 - t, an = g1 + giro12 * suave(t), tx = Math.cos(an), ty = Math.sin(an), h = 1; return [u * u * P1[0] + 2 * u * t * E[0] + t * t * P2[0], u * u * P1[1] + 2 * u * t * E[1] + t * t * P2[1], tx / h, ty / h]; });
-    // lado de adentro del codo: las franjas no se cruzan, se juntan en el punto donde se encuentran los dos bordes
-    const L = giro12 > 0 ? pie.x : pie.x + pie.w, Q0 = [S[0] + d1[1] * L, S[1] - d1[0] * L], F0 = [E[0] + d2[1] * L, E[1] - d2[0] * L], cr = d1[0] * d2[1] - d1[1] * d2[0], largoB = Math.hypot(E[0] - S[0], E[1] - S[1]); let Q = null;
-    if (Math.abs(giro12) > .12) { const tq = Math.abs(cr) > .05 ? ((F0[0] - Q0[0]) * d2[1] - (F0[1] - Q0[1]) * d2[0]) / cr : 0, tt = lim(tq, largoB * .5, largoB), sq = lim(largoB - tt, 0, bb * .7); Q = [(Q0[0] + d1[0] * tt + F0[0] + d2[0] * sq) / 2, (Q0[1] + d1[1] * tt + F0[1] + d2[1] * sq) / 2]; }
-    malla(pie, ys.map((y, n) => { const [x, z, tx, ty] = eje[n], xi = pie.x, xd = pie.x + pie.w, V = [[x + ty * xi, z - tx * xi], [x + ty * xd, z - tx * xd]]; if (Q) { const k = giro12 > 0 ? 0 : 1, v = V[k], d = y < L1 ? d1 : d2, a = (v[0] - Q[0]) * d[0] + (v[1] - Q[1]) * d[1]; if (y > -4 && y < L1 + L2 && (y < L1 ? a > 0 : a < 0) || Math.abs(y - L1) < 6) V[k] = Q; } return [y, ...V]; }));
-    mano([W[0] - d2[0] * 3, W[1] - d2[1] * 3], m.fija ? giro : g - (l === m.de || Math.abs(m.eje) > .1 ? m.eje : Math.PI) + giro, pose, l, e);
+  function manoDe(q, l, M) { const i = l < 0 ? 0 : 1, S = q.hombros[i], k = (q.largo[0] + q.largo[1] + 30) / LARGO, u = suave((M[1] + 10) / 90); return [mz(M[0], S[0] + (M[0] - REF[i][0]) * k, u), mz(M[1], S[1] + (M[1] - REF[i][1]) * k, u)]; }
+  const ejeDe = (m, l) => l === m.de ? m.eje : 180 - m.eje;
+  /* De una pose (dónde va la mano y, si hace falta, el codo) a ángulos: a = brazo hacia afuera, b = doblez del codo, h = mano respecto al antebrazo. */
+  function angulos(q, l, M0, pose, giro = 0, guia) {
+    const m = MANO[pose] || MANO.suelta, S = q.hombros[l < 0 ? 0 : 1], e = q.mano || 1, M = manoDe(q, l, M0), pal = [m.palma[0] * (l === m.de ? 1 : -1) * e, m.palma[1] * e], [a, b] = q.largo; let W = M, H = Math.hypot(...pal);
+    if (m.fija) { const g = gira(pal, giro); W = [M[0] - g[0], M[1] - g[1]]; H = 0; }
+    const T = a + b + H, k = lim(Math.hypot(W[0] - S[0], W[1] - S[1]) / (T * .94), .76, 1.03), E = guia && guia[2] > .5 ? manoDe(q, l, guia) : codo(S, W, a * k, b * k + H, W[1] < S[1] + 20 ? l : -l);
+    const g1 = Math.atan2(E[1] - S[1], E[0] - S[0]) / RAD, g2 = Math.atan2(W[1] - E[1], W[0] - E[0]) / RAD, k1 = lim(Math.hypot(E[0] - S[0], E[1] - S[1]) / a, .74, 1.05), k2 = lim((Math.hypot(W[0] - E[0], W[1] - E[1]) - H) / b, .72, 1.05);
+    let h = giro / RAD; if (m.fija) { h = env(ejeDe(m, l) + h - g2, -180); h = lim(h, -50, 50); }
+    return { a: env(-l * (g1 - 90), -120), b: env(-l * (g2 - g1), -165), h: h * -l, k1, k2, pose };
+  }
+  function mezclaBrazo(A, B, k) { if (k <= 0) return A; if (k >= 1) return B; const v = n => mz(A[n], B[n], k), cruce = A.b * B.b < 0 ? Math.min(1, Math.abs(A.b - B.b) / 160) * .16 * Math.sin(Math.PI * k) : 0; return { a: v("a"), b: v("b"), h: v("h"), k1: v("k1") - cruce, k2: v("k2") - cruce, pose: k < .5 ? A.pose : B.pose }; }
+  /* Coloca la articulación: codo, pulso y centro de la palma en pantalla. */
+  function arma(q, l, r, z) {
+    const S0 = q.hombros[l < 0 ? 0 : 1], S = [S0[0], S0[1] + r], n = `${q.id}_b${l < 0 ? "I" : "D"}`, [xl, xr] = window.JDT_PIEZAS[n].codo, cx = (xl + xr) / 2, g1 = -l * z.a * RAD, g2 = g1 - l * z.b * RAD, [L1, L2] = q.largo;   // giros desde «colgando»
+    const E = (v => [S[0] + v[0], S[1] + v[1]])(gira([cx, L1 * z.k1], g1)), W = (v => [E[0] + v[0], E[1] + v[1]])(gira([-cx, L2 * z.k2], g2)), m = MANO[z.pose] || MANO.suelta, e = q.mano || 1, rot = g2 + (90 - ejeDe(m, l)) * RAD - l * z.h * RAD, pal = gira([m.palma[0] * (l === m.de ? 1 : -1) * e, m.palma[1] * e], rot);
+    return { q, l, z, n, S, E, W, cx, R: (xr - xl) / 2, g1, g2, m, e, rot, P: [W[0] + pal[0], W[1] + pal[1]] };
+  }
+  /* Pieza sin su contorno: con ella se tapa la línea donde se juntan brazo y antebrazo. */
+  function sinBorde(n) { if (memo["i" + n]) return memo["i" + n]; const q = pz(n), k = document.createElement("canvas"); k.width = q.k.width; k.height = q.k.height; const x = k.getContext("2d"); x.drawImage(q.k, 0, 0); x.globalCompositeOperation = "destination-in"; for (let i = 0; i < 16; i++) x.drawImage(q.k, Math.cos(i * Math.PI / 8) * 5.6 * q.M, Math.sin(i * Math.PI / 8) * 5.6 * q.M); return memo["i" + n] = { ...q, k }; }
+  function brazo(z, cosa) {                                              // cosa: lo que sostiene, entre el brazo y la mano
+    const { q, l, n, S, E, W, cx, R, g1, g2, m, e, rot } = z, L1 = q.largo[0], todo = pz(n), dentro = sinBorde(n), col = window.JDT_PIEZAS[n].codo[2], x0 = todo.x - 4, w = todo.w + 8;
+    const alto = f => { c.save(); c.translate(...S); c.rotate(g1); c.scale(1, z.z.k1); f(); c.restore(); }, bajo = f => { c.save(); c.translate(...E); c.rotate(g2); c.scale(1, z.z.k2); c.translate(-cx, -L1); f(); c.restore(); };
+    const pinta = (p, y0, y1, hueco) => { c.save(); const r = new Path2D(); r.rect(x0, y0, w, y1 - y0); if (hueco) r.arc(cx, L1, hueco, 0, 7); c.clip(r, "evenodd"); c.imageSmoothingQuality = "high"; c.drawImage(p.k, p.x, p.y, p.w, p.h); c.restore(); }, disco = (P, r, f) => { c.fillStyle = f; c.fill(elipse(P[0], P[1], r)); };
+    alto(() => pinta(todo, todo.y - 2, L1 + 1)); disco(E, R - .5, TINTA); alto(() => pinta(dentro, todo.y - 2, L1 + 1)); disco(E, R - 5.8, col);
+    if (cosa) cosa("mano", z); disco(W, 18.5 * e, TINTA); pon("m_" + m.p, W[0], W[1], { rot, esc: e, ex: e * (l === m.de ? 1 : -1) });
+    const fin = L1 + q.largo[1] - 2; bajo(() => pinta(todo, L1 - 1, fin, R * .82)); bajo(() => pinta(dentro, L1 - 1, fin)); bajo(() => { c.save(); c.beginPath(); c.rect(x0, fin - 3, w, 40); c.clip(); c.fillStyle = PIEL; c.fill(elipse(0, fin, 14.5 * e, 13 * e)); c.restore(); });
   }
   /* ------------------------------------------------------------ piernas: en reposo son las del dibujo; al caminar se doblan por cadera, rodilla y tobillo */
   function pierna(q, l, [dx, dy], rp) {
@@ -129,20 +141,24 @@
   function persona(id, s) {
     const q = ELENCO[id], r = Math.sin((s.t || 0) * 2.2 + rnd(id.length) * 5) * 1.6, p = s.piernas || { I: [0, 0], D: [0, 0], rot: [0, 0] }; q.id = id;
     en(s.x, s.y + (q.baja || 0) * (s.esc || 1), () => {
-      const guia = (z, l) => z && [...manoDe(id, l, z), z[2]], I = manoDe(id, -1, s.manoI), D = manoDe(id, 1, s.manoD), delante = s.lejosDelante ?? (D[0] < q.hombros[1][0] - 22 || D[1] < q.hombros[1][1] - 60), lejos = () => brazo(q, 1, D, s.poseD, s.rotD, r, guia(s.codoD, 1));
-      if (s.piernas) { c.fillStyle = "rgba(40,30,60,.28)"; c.fill(elipse(q.pierna[0][2][0] * .5 + q.pierna[1][2][0] * .5 + 20, 850 - (q.baja || 0), 158, 17)); }
-      en(0, -(s.salto || 0), () => {
-        if (id === "vale") pon("vale_abrigo", 0, r);
-        if (!delante) lejos();
-        pierna(q, 1, p.D, p.rot[1]); pierna(q, -1, p.I, p.rot[0]);
-        pon(id + "_c", 0, r);
-        en(2 + (s.cabX || 0), -44 + r + (s.cabY || 0), () => cabeza(q, s), { rot: s.ladeo || 0 });
-        if (s.objeto) s.objeto("medio", I, D);
-        if (delante) lejos();
-        brazo(q, -1, I, s.poseI, s.rotI, r, guia(s.codoI, -1));
-        if (s.objeto) s.objeto("frente", I, D);
-      });
+      const T = s.trans || { a: s, b: s, k: 1 }, uno = (l, v) => l < 0 ? angulos(q, -1, v.manoI, v.poseI, v.rotI, v.codoI) : angulos(q, 1, v.manoD, v.poseD, v.rotD, v.codoD), lado = l => arma(q, l, r, T.k >= 1 ? uno(l, T.b) : mezclaBrazo(uno(l, T.a), uno(l, T.b), T.k)), bI = lado(-1), bD = lado(1);
+      if (window.__revisa) window.__mano = { I: [bI.W[0], bI.W[1]], D: [bD.W[0], bD.W[1]] };
+      const v = T.k < .5 ? T.a : T.b, D = manoDe(q, 1, v.manoD), delante = v.lejosDelante ?? (D[0] < q.hombros[1][0] - 22 || D[1] < q.hombros[1][1] - 60);
+      const cuerpo = () => {
+        if (s.piernas) { c.fillStyle = "rgba(40,30,60,.28)"; c.fill(elipse(q.pierna[0][2][0] * .5 + q.pierna[1][2][0] * .5 + 20, 850 - (q.baja || 0), 158, 17)); }
+        en(0, -(s.salto || 0), () => {
+          if (id === "vale") pon("vale_abrigo", 0, r);
+          if (!delante) brazo(bD, s.objeto);
+          pierna(q, 1, p.D, p.rot[1]); pierna(q, -1, p.I, p.rot[0]);
+          pon(id + "_c", 0, r);
+          en(2 + (s.cabX || 0), -44 + r + (s.cabY || 0), () => cabeza(q, s), { rot: s.ladeo || 0 });
+          if (s.objeto) s.objeto("medio", bI, bD);
+          if (delante) brazo(bD, s.objeto);
+        });
+      };
+      if (s.parte !== "brazo") cuerpo();
+      if (s.parte !== "cuerpo") en(0, -(s.salto || 0), () => brazo(bI, s.objeto));       // el brazo de adelante se puede dibujar aparte, por encima de la caja
     }, { esc: s.esc || 1, ex: (s.esc || 1) * (s.espejo ? -1 : 1), rot: s.rot || 0 });
   }
-  window.JDTE = { W, H, ORO, ORO2, TINTA, mz, lim, suave, pista, rnd, tono, caja, elipse, en, traza, curva, texto, pieza, persona, mano, manoDe, P, ELENCO, NEGRO, AMBAR, CREMA, BLANCO, KAKI, PIEL, usa: x => { c = x; }, lienzo: () => c };
+  window.JDTE = { W, H, ORO, ORO2, TINTA, mz, lim, suave, pista, CURVA, rnd, tono, caja, elipse, en, traza, curva, texto, pieza, persona, P, ELENCO, NEGRO, AMBAR, CREMA, BLANCO, KAKI, PIEL, usa: x => { c = x; }, lienzo: () => c };
 })();

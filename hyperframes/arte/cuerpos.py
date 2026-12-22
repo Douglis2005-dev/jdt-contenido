@@ -2,7 +2,7 @@ from piezas import *
 O={'leo':(174,284),'dani':(472,302),'vale':(780,350),'nico':(1062,294)}
 sal={}
 def brazo_nico(solo_manga):
-    ys=[-34,0,80,150,214,285]; o=endereza([(985,318),(992,352),(997,430),(1004,500),(1025,560),(1051,622)],(-80,-52,80,300),ys)
+    ys=[-34,0,80,150,214,285]; o=endereza([(985,318),(992,352),(997,430),(1004,500),(1025,560),(1051,622)],(-80,-52,80,300),ys,.88)
     izq=[(985,321),(966,331),(954,352),(947,385),(941,415),(934,442),(929,466),(941,490),(933,510),(935,527),(950,540),(976,547),(981,560),(990,568)]
     der=[(1052,535),(1058,530),(1057,518),(1066,500),(1054,481),(1057,464),(1045,445),(1039,428),(1034,402),(1025,373),(1010,346),(998,329)]
     if solo_manga: recorta(o,izq+[(999,569),(1004,555),(1016,543),(1034,534)]+der)
@@ -23,32 +23,32 @@ def ante(ws,tapa=False,ys=YS):
     o=L((-85,-60,85,300),False); o,p=piel(o,ys,ws,tapa); i,d=perfil(ys,ws); return o,(i,d)
 def cierra(o,l,g=5): i,d=l; return o.linea(i,g).linea(d,g)
 for lado in 'ID':
-    o,l=ante([33,32,31,27,21],False,[125,175,215,255,300])
+    o,l=ante([31,30,29,24,15],False,[125,175,215,255,300])
     if lado=='I': tinta(o,[(140,478),(150,455),(170,437),(200,437),(238,458),(246,470),(215,490),(180,502),(155,502)],(193,468),np.pi/2-.1,(.9,.95),(-1,222))
     cierra(o,l); 
-    if lado=='D': reloj(o,268,25,'reloj')
+    if lado=='D': reloj(o,250,25,'reloj')
     m=filo(oscurece(brazo_nico(True)),(248,169,15) if lado=='I' else (70,60,70)); o.pon(m)
     guarda(o if lado=='I' else o.espejo(),'leo_b'+lado,sal)
     # Dani: manga corta de su camisa y antebrazo tatuado
-    o,l=ante([30,30,30,31,29,25,20])
+    o,l=ante([30,30,30,31,29,24,15])
     if lado=='I': tinta(o,[(343,452),(360,446),(395,445),(436,438),(440,476),(405,494),(375,508),(348,506),(338,480)],(390,476),np.pi/2+.27,(.77,1.12),(0,208))
-    cierra(o,l); reloj(o,266,23,'pulsera' if lado=='I' else 'reloj')
+    cierra(o,l); reloj(o,262 if lado=='I' else 252,24,'pulsera' if lado=='I' else 'reloj')
     m=endereza([(372,290),(376,335),(372,400),(367,460)],(-80,-52,80,140),[-45,0,65,125])
     recorta(m,[(385,300),(358,307),(343,328),(334,360),(326,395),(319,428),(314,453),(326,449),(345,442),(370,438),(398,442),(419,449),(422,425),(430,398),(430,365),(420,335),(404,310)])
     # la sombra de la manga sobre la piel
-    o.pinta(np.clip(o.masc([(-32,100),(32,100),(32,136),(0,130),(-32,136)])*(o.im[...,3]/255.),0,1)*.9,PIEL_S,True); cierra(o,l); reloj(o,266,23,'pulsera' if lado=='I' else 'reloj'); o.pon(m)
+    o.pinta(np.clip(o.masc([(-32,100),(32,100),(32,136),(0,130),(-32,136)])*(o.im[...,3]/255.),0,1)*.9,PIEL_S,True); cierra(o,l); reloj(o,262 if lado=='I' else 252,24,'pulsera' if lado=='I' else 'reloj'); o.pon(m)
     guarda(o if lado=='I' else o.espejo(),'dani_b'+lado,sal)
     # Vale: hombro con la flor y manga crema recogida
-    ysv=[0,60,120,160,200,235,275]; o,l=ante([33,29,27,25,23,20,17],True,ysv)
+    ysv=[0,60,120,160,200,235,275]; o,l=ante([33,29,27,25,23,20,14],True,ysv)
     if lado=='I': tinta(o,[(699,404),(698,390),(704,370),(712,348),(735,343),(746,360),(745,395),(732,404)],(722,382),-.12,(.95,.95),(-9,28))
     cierra(o,([(0,-32),(-18,-28),(-30,-14)]+l[0],[(0,-32),(18,-28),(30,-14)]+l[1]))
-    reloj(o,240,20,'reloj' if lado=='I' else 'banda')
+    reloj(o,233,20,'reloj' if lado=='I' else 'banda')
     m=endereza([(738,345),(716,415),(701,470),(702,525),(728,566)],(-85,40,85,240),[-8,68,124,178,226])
     recorta(m,[(700,408),(722,416),(744,431),(759,456),(768,492),(769,518),(762,530),(747,528),(732,535),(722,550),(717,566),(722,586),(712,588),(702,583),(684,590),(669,571),(642,550),(636,533),(648,502),(640,486),(639,468),(661,444),(664,420),(677,409)])
     o.pon(m); guarda(o if lado=='I' else o.espejo(),'vale_b'+lado,sal)
     o=brazo_nico(False)
     if lado=='D':
-        o2,l=ante([30,29,28,24,19],False,[125,175,215,255,300]); cierra(o2,l); reloj(o2,268,23,'banda'); o=o2.pon(brazo_nico(True))
+        o2,l=ante([27,27,26,22,15],False,[125,175,215,255,300]); cierra(o2,l); reloj(o2,252,23,'banda'); o=o2.pon(brazo_nico(True))
     guarda(o if lado=='I' else o.espejo(),'nico_b'+lado,sal)
 # ------------------------------------------------------------------ CUERPOS
 def cuerpo(n,caja): return L(caja)
@@ -115,6 +115,11 @@ for n,q in P.items():
     if n=='leo': base.quita([(35,590),(100,590),(100,662),(35,662)],False); base.quita([(296,590),(335,590),(335,680),(298,680)],False); base.linea([(103,600),(101,665)],5); base.linea([(294,600),(294,662)],5)
     import copy
     I=copy.deepcopy(base).deja([(x0,y0)]+c+[(x0,y1)],False); I.linea([p for p in c if p[1]<{'leo':890,'dani':842,'vale':1080,'nico':980}[n]],5); guarda(I,n+'_pI',sal,*O[n])
-    D=copy.deepcopy(base).deja(c+[(x1,y1),(x1,y0)],False); t=[p for p in c if p[1]<{'leo':870,'dani':842,'vale':1000,'nico':975}[n]]; b=[(x-34*np.sin(np.pi*min(1,(i+.6)/len(t)))-4,y) for i,(x,y) in enumerate(t)]
+    D=copy.deepcopy(base).deja(c+[(x1,y1),(x1,y0)],False); t=[p for p in c if p[1]<{'leo':845,'dani':800,'vale':960,'nico':920}[n]]; b=[(x-(18 if n=='dani' else 28)*np.sin(np.pi*min(1,(i+1)/len(t)))-1,y) for i,(x,y) in enumerate(t)]
     D.llena(t+b[::-1],NEG_S if n!='dani' else (126,90,68),False); D.linea(b,5); guarda(D,n+'_pD',sal,*O[n])
+# codo de cada brazo: bordes de la pieza y color de relleno a esa altura, para armar la articulación
+for n in P:
+    for l in 'ID':
+        q=sal[f'{n}_b{l}']; im=np.array(Image.open(f'pz_{n}_b{l}.png')); y=int(((138 if n=='vale' else 150)-q['y'])*K); xs=np.where(im[y,:,3]>0)[0]; f=im[y,xs[len(xs)//4]:xs[3*len(xs)//4],:3]
+        q['codo']=[round(xs[0]/K+q['x'],1),round(xs[-1]/K+q['x'],1),'#%02x%02x%02x'%tuple({'leo':NEG,'dani':PIEL,'vale':(251,230,204),'nico':AMB}[n])]; print(n,l,q['codo'])
 json.dump(sal,open('cuerpos.json','w'),separators=(',',':')); 

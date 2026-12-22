@@ -1,6 +1,6 @@
 /* JDT Estudio · director: convierte la DIRECCIÓN de Lia (JSON) en película. ESTUDIO.dirige(direccion, escenas) -> dibuja(t). */
 (() => {
-  const E = window.JDTE, { W, H, ORO, ORO2, TINTA, mz, lim, suave, pista, rnd, tono, caja, elipse, en, traza, curva, texto, pieza, persona, P, NEGRO } = E;
+  const E = window.JDTE, { W, H, ORO, ORO2, TINTA, mz, lim, suave, pista, CURVA, rnd, tono, caja, elipse, en, traza, curva, texto, pieza, persona, P, NEGRO } = E;
   let c; const usa = x => { c = x; E.usa(x); };
   const PI = Math.PI, sen = Math.sin;
   const f = (d, col, { s = null, l = null, dx = -14, dy = -9, b = 0 } = {}) => pieza(d, col, { som: s, luz: l, dx, dy, borde: b });
@@ -41,35 +41,45 @@
   const REPOSO = { manoI: [-84, 366], manoD: [102, 388], codoI: [-124, 200, 0], codoD: [140, 212, 0], poseI: "suelta", poseD: "suelta", rotI: 0, rotD: 0, ladeo: 0, cabX: 0, cabY: 0, ojo: 1, miraX: .1, miraY: 0, ceja: 0, pena: 0, bravo: 0, abre: 0, sonrisa: .6, rubor: 0, ojeras: 0, salto: 0, rot: 0, paso: 0, dx: 0 };
   const ACCION = {
     quieto: (k, t) => ({ ladeo: sen(t * 1.2) * .02, sonrisa: .7 }),
-    habla: (k, t, v) => ({ manoD: [174 + sen(t * 3.1) * 16, 112 + sen(t * 4.3) * 20], codoD: [130, 206, 1], poseD: "suelta", rotD: .3 + sen(t * 4) * .2, manoI: [-52, 272 + sen(t * 2.4) * 8], abre: v, sonrisa: .55, ceja: .3 + v * .4, ladeo: sen(t * 2.6) * .045 }),
+    habla: (k, t, v) => ({ manoD: [174 + sen(t * 3.1) * 16, 112 + sen(t * 4.3) * 20], codoD: [130, 206, 1], poseD: "gesto", rotD: .3 + sen(t * 4) * .2, manoI: [-52, 272 + sen(t * 2.4) * 8], abre: v, sonrisa: .55, ceja: .3 + v * .4, ladeo: sen(t * 2.6) * .045 }),
     saluda: (k, t, v) => ({ manoD: [188, -22], codoD: [152, 188, 1], poseD: "saluda", rotD: .1 + sen(t * 11) * .28, sonrisa: 1, rubor: .6, ceja: .7, ladeo: -.05 }),
-    contesta: (k, t, v) => ({ manoI: [-70, -84], poseI: "agarra", rotI: .1, objI: "oreja", manoD: [170 + sen(t * 3) * 14, 126 + sen(t * 4) * 14], codoD: [128, 208, 1], rotD: .3, abre: v, sonrisa: .35, ceja: .3, miraX: .6, ladeo: -.05 + sen(t * 2.2) * .03 }),
-    contesta_agobio: (k, t, v) => ({ manoI: [-70, -84], poseI: "agarra", objI: "oreja", manoD: [88, -136], rotD: -.25, abre: v * .8, sonrisa: -.7, pena: 1, ojeras: 1, ceja: -.1, sudor: t + .2, miraX: sen(t * 1.7), ojo: .78, ladeo: .07 + sen(t * 1.6) * .05 }),
-    celular: (k, t) => ({ manoD: [48, 166], codoD: [142, 200, 1], poseD: "agarra", objD: "mano", miraX: .55, miraY: 1, ladeo: .09, ojo: .86, sonrisa: k > .55 ? .95 : .2, ceja: k > .55 ? .6 : 0 }),
-    celular_feliz: (k, t, v) => ({ manoD: [48, 166], codoD: [142, 200, 1], poseD: "agarra", objD: "mano", manoI: [-44, 150], codoI: [-132, 192, 1], poseI: "pulgar", rotI: .05, miraX: .2, sonrisa: 1, ceja: .7, rubor: .6, ladeo: -.04 + sen(t * 3) * .02 }),
-    agobio: (k, t) => ({ manoI: [-52, -146], manoD: [92, -146], rotI: .35, rotD: -.35, ojo: k > .2 && k < .72 ? 0 : .75, pena: 1, sonrisa: -.85, ojeras: 1, sudor: t + .2, ladeo: sen(t * 3.2) * .07, cabY: 5 }),
+    contesta: (k, t, v) => ({ manoI: [-70, -84], poseI: "agarra", rotI: .1, objI: "oreja", manoD: [170 + sen(t * 3) * 14, 126 + sen(t * 4) * 14], codoD: [128, 208, 1], poseD: "gesto", rotD: .3, abre: v, sonrisa: .35, ceja: .3, miraX: .6, ladeo: -.05 + sen(t * 2.2) * .03 }),
+    contesta_agobio: (k, t, v) => ({ manoI: [-70, -84], poseI: "agarra", objI: "oreja", manoD: [120, -134], poseD: "gesto", rotD: -.1, abre: v * .8, sonrisa: -.7, pena: 1, ojeras: 1, ceja: -.1, sudor: t + .2, miraX: sen(t * 1.7), ojo: .78, ladeo: .07 + sen(t * 1.6) * .05 }),
+    celular: (k, t) => ({ lejosDelante: true, manoD: [80, 156], codoD: [156, 200, 1], poseD: "agarra", objD: "mano", miraX: .55, miraY: 1, ladeo: .09, ojo: .86, sonrisa: k > .55 ? .95 : .2, ceja: k > .55 ? .6 : 0 }),
+    celular_feliz: (k, t, v) => ({ lejosDelante: true, manoD: [84, 156], codoD: [158, 200, 1], poseD: "agarra", objD: "mano", manoI: [-52, 164], codoI: [-134, 194, 1], poseI: "pulgar", rotI: .05, miraX: .2, sonrisa: 1, ceja: .7, rubor: .6, ladeo: -.04 + sen(t * 3) * .02 }),
+    agobio: (k, t) => ({ manoI: [-88, -132], manoD: [122, -132], poseI: "gesto", poseD: "gesto", rotI: .1, rotD: -.1, ojo: k > .2 && k < .72 ? 0 : .75, pena: 1, sonrisa: -.85, ojeras: 1, sudor: t + .2, ladeo: sen(t * 3.2) * .07, cabY: 5 }),
     celebra: (k, t) => ({ manoI: [-128, -176 + sen(t * 12) * 12], manoD: [150, -176 - sen(t * 12) * 12], poseI: "puño", poseD: "puño", salto: Math.abs(sen(t * 6)) * 46, ojo: 0, feliz: 1, abre: .8, sonrisa: 1, ceja: .8, rubor: .7 }),
     señala: (k, t, v) => ({ manoD: [316, 34 + sen(t * 5) * 6], poseD: "señala", rotD: 0, manoI: [-52, 268], miraX: .9, abre: v, sonrisa: .8, ceja: .5, ladeo: .04 }),
     teclea: (k, t) => ({ manoI: [-22 + sen(t * 17) * 4, 280 + sen(t * 21) * 5], codoI: [-126, 194, 1], manoD: [80 + sen(t * 15 + 1) * 4, 284 + sen(t * 19 + 2) * 5], codoD: [146, 212, 1], rotI: .1, rotD: -.1, miraX: .2, miraY: .9, ladeo: .06, sonrisa: .5, ceja: .1 }),
     empaca: (k, t) => ({ manoI: [-78, 226 - Math.abs(sen(t * 5)) * 12], codoI: [-136, 176, 1], manoD: [104 - Math.abs(sen(t * 5 + 1)) * 34, 228 - Math.abs(sen(t * 5 + 1)) * 14], codoD: [150, 198, 1], poseI: "agarra", poseD: "agarra", miraX: .1, miraY: 1, ladeo: .05, sonrisa: .7, caja: [8, 270, .4 - k * .4] }),
     lleva_caja: (k, t) => ({ manoI: [-72, 214], codoI: [-136, 176, 1], manoD: [98, 214], codoD: [150, 196, 1], poseI: "agarra", poseD: "agarra", caja: [10, 250, 0], sonrisa: .8, ladeo: sen(t * 2) * .02 }),
-    entrega: (k, t, v) => { const e = suave(k * 2.2); return { manoI: [mz(-72, 66, e), mz(214, 196, e)], codoI: [mz(-136, -50, e), mz(176, 200, e), 1], manoD: [mz(98, 172, e), mz(214, 200, e)], codoD: [mz(150, 146, e), mz(196, 206, e), 1], poseI: "agarra", poseD: "agarra", caja: [mz(10, 138, e), mz(250, 230, e), 0], sonrisa: 1, abre: v * .7, ceja: .6, miraX: .8, rubor: .5, ladeo: .04 }; },
-    recibe: (k, t, v) => { const e = suave(k * 1.8 - .25); return { manoI: [mz(-84, 112, e), mz(366, 206, e)], codoI: [-24, 226, e], manoD: [mz(102, 196, e), mz(388, 168, e)], codoD: [150, 206, e], poseI: "agarra", poseD: "agarra", sonrisa: 1, ceja: .7, abre: v * .4, miraX: .8, rubor: .5 }; },
-    piensa: (k, t) => ({ manoD: [58, 22], codoD: [140, 196, 1], poseD: "puño", manoI: [84, 226], codoI: [-112, 214, 1], poseI: "suelta", rotI: 0, miraX: .5, miraY: -1, ceja: .5, pena: .25, sonrisa: -.1, ladeo: .08 + sen(t * 1.5) * .02 }),
+    entrega: (k, t, v) => { const e = suave(k * 2.2); return { manoI: [mz(-72, 66, e), mz(214, 196, e)], codoI: [mz(-136, -50, e), mz(176, 200, e), 1], manoD: [mz(98, 128, e), mz(214, 206, e)], codoD: [mz(150, 152, e), mz(196, 198, e), 1], poseI: "agarra", poseD: "agarra", caja: [mz(10, 138, e), mz(250, 230, e), 0], sonrisa: 1, abre: v * .7, ceja: .6, miraX: .8, rubor: .5, ladeo: .04 }; },
+    recibe: (k, t, v) => { const e = suave(k * 1.9 - .3); return { alcanza: e, poseI: e > .8 ? "agarra" : "suelta", sonrisa: 1, ceja: .7, abre: v * .4, miraX: .8, rubor: .5 }; },
+    piensa: (k, t) => ({ lejosDelante: true, manoD: [58, 22], codoD: [140, 196, 1], poseD: "puño", manoI: [84, 226], codoI: [-112, 214, 1], poseI: "suelta", rotI: 0, miraX: .5, miraY: -1, ceja: .5, pena: .25, sonrisa: -.1, ladeo: .08 + sen(t * 1.5) * .02 }),
     idea: (k, t, v) => ({ manoD: [178, 34], codoD: [150, 190, 1], poseD: "señala", rotD: 0, manoI: [-52, 268], ojo: 1.15, ceja: 1, sonrisa: 1, abre: .4 + v * .4, foco: lim(t * 4), ladeo: -.03 }),
     pulgar: (k, t) => ({ manoI: [-10, 150 + sen(t * 6) * 3], codoI: [-128, 198, 1], poseI: "pulgar", rotI: .06, sonrisa: 1, ojo: t % 2.4 > .5 && t % 2.4 < 1.1 ? 0 : 1, feliz: 1, ceja: .6, rubor: .5 }),
     paz: (k, t) => ({ manoD: [176, -8], codoD: [148, 194, 1], poseD: "paz", rotD: .1 + sen(t * 4) * .06, ojo: 0, feliz: 1, sonrisa: 1, rubor: .8, ceja: .5, ladeo: -.07 }),
-    cruza: (k, t) => ({ manoI: [66, 196], codoI: [-126, 214, 1], manoD: [-34, 178], codoD: [146, 218, 1], rotI: -.1, rotD: .1, sonrisa: .7, ceja: .2, ladeo: -.03 + sen(t * 1.4) * .015 }),
-    cafe: (k, t) => { const s = suave(sen(t * 1.9) * 1.6 - .2); return { manoD: [mz(118, 62, s), mz(122, 34, s)], codoD: [140, 210, 1], poseD: "agarra", objD: "taza", miraY: s, ojo: s > .6 ? 0 : 1, feliz: 1, sonrisa: .8 }; },
-    camina: (k, t) => ({ paso: 1, manoI: [-82 + sen(t * 7.4) * 78, 374 - Math.abs(sen(t * 7.4)) * 18], manoD: [98 - sen(t * 7.4) * 78, 394 - Math.abs(sen(t * 7.4)) * 18], rot: .015, sonrisa: .7, miraX: .4 }),
+    cruza: (k, t) => ({ manoI: [66, 196], codoI: [-126, 214, 1], lejosDelante: true, manoD: [-34, 178], codoD: [146, 218, 1], rotI: -.1, rotD: .1, sonrisa: .7, ceja: .2, ladeo: -.03 + sen(t * 1.4) * .015 }),
+    cafe: (k, t) => { const s = suave(sen(t * 1.9) * 1.6 - .2); return { lejosDelante: true, manoD: [mz(118, 62, s), mz(122, 34, s)], codoD: [140, 210, 1], poseD: "agarra", objD: "taza", miraY: s, ojo: s > .6 ? 0 : 1, feliz: 1, sonrisa: .8 }; },
+    camina: (k, t) => ({ lejosDelante: false, paso: 1, manoI: [-82 + sen(t * 7.4) * 78, 374 - Math.abs(sen(t * 7.4)) * 18], manoD: [98 - sen(t * 7.4) * 78, 394 - Math.abs(sen(t * 7.4)) * 18], rot: .015, sonrisa: .7, miraX: .4 }),
     enojo: (k, t, v) => ({ manoI: [-116, 338], manoD: [142, 352], poseI: "puño", poseD: "puño", bravo: 1, ceja: -.6, sonrisa: -.8, abre: v * .9, ladeo: sen(t * 14) * .012, miraX: .5 }),
     sorpresa: (k, t) => ({ manoI: [-156, 36], codoI: [-138, 184, 1], manoD: [186, 46], codoD: [150, 200, 1], poseI: "saluda", poseD: "saluda", rotI: -.2, rotD: .2, ojo: 1.3, ceja: 1.3, abre: .75, sonrisa: .1, cabY: -4 }),
   };
-  const TRANS = .36;
+  /* Lo que se tiene en la mano va pegado a ella: el celular se ve por detrás, porque la pantalla mira a quien lo usa. */
+  const movil = (z, rot, dx, dy, t) => en(z.P[0], z.P[1], () => { pieza(caja(dx - 25, dy - 50, 50, 100, 11), "#F6F2EB", { som: "#CFC7BC", dx: -6, dy: -4, borde: 5 }); c.fillStyle = "#2A2730"; c.fill(caja(dx - 18, dy - 43, 19, 25, 7)); c.fillStyle = "#6E9BB5"; c.fill(elipse(dx - 9, dy - 36, 4.2)); c.fill(elipse(dx - 9, dy - 25, 4.2)); c.fillStyle = ORO; c.fill(elipse(dx, dy + 2, 5.5)); }, { rot });
+  const enMano = (s, t, z, o) => { if (o === "oreja") movil(z, .16, 12, 2, t); else if (o === "mano") movil(z, z.l > 0 ? -.12 : .12, 0, -34, t); else if (o === "taza") en(z.P[0] - z.l * 50, z.P[1] + 22, () => OBJ.taza(0, 0, t), { esc: 1.25 }); };
+  const objetos = (s, t, sinCaja) => (q, m) => {
+    const { a, b, k } = s.trans, sale = lim((.5 - k) / .16), llega = lim((k - .5) / .16);
+    if (q === "mano") { const z = m, n = z.l < 0 ? "objI" : "objD", o = a[n] === b[n] ? b[n] : k < .5 ? a[n] : b[n], e = a[n] === b[n] ? 1 : k < .5 ? sale : llega; if (o && e > .02) en(z.P[0], z.P[1], () => { c.translate(-z.P[0], -z.P[1]); enMano(s, t, z, o); }, { esc: e }); return; }
+    if (!sinCaja) { const A = a.caja, B = b.caja, baja = A && B ? 0 : A ? k * k : (1 - k) * (1 - k), z = A && B ? A.map((v, i) => mz(v, B[i], k)) : A || B; if (z && (k < 1 ? baja < .97 : B)) en(z[0], z[1] + 330 * baja, () => OBJ.caja(0, 0, 150, 104, z[2]), { esc: 1 - baja * .35 }); }   // al soltarla baja; no queda en el aire
+    if (s.foco) foco(s);
+  };
+  const foco = s => en(-128, -176, () => { c.save(); c.shadowColor = ORO2; c.shadowBlur = 40; pieza(elipse(0, 0, 27), "#FFE68A", { som: ORO2, borde: 5 }); c.restore(); pieza(caja(-12, 24, 24, 20, 4), "#8b8391", { borde: 4 }); for (let i = 0; i < 7; i++) { const g = -PI + i * PI / 6; traza([[Math.cos(g) * 42, sen(g) * 42], [Math.cos(g) * 58, sen(g) * 58]], 6, ORO2); } }, { esc: s.foco });
+  const TRANS = .5;
   const mezclar = (a, b, k) => { const o = {}; for (const n in { ...REPOSO, ...a, ...b }) { const x = a[n] ?? REPOSO[n], y = b[n] ?? REPOSO[n]; o[n] = Array.isArray(y) && typeof y[0] === "number" && Array.isArray(x) ? y.map((v, i) => mz(x[i], v, k)) : typeof y === "number" && typeof x === "number" ? mz(x, y, k) : k > .5 ? y : x; } return o; };
   function estado(ac, t, d, voz) {                                         // encadena las acciones de un personaje repartiendo el tiempo
-    const n = ac.length, paso = d / n, i = Math.min(n - 1, Math.floor(Math.max(0, t) / paso)), v = voz(t), uno = j => ({ ...REPOSO, ...(ACCION[ac[j]] || ACCION.quieto)(lim((t - j * paso) / paso), Math.max(0, t - j * paso) + j * .7, v) });
-    return i > 0 && t - i * paso < TRANS ? mezclar(uno(i - 1), uno(i), suave((t - i * paso) / TRANS)) : uno(i);
+    const n = ac.length, paso = d / n, i = Math.min(n - 1, Math.floor(Math.max(0, t) / paso)), v = voz(t), uno = j => ({ ...REPOSO, ac: ac[j], ...(ACCION[ac[j]] || ACCION.quieto)(lim((t - j * paso) / paso), Math.max(0, t - j * paso) + j * .7, v) });
+    if (i > 0 && t - i * paso < TRANS) { const a = uno(i - 1), b = uno(i), k = suave((t - i * paso) / TRANS); return { ...mezclar(a, b, k), trans: { a, b, k } }; } const b = uno(i); return { ...b, trans: { a: b, b, k: 1 } };
   }
 
   /* ============================================================ ENCIMA DE LA ESCENA */
@@ -111,17 +121,23 @@
       if (e.plano === "entero" || (e.plano || "medio") === "medio" && L.mesa) fondo(); else { const [a, b] = chico; a.setTransform(1 / Q, 0, 0, 1 / Q, 0, 0); a.globalAlpha = 1; usa(a); fondo(); usa(principal); b.setTransform(1, 0, 0, 1, 0, 0); b.filter = "blur(1.7px)"; b.drawImage(a.canvas, 0, 0); b.filter = "none"; c.imageSmoothingQuality = "high"; c.drawImage(b.canvas, -14, -25, W + 28, H + 50); }
       const mesaY = L.mesa && e.plano !== "cerca" ? 1405 : null, n = (e.personajes || []).length;
       if (e.reloj || e.pasa_el_dia) cam(() => reloj(585, 520, e.pasa_el_dia ? mz(9, 21, k) : 10.2 + t * .01), .85);
-      let encima = null;                                                    // la caja que pasa de unas manos a otras va por delante de los dos
+      const figs = [];
       cam(() => {
         (e.personajes || []).slice(0, 3).forEach((p, j) => {
           const s = estado(p.acciones, t, d, p.habla === false ? () => 0 : vozDe(tiempos[i].inicio, d)), pos = DONDE[p.donde] ?? (n === 1 ? 1 : j === 0 ? 0 : 2), entra = p.entra ? suave(t / .75) : 1, izq = p.entra === "izquierda", x = pl.x[pos] + (n > 1 ? (pos - 1) * 34 : 0) + (e.pantalla && n === 1 && p.donde == null ? -250 : 0) + (1 - entra) * (izq ? -900 : 900), and = s.paso || (entra < 1 ? 1 : 0), fz = t * 7.4;
           const pest = Math.min(1, Math.abs(((t + rnd(j + i) * 2) % 2.7) - 1.2) / .08), mira = p.mira || (n > 1 ? (pos === 2 ? "izquierda" : "derecha") : "derecha");
           const pie = (g) => { return [sen(g) * 118 * and, (-Math.max(0, Math.cos(g)) * 62 - Math.abs(sen(g)) * 10) * and]; }, pi = pie(fz), pd = pie(fz + PI), piernas = mesaY ? null : { I: pi, D: pd, rot: [and * -Math.cos(fz) * .16, and * Math.cos(fz) * .16] };
-          const pasa = s.caja && n > 1 && s.caja[0] > 40, obj = (q, mI, mD) => { if (q !== "medio") return; if (s.caja && !pasa) OBJ.caja(s.caja[0], s.caja[1], 150, 104, s.caja[2]); [["I", mI], ["D", mD]].forEach(([l, m]) => { const o = s["obj" + l]; if (o === "oreja") en(m[0] + 16, m[1] - 12, () => OBJ.celular(0, 0, .16), { esc: 1.25 }); else if (o === "mano") en(m[0] - 6, m[1] - 50, () => OBJ.celular(0, 0, -.1), { esc: 1.32 }); else if (o === "taza") OBJ.taza(m[0] - 30, m[1] + 12, t); }); if (s.foco) en(-128, -176, () => { c.save(); c.shadowColor = ORO2; c.shadowBlur = 40; pieza(elipse(0, 0, 27), "#FFE68A", { som: ORO2, borde: 5 }); c.restore(); pieza(caja(-12, 24, 24, 20, 4), "#8b8391", { borde: 4 }); for (let i = 0; i < 7; i++) { const g = -PI + i * PI / 6; traza([[Math.cos(g) * 42, sen(g) * 42], [Math.cos(g) * 58, sen(g) * 58]], 6, ORO2); } }, { esc: s.foco }); };
-          persona(p.quien, { ...s, t: t + j * 1.7, ojo: s.ojo * (s.ojo > .2 ? pest : 1), x, y: pl.y + (and ? Math.abs(sen(fz)) * -9 : 0), esc: pl.esc, espejo: mira === "izquierda", piernas, objeto: obj });
-          if (pasa) encima = { x, y: pl.y, esc: pl.esc, l: mira === "izquierda" ? -1 : 1, s: { ...s, recibida: e.personajes.some(o => o !== p && o.acciones.includes("recibe") && (!o.entra || t > .98)) } };
+          figs.push({ p, s: { ...s, t: t + j * 1.7, ojo: s.ojo * (s.ojo > .2 ? pest : 1), x, y: pl.y + (and ? Math.abs(sen(fz)) * -9 : 0), esc: pl.esc, espejo: mira === "izquierda", piernas }, l: mira === "izquierda" ? -1 : 1 });
         });
-        if (encima) { const { x, y, esc, l, s } = encima; en(x, y, () => { OBJ.caja(s.caja[0], s.caja[1], 150, 104, 0); E.mano([s.caja[0] - 100, s.caja[1] - 26], 0, "agarra", -1); if (s.recibida) E.mano([s.caja[0] + 100, s.caja[1] - 26], 0, "agarra", 1); }, { esc, ex: esc * l }); }
+        /* Entrega: la caja viaja sola entre los dos; cada uno pone su brazo de adelante por encima, así nunca hay manos sueltas. */
+        const da = figs.find(f => f.p.acciones.includes("entrega")), re = figs.find(f => f.p.acciones.includes("recibe")); let cj = null;
+        if (da && re) {
+          const paso = d / da.p.acciones.length, i0 = da.p.acciones.indexOf("entrega") * paso, tE = i0 + paso, sc = (f, [a, b]) => [f.s.x + f.l * pl.esc * a, f.s.y + pl.esc * (b + (E.ELENCO[f.p.quien].baja || 0))], lo = (f, [a, b]) => [(a - f.s.x) * f.l / pl.esc, (b - f.s.y) / pl.esc - (E.ELENCO[f.p.quien].baja || 0)], fin = ACCION.entrega(1, 0, 0).caja, sigue = re.p.acciones[re.p.acciones.indexOf("recibe") + 1] === "lleva_caja";
+          if (t >= i0 && t < tE + TRANS) { const k = suave(lim((t - tE) / TRANS)), A = sc(da, t < tE ? ACCION.entrega(lim((t - i0) / paso), 0, 0).caja : fin), B = sc(re, [10, 250]); cj = [mz(A[0], B[0], k), mz(A[1], B[1], k)]; }
+          const F = sc(da, fin); [re.s.trans.a, re.s.trans.b].forEach(v => { if (v.ac === "recibe") { const q = lo(re, [F[0] + 62 * pl.esc * -re.l, F[1] - 52 * pl.esc]), e = v.alcanza; v.manoI = [mz(-84, q[0], e), mz(366, q[1], e)]; } });
+        }
+        figs.forEach(f => persona(f.p.quien, { ...f.s, objeto: objetos(f.s, t, cj && (f === da || f === re)), parte: cj && (f === da || f === re) ? "cuerpo" : null }));
+        if (cj) { en(cj[0], cj[1], () => OBJ.caja(0, 0, 150, 104, 0), { esc: pl.esc }); [da, re].forEach(f => persona(f.p.quien, { ...f.s, parte: "brazo", objeto: null })); }
         if (mesaY) { L.frente(mesaY); (e.objetos || []).slice(0, 3).forEach((o, j) => { const x = o.x ?? { izquierda: 190, centro: 540, derecha: 880 }[o.donde] ?? [190, 880, 540][j], y = mesaY + 12, q = o.que || o; if (q === "telefono") OBJ.telefono(x, y, !!o.suena && (t % 1.9) < 1.15, t); else if (q === "portatil") OBJ.portatil(x, y, t, 1.5); else if (q === "taza") en(x, y, () => OBJ.taza(0, 0, t), { esc: 1.7 }); else if (q === "caja") OBJ.caja(x, y, 250, 170); else if (q === "planta") OBJ.planta(x, y, 1.1, t); }); }
       }, 1);
       if (e.oscuro || (e.pasa_el_dia && k > .5)) { c.fillStyle = `rgba(8,8,22,${e.oscuro ? .26 : (k - .5) * .5})`; c.fillRect(0, 0, W, H); }
@@ -136,7 +152,7 @@
       pinta(escenas[i], i, T - inicio, duracion); escenas.forEach((e, j) => { if (j && e.corte === "barrido") barrido((T - tiempos[j].inicio + .24) / .48); });
     };
   }
-  /* Un personaje suelto, para revisar poses. */
-  const prueba = (quien, accion, t, d, x, y, esc) => { c = E.lienzo(); const s = estado([accion], t, d, () => .5); persona(quien, { ...s, t, x, y, esc, piernas: { I: s.paso ? [sen(t * 7.4) * 118, -Math.max(0, Math.cos(t * 7.4)) * 62] : [0, 0], D: s.paso ? [-sen(t * 7.4) * 118, -Math.max(0, -Math.cos(t * 7.4)) * 62] : [0, 0], rot: [0, 0] }, objeto: (q, mI, mD) => { if (q !== "medio") return; if (s.caja) OBJ.caja(s.caja[0], s.caja[1], 150, 104, s.caja[2]); [["I", mI], ["D", mD]].forEach(([l, m]) => { const o = s["obj" + l]; if (o === "oreja") en(m[0] + 16, m[1] - 12, () => OBJ.celular(0, 0, .16), { esc: 1.25 }); else if (o === "mano") en(m[0] - 6, m[1] - 50, () => OBJ.celular(0, 0, -.1), { esc: 1.32 }); else if (o === "taza") OBJ.taza(m[0] - 30, m[1] + 12, t); }); } }); };
+  /* Un personaje suelto, para revisar poses y cambios de pose. */
+  const prueba = (quien, acciones, t, d, x, y, esc) => { c = E.lienzo(); const ac = [].concat(acciones), s = estado(ac, t, d, () => .5), a = s.paso ? sen(t * 7.4) : 0, z = s.paso ? Math.cos(t * 7.4) : 0; persona(quien, { ...s, t, x, y, esc, piernas: { I: [a * 118, -Math.max(0, z) * 62], D: [-a * 118, -Math.max(0, -z) * 62], rot: [0, 0] }, objeto: objetos(s, t) }); };
   window.ESTUDIO = { dirige, prueba, ACCIONES: Object.keys(ACCION), LUGARES: Object.keys(LUGAR), PLANOS: Object.keys(PLANO), PERSONAJES: Object.keys(E.ELENCO) };
 })();

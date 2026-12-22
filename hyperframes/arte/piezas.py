@@ -2,7 +2,7 @@
 import cv2, numpy as np, cairo, json, re, sys, vtracer, io
 from PIL import Image
 K=4; IM=cv2.cvtColor(cv2.imread('ref.png')[:,:,:3],cv2.COLOR_BGR2RGB)
-_o=np.clip((95-IM.max(2).astype(float))/30,0,1)[...,None]; _v=IM.astype(float); IM=(_v*(1-_o)+np.interp(_v,[0,14,34,60,95],[4,8,43,68,95])*_o).astype(np.uint8)   # la ropa negra se aclara un poco para que se lean sus costuras
+_o=np.clip((95-IM.max(2).astype(float))/30,0,1)[...,None]; _v=IM.astype(float); IM=(_v*(1-_o)+np.interp(_v,[0,8,18,34,60,95],[4,7,27,43,68,95])*_o).astype(np.uint8)   # la ropa negra se aclara un poco para que se lean sus costuras
 BIG=cv2.resize(IM,None,fx=K,fy=K,interpolation=cv2.INTER_CUBIC)
 for _ in range(3): BIG=cv2.bilateralFilter(BIG,9,11,5)
 a=cv2.GaussianBlur(BIG,(0,0),4).astype(int); mn=BIG.min(2)
@@ -49,11 +49,11 @@ class L:
         z=np.zeros_like(s.im); X=int((o.c[0]+dx-s.c[0])*K); Y=int((o.c[1]+dy-s.c[1])*K); x0,y0=max(0,X),max(0,Y); x1,y1=min(s.w,X+o.w),min(s.h,Y+o.h)
         z[y0:y1,x0:x1]=o.im[y0-Y:y1-Y,x0-X:x1-X]; m=z[...,3:]/255.; s.im[...,:3]=(s.im[...,:3]*(1-m)+z[...,:3]*m).astype(np.uint8); s.im[...,3]=np.maximum(s.im[...,3],z[...,3]); return s
     def espejo(s): x0,y0,x1,y1=s.c; s.c=(-x1,y0,-x0,y1); s.im=s.im[:,::-1].copy(); return s
-def endereza(cadena,caja,ys):
+def endereza(cadena,caja,ys,fino=1.):
     """Estira una extremidad del dibujo sobre una línea vertical: cadena = puntos del centro, ys = altura de cada uno en la pieza."""
     from scipy.interpolate import PchipInterpolator as I
     p=np.array(cadena,float); fx,fy=I(ys,p[:,0],extrapolate=True),I(ys,p[:,1],extrapolate=True); o=L(caja,False)
-    Y=(np.arange(o.h)+.5)/K+caja[1]; X=(np.arange(o.w)+.5)/K+caja[0]; Yc=np.clip(Y,ys[0],ys[-1]); tx,ty=fx.derivative()(Yc),fy.derivative()(Yc)
+    Y=(np.arange(o.h)+.5)/K+caja[1]; X=((np.arange(o.w)+.5)/K+caja[0])/fino; Yc=np.clip(Y,ys[0],ys[-1]); tx,ty=fx.derivative()(Yc),fy.derivative()(Yc)
     q=cv2.GaussianBlur(np.stack([tx,ty],1).astype(np.float64),(1,0) if 0 else (1,161),0) ; q/=np.hypot(q[:,0],q[:,1])[:,None]; cx=fx(Yc)+(Y-Yc)*q[:,0]; cy=fy(Yc)+(Y-Yc)*q[:,1]
     mx=(cx[:,None]+q[:,1][:,None]*X[None]); my=(cy[:,None]-q[:,0][:,None]*X[None]); o.mapa=(mx,my)
     o.im[...,:3]=cv2.remap(BIG,(mx*K).astype(np.float32),(my*K).astype(np.float32),cv2.INTER_CUBIC); o.im[...,3]=255; return o

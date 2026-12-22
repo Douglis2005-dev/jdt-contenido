@@ -5,27 +5,37 @@ o=L((850,275,945,400)); o.quita([(850,388),(945,386),(945,400),(850,400)],False)
 import copy
 def cierre(o): return o
 guarda(copy.deepcopy(paz),'m_paz',sal,880,386)
-q=copy.deepcopy(paz).quita([(894,336),(893,330),(900,319),(925,285),(945,285),(945,320),(917,333),(912,337)],False); q.linea([(891,331),(897,336),(906,336)],4.5); guarda(q,'m_indice',sal,880,386)
-q=copy.deepcopy(paz).quita([(850,275),(945,275),(945,320),(917,334),(911,336),(894,337),(872,335),(866,337),(850,338)],False); q.linea([(864,341),(872,335),(884,334),(897,337),(908,336)],5); guarda(q,'m_puno',sal,880,386)
+q=copy.deepcopy(paz).quita([(894,336),(893,330),(900,319),(925,285),(945,285),(945,320),(917,333),(912,337)],False); q.linea([(890,328),(894,334),(901,337),(909,338)],4.5); guarda(q,'m_indice',sal,880,386)
+q=copy.deepcopy(paz).quita([(850,275),(945,275),(945,320),(917,334),(911,336),(894,337),(872,335),(866,337),(850,338)],False); q.linea([(867,338),(875,334),(886,333),(897,336),(905,337)],4.8); guarda(q,'m_puno',sal,880,386)
 base=[(459,440),(466,430),(473,419),(480,406)]; res=[(520,404),(532,410),(537,420),(534,429),(539,438),(537,446),(534,450),(535,458),(529,462),(528,470),(520,474),(500,473),(480,474),(467,477),(458,474)]
 def mano(p,n):
-    o=L((445,350,550,490)); o.im[...,3]=255; o.deja(p); f=lambda c:(curva(c,p[1:-1],False),c.set_line_width(5),c.set_source_rgb(1,1,1),c.stroke()); o.pinta(o.capa(f)[...,3]/255.,TINTA); return o
+    o=L((445,350,550,490)); o.im[...,3]=255; o.deja(p); v=o.im[...,:3].astype(int); o.im[(v.max(2)-v.min(2)<60)|(v.sum(2)<150)]=(*TINTA,0); o.deja(p); o.im[...,3]=(o.masc(p)*255).astype(np.uint8); f=lambda c:(curva(c,p[1:-1],False),c.set_line_width(3),c.set_source_rgb(1,1,1),c.stroke()); o.pinta(o.capa(f)[...,3]/255.,TINTA); return o
 guarda(mano(base+[(490,387),(489,373),(493,364),(500,363),(507,371),(511,383),(507,397),(506,402)]+res,'p'),'m_pulgar',sal,458,457)
-o=mano(base+[(494,400),(506,401)]+res,'a'); o.linea([(478,420),(503,413)],21,TINTA,True); o.linea([(474,423),(503,413)],14,PIEL,True); o.linea([(470,428),(476,424)],16,PIEL,True); guarda(o,'m_agarra',sal,458,457)
-def dedos(o,ds,palma,w):
-    for a,b,e in ds: o.linea([a,b],w*e+9,TINTA)
-    o.linea(palma+[palma[0]],9,TINTA); o.llena(palma,PIEL)
-    for a,b,e in ds: o.linea([a,b],w*e,PIEL)
+# agarre: el mismo puño del dibujo (se ve el dorso) con el pulgar asomado por encima, apoyado en lo que sostiene
+o=mano(base+[(494,401),(506,402)]+res,'a'); o.llena([(478,409),(520,409),(520,416),(478,420)],PIEL); 
+z=L((445,350,550,490),False); z.linea([(480,417),(494,402),(515,398)],21,TINTA); z.linea([(480,417),(494,402),(515,398)],12.5,PIEL); z.pon(o.quita([(440,340),(560,340),(560,399),(440,399)],False)) if 0 else None
+o.linea([(483,414),(495,403),(512,400)],18.5,TINTA); o.linea([(479,420),(495,404),(512,400)],10.5,PIEL); o.linea([(472,428),(486,414)],15,PIEL); 0
+guarda(o,'m_agarra',sal,458,457)
+def dedos(o,ds,palma,pliegues=()):
+    """Cada dedo es una línea con dos falanges; se pintan uno sobre otro para que el contorno los separe, y la palma tapa las bases."""
+    o.linea(palma+[palma[0]],9.5,TINTA)
+    for pts,w in ds: o.linea(pts,w+8,TINTA); o.linea(pts,w,PIEL)
+    o.llena(palma,PIEL)
+    for pts,w in ds: o.linea(pts[:2],w,PIEL) if 0 else None
+    for p in pliegues: o.linea(p,2.4,RAYA,True)
     return o
-# palma abierta, dedos hacia arriba (mano de la derecha de la pantalla: el pulgar queda hacia la cabeza)
-P=[(-17,4),(-20,-18),(-20,-40),(-8,-48),(8,-48),(20,-42),(21,-22),(16,4)]
-o=L((-70,-120,70,20),False); o=dedos(o,[((-14,-40),(-21,-78),1),((-3,-42),(-5,-88),1.04),((8,-42),(12,-83),1),((17,-36),(27,-68),.85),((-14,-18),(-41,-41),1.05)],P,12)
-o.llena([(8,-6),(19,-24),(20,-42),(26,-66),(31,-68),(22,-34),(17,2)],PIEL); o.linea([(-15,-30),(0,-25),(13,-31)],2.4,RAYA,True); o.linea([(-13,-20),(-4,-12),(-4,2)],2.4,RAYA,True); o.linea([(-8,-46),(-9,-52)],2.2,RAYA,True); o.linea([(3,-47),(3,-54)],2.2,RAYA,True); o.linea([(13,-44),(15,-50)],2.2,RAYA,True)
-o.quita([(-40,2),(40,2),(40,20),(-40,20)],False); guarda(o,'m_abierta',sal)
-# mano suelta del brazo izquierdo de la pantalla: dedos hacia abajo, pulgar hacia el cuerpo
-o=L((-50,-20,50,90),False); C=[(-17,-6),(-20,12),(-22,30),(-19,50),(-12,66),(-2,73),(8,70),(13,58),(15,44),(20,46),(27,42),(28,30),(24,14),(17,-6)]
-o.llena(C,PIEL); m=o.masc(C); o.pinta(np.clip(m-o.masc([(x+8,y-5) for x,y in C]),0,1)*(np.linspace(-20,90,o.h)[:,None]>6),PIEL_S); o.linea(C,5)
-o.linea([(15,44),(11,32),(13,22)],2.8,RAYA,True); o.linea([(-11,64),(-9,46),(-9,40)],2.6,RAYA,True); o.linea([(0,70),(1,52),(0,44)],2.6,RAYA,True); o.linea([(-19,32),(-8,38),(6,38)],2,PIEL_S,True)
+def sombra(o,dx,dy):
+    m=o.im[...,3]/255.; piel_=(np.abs(o.im[...,:3].astype(int)-np.array(PIEL)).sum(2)<40)*m; r=np.roll(np.roll(piel_,int(dx*K),1),int(dy*K),0); o.pinta(cv2.GaussianBlur(np.clip(piel_-r,0,1),(0,0),1.5)*piel_,PIEL_S,True); return o
+# gesto: palma a la vista, dedos sueltos (mano de la derecha de la pantalla; el pulgar queda hacia la cabeza)
+G=[(-16,6),(-19,-14),(-18,-34),(-8,-43),(8,-43),(19,-35),(20,-16),(16,6)]
+o=L((-70,-120,70,20),False); dedos(o,[([(13,-32),(21,-50),(28,-62)],11.5),([(7,-36),(11,-62),(16,-78)],13),([(-12,-34),(-17,-57),(-15,-74)],13),([(-2,-38),(-3,-65),(1,-84)],13.5),([(-10,-14),(-29,-27),(-39,-43)],13)],G,[[(-14,-26),(-1,-20),(12,-26)],[(-13,-14),(-5,-7),(-5,3)]])
+o.quita([(-40,3),(40,3),(40,20),(-40,20)],False); guarda(o,'m_gesto',sal)
+P=[(-17,6),(-20,-16),(-20,-38),(-8,-46),(8,-46),(20,-40),(21,-20),(16,6)]
+o=L((-75,-125,75,20),False); dedos(o,[([(16,-34),(25,-52),(33,-66)],11.5),([(8,-38),(13,-64),(17,-82)],13),([(-13,-36),(-19,-60),(-23,-78)],13),([(-3,-40),(-3,-68),(-4,-90)],13.5),([(-11,-15),(-31,-28),(-46,-41)],13.5)],P,[[(-15,-28),(0,-22),(13,-28)],[(-14,-16),(-5,-9),(-5,3)]])
+o.quita([(-40,3),(40,3),(40,20),(-40,20)],False); guarda(o,'m_abierta',sal)
+# relajada: brazo izquierdo de la pantalla, dorso a la vista, dedos hacia abajo y algo cerrados
+C=[(-16,-6),(-18,10),(-17,30),(-9,38),(6,39),(15,33),(18,18),(15,-6)]
+o=L((-50,-20,60,100),False); dedos(o,[([(12,8),(23,22),(24,39)],12),([(-11,27),(-14,44),(-10,54)],10.5),([(-5,31),(-6,51),(-1,62)],11.5),([(9,30),(13,49),(16,59)],11.5),([(3,32),(4,54),(8,66)],12)],C,[[(-12,33),(-13,38)]]); sombra(o,5,-2)
 o.quita([(-40,-20),(40,-20),(40,-3),(-40,-3)],False); guarda(o,'m_suelta',sal)
 # ------------------------------------------------------------------ RASGOS (origen = centro de cada rasgo)
 piv={'leo':(176,240),'dani':(474,258),'vale':(782,306),'nico':(1064,250)}
