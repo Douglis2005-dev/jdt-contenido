@@ -1198,5 +1198,15 @@
     "url": "jdt:proveedores-sin-portal",
     "titulo": "Proveedores que mandan facturas por correo y nadie sabe cuál está aprobada",
     "fecha": "2026-12-22T14:52:29.275998+00:00"
+  },
+  {
+    "url": "jdt:pagos-y-cobros-a-mano",
+    "titulo": "Cómo la IA de Claude Opus 5.6 reduce los errores de facturación manual en pymes colombianas",
+    "fecha": "2026-12-22T14:53:39.513338+00:00"
+  },
+  {
+    "url": "jdt:gerencia-espera-el-informe",
+    "titulo": "Gerencia espera el informe y nadie sabe cuál cifra es la correcta",
+    "fecha": "2026-12-22T14:53:39.568920+00:00"
   }
 ]

@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 18.99 s, 126 palabras/min, 3 pausas (la mayor 1.5 s), tono variacion 5.38 st, mediana 162 Hz.
+- Se oye el 100% de lo que dice el guion. Transcripcion: «Pierdes mucho dinero cuando cobras tarde en tu negocio. ¿Envías cuentas por correo y nadie responde jamás? Creamos un sistema que automatiza cada cobro diario. ¿Tu flujo de caja mejora desde el primer día? Hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro 3.75 s — Fondo azul marino profundo con rotacion de camara en angulo picado. Un; 2) hyperframes/oscuro 3.1 s — Fondo superficie con zoom frontal rapido y camara orbital. Tarjetas bl; 3) hyperframes/oscuro 4.3 s — Fondo azul marino con paneo lateral y particulas blancas flotantes. Un; 4) hyperframes/oscuro 4.18 s — Fondo oscuro con destello dorado central y efecto de profundidad con c; 5) cierre/oscuro 3.65 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.

@@ -1,0 +1,104 @@
+{
+  "base": "2026-12-21-2356-ia-facturacion-manual",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Pierdes mucho dinero cuando cobras tarde en tu negocio.",
+      "palabras": 9,
+      "textos": [
+        "Fondo azul marino profundo con rotacion de camara en angulo picado. Un panel gris oscuro muestra billetes digitales cayendo.",
+        "cobros tardios"
+      ],
+      "dur_s": 3.75,
+      "oido": "Pierdes mucho dinero cuando cobras tarde en tu negocio. ¿Envías"
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Envias cuentas por correo y nadie responde jamas.",
+      "palabras": 8,
+      "textos": [
+        "Fondo superficie con zoom frontal rapido y camara orbital. Tarjetas blancas de cobro se deslizan con lineas doradas limpias.",
+        "facturas sin pago"
+      ],
+      "dur_s": 3.1,
+      "oido": "cuentas por correo y nadie responde jamás? Creamos"
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Creamos un sistema que automatiza cada cobro diario.",
+      "palabras": 8,
+      "textos": [
+        "Fondo azul marino con paneo lateral y particulas blancas flotantes. Una interfaz limpia organiza los cobros.",
+        "sistema a medida"
+      ],
+      "dur_s": 4.3,
+      "oido": "un sistema que automatiza cada cobro diario. ¿Tu"
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Tu flujo de caja mejora desde el primer dia.",
+      "palabras": 9,
+      "textos": [
+        "Fondo oscuro con destello dorado central y efecto de profundidad con camara cenital. Una pantalla muestra saldo positivo en color blanco.",
+        "flujo positivo"
+      ],
+      "dur_s": 4.18,
+      "oido": "flujo de caja mejora desde el primer día?"
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.65,
+      "oido": "Hablemos de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-21-2356-ia-facturacion-manual.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "Pierdes mucho dinero cuando cobras tarde en tu negocio. ¿Envías cuentas por correo y nadie responde jamás? Creamos un sistema que automatiza cada cobro diario. ¿Tu flujo de caja mejora desde el primer día? Hablemos de tu proyecto.",
+  "coincide_con_guion": 1.0,
+  "sobra_en_la_voz": [],
+  "audio": {
+    "duracion_s": 18.99,
+    "habla_s": 18.14,
+    "inicio_habla_s": 0.14,
+    "pausas": 3,
+    "pausa_mas_larga_s": 1.5,
+    "respiros": 11,
+    "tono": {
+      "mediana_hz": 162,
+      "variacion_st": 5.38,
+      "rango_st": 13.93
+    },
+    "silencio_total": false,
+    "palabras_por_min": 126
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-21-2356-ia-facturacion-manual.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 18.99 s, 126 palabras/min, 3 pausas (la mayor 1.5 s), tono variacion 5.38 st, mediana 162 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «Pierdes mucho dinero cuando cobras tarde en tu negocio. ¿Envías cuentas por correo y nadie responde jamás? Creamos un sistema que automatiza cada cobro diario. ¿Tu flujo de caja mejora desde el primer día? Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.75 s — Fondo azul marino profundo con rotacion de camara en angulo picado. Un; 2) hyperframes/oscuro 3.1 s — Fondo superficie con zoom frontal rapido y camara orbital. Tarjetas bl; 3) hyperframes/oscuro 4.3 s — Fondo azul marino con paneo lateral y particulas blancas flotantes. Un; 4) hyperframes/oscuro 4.18 s — Fondo oscuro con destello dorado central y efecto de profundidad con c; 5) cierre/oscuro 3.65 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
