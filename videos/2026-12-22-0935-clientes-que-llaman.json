@@ -1,0 +1,51 @@
+{
+  "concepto": "Deja de contestar '¿en qué va mi pedido?' con un portal de clientes y IA que responde al instante",
+  "escenas": [
+    {
+      "escena": "Primer plano de un teléfono sobre la mesa vibrando sin parar con notificaciones rojas acumuladas. Cámara hace zoom rápido al contador de mensajes.",
+      "texto": "*Llamadas* sin parar",
+      "tipo": "hyperframes",
+      "voz": "El teléfono suena todo el día con la misma pregunta.",
+      "duracion": 3.704
+    },
+    {
+      "escena": "Interfaz de chat en pantalla dividida donde burbujas de texto suben rápidamente. Cámara panea lateralmente mostrando la lista de clientes esperando.",
+      "texto": "Pierdes *tiempo* valioso",
+      "tipo": "hyperframes",
+      "voz": "Pierdes horas valiosas explicando el estado de cada pedido.",
+      "duracion": 4.617
+    },
+    {
+      "escena": "Pantalla web de JDT Technologics donde un sistema inteligente procesa la consulta y redacta la respuesta en segundos. Cámara se acerca al texto generado.",
+      "texto": "Portal con *IA*",
+      "tipo": "hyperframes",
+      "voz": "Un portal de clientes con inteligencia artificial responde por ti.",
+      "duracion": 4.479
+    },
+    {
+      "escena": "Vista de notificación verde de éxito en el teléfono móvil mientras el dueño sonríe tranquilo. Cámara retrocede suavemente mostrando el espacio ordenado.",
+      "texto": "Respuesta *instantánea*",
+      "tipo": "hyperframes",
+      "voz": "Tus clientes obtienen el dato al instante sin llamadas.",
+      "duracion": 2.961
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.782
+    }
+  ],
+  "formato": "problema-solucion",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>*{margin:0;padding:0;box-sizing:border-box}body{overflow:hidden;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;overflow:hidden}</style></head><body><div id=\"root\" data-composition-id=\"main\"><div data-escena=\"1\" id=\"e1\"></div><div data-escena=\"2\" id=\"e2\"></div><div data-escena=\"3\" id=\"e3\"></div><div data-escena=\"4\" id=\"e4\"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;/* fondo común */KIT.fondo(tl);\n/* ESCENA 1 */KIT.titular(tl,1,\"*Llamadas* sin parar\",E[0].inicio+.2,{top:250,tam:100});KIT.globo(tl,1,E[0].inicio+.3,{pines:4,dur:E[0].duracion});KIT.toca(tl,document.querySelector('#e1'),E[0].inicio+.5,{llegada:.8});\n/* transición a escena 2 */KIT.transicion(tl,E[1].inicio,\"iris\");\n/* ESCENA 2 */KIT.titular(tl,2,\"Pierdes *tiempo* valioso\",E[1].inicio+.2,{top:240,tam:110});/* producto en uso */KIT.telefono(tl,2,E[1].inicio+.4,{app:\"Chat\",filas:[[\"Cliente A\",\"En espera\"],[\"Cliente B\",\"Respondido\"]],top:560});KIT.toca(tl,document.querySelector('#e2'),E[1].inicio+.7,{llegada:.8});\n/* transición a escena 3 */KIT.transicion(tl,E[2].inicio,\"iris\");\n/* ESCENA 3 */KIT.titular(tl,3,\"Portal con *IA*\",E[2].inicio+.2,{top:230,tam:120});KIT.descarga(tl,3,E[2].inicio+.4,{etiqueta:\"Instalando\",listo:\"¡Lista!\",boton:\"Abrir\"});KIT.toca(tl,document.querySelector('#e3'),E[2].inicio+.7,{llegada:.6});\n/* transición a escena 4 */KIT.transicion(tl,E[3].inicio,\"iris\");\n/* ESCENA 4 */KIT.titular(tl,4,\"Respuesta *instantánea*\",E[3].inicio+.2,{top:220,tam:130});/* producto en uso */KIT.anillo(tl,4,E[3].inicio+.4,{lleno:1.9,etiqueta:\"Saldos en vivo\"});KIT.exito(tl,document.querySelector('#e4'),E[3].inicio+.5,\"¡Éxito!\");KIT.notificacion(tl,4,E[3].inicio+.6,{titulo:\"Respuesta\",texto:\"Cliente 03 al día\"});\nwindow.__timelines[\"main\"]=tl;</script></body></html>",
+  "produccion": "Fondo azul marino con tarjetas de chat, notificaciones y cámara que se desplaza entre escritorio y pantalla móvil",
+  "salida": "videos/2026-12-22-0935-clientes-que-llaman.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-22-0935-clientes-que-llaman.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-22-0935-clientes-que-llaman-mezcla.mp3"
+}
