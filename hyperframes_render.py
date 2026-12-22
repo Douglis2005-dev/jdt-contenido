@@ -38,6 +38,8 @@ import tempfile
 from pathlib import Path
 
 CARPETA = Path(__file__).resolve().parent
+sys.path.insert(0, str(CARPETA))
+import estudio  # noqa: E402
 PLANTILLA = CARPETA / "hyperframes" / "plantilla"
 VERSION = "0.10.46"
 W, H, FPS = 1080, 1920, 30
@@ -238,11 +240,11 @@ def con_textos(marcas: list[dict], escenas: list[dict] | None) -> list[dict]:
             for m, e in zip(marcas, [*escenas, *[{}] * max(0, len(marcas) - len(escenas))])]
 
 
-def armar(html: str, durs: list[float], cierre: dict, audio: str | None, escenas: list[dict] | None = None) -> str:
+def armar(html: str, durs: list[float], cierre: dict, audio: str | None, escenas: list[dict] | None = None, volumen: list[float] | None = None) -> str:
     """Pone en el HTML de Lia los tiempos reales (y el texto de cada escena), GSAP local, la marca, el audio y el cierre fijo."""
     t = tiempos(durs)
     total = round(sum(durs), 3)
-    datos = json.dumps({"escenas": con_textos(t[:-1], escenas), "cierre": t[-1], "duracion": total}).replace("</", "<\\/")
+    datos = json.dumps({"escenas": con_textos(t[:-1], escenas), "cierre": t[-1], "duracion": total, **({} if volumen is None else {"volumen": volumen})}).replace("</", "<\\/")
     plugins = "".join(f'<script src="assets/{p}.min.js"></script>' for p in PLUGINS)
     cabeza = (
         '<meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />'
@@ -250,7 +252,7 @@ def armar(html: str, durs: list[float], cierre: dict, audio: str | None, escenas
         f"<script>gsap.registerPlugin({', '.join(PLUGINS)});"
         f"window.JDT = {datos};"
         "window.__timelines = window.__timelines || {};</script>"
-        + "".join(f'<script src="assets/{k}"></script>' for k in KITS) +
+        + "".join(f'<script src="assets/{k}"></script>' for k in (KITS if volumen is None else estudio.ARCHIVOS)) +
         "<style>@font-face{font-family:\"Montserrat\";src:url(\"assets/Montserrat-Bold.ttf\");font-weight:700 900}"
         "@font-face{font-family:\"Montserrat\";src:url(\"assets/Montserrat-Regular.ttf\");font-weight:400}"
         "html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A0E27}"
@@ -296,7 +298,7 @@ def armar(html: str, durs: list[float], cierre: dict, audio: str | None, escenas
         m = re.search(r"<script\b", html[cuerpo.end():], flags=re.I)
         if m:
             pos = cuerpo.end() + m.start()
-            html = html[:pos] + "<script>KIT.ajustarTodo();</script>" + html[pos:]
+            html = html[:pos] + ("<script>KIT.ajustarTodo();</script>" if volumen is None else "") + html[pos:]
     return html
 
 
@@ -323,13 +325,19 @@ def proyecto(guion: dict, destino: Path, audio: Path | None) -> tuple[Path, list
         shutil.copy2(CARPETA / "recursos" / f, assets / f)
     for f in (CARPETA / "recursos" / "fuentes").glob("Montserrat-*.ttf"):
         shutil.copy2(f, assets / f.name)
-    rel = None
+    rel, direccion, vol = None, guion.get("estudio"), None
+    if direccion:                                         # JDT Estudio: bocas con la voz y sonidos de lo que se ve
+        voz = CARPETA / str(guion.get("audio") or "")
+        vol = estudio.volumen(voz if guion.get("audio") and voz.is_file() else audio)
+        if audio and audio.exists():
+            audio = estudio.efectos(direccion, duraciones(guion, audio), audio, destino / "assets" / "mezcla-estudio.mp3")
     if audio and audio.exists():
         rel = f"assets/audio{audio.suffix.lower()}"
-        shutil.copy2(audio, destino / rel)
+        if audio.resolve() != (destino / rel).resolve():
+            shutil.copy2(audio, destino / rel)
     durs = duraciones(guion, audio)
     _, cierre = escenas_de(guion)
-    (destino / "index.html").write_text(armar(guion["hyperframes"], durs, cierre, rel, escenas_de(guion)[0]), encoding="utf-8")
+    (destino / "index.html").write_text(armar(estudio.html(direccion) if direccion else guion["hyperframes"], durs, cierre, rel, escenas_de(guion)[0], vol), encoding="utf-8")
     return destino, durs
 
 
@@ -522,7 +530,7 @@ def control_paleta(video: Path, durs: list[float]) -> list[str]:
 def renderizar(guion: dict, salida: Path, audio: Path | None = None, trabajo: Path | None = None) -> dict:
     """Renderiza el Reel y lo deja en `salida` (MP4 H.264, <= ~8 MB para Google Drive)."""
     _, cierre = escenas_de(guion)
-    errores = revisar(guion.get("hyperframes", ""), animables(guion)) or ensayo(guion.get("hyperframes", ""), animables(guion), guion)
+    errores = revisar_codigo(guion)
     if errores:
         raise SystemExit("animador: HyperFrames: " + " | ".join(errores))
     trabajo = trabajo or Path(tempfile.mkdtemp(prefix="jdt-hf-"))
@@ -541,7 +549,7 @@ def renderizar(guion: dict, salida: Path, audio: Path | None = None, trabajo: Pa
     subprocess.run([_ffmpeg(), "-loglevel", "error", "-y", "-i", str(crudo), "-c:v", "libx264", "-preset", "slow", "-b:v", f"{kbps}k",
                     "-maxrate", f"{int(kbps * 1.3)}k", "-bufsize", f"{kbps * 2}k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
                     "-movflags", "+faststart", str(salida)], check=True)
-    malos = control_paleta(salida, durs)
+    malos = [] if guion.get("estudio") else control_paleta(salida, durs)      # los colores del Estudio son fijos (piel, cielo, madera)
     if malos:
         raise SystemExit("animador: HyperFrames paleta: " + " | ".join(malos))
     return {"video": str(salida), "duracion_s": round(total, 2), "cuadros": int(total * FPS), "con_audio": bool(audio),
@@ -722,11 +730,16 @@ def ensayo(html: str, n_escenas: int, guion: dict | None = None) -> list[str]:
     return errores[:8]
 
 
+def revisar_codigo(guion: dict) -> list[str]:
+    """Lo que escribió Lia: la dirección de JDT Estudio, o su HTML (revisión estática y ensayo en seco)."""
+    if guion.get("estudio"):
+        return estudio.revisar(guion["estudio"], guion, animables(guion))
+    return revisar(guion.get("hyperframes", ""), animables(guion)) or ensayo(guion.get("hyperframes", ""), animables(guion), guion)
+
+
 def revisar_guion(guion: dict, con_lint: bool = True) -> list[str]:
     """Errores del HTML de Lia (estáticos, el ensayo en seco de su JavaScript y, si hay Node, `hyperframes lint`), sin renderizar."""
-    errores = revisar(guion.get("hyperframes", ""), animables(guion))
-    if not errores:
-        errores = ensayo(guion.get("hyperframes", ""), animables(guion), guion)
+    errores = revisar_codigo(guion)
     if errores or not con_lint:
         return errores
     try:

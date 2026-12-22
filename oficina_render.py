@@ -99,7 +99,11 @@ def normalizar(p: dict) -> dict:
         for campo in ("voz", "texto"):
             if isinstance(e, dict) and isinstance(e.get(campo), str):
                 e[campo] = reglas_contenido.poner_tildes(e[campo])
-    if isinstance((p.get("guion") or {}).get("hyperframes"), str):
+    if isinstance((p.get("guion") or {}).get("estudio"), dict):      # JDT Estudio: Lia manda la dirección y el HTML lo arma el sistema
+        import estudio
+        p["guion"]["estudio"] = estudio.normalizar(p["guion"]["estudio"], escenas)
+        p["guion"]["hyperframes"] = estudio.html(p["guion"]["estudio"])
+    elif isinstance((p.get("guion") or {}).get("hyperframes"), str):
         p["guion"]["hyperframes"] = reglas_contenido.tildes_en_html(p["guion"]["hyperframes"])
     # Código del animador: nombres con "esc_" de más, función con otro nombre e "import math"/PIL se arreglan solos.
     guion_p = p.get("guion") or {}
