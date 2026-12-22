@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "CONSEJO",
+  "icono": "correo",
+  "puntos": [
+    "Procesa correos automáticamente",
+    "Clasifica tus documentos PDF",
+    "Detecta pagos duplicados"
+  ],
+  "subtitulo": "API para facturación y portal de proveedores",
+  "titulo": "Organiza tu *buzón* y automatiza procesos contables",
+  "salida": "banners/2026-12-22-1051-facturacion-ia-automatizada.png",
+  "estilo": "cromo-dorado"
+}

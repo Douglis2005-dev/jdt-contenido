@@ -1,52 +1,56 @@
 {
-  "base": "2026-12-21-2156-facturacion-ia-automatizada",
-  "video": "videos/2026-12-21-2156-facturacion-ia-automatizada.mp4",
-  "guion": "videos/2026-12-21-2156-facturacion-ia-automatizada.json",
-  "banner": "banners/2026-12-21-2156-facturacion-ia-automatizada.png",
-  "audio": "videos/2026-12-21-2156-facturacion-ia-automatizada.mp3",
+  "base": "2026-12-22-1051-facturacion-ia-automatizada",
+  "video": "videos/2026-12-22-1051-facturacion-ia-automatizada.mp4",
+  "guion": "videos/2026-12-22-1051-facturacion-ia-automatizada.json",
+  "banner": "banners/2026-12-22-1051-facturacion-ia-automatizada.png",
+  "audio": "videos/2026-12-22-1051-facturacion-ia-automatizada.mp3",
   "voz": {
     "motor": "local",
     "voz": "Chatterbox",
     "musica": {
-      "mezcla": "videos/2026-12-21-2156-facturacion-ia-automatizada-mezcla.mp3",
+      "mezcla": "videos/2026-12-22-1051-facturacion-ia-automatizada-mezcla.mp3",
       "cortes": 4
     }
   },
   "motor_banner": "html",
-  "estilo_banner": "bento",
-  "duracion_s": 23.06,
+  "estilo_banner": "cromo-dorado",
+  "duracion_s": 21.61,
   "informe": {
-    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 22.81 s, 130 palabras/min, 5 pausas (la mayor 0.7 s), tono variacion 5.53 st, mediana 136 Hz.\n- Se oye el 100% de lo que dice el guion; ademas la voz dice 2 palabras que no estan en el guion («saipuno saipuno»). Transcripcion: «¿Cuántas horas se pierden al mes por culpa de la facturación manual? Nuestra plataforma a la medida procesa cada pago con alta velocidad. El nuevo sistema acelera las finanzas de tu negocio en segundos. Saipuno, Saipuno, tu compañía elimina errores y mejora el control operativo diario. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.55 s — Un reloj minimalista en el centro de la pantalla gira sus manecillas c; 2) hyperframes/oscuro 5.04 s — Una terminal de código en tonos oscuros muestra líneas de texto y pane; 3) hyperframes/oscuro 5.18 s — Un contador digital en una superficie blanca avanza rápidamente sumand; 4) hyperframes/oscuro 5.09 s — Una cuadricula ordenada con tarjetas flotantes sobre fondo gris muestr; 5) cierre/oscuro 3.95 s — @technologicsjdt, Descubre cómo\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 21.36 s, 130 palabras/min, 6 pausas (la mayor 1.64 s), tono variacion 5.29 st, mediana 160 Hz.\n- Se oye el 98% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («10»). Transcripcion: «Son las 10 de la noche y la bandeja sigue llena. El portal agrupa cada archivo y los ordena en un sistema. La conciliación automática cruza datos y brinda control diario. El tablero muestra el flujo real del negocio en pantalla. En pantalla hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 5.07 s — Fondo azul marino oscuro con una bandeja roja central desbordada de ar; 2) hyperframes/oscuro 4.44 s — Transición limpia a fondo amarillo vibrante con tarjetas flotantes que; 3) hyperframes/oscuro 4.64 s — Superficie gris con dos columnas verticales separadas que se deslizan ; 4) hyperframes/oscuro 3.82 s — Dashboard financiero sobre fondo blanco con paneles azules y zoom suav; 5) cierre/oscuro 3.39 s — @technologicsjdt, Hablemos de tu proyecto\n- Aviso: Hay un silencio de 1.64 s en medio de la voz.",
     "graves": [],
-    "avisos": [],
-    "hoja": "borradores/2026-12-21-2156-facturacion-ia-automatizada.hoja.jpg",
-    "coincide_con_guion": 1.0,
+    "avisos": [
+      "Hay un silencio de 1.64 s en medio de la voz."
+    ],
+    "hoja": "borradores/2026-12-22-1051-facturacion-ia-automatizada.hoja.jpg",
+    "coincide_con_guion": 0.98,
+    "revision": "borradores/2026-12-22-1051-facturacion-ia-automatizada.revision.jpg",
     "audio": {
-      "duracion_s": 22.81,
+      "duracion_s": 21.36,
       "palabras_por_min": 130,
-      "pausas": 5,
-      "pausa_mas_larga_s": 0.7,
+      "pausas": 6,
+      "pausa_mas_larga_s": 1.64,
       "tono": {
-        "mediana_hz": 136,
-        "variacion_st": 5.53,
-        "rango_st": 14.28
+        "mediana_hz": 160,
+        "variacion_st": 5.29,
+        "rango_st": 13.56
       }
     }
   },
   "archivos": [
-    "banners/2026-12-21-2156-facturacion-ia-automatizada.caption.txt",
-    "banners/2026-12-21-2156-facturacion-ia-automatizada.json",
-    "banners/2026-12-21-2156-facturacion-ia-automatizada.png",
-    "borradores/2026-12-21-2156-facturacion-ia-automatizada.hoja.jpg",
-    "borradores/2026-12-21-2156-facturacion-ia-automatizada.informe.json",
-    "borradores/2026-12-21-2156-facturacion-ia-automatizada.informe.md",
-    "borradores/2026-12-21-2156-facturacion-ia-automatizada.md",
-    "html/2026-12-21-2156-facturacion-ia-automatizada-hyperframes.html",
-    "videos/2026-12-21-2156-facturacion-ia-automatizada-mezcla.mp3",
-    "videos/2026-12-21-2156-facturacion-ia-automatizada.caption.txt",
-    "videos/2026-12-21-2156-facturacion-ia-automatizada.json",
-    "videos/2026-12-21-2156-facturacion-ia-automatizada.mp3",
-    "videos/2026-12-21-2156-facturacion-ia-automatizada.mp4"
+    "banners/2026-12-22-1051-facturacion-ia-automatizada.caption.txt",
+    "banners/2026-12-22-1051-facturacion-ia-automatizada.json",
+    "banners/2026-12-22-1051-facturacion-ia-automatizada.png",
+    "borradores/2026-12-22-1051-facturacion-ia-automatizada.hoja.jpg",
+    "borradores/2026-12-22-1051-facturacion-ia-automatizada.informe.json",
+    "borradores/2026-12-22-1051-facturacion-ia-automatizada.informe.md",
+    "borradores/2026-12-22-1051-facturacion-ia-automatizada.md",
+    "borradores/2026-12-22-1051-facturacion-ia-automatizada.revision.jpg",
+    "html/2026-12-22-1051-facturacion-ia-automatizada-hyperframes.html",
+    "videos/2026-12-22-1051-facturacion-ia-automatizada-mezcla.mp3",
+    "videos/2026-12-22-1051-facturacion-ia-automatizada.caption.txt",
+    "videos/2026-12-22-1051-facturacion-ia-automatizada.json",
+    "videos/2026-12-22-1051-facturacion-ia-automatizada.mp3",
+    "videos/2026-12-22-1051-facturacion-ia-automatizada.mp4"
   ],
   "propuesta": "MuuT8vG4MmaeBGcOPwfI"
 }

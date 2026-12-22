@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 21.36 s, 130 palabras/min, 6 pausas (la mayor 1.64 s), tono variacion 5.29 st, mediana 160 Hz.
+- Se oye el 98% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («10»). Transcripcion: «Son las 10 de la noche y la bandeja sigue llena. El portal agrupa cada archivo y los ordena en un sistema. La conciliación automática cruza datos y brinda control diario. El tablero muestra el flujo real del negocio en pantalla. En pantalla hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro 5.07 s — Fondo azul marino oscuro con una bandeja roja central desbordada de ar; 2) hyperframes/oscuro 4.44 s — Transición limpia a fondo amarillo vibrante con tarjetas flotantes que; 3) hyperframes/oscuro 4.64 s — Superficie gris con dos columnas verticales separadas que se deslizan ; 4) hyperframes/oscuro 3.82 s — Dashboard financiero sobre fondo blanco con paneles azules y zoom suav; 5) cierre/oscuro 3.39 s — @technologicsjdt, Hablemos de tu proyecto
+- Aviso: Hay un silencio de 1.64 s en medio de la voz.
