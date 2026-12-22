@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 17.12 s, 159 palabras/min, 3 pausas (la mayor 0.5 s), tono variacion 6.24 st, mediana 155 Hz.
+- Se oye el 98% de lo que dice el guion; ademas la voz dice 4 palabras que no estan en el guion («9 n n n»). Transcripcion: «Son las 9 y todavía cuadras la libreta. Pasamos todo tu archivo manual a un sistema moderno. Cada nuevo pedido llega directo a tu pantalla, de manera segura. ¡N - ¡N - Tu negocio opera mejor con tecnología a la medida! ¡N - Hablemos de tu proyecto!»
+- Escenas: 1) hyperframes/oscuro 2.4 s — Un celular viejo con pantalla partida muestra notificaciones de errore; 2) hyperframes/oscuro 2.65 s — Un documento digital en pantalla blanca recibe filas de datos ordenado; 3) hyperframes/oscuro 5.46 s — Un celular con fondo amarillo vibra al recibir notificaciones de pedid; 4) hyperframes/oscuro 3.41 s — Un panel azul brillante muestra gráficos de ventas que suben junto a u; 5) cierre/oscuro 3.2 s — Un tablero interactivo muestra el flujo completo de la aplicación sobr
+- Sin alertas: las medidas estan dentro de lo comodo.

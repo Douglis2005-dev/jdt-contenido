@@ -1,0 +1,54 @@
+{
+  "base": "2026-12-22-1416-excel-vba-a-software",
+  "video": "videos/2026-12-22-1416-excel-vba-a-software.mp4",
+  "guion": "videos/2026-12-22-1416-excel-vba-a-software.json",
+  "banner": "banners/2026-12-22-1416-excel-vba-a-software.png",
+  "audio": "videos/2026-12-22-1416-excel-vba-a-software.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-22-1416-excel-vba-a-software-mezcla.mp3",
+      "cortes": 4
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "cromo-dorado",
+  "duracion_s": 17.52,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 17.12 s, 159 palabras/min, 3 pausas (la mayor 0.5 s), tono variacion 6.24 st, mediana 155 Hz.\n- Se oye el 98% de lo que dice el guion; ademas la voz dice 4 palabras que no estan en el guion («9 n n n»). Transcripcion: «Son las 9 y todavía cuadras la libreta. Pasamos todo tu archivo manual a un sistema moderno. Cada nuevo pedido llega directo a tu pantalla, de manera segura. ¡N - ¡N - Tu negocio opera mejor con tecnología a la medida! ¡N - Hablemos de tu proyecto!»\n- Escenas: 1) hyperframes/oscuro 2.4 s — Un celular viejo con pantalla partida muestra notificaciones de errore; 2) hyperframes/oscuro 2.65 s — Un documento digital en pantalla blanca recibe filas de datos ordenado; 3) hyperframes/oscuro 5.46 s — Un celular con fondo amarillo vibra al recibir notificaciones de pedid; 4) hyperframes/oscuro 3.41 s — Un panel azul brillante muestra gráficos de ventas que suben junto a u; 5) cierre/oscuro 3.2 s — Un tablero interactivo muestra el flujo completo de la aplicación sobr\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-22-1416-excel-vba-a-software.hoja.jpg",
+    "coincide_con_guion": 0.98,
+    "revision": "borradores/2026-12-22-1416-excel-vba-a-software.revision.jpg",
+    "audio": {
+      "duracion_s": 17.12,
+      "palabras_por_min": 159,
+      "pausas": 3,
+      "pausa_mas_larga_s": 0.5,
+      "tono": {
+        "mediana_hz": 155,
+        "variacion_st": 6.24,
+        "rango_st": 16.34
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-22-1416-excel-vba-a-software.caption.txt",
+    "banners/2026-12-22-1416-excel-vba-a-software.json",
+    "banners/2026-12-22-1416-excel-vba-a-software.png",
+    "borradores/2026-12-22-1416-excel-vba-a-software.hoja.jpg",
+    "borradores/2026-12-22-1416-excel-vba-a-software.informe.json",
+    "borradores/2026-12-22-1416-excel-vba-a-software.informe.md",
+    "borradores/2026-12-22-1416-excel-vba-a-software.md",
+    "borradores/2026-12-22-1416-excel-vba-a-software.revision.jpg",
+    "html/2026-12-22-1416-excel-vba-a-software-hyperframes.html",
+    "videos/2026-12-22-1416-excel-vba-a-software-mezcla.mp3",
+    "videos/2026-12-22-1416-excel-vba-a-software.caption.txt",
+    "videos/2026-12-22-1416-excel-vba-a-software.json",
+    "videos/2026-12-22-1416-excel-vba-a-software.mp3",
+    "videos/2026-12-22-1416-excel-vba-a-software.mp4"
+  ],
+  "propuesta": "wty21GzSXK7hWOGLs99t"
+}
