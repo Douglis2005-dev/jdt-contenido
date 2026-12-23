@@ -1,0 +1,109 @@
+{
+  "base": "2026-12-22-1908-cobros-anotados-a-mano-la-cartera-vencida-que-na",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Pierdes dinero por facturas sin cobro y retrasas tu flujo?",
+      "palabras": 10,
+      "textos": [
+        "Un teléfono móvil vibra sobre fondo azul oscuro mostrando una lista de facturas pendientes con marcas rojas. La cámara hace un paneo horizontal lento hacia la factura mayor.",
+        "Facturas *pendientes*"
+      ],
+      "dur_s": 3.34,
+      "oido": "Pierdes dinero por facturas sin cobro y retrasas tu flujo,"
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Una web a medida registra pagos y actualiza tu caja",
+      "palabras": 10,
+      "textos": [
+        "Una laptop muestra una web a medida sobre fondo gris. Las tarjetas de pago se rellenan solas con datos nuevos y la cámara gira suavemente.",
+        "Web de *cobros*"
+      ],
+      "dur_s": 4.47,
+      "oido": "una web a medida registro apago se actualiza tu caja. Espane"
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "El panel visualiza el flujo y envía avisos a tu equipo",
+      "palabras": 11,
+      "textos": [
+        "Un panel digital flotante sobre fondo amarillo despliega barras de progreso y notificaciones verdes con movimiento de zoom frontal.",
+        "Flujo de *caja*"
+      ],
+      "dur_s": 4.44,
+      "oido": "el visualizar el flujo y envía avisos a tu equipo."
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "El sistema avisa cada vez que entra saldo y muestra registros",
+      "palabras": 11,
+      "textos": [
+        "Un chat interactivo con burbujas de texto confirma cada transacción exitosa sobre fondo azul claro mientras la cámara retrocede y separa el texto secundario abajo.",
+        "Avisos *claros*"
+      ],
+      "dur_s": 5.19,
+      "oido": "El sistema avisa cada vez que entras al do y muestra registros."
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.97,
+      "oido": "Hablemos de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-22-1908-cobros-anotados-a-mano-la-cartera-vencida-que-na.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "Pierdes dinero por facturas sin cobro y retrasas tu flujo, una web a medida registro apago se actualiza tu caja. Espane el visualizar el flujo y envía avisos a tu equipo. El sistema avisa cada vez que entras al do y muestra registros. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.93,
+  "sobra_en_la_voz": [
+    "se",
+    "espane",
+    "al",
+    "do"
+  ],
+  "audio": {
+    "duracion_s": 21.42,
+    "habla_s": 20.84,
+    "inicio_habla_s": 0.14,
+    "pausas": 5,
+    "pausa_mas_larga_s": 1.34,
+    "respiros": 9,
+    "tono": {
+      "mediana_hz": 127,
+      "variacion_st": 5.68,
+      "rango_st": 15.78
+    },
+    "silencio_total": false,
+    "palabras_por_min": 132
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-22-1908-cobros-anotados-a-mano-la-cartera-vencida-que-na.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 21.42 s, 132 palabras/min, 5 pausas (la mayor 1.34 s), tono variacion 5.68 st, mediana 127 Hz.\n- Se oye el 93% de lo que dice el guion; ademas la voz dice 4 palabras que no estan en el guion («se espane al do»). Transcripcion: «Pierdes dinero por facturas sin cobro y retrasas tu flujo, una web a medida registro apago se actualiza tu caja. Espane el visualizar el flujo y envía avisos a tu equipo. El sistema avisa cada vez que entras al do y muestra registros. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.34 s — Un teléfono móvil vibra sobre fondo azul oscuro mostrando una lista de; 2) hyperframes/oscuro 4.47 s — Una laptop muestra una web a medida sobre fondo gris. Las tarjetas de ; 3) hyperframes/oscuro 4.44 s — Un panel digital flotante sobre fondo amarillo despliega barras de pro; 4) hyperframes/oscuro 5.19 s — Un chat interactivo con burbujas de texto confirma cada transacción ex; 5) cierre/oscuro 3.97 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
