@@ -1,0 +1,54 @@
+{
+  "base": "2026-12-23-1621-como-trabajamos-proceso-jdt",
+  "video": "videos/2026-12-23-1621-como-trabajamos-proceso-jdt.mp4",
+  "guion": "videos/2026-12-23-1621-como-trabajamos-proceso-jdt.json",
+  "banner": "banners/2026-12-23-1621-como-trabajamos-proceso-jdt.png",
+  "audio": "videos/2026-12-23-1621-como-trabajamos-proceso-jdt.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-23-1621-como-trabajamos-proceso-jdt-mezcla.mp3",
+      "cortes": 3
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "amarillo-total",
+  "duracion_s": 19.88,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 19.68 s, 158 palabras/min, 2 pausas (la mayor 0.66 s), tono variacion 5.4 st, mediana 152 Hz.\n- Se oye el 98% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («jtt»). Transcripcion: «¿Pierdes horas cada semana con datos enredados y procesos lentos? En JTT Technologics evaluamos tu negocio para decidir si necesitas una aplicación web, móvil o una automatización. Nuestros expertos analizan tus necesidades y te ofrecen la solución exacta para mejorar la eficiencia. Y hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 4.41 s — Formato de caos. Leo se agobia frente a un escritorio abarrotado de pa; 2) hyperframes/oscuro 6.13 s — Formato libre. Dani revisa un sistema limpio en una tablet mientras el; 3) hyperframes/oscuro 5.94 s — Formato libre. Vale y Nico discuten frente a un tablero con diagramas ; 4) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-23-1621-como-trabajamos-proceso-jdt.hoja.jpg",
+    "coincide_con_guion": 0.98,
+    "revision": "borradores/2026-12-23-1621-como-trabajamos-proceso-jdt.revision.jpg",
+    "audio": {
+      "duracion_s": 19.68,
+      "palabras_por_min": 158,
+      "pausas": 2,
+      "pausa_mas_larga_s": 0.66,
+      "tono": {
+        "mediana_hz": 152,
+        "variacion_st": 5.4,
+        "rango_st": 14.38
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-23-1621-como-trabajamos-proceso-jdt.caption.txt",
+    "banners/2026-12-23-1621-como-trabajamos-proceso-jdt.json",
+    "banners/2026-12-23-1621-como-trabajamos-proceso-jdt.png",
+    "borradores/2026-12-23-1621-como-trabajamos-proceso-jdt.hoja.jpg",
+    "borradores/2026-12-23-1621-como-trabajamos-proceso-jdt.informe.json",
+    "borradores/2026-12-23-1621-como-trabajamos-proceso-jdt.informe.md",
+    "borradores/2026-12-23-1621-como-trabajamos-proceso-jdt.md",
+    "borradores/2026-12-23-1621-como-trabajamos-proceso-jdt.revision.jpg",
+    "html/2026-12-23-1621-como-trabajamos-proceso-jdt-hyperframes.html",
+    "videos/2026-12-23-1621-como-trabajamos-proceso-jdt-mezcla.mp3",
+    "videos/2026-12-23-1621-como-trabajamos-proceso-jdt.caption.txt",
+    "videos/2026-12-23-1621-como-trabajamos-proceso-jdt.json",
+    "videos/2026-12-23-1621-como-trabajamos-proceso-jdt.mp3",
+    "videos/2026-12-23-1621-como-trabajamos-proceso-jdt.mp4"
+  ],
+  "propuesta": "tK3734OE2ZXlDLKqq9na"
+}

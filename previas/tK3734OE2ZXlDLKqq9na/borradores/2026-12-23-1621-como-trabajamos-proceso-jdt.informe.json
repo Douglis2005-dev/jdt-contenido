@@ -1,0 +1,92 @@
+{
+  "base": "2026-12-23-1621-como-trabajamos-proceso-jdt",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Pierdes horas cada semana con datos enredados y procesos lentos?",
+      "palabras": 10,
+      "textos": [
+        "Formato de caos. Leo se agobia frente a un escritorio abarrotado de papeles revueltos y notificaciones rojas en pantalla. El logotipo de JDT Technologics parpadea en la esquina superior con manchas de luz lavanda y vibración sutil.",
+        "*Excel* lento y caótico"
+      ],
+      "dur_s": 4.41,
+      "oido": "¿Pierdes horas cada semana con datos enredados y procesos lentos?"
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "En JDT Technologics evaluamos tu negocio para decidir si necesitas una aplicación web, móvil o una automatización.",
+      "palabras": 17,
+      "textos": [
+        "Formato libre. Dani revisa un sistema limpio en una tablet mientras el KIT de teléfono muestra notificaciones organizadas. Fondo amarillo brillante con chips de datos fluidos por los bordes.",
+        "*Sistemas* a la medida"
+      ],
+      "dur_s": 6.13,
+      "oido": "En JTT Technologics evaluamos tu negocio para decidir si necesitas una aplicación web, móvil o una automatización."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Nuestros expertos analizan tus necesidades y te ofrecen la solución exacta para mejorar la eficiencia.",
+      "palabras": 15,
+      "textos": [
+        "Formato libre. Vale y Nico discuten frente a un tablero con diagramas de flujo entre sistemas.",
+        "*Análisis* personalizado"
+      ],
+      "dur_s": 5.94,
+      "oido": "Nuestros expertos analizan tus necesidades y te ofrecen la solución exacta para mejorar la eficiencia. Y hablemos"
+    },
+    {
+      "n": 4,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.2,
+      "oido": "de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-23-1621-como-trabajamos-proceso-jdt.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "¿Pierdes horas cada semana con datos enredados y procesos lentos? En JTT Technologics evaluamos tu negocio para decidir si necesitas una aplicación web, móvil o una automatización. Nuestros expertos analizan tus necesidades y te ofrecen la solución exacta para mejorar la eficiencia. Y hablemos de tu proyecto.",
+  "coincide_con_guion": 0.98,
+  "sobra_en_la_voz": [
+    "jtt"
+  ],
+  "audio": {
+    "duracion_s": 19.68,
+    "habla_s": 17.44,
+    "inicio_habla_s": 0.16,
+    "pausas": 2,
+    "pausa_mas_larga_s": 0.66,
+    "respiros": 6,
+    "tono": {
+      "mediana_hz": 152,
+      "variacion_st": 5.4,
+      "rango_st": 14.38
+    },
+    "silencio_total": false,
+    "palabras_por_min": 158
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-23-1621-como-trabajamos-proceso-jdt.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 19.68 s, 158 palabras/min, 2 pausas (la mayor 0.66 s), tono variacion 5.4 st, mediana 152 Hz.\n- Se oye el 98% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («jtt»). Transcripcion: «¿Pierdes horas cada semana con datos enredados y procesos lentos? En JTT Technologics evaluamos tu negocio para decidir si necesitas una aplicación web, móvil o una automatización. Nuestros expertos analizan tus necesidades y te ofrecen la solución exacta para mejorar la eficiencia. Y hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 4.41 s — Formato de caos. Leo se agobia frente a un escritorio abarrotado de pa; 2) hyperframes/oscuro 6.13 s — Formato libre. Dani revisa un sistema limpio en una tablet mientras el; 3) hyperframes/oscuro 5.94 s — Formato libre. Vale y Nico discuten frente a un tablero con diagramas ; 4) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
