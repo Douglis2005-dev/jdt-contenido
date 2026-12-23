@@ -236,6 +236,31 @@
   const fisica = (clave, id, t, sEn) => { const cajas = {}; piezasDe(id).forEach(n => cajas[n] = cajaDe(n)); return window.JDTF.hasta(clave, id, cajas, t, (T, pend) => esqueleto(id, sEn(T), pend)); };
   /* Cordones, collar y cadena: contorno, color y eslabones. */
   function cuerdas(f, n, X) { if (f) f.cuerdas.forEach(k => { if (k.d.de !== n || !k.q) return; const p = k.q.map(z => [z[0] - k.base[0], z[1] - k.base[1]]), via = (w, col, pun) => { c.beginPath(); c.moveTo(...p[0]); for (let i = 1; i < p.length - 1; i++) c.quadraticCurveTo(...p[i], (p[i][0] + p[i + 1][0]) / 2, (p[i][1] + p[i + 1][1]) / 2); c.lineTo(...p[p.length - 1]); c.lineWidth = w; c.strokeStyle = col; c.lineJoin = "round"; c.lineCap = pun ? "butt" : "round"; c.setLineDash(pun || []); c.stroke(); c.setLineDash([]); }; via(k.d.g + 4.6, k.d.tinta || TINTA); via(k.d.g, k.d.col, k.d.eslabon); if (!k.d.eslabon) { const a = p[p.length - 1], b = p[p.length - 2]; traza([[mz(a[0], b[0], .9), mz(a[1], b[1], .9)], a], k.d.g * .9, "rgba(60,30,10,.38)"); } }); }
+  /* Orilla de una pieza a cada altura: [y, izquierda, derecha] y el color de la tela junto a cada una. */
+  function orilla(n) {
+    if (memo["o" + n]) return memo["o" + n]; const q = pz(n), w = q.k.width, h = q.k.height, d = q.k.getContext("2d").getImageData(0, 0, w, h).data, L = [];
+    for (let y = Math.ceil(q.y / 6) * 6; y < q.y + q.h - 2; y += 6) { const Y = Math.round((y - q.y) * q.M) * w; let a = 0, b = w - 1; while (a < b && d[(Y + a) * 4 + 3] < 120) a++; while (b > a && d[(Y + b) * 4 + 3] < 120) b--; if (b - a < 12) continue; const col = x => { const i = (Y + Math.round(x)) * 4; return [d[i], d[i + 1], d[i + 2]]; }; L.push([y, q.x + a / q.M, q.x + b / q.M, col(a + 15 * q.M), col(b - 15 * q.M)]); }
+    return memo["o" + n] = L;
+  }
+  /* Axila: al subir el brazo, la tela (o la piel) une la manga con el costado en una curva, en vez de dejar un corte. Devuelve cómo pintarla detrás y por encima del torso. */
+  function axila(id, b, piezas, f) {
+    const k = suave((b.z.a - 56) / 50), l = b.l, m = l < 0 ? 2 : 1, t = l < 0 ? 1 : 2; if (k < .03) return null;
+    const pon = (n, F, i) => { const T = f && f.telas[n]; return orilla(n).map(r => { const x = r[i] + (i === 1 ? 2.4 : -2.4), v = F(x, r[0]), o = T ? T.en(x, r[0]) : [0, 0]; return [v[0] + o[0], v[1] + o[1], r[0], r[i + 2]]; }); };
+    // las dos orillas se alargan hacia el hombro: ahí se cruzan aunque el dibujo no llegue
+    const alarga = (L, d) => { const a = L[0], z = L[Math.min(7, L.length - 1)], x = a[0] - z[0], y = a[1] - z[1], h = Math.hypot(x, y) || 1; return [[a[0] + x / h * d, a[1] + y / h * d, a[2], a[3]], ...L]; }, hy = b.q.hombros[l < 0 ? 0 : 1][1];
+    const A = alarga(pon(b.n, piezas[b.n], m).filter(p => p[2] > 26 && p[2] < (id === "dani" ? 98 : 138)), 190), B = alarga(pon(id + "_c", piezas[id + "_c"], t).filter(p => p[2] > hy + (id === "nico" ? 62 : 34) && p[2] < 300), 220); let c0 = null;
+    for (let i = 1; i < A.length && !c0; i++) for (let j = 1; j < B.length; j++) { const [p, q, r, s] = [A[i - 1], A[i], B[j - 1], B[j]], d = (q[0] - p[0]) * (s[1] - r[1]) - (q[1] - p[1]) * (s[0] - r[0]); if (Math.abs(d) < 1e-6) continue; const u = ((r[0] - p[0]) * (s[1] - r[1]) - (r[1] - p[1]) * (s[0] - r[0])) / d, v = ((r[0] - p[0]) * (q[1] - p[1]) - (r[1] - p[1]) * (q[0] - p[0])) / d; if (u >= 0 && u <= 1 && v >= 0 && v <= 1) { c0 = { i, j, P: [mz(p[0], q[0], u), mz(p[1], q[1], u)] }; break; } }
+    if (!c0) return null; const piel = id === "vale", sigue = (L, i, lar) => { let d = 0, a = c0.P, n = i; const T = [a]; while (n < L.length) { const h = Math.hypot(L[n][0] - a[0], L[n][1] - a[1]); if (d + h >= lar) { const u = (lar - d) / h; T.push([mz(a[0], L[n][0], u), mz(a[1], L[n][1], u), 0, L[n][3]]); break; } d += h; a = L[n]; T.push(a); n++; } return T; };
+    const la = sigue(A, c0.i, (piel ? 34 : id === "dani" ? 40 : 62) * k + (c0.i === 1 ? Math.hypot(A[1][0] - c0.P[0], A[1][1] - c0.P[1]) * (piel ? .4 : id === "dani" ? .62 : .85) : 0)), lb = sigue(B, c0.j, (piel ? 40 : 92) * k), a = la[la.length - 1], z = lb[lb.length - 1], I = c0.P, rgb = (v, d) => v ? `rgb(${v.join()})` : d, ca = piel ? "#FDAE75" : rgb(A[Math.max(0, c0.i - 1)][3], "#2b252b"), correa = id === "nico", cb = piel || correa ? ca : rgb(z[3] || B[c0.j][3], ca), g = c.createLinearGradient(a[0], a[1], z[0], z[1]); g.addColorStop(.1, ca); g.addColorStop(.8, cb);
+    const dentro = [-l * 26, -8], ctl = [mz(I[0], (a[0] + z[0]) / 2, .1), mz(I[1], (a[1] + z[1]) / 2, .1)];
+    return {
+      detras() { c.beginPath(); c.moveTo(a[0], a[1]); c.quadraticCurveTo(...ctl, z[0], z[1]); c.lineTo(z[0] + dentro[0], z[1]); c.lineTo(I[0] + dentro[0], I[1] - 24); c.lineTo(b.S[0] - l * 6, b.S[1]); const u = la[Math.max(0, la.length - 2)], dx = a[0] - u[0], dy = a[1] - u[1], h = Math.hypot(dx, dy) || 1, n = [dy / h * l, -dx / h * l]; c.lineTo(a[0] + n[0] * 12, a[1] + n[1] * 12); c.closePath(); c.fillStyle = g; c.fill(); c.beginPath(); c.moveTo(a[0], a[1]); c.quadraticCurveTo(...ctl, z[0], z[1]); c.lineWidth = 5.4; c.lineCap = "round"; c.strokeStyle = TINTA; c.stroke(); },
+      encima() {
+        if (piel) return; if (!correa && lb.length > 1) { const L = lb.slice(0, -1), n = L.length; if (n > 1) { c.save(); c.lineCap = "round"; c.lineJoin = "round"; c.strokeStyle = cb; for (let i = 1; i < n; i++) { const u = i / n; c.lineWidth = 9 * (1 - u ** 3) + 1; c.beginPath(); c.moveTo(L[i - 1][0], L[i - 1][1]); c.lineTo(L[i][0], L[i][1]); c.stroke(); } c.restore(); } }
+        if (id === "nico") return; const w = c.globalAlpha; c.fillStyle = "#0D0A0E"; [[-40, -20, 3.2]].forEach(([x, y, r]) => { c.globalAlpha = w * k * .8; const q = [I[0] - l * -4, I[1] + 6], e = [I[0] + l * x * k, I[1] + y * k + 6], mx = (q[0] + e[0]) / 2, my = (q[1] + e[1]) / 2 + 5; c.beginPath(); c.moveTo(q[0], q[1] - r / 2); c.quadraticCurveTo(mx, my - r / 2, ...e); c.quadraticCurveTo(mx, my + r / 2, q[0], q[1] + r / 2); c.fill(); }); c.globalAlpha = w;
+      },
+    };
+  }
   function persona(id, s) {
     const f = s.fis, e = esqueleto(id, s, f && f.pend), { q, v, bI, bD, cx, cy, nx, ny, rotC, piezas } = e;
     en(s.x, s.y + (q.baja || 0) * (s.esc || 1), () => {
@@ -249,7 +274,8 @@
           if (id === "vale") tela("abrigo"); if (id === "nico") tela("mochila");
           if (!delante) br(bD);
           if (II) br(bI);
-          tela("pD"); tela("pI"); tela("c");
+          const ax = [!delante && axila(id, bD, piezas, f), II && axila(id, bI, piezas, f)].filter(Boolean); ax.forEach(a => a.detras());
+          tela("pD"); tela("pI"); tela("c"); ax.forEach(a => a.encima());
           en(nx, ny, () => { c.translate(s.cabX || 0, -14 + (s.cabY || 0)); cabeza(q, { ...s, rotC }); }, { rot: rotC });
           if (s.objeto) { const [ox, oy] = e.col.en(0, 200); en(ox, oy, () => { c.translate(0, -200); s.objeto("medio", bI, bD); }, { rot: e.col.giro(200) }); }
           if (delante) br(bD); else if (alza(bD)) br(bD, true);
