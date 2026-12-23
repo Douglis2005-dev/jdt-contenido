@@ -34,10 +34,10 @@
   };
   /* hombros: [cerca, lejos] · largo: [brazo, antebrazo] · pierna: cadera, rodilla y tobillo de cada una en reposo */
   const ELENCO = {
-    leo: { nombre: "Leo", hombros: [[-69, 49], [82, 70]], largo: [150, 135], ojos: [["leoA", 13, -75], ["leoB", 64, -61]], cerrado: [["guino", 13, -74, 1, .06], ["guino", 64, -60, .74, .2]], cejas: [[31.2, -96.3], [70.2, -82.7]], boca: [36, -31, .3, 24], sonrisa: [36.5, -29.7], pierna: [[[-9, 400], [-40, 590], [-74, 738]], [[66, 400], [58, 590], [38, 734]]] },
-    dani: { nombre: "Dani", hombros: [[-94, 38], [92, 72]], largo: [150, 135], ojos: [["leoA", 12, -80], ["daniB", 66, -67]], cerrado: [["guino", 12, -82], ["guino", 66, -66, .74, .2]], cejas: [[18.8, -101.8], [73.1, -89.7]], boca: [34, -40, .27, 25], sonrisa: [33.7, -35.8], pierna: [[[-22, 400], [-60, 590], [-80, 725]], [[78, 400], [52, 590], [40, 722]]] },
-    vale: { nombre: "Vale", mujer: true, baja: 52, hombros: [[-40, 4], [58, 34]], largo: [138, 122], mano: .92, ojos: [["nicoA", -8, -67, 1, -.13], ["nicoB", 47, -69, 1, -.18]], cerrado: [["valeA", -8, -66], ["valeB", 47, -70]], cejas: [[4, -92.7], [44, -95.2]], boca: [26, -30, -.02, 23], sonrisa: [28.2, -31.4], pierna: [[[-30, 330], [-60, 530], [-80, 700]], [[58, 330], [50, 530], [30, 690]]] },
-    nico: { nombre: "Nico", hombros: [[-70, 58], [84, 78]], largo: [150, 135], ojos: [["nicoA", 12, -80], ["nicoB", 63, -65]], cerrado: [["guino", 12, -78, 1, .06], ["guino", 63, -63, .74, .2]], cejas: [[21.3, -97.3], null], boca: [31, -35, .2, 27], sonrisa: [31.6, -34.8], pierna: [[[-10, 400], [-30, 580], [-52, 728]], [[78, 400], [70, 580], [48, 728]]] },
+    leo: { nombre: "Leo", hombros: [[-69, 49], [82, 70]], largo: [150, 135], ojos: [["leoA", 13, -75], ["leoB", 64, -61]], cerrado: [["guino", 13, -74, 1, .06], ["guino", 64, -60, .74, .2]], cejas: [[31.2, -96.3], [70.2, -82.7]], boca: [36, -31, .3, 24], sonrisa: [36.5, -29.7], pierna: [[[-5, 360], [-78, 735]], [[78, 360], [38, 732]]], rodilla: 565 },
+    dani: { nombre: "Dani", hombros: [[-94, 38], [92, 72]], largo: [150, 135], ojos: [["leoA", 12, -80], ["daniB", 66, -67]], cerrado: [["guino", 12, -82], ["guino", 66, -66, .74, .2]], cejas: [[18.8, -101.8], [73.1, -89.7]], boca: [34, -40, .27, 25], sonrisa: [33.7, -35.8], pierna: [[[-18, 360], [-80, 731]], [[80, 360], [38, 726]]], rodilla: 560 },
+    vale: { nombre: "Vale", mujer: true, baja: 52, hombros: [[-40, 4], [58, 34]], largo: [138, 122], mano: .92, ojos: [["nicoA", -8, -67, 1, -.13], ["nicoB", 47, -69, 1, -.18]], cerrado: [["valeA", -8, -66], ["valeB", 47, -70]], cejas: [[4, -92.7], [44, -95.2]], boca: [26, -30, -.02, 23], sonrisa: [28.2, -31.4], pierna: [[[-14, 285], [-82, 712]], [[62, 285], [34, 700]]], rodilla: 520 },
+    nico: { nombre: "Nico", hombros: [[-70, 58], [84, 78]], largo: [150, 135], ojos: [["nicoA", 12, -80], ["nicoB", 63, -65]], cerrado: [["guino", 12, -78, 1, .06], ["guino", 63, -63, .74, .2]], cejas: [[21.3, -97.3], null], boca: [31, -35, .2, 27], sonrisa: [31.6, -34.8], pierna: [[[8, 360], [-52, 728]], [[94, 360], [40, 724]]], rodilla: 570 },
   };
   const memo = {}, MP = 3;
   function trazos(q, ancho, alto, M) { const k = document.createElement("canvas"); k.width = Math.ceil(ancho * M); k.height = Math.ceil(alto * M); const x = k.getContext("2d"); x.scale(M / q.k, M / q.k); x.lineWidth = 1.2; return [k, x]; }
@@ -55,19 +55,25 @@
       x.restore();
     }
   }
+  const SOBRA = { dani_pD: [[[-20, 476], [16, 476], [11, 520], [9, 548], [18, 572], [-20, 566]]], vale_pD: [[[-22, 789], [6, 789], [6, 806], [-22, 806]]] };   // rayas del dibujo original que quedaban al aire
   /* Quita restos sueltos de otras partes del dibujo (un mechón pegado al cuello, una raya): solo quedan las manchas grandes. */
   function migas(x, k) {
     const { width: w, height: h } = k, I = x.getImageData(0, 0, w, h), d = I.data, v = new Uint8Array(w * h), pila = new Int32Array(w * h), G = []; let may = 0;
     for (let i = 0; i < v.length; i++) if (!v[i] && d[i * 4 + 3] > 24) { let a = 0, b = 0; pila[b++] = i; v[i] = 1; while (a < b) { const p = pila[a++], X = p % w; for (const q of [X ? p - 1 : -1, X < w - 1 ? p + 1 : -1, p - w, p + w]) if (q >= 0 && q < v.length && !v[q] && d[q * 4 + 3] > 24) { v[q] = 1; pila[b++] = q; } } may = Math.max(may, b); G.push(b < 2e4 ? pila.slice(0, b) : { length: b }); }
     let n = 0; for (const g of G) if (g.length < may * .012 && g.forEach) { n++; g.forEach(p => { d[p * 4 + 3] = 0; }); } if (n) x.putImageData(I, 0, 0);
   }
-  function pz(n) { if (memo["_" + n]) return memo["_" + n]; const q = window.JDT_PIEZAS[n], M = n[1] === "_" ? 4 : MP, [k, x] = trazos(q, q.w, q.h, M); for (const [f, d] of q.p) { x.fillStyle = f; x.strokeStyle = f; const p = P(d); x.fill(p); x.stroke(p); } despeja(n, q, x, k, M); if (/^(leo|dani|vale|nico)_/.test(n)) migas(x, k); return memo["_" + n] = { k, M, x: q.x, y: q.y, w: k.width / M, h: k.height / M }; }
+  /* De frente, el zapato de adelante mira a la cámara; al caminar de lado usa el otro zapato, que ya está dibujado de perfil. */
+  function deLado(n) {
+    const id = n.split("_")[0], K = "L" + n; if (memo[K]) return memo[K]; const q = ELENCO[id], a = pz(n), b = pz(id + "_pD"), k = document.createElement("canvas"), M = a.M, [A, B] = [q.pierna[0][1], q.pierna[1][1]], ya = A[1] - 2; k.width = a.k.width; k.height = a.k.height; const x = k.getContext("2d"), al = (ya - a.y) * M;
+    x.drawImage(a.k, 0, 0, a.k.width, al, 0, 0, a.k.width, al); x.globalCompositeOperation = "destination-over"; const yb = B[1] - 14, py = (yb - b.y) * M; x.drawImage(b.k, 0, py, b.k.width, b.k.height - py, (b.x + A[0] - B[0] - a.x) * M, (yb + A[1] - B[1] - a.y) * M, b.k.width, b.k.height - py); return memo[K] = { ...a, k };
+  }
+  function pz(n) { if (memo["_" + n]) return memo["_" + n]; const q = window.JDT_PIEZAS[n], M = n[1] === "_" ? 4 : MP, [k, x] = trazos(q, q.w, q.h, M); for (const [f, d] of q.p) { x.fillStyle = f; x.strokeStyle = f; const p = P(d); x.fill(p); x.stroke(p); } despeja(n, q, x, k, M); if (/^(leo|dani|vale|nico)_/.test(n)) { (SOBRA[n] || []).forEach(g => { x.save(); x.setTransform(M, 0, 0, M, -q.x * M, -q.y * M); x.globalCompositeOperation = "destination-out"; x.beginPath(); g.forEach((v, i) => i ? x.lineTo(...v) : x.moveTo(...v)); x.fill(); x.restore(); }); migas(x, k); } return memo["_" + n] = { k, M, x: q.x, y: q.y, w: k.width / M, h: k.height / M }; }
   const pon = (n, x = 0, y = 0, o) => { const q = pz(n), f = () => c.drawImage(q.k, q.x, q.y, q.w, q.h); c.imageSmoothingQuality = "high"; if (o) en(x, y, f, o); else { c.save(); c.translate(x, y); f(); c.restore(); } };
   /* Malla: dibuja una pieza por franjas; cada fila (alto en la pieza) trae sus dos bordes ya colocados. */
   let CRECE = 1.3;                                                         // cuánto se montan las franjas: siempre más de un píxel de pantalla
   function tri(q, a, b, d, A, B, D) {
     const den = (b[0] - a[0]) * (d[1] - a[1]) - (d[0] - a[0]) * (b[1] - a[1]), gx = (A[0] + B[0] + D[0]) / 3, gy = (A[1] + B[1] + D[1]) / 3; if (Math.abs(den) < 1e-6) return;
-    const m = i => [((B[i] - A[i]) * (d[1] - a[1]) - (D[i] - A[i]) * (b[1] - a[1])) / den, ((D[i] - A[i]) * (b[0] - a[0]) - (B[i] - A[i]) * (d[0] - a[0])) / den], [p, r] = m(0), [u, v] = m(1); if (Math.abs(p * v - r * u) < .07) return;   // un pliegue casi cerrado no se dibuja: dejaría hilitos
+    const m = i => [((B[i] - A[i]) * (d[1] - a[1]) - (D[i] - A[i]) * (b[1] - a[1])) / den, ((D[i] - A[i]) * (b[0] - a[0]) - (B[i] - A[i]) * (d[0] - a[0])) / den], [p, r] = m(0), [u, v] = m(1); if (p * v - r * u < .07) return;   // un pliegue casi cerrado no se dibuja: dejaría hilitos
     // el recorte crece .9 px por cada lado para que no se vean las uniones entre franjas
     const V = [A, B, D], N = V.map((z, i) => { const w = V[(i + 1) % 3], h = Math.hypot(w[0] - z[0], w[1] - z[1]) || 1; let n = [(w[1] - z[1]) / h, (z[0] - w[0]) / h]; if ((gx - z[0]) * n[0] + (gy - z[1]) * n[1] > 0) n = [-n[0], -n[1]]; return n; });
     c.save(); c.beginPath(); V.forEach((z, i) => { const n = N[i], m = N[(i + 2) % 3], x = n[0] + m[0], y = n[1] + m[1], e = CRECE * Math.min(2, 2 / Math.max(.05, x * x + y * y)); c[i ? "lineTo" : "moveTo"](z[0] + x * e, z[1] + y * e); }); c.clip();
@@ -85,8 +91,8 @@
   function mallaTela(z, T, F, { y0 = -1e9, y1 = 1e9 } = {}) {
     const { nx, ny } = T, q = T.z, tr = c.getTransform(), Q = new Array(nx * ny); CRECE = Math.max(1, 1.35 / Math.hypot(tr.a, tr.b)); c.imageSmoothingQuality = "high";
     for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) { const k = j * nx + i, X = T.x[k], Y = T.y[k]; Q[k] = F(X, Y, T.dx[k], T.dy[k]); }
-    for (let j = 1; j < ny; j++) { const ya = q.y + q.h * (j - 1) / (ny - 1), yb = q.y + q.h * j / (ny - 1); if (yb < y0 || ya > y1) continue;
-      for (let i = 1; i < nx; i++) { const xa = q.x + q.w * (i - 1) / (nx - 1), xb = q.x + q.w * i / (nx - 1), A = Q[(j - 1) * nx + i - 1], B = Q[(j - 1) * nx + i], C = Q[j * nx + i - 1], D = Q[j * nx + i]; tri(z, [xa, ya], [xb, ya], [xa, yb], A, B, C); tri(z, [xb, ya], [xb, yb], [xa, yb], B, D, C); } }
+    for (let j = 1; j < ny; j++) { const ya = T.y[(j - 1) * nx], yb = T.y[j * nx]; if (yb < y0 || ya > y1) continue;
+      for (let i = 1; i < nx; i++) { const xa = T.x[i - 1], xb = T.x[i], A = Q[(j - 1) * nx + i - 1], B = Q[(j - 1) * nx + i], C = Q[j * nx + i - 1], D = Q[j * nx + i]; tri(z, [xa, ya], [xb, ya], [xa, yb], A, B, C); tri(z, [xb, ya], [xb, yb], [xa, yb], B, D, C); } }
   }
   const hueco = h => { const p = new Path2D(), n = h.length, m = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; p.moveTo(...m(h[n - 1], h[0])); h.forEach((a, i) => p.quadraticCurveTo(...a, ...m(a, h[(i + 1) % n]))); p.closePath(); return p; };
   function ojo(q, i, s) {
@@ -171,30 +177,61 @@
     const { q, l, n, S, E, W, cx, R, g1, g2, m, e, rot } = z, L1 = q.largo[0], todo = pz(n), dentro = sinBorde(n), col = window.JDT_PIEZAS[n].codo[2], x0 = todo.x - 4, w = todo.w + 8;
     const alto = f => { c.save(); c.translate(...S); c.rotate(g1); c.scale(1, z.z.k1); f(); c.restore(); }, bajo = f => { c.save(); c.translate(...E); c.rotate(g2); c.scale(1, z.z.k2); c.translate(-cx, -L1); f(); c.restore(); };
     const pinta = (p, y0, y1, hueco) => { c.save(); const arriba = y1 <= L1 + 1.01, gg = arriba ? g1 : g2, kk = arriba ? z.z.k1 : z.z.k2; const r = new Path2D(); r.rect(x0 - 40, y0, w + 80, y1 - y0); if (hueco) r.arc(cx, L1, hueco, 0, 7); c.clip(r, "evenodd"); c.imageSmoothingQuality = "high"; if (T) mallaTela(p, T, (x, y, dx, dy) => { const [u, v] = gira([dx, dy], -gg); return [x + u, y + v * .4 / kk]; }, { y0: y0 - 24, y1: y1 + 24 }); else c.drawImage(p.k, p.x, p.y, p.w, p.h); c.restore(); }, disco = (P, r, f) => { c.fillStyle = f; c.fill(elipse(P[0], P[1], r)); };
-    if (!soloAbajo) { alto(() => pinta(todo, todo.y - 2, L1 + 1)); disco(E, R - .5, TINTA); alto(() => pinta(dentro, todo.y - 2, L1 + 1)); disco(E, R - 5.8, col); }
+    // al doblar el brazo asoma la punta del codo, y por dentro queda el pliegue
+    const un = (a, b) => { const x = a[0] - b[0], y = a[1] - b[1], h = Math.hypot(x, y) || 1; return [x / h, y / h]; }, ua = un(S, E), ub = un(W, E), su = [ua[0] + ub[0], ua[1] + ub[1]], hs = Math.hypot(...su) || 1, af = [-su[0] / hs, -su[1] / hs], dob = suave((Math.abs(z.z.b) - 35) / 70) * suave((178 - Math.abs(z.z.b)) / 25) * (q.id === "dani" ? 1 : q.mujer ? .35 : .6);
+    const olecranon = (r, f) => { disco(E, r, f); if (dob < .02) return; const d = 13 * dob, r2 = r * .66, T2 = [E[0] + af[0] * (r - r2 + d), E[1] + af[1] * (r - r2 + d)], n = [-af[1], af[0]]; disco(T2, r2, f); c.beginPath(); [[E, r * .97, 1], [T2, r2, 1], [T2, r2, -1], [E, r * .97, -1]].forEach(([p, k, g], i) => { const a = i === 1 || i === 2 ? .35 : -.12, X = p[0] + n[0] * k * g * Math.cos(a) + af[0] * k * Math.sin(a), Y = p[1] + n[1] * k * g * Math.cos(a) + af[1] * k * Math.sin(a); i ? c.lineTo(X, Y) : c.moveTo(X, Y); }); c.fill(); };
+    if (!soloAbajo) { alto(() => pinta(todo, todo.y - 2, L1 + 1)); olecranon(R - .5, TINTA); alto(() => pinta(dentro, todo.y - 2, L1 + 1)); olecranon(R - 5.8, col); }
     if (cosa) cosa("mano", z); disco(W, 18.5 * e, TINTA); pon("m_" + m.p, W[0], W[1], { rot, esc: e, ex: e * (l === m.de ? 1 : -1) });
     const fin = L1 + q.largo[1] - 2; bajo(() => pinta(todo, L1 - 1, fin, R * .82)); bajo(() => pinta(dentro, L1 - 1, fin)); bajo(() => { c.save(); c.beginPath(); c.rect(x0, fin - 3, w, 40); c.clip(); c.fillStyle = PIEL; c.fill(elipse(0, fin, 14.5 * e, 13 * e)); c.restore(); });
+    if (q.id === "dani" && dob > .1) { const p = [E[0] - af[0] * R * .5, E[1] - af[1] * R * .5]; curva(p, [p[0] - af[0] * 9 + ub[0] * 5, p[1] - af[1] * 9 + ub[1] * 5], [p[0] - af[0] * 15 + ub[0] * 15, p[1] - af[1] * 15 + ub[1] * 15], 3, `rgba(150,72,34,${.75 * dob})`); }
   }
   /* ------------------------------------------------------------ piernas: en reposo son las del dibujo; al caminar se doblan por cadera, rodilla y tobillo */
-  function piernaEn(q, l, [dx, dy], rp) {
-    const i = l < 0 ? 0 : 1; if (Math.abs(dx) + Math.abs(dy) + Math.abs(rp) < .05) return (x, y) => [x, y, 0];
-    const [C, K0, T0] = q.pierna[i], T = [T0[0] + dx, T0[1] + dy], a = Math.hypot(K0[0] - C[0], K0[1] - C[1]), b = Math.hypot(T0[0] - K0[0], T0[1] - K0[1]), lado = Math.sign((T0[0] - C[0]) * (K0[1] - C[1]) - (T0[1] - C[1]) * (K0[0] - C[0])) || 1, adel = codo(C, T, a, b, -1), repo = codo(C, T, a, b, lado), u = suave((Math.abs(dx) + Math.abs(dy)) / 50), K = [mz(repo[0], adel[0], u), mz(repo[1], adel[1], u)], Tp = (h => { const g = Math.atan2(T[1] - K[1], T[0] - K[0]); return [K[0] + Math.cos(g) * h, K[1] + Math.sin(g) * h]; })(b);
-    const an = (p, r) => Math.atan2(r[1] - p[1], r[0] - p[0]), g1 = an(C, K) - an(C, K0), g2 = an(K, Tp) - an(K0, T0), mu = (J, N, g) => p => { const v = gira([p[0] - J[0], p[1] - J[1]], g); return [N[0] + v[0], N[1] + v[1]]; }, B = [p => p, mu(C, C, g1), mu(K0, K, g2), mu(T0, Tp, g2 * .35 + rp)], G = [0, g1, g2, g2 * .35 + rp];
-    return (x, Y) => { const w1 = suave((Y - C[1] + 70) / 150), w2 = suave((Y - K0[1] + 100) / 200), w3 = suave((Y - T0[1] + 34) / 44), w = [1 - w1, w1 * (1 - w2), w1 * w2 * (1 - w3), w1 * w2 * w3], o = [0, 0, 0]; B.forEach((z, n) => { if (w[n] > 0) { const v = z([x, Y]); o[0] += v[0] * w[n]; o[1] += v[1] * w[n]; o[2] += G[n] * w[n]; } }); return o; };
+  /* Articulación: dobla lo que queda después de J un ángulo g. El hueso no se curva: solo cambia la zona de la bisagra.
+     Por fuera la tela se tensa y redondea; por dentro se junta en un pliegue, como la corva o la ingle. t: hacia dónde sigue el hueso. */
+  function dobla([x, y], J, t, g, corre = 0, bulto = 0) {
+    if (Math.abs(g) < .002) return [x, y]; const sg = g > 0 ? 1 : -1, n = [t[1] * sg, -t[0] * sg], rx = x - J[0] - n[0] * corre, ry = y - J[1] - n[1] * corre; let v = rx * t[0] + ry * t[1], u = rx * n[0] + ry * n[1], f;
+    if (u <= 0) { const w = -u * Math.tan(Math.min(1.25, Math.abs(g) / 2)), L = w * 1.7 + 22, m = Math.abs(v); f = v > 0 ? g : 0; if (m < L) v = (v > 0 ? 1 : -1) * (w + (L - w) * m / L); }
+    else { const h = Math.min(22, u * .55) + .01; f = g * suave((v + h) / (2 * h)); u += bulto * Math.sin(Math.min(1.57, Math.abs(g))) * Math.exp(-((v / 34) ** 2)); }
+    const r = gira([n[0] * u + t[0] * v, n[1] * u + t[1] * v], f); return [J[0] + n[0] * corre + r[0], J[1] + n[1] * corre + r[1]];
+  }
+  /* Pierna: cadera, rodilla, tobillo y punta del pie. Muslo y pantorrilla miden siempre lo mismo; la rodilla solo abre hacia adelante y el tobillo no pasa de lo que da uno real. */
+  function huesos(q, i) { const [C, A] = q.pierna[i], D = Math.hypot(A[0] - C[0], A[1] - C[1]), k = (q.rodilla - C[1]) / (A[1] - C[1]); return { C, A, t: [(A[0] - C[0]) / D, (A[1] - C[1]) / D], a: D * k, b: D * (1 - k), D, K: [mz(C[0], A[0], k), mz(C[1], A[1], k)] }; }
+  function piernaEn(q, l, [dx, dy], rp, punta = 0) {
+    const z = huesos(q, l < 0 ? 0 : 1), { C, A, t, a, b, D, K } = z; z.flex = 0; if (Math.abs(dx) + Math.abs(dy) + Math.abs(rp) + punta < .05) { const f = (x, y) => [x, y, 0]; f.z = z; return f; }
+    const X = A[0] + dx - C[0], Y = A[1] + dy - C[1], d = Math.hypot(X, Y), falta = D - d, dob = falta > 0 ? falta * falta / (falta + 5) : 0, d1 = Math.max(D - dob, Math.abs(a - b) + 12), k = lim(d / d1, .9, 1.05);   // casi recta cede un poquito antes de doblar: así la rodilla no tiembla
+    const al = Math.acos(lim((a * a + d1 * d1 - b * b) / (2 * a * d1), -1, 1)), kn = Math.PI - Math.acos(lim((a * a + b * b - d1 * d1) / (2 * a * b), -1, 1)), g0 = Math.atan2(Y, X) - Math.atan2(t[1], t[0]), g1 = g0 - al, g2 = g1 + kn, pie = lim(rp - g2, -.85, .5), m = l < 0 && !q.lado ? 0 : 1, B = [A[0] + 58, A[1] + 88]; Object.assign(z, { g1, flex: kn, pie });
+    const f = (x, y) => {
+      let p = [x, y]; const e = suave((y - A[1] + 8) / 14); let g = 0;
+      if (e > 0) { if (punta && m) { const w = suave((x - B[0] + 14) / 28) * punta; if (w > 0) { const r = gira([p[0] - B[0], p[1] - B[1]], -w); p = [B[0] + r[0], B[1] + r[1]]; } } const r = gira([p[0] - A[0], p[1] - A[1]], pie * e); p = [A[0] + r[0], A[1] + r[1]]; g += pie * e; }
+      if (k !== 1) { const v = lim((p[0] - C[0]) * t[0] + (p[1] - C[1]) * t[1], 0, D) * (k - 1); p = [p[0] + t[0] * v, p[1] + t[1] * v]; }
+      const v = (y - K[1]) / 30; p = dobla(p, [C[0] + t[0] * a * k, C[1] + t[1] * a * k], t, kn, 8, 9); g += kn * suave(.5 + v * .5);
+      p = dobla(p, C, t, g1, 0, 0); return [p[0], p[1], g + g1 * suave((y - C[1]) / 60 + .5)];
+    }; f.z = z; return f;
+  }
+  /* Pliegues de la tela detrás de la rodilla: salen al doblarla y se borran al estirarla. */
+  const TELA = { leo: ["#0B090C", "#4A424C"], vale: ["#0B090C", "#5A4C50"], nico: ["#0B090C", "#4A424C"], dani: ["#5A3A26", "#C89A6C"] };
+  function borde(n) { if (memo["w" + n]) return memo["w" + n]; const q = pz(n), z = huesos(ELENCO[n.split("_")[0]], n.endsWith("I") ? 0 : 1), y = Math.round((z.K[1] - q.y) * q.M), d = q.k.getContext("2d").getImageData(0, y, q.k.width, 1).data; let a = 0, b = q.k.width - 1; while (d[a * 4 + 3] < 120 && a < b) a++; while (d[b * 4 + 3] < 120 && b > a) b--; return memo["w" + n] = [q.x + a / q.M, q.x + b / q.M]; }
+  function corva(id, n, F) {
+    const z = F.z, v = suave(((z.flex || 0) - .22) / .55); if (v < .03) return; const [x0, x1] = borde(id + "_" + n), w = x1 - x0, y = z.K[1], [osc, luz] = TELA[id];
+    [[2, -3, .3, -17, .52, -20], [3, 3, .26, 3, .44, 1], [2, 9, .28, 21, .5, 27]].forEach(([dx, dy, a, ya, b, yb], i) => { const P = [F(x0 + 3 + dx, y + dy), F(x0 + w * a, y + ya), F(x0 + w * b * (.6 + .4 * v), y + yb)], g = c.globalAlpha, cuna = (d, gr, col, k) => { c.globalAlpha = g * v * k; c.beginPath(); c.moveTo(P[0][0], P[0][1] + d - gr); c.quadraticCurveTo(P[1][0], P[1][1] + d - gr * .7, P[2][0], P[2][1] + d); c.quadraticCurveTo(P[1][0], P[1][1] + d + gr * .7, P[0][0], P[0][1] + d + gr); c.fillStyle = col; c.fill(); }; cuna(4.2, 1.6, luz, .5); cuna(0, 2.7 - i * .3, osc, 1); c.globalAlpha = g; });
   }
   const NOM = l => l < 0 ? "I" : "D";
-  const cajaDe = n => { if (n.endsWith("_cara")) { const k = caraDe(n.split("_")[0]); return { x: k.x, y: k.y, w: k.w, h: k.h }; } const z = pz(n); return { x: z.x, y: z.y, w: z.w, h: z.h, codo: ELENCO[n.split("_")[0]].largo[0] }; };
+  const cajaDe = n => { if (n.endsWith("_cara")) { const k = caraDe(n.split("_")[0]); return { x: k.x, y: k.y, w: k.w, h: k.h }; } const z = pz(n); return { x: z.x, y: z.y, w: z.w, h: z.h, codo: ELENCO[n.split("_")[0]].largo[0], ...rejilla(n, z) }; };
+  /* Las piernas llevan más puntos en cadera, rodilla y tobillo, que es donde se doblan. */
+  const rejilla = (n, z) => { const m = n.match(/^(\w+)_p([ID])$/); if (!m) return {}; const { C, K, A } = huesos(ELENCO[m[1]], m[2] === "I" ? 0 : 1), Y = [z.y, z.y + z.h], pon = (c, r, p) => { for (let y = c - r; y <= c + r; y += p) if (y > z.y + 5 && y < z.y + z.h - 5) Y.push(y); }; pon(C[1], 48, 16); pon(K[1], 80, 10); pon(A[1], 24, 8); for (let y = z.y; y < z.y + z.h; y += 34) if (Y.every(v => Math.abs(v - y) > 14)) Y.push(y); const N = 11; return { filas: Y.sort((a, b) => a - b), cols: Array.from({ length: N + 1 }, (_, i) => z.x + z.w * i / N) }; };
   const piezasDe = id => ["cara", "c", "bI", "bD", "pI", "pD", ...(id === "vale" ? ["abrigo"] : id === "nico" ? ["mochila"] : [])].map(n => id + "_" + n);
   /* Esqueleto de un instante: dónde queda cada punto de cada pieza, sin física. Lo usan el dibujo y el simulador. */
   function esqueleto(id, s, pend) {
-    const q = ELENCO[id]; q.id = id; q.giroT = s.giroT || 0; const p0 = s.piernas || { I: [0, 0], D: [0, 0], rot: [0, 0] }, cx = s.cadX || 0, cy = s.cadY || 0, col = columna(q, s), p = s.piernas ? { I: [p0.I[0] - cx, p0.I[1] - cy], D: [p0.D[0] - cx, p0.D[1] - cy], rot: p0.rot } : p0;
+    const q = ELENCO[id]; q.id = id; q.giroT = s.giroT || 0; const p0 = s.piernas || { I: [0, 0], D: [0, 0], rot: [0, 0] }, cx = s.cadX || 0, pasa = p0.k || 0, centro = [0, 1].map(i => (q.pierna[i][0][0] - q.pierna[i][1][0]) * .8 * pasa), pie = [p0.I, p0.D].map((v, i) => [v[0] + centro[i], v[1]]);
+    /* Al andar, la cadera sube y baja lo que obligan las piernas: alta cuando un pie pasa debajo, baja con los dos apoyados. */
+    const baja = pasa ? pasa * pie.map((v, i) => { const h = huesos(q, i), X = h.A[0] + v[0] - cx - h.C[0], Y = h.A[1] + v[1] - h.C[1], L = h.D * .999; return Y - Math.sqrt(Math.max(1, L * L - X * X)); }).reduce((a, b) => 5 * Math.log(Math.exp(a / 5) + Math.exp(b / 5))) : 0, cy = (s.cadY || 0) + baja, col = columna(q, s), p = s.piernas ? { I: [pie[0][0] - cx, pie[0][1] - cy], D: [pie[1][0] - cx, pie[1][1] - cy], rot: p0.rot, punta: p0.punta || [0, 0] } : { ...p0, punta: [0, 0] }; q.lado = pasa > .5 && id !== "vale" || id === "vale";
     const T = s.trans || { a: s, b: s, k: 1 }, uno = (l, v) => l < 0 ? angulos(q, -1, v.manoI, v.poseI, v.rotI, v.codoI) : angulos(q, 1, v.manoD, v.poseD, v.rotD, v.codoD), calc = (l, T) => T.k >= 1 && !T.ks ? uno(l, T.b) : mezclaBrazo(uno(l, T.a), uno(l, T.b), T.ks || T.k), v = T.k < .5 ? T.a : T.b;
     const lado = l => { const z = { ...calc(l, T) }, A = s.antes && s.antes.trans, su = lim((52 - z.a) / 24) * (s.caja || (l < 0 ? v.codoI : v.codoD)?.[2] ? .12 : 1); if (A && !s.caja) { const w = calc(l, A), m = MANO[z.pose] || MANO.suelta, d = lim((z.a + z.b) - (w.a + w.b), -60, 60); z.h -= lim(d * (m.fija ? .35 : .8), -26, 26); } if (pend) { const [x, y] = pend[NOM(l)]; z.a += x; z.b += y; z.h += y * .5; } const o = arma(q, l, col, z); o.suelto = su; return o; }, bI = lado(-1), bD = lado(1);
-    const [nx, ny] = col.en(2, -30), rotC = col.giro(-30) * .62 + (s.ladeo || 0), pi = { I: piernaEn(q, -1, p.I, p.rot[0]), D: piernaEn(q, 1, p.D, p.rot[1]) };
+    const [nx, ny] = col.en(2, -30), rotC = col.giro(-30) * .62 + (s.ladeo || 0), pi = { I: piernaEn(q, -1, p.I, p.rot[0], p.punta[0]), D: piernaEn(q, 1, p.D, p.rot[1], p.punta[1]) };
     const deBrazo = b => { const L1 = q.largo[0]; return (x, y) => { const u = y < L1, r = u ? gira([x, y * b.z.k1], b.g1) : gira([x - b.cx, (y - L1) * b.z.k2], b.g2), O = u ? b.S : b.E; return [O[0] + r[0], O[1] + r[1], u ? b.g1 : b.g2]; }; };
     const deTorso = (x, y) => { const v = col.en(x, y); return [v[0], v[1], col.giro(y)]; }, F = { cara: (x, y) => { const r = gira([x + (s.cabX || 0), y - 14 + (s.cabY || 0)], rotC); return [nx + r[0], ny + r[1], rotC]; }, c: deTorso, abrigo: deTorso, mochila: deTorso, bI: deBrazo(bI), bD: deBrazo(bD), pI: pi.I, pD: pi.D }, piezas = {}; for (const n of piezasDe(id)) piezas[n] = F[n.slice(id.length + 1)];
     const B = b => ({ S: b.S, E: b.E, P: b.P, l: b.l, suelto: b.suelto });
-    return { q, col, T, v, bI, bD, p, cx, cy, nx, ny, rotC, piezas, brazos: { I: B(bI), D: B(bD) }, ox: (s.espejo ? -1 : 1) * (s.x || 0) / (s.esc || 1) + cx, oy: (s.y || 0) / (s.esc || 1) + cy - (s.salto || 0), viento: (s.viento || 0) };
+    return { q, col, T, v, lado: pasa > .5 && id !== "vale", pi, bI, bD, p, cx, cy, nx, ny, rotC, piezas, brazos: { I: B(bI), D: B(bD) }, ox: (s.espejo ? -1 : 1) * (s.x || 0) / (s.esc || 1) + cx, oy: (s.y || 0) / (s.esc || 1) + cy - (s.salto || 0), viento: (s.viento || 0) };
   }
   const fisica = (clave, id, t, sEn) => { const cajas = {}; piezasDe(id).forEach(n => cajas[n] = cajaDe(n)); return window.JDTF.hasta(clave, id, cajas, t, (T, pend) => esqueleto(id, sEn(T), pend)); };
   /* Cordones, collar y cadena: contorno, color y eslabones. */
@@ -204,10 +241,10 @@
     en(s.x, s.y + (q.baja || 0) * (s.esc || 1), () => {
       if (window.__revisa) window.__mano = { I: [bI.W[0], bI.W[1]], D: [bD.W[0], bD.W[1]] };
       // Brazo levantado: el hombro sale por detrás del torso (no se pega encima del pecho) y el antebrazo pasa por delante de la cara.
-      const ID = bD.z.a > 68, II = bI.z.a > 68, alza = z => z.W[1] < z.S[1] + 40, delante = !ID && (v.lejosDelante ?? bD.P[0] < q.hombros[1][0] - 22), tela = n => { const N = id + "_" + n, T = f ? f.telas[N] : LISA(N), F = piezas[N]; mallaTela(pz(N), T, (x, y, dx, dy) => { const w = F(x, y); return [w[0] + dx, w[1] + dy]; }); cuerdas(f, N); }, br = (b, solo) => brazo(b, s.objeto, solo, f && f.telas[b.n]), cerca = () => br(bI, II);
+      const ID = bD.z.a > 68, II = bI.z.a > 68, alza = z => z.W[1] < z.S[1] + 40, delante = !ID && (v.lejosDelante ?? bD.P[0] < q.hombros[1][0] - 22), tela = n => { const N = id + "_" + n, T = f ? f.telas[N] : LISA(N), F = piezas[N]; mallaTela(n === "pI" && e.lado ? deLado(N) : pz(N), T, (x, y, dx, dy) => { const w = F(x, y); return [w[0] + dx, w[1] + dy]; }); if (n[0] === "p") corva(id, n, F); cuerdas(f, N); }, br = (b, solo) => brazo(b, s.objeto, solo, f && f.telas[b.n]), cerca = () => br(bI, II);
       const suelo = f => en(cx, cy - (s.salto || 0), f);
       const cuerpo = () => {
-        if (s.piernas) { const al = lim((s.salto || 0) / 150); c.fillStyle = `rgba(40,30,60,${.28 - al * .16})`; c.fill(elipse(q.pierna[0][2][0] * .5 + q.pierna[1][2][0] * .5 + 20, 850 - (q.baja || 0), 158 * (1 - al * .35), 17 * (1 - al * .35))); }
+        if (s.piernas) { const al = lim((s.salto || 0) / 150); c.fillStyle = `rgba(40,30,60,${.28 - al * .16})`; c.fill(elipse(q.pierna[0][1][0] * .5 + q.pierna[1][1][0] * .5 + 20, 850 - (q.baja || 0), 158 * (1 - al * .35), 17 * (1 - al * .35))); }
         suelo(() => {
           if (id === "vale") tela("abrigo"); if (id === "nico") tela("mochila");
           if (!delante) br(bD);

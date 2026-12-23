@@ -32,9 +32,9 @@
 
   class Tela {
     constructor(n, z) {                                                     // z: caja de la pieza en el dibujo
-      const cl = n.endsWith("_cara") ? "cara" : n.split("_")[1].replace(/[ID]$/, ""), f = BLANDO[n] || BLANDO[n.replace(/[ID]$/, "")] || (() => 0); [this.nx, this.ny] = RED[cl] || [6, 10]; this.n = n; this.z = z;
+      const cl = n.endsWith("_cara") ? "cara" : n.split("_")[1].replace(/[ID]$/, ""), f = BLANDO[n] || BLANDO[n.replace(/[ID]$/, "")] || (() => 0); [this.nx, this.ny] = z.filas ? [z.cols.length, z.filas.length] : RED[cl] || [6, 10]; this.n = n; this.z = z;
       const N = this.nx * this.ny, A = () => new Float64Array(N); this.N = N; this.x = A(); this.y = A(); this.w = A(); this.dx = A(); this.dy = A(); this.vx = A(); this.vy = A(); this.tx = A(); this.ty = A(); this.ux = A(); this.uy = A(); this.r = A();
-      for (let j = 0; j < this.ny; j++) for (let i = 0; i < this.nx; i++) { const k = j * this.nx + i, X = z.x + z.w * i / (this.nx - 1), Y = z.y + z.h * j / (this.ny - 1); this.x[k] = X; this.y[k] = Y; this.w[k] = lim(f(X, Y)) * (cl === "b" ? sv((Math.abs(Y - z.codo) - 12) / 44) : 1); }   // el codo va firme: ahí se une el brazo con el antebrazo
+      for (let j = 0; j < this.ny; j++) for (let i = 0; i < this.nx; i++) { const k = j * this.nx + i, X = z.cols ? z.cols[i] : z.x + z.w * i / (this.nx - 1), Y = z.filas ? z.filas[j] : z.y + z.h * j / (this.ny - 1); this.x[k] = X; this.y[k] = Y; this.w[k] = lim(f(X, Y)) * (cl === "b" ? sv((Math.abs(Y - z.codo) - 12) / 44) : 1); }   // el codo va firme: ahí se une el brazo con el antebrazo
       this.tope = { cara: 34, b: 26, c: 34, abrigo: 44, mochila: 14, p: 30 }[cl]; this.alza = cl === "c" ? 9 : 1e9; this.viva = this.w.some(v => v > .02); this.nuevo = true;
     }
     meta(F) { for (let k = 0; k < this.N; k++) { this.ux[k] = this.tx[k]; this.uy[k] = this.ty[k]; const [X, Y, r] = F(this.x[k], this.y[k]); this.tx[k] = X; this.ty[k] = Y; this.r[k] = r || 0; } if (this.nuevo) { this.ux.set(this.tx); this.uy.set(this.ty); this.pvx = new Float64Array(this.N); this.pvy = new Float64Array(this.N); this.nuevo = false; } }
@@ -54,7 +54,7 @@
       for (let k = 0; k < this.N; k++) if (w[k] >= .02) { dx[k] += vx[k] * h; dy[k] += vy[k] * h; const D = Math.hypot(dx[k], dy[k]), M = 4 + this.tope * w[k]; if (D > M * .6) { const e = M * (.6 + .4 * Math.tanh((D / M - .6) / .4)) / D; dx[k] *= e; dy[k] *= e; vx[k] *= .97; vy[k] *= .97; } if (dy[k] < -this.alza) { dy[k] = -this.alza; vy[k] *= .5; } }   // el tope frena de a poco; el borde de la camisa casi no sube
     }
     acelera(H) { this.ax ||= new Float64Array(this.N); this.ay ||= new Float64Array(this.N); for (let k = 0; k < this.N; k++) { const X = (this.tx[k] - this.ux[k]) / H, Y = (this.ty[k] - this.uy[k]) / H; this.ax[k] = lim((X - this.pvx[k]) / H, -9000, 9000); this.ay[k] = lim((Y - this.pvy[k]) / H, -9000, 9000); if (this.recien) this.ax[k] = this.ay[k] = 0; this.pvx[k] = X; this.pvy[k] = Y; } this.recien = false; }
-    en(x, y) { const { nx, ny, z } = this, u = lim((x - z.x) / z.w) * (nx - 1), v = lim((y - z.y) / z.h) * (ny - 1), i = Math.min(nx - 2, Math.floor(u)), j = Math.min(ny - 2, Math.floor(v)), a = u - i, b = v - j, k = j * nx + i, m = A => (A[k] * (1 - a) + A[k + 1] * a) * (1 - b) + (A[k + nx] * (1 - a) + A[k + nx + 1] * a) * b; return [m(this.dx), m(this.dy)]; }
+    en(x, y) { const { nx, ny, z } = this, u = lim((x - z.x) / z.w) * (nx - 1), v = z.filas ? (() => { let j = 1; while (j < ny - 1 && z.filas[j] < y) j++; return j - 1 + lim((y - z.filas[j - 1]) / (z.filas[j] - z.filas[j - 1])); })() : lim((y - z.y) / z.h) * (ny - 1), i = Math.min(nx - 2, Math.floor(u)), j = Math.min(ny - 2, Math.floor(v)), a = u - i, b = v - j, k = j * nx + i, m = A => (A[k] * (1 - a) + A[k + 1] * a) * (1 - b) + (A[k + nx] * (1 - a) + A[k + nx + 1] * a) * b; return [m(this.dx), m(this.dy)]; }
   }
   class Cuerda {
     constructor(d) {                                                        // reparte el recorrido en tramos iguales
