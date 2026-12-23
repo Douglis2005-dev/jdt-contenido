@@ -1,0 +1,106 @@
+{
+  "base": "2026-12-22-2033-software-a-medida-rigidez-saas",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Son las nueve y Leo ve su sistema limitar la operación diaria.",
+      "palabras": 12,
+      "textos": [
+        "Leo mira una pantalla con un sistema rígido que muestra una cinta métrica encogiéndose sobre su escritorio.",
+        "*Sistema* rígido"
+      ],
+      "dur_s": 4.55,
+      "oido": "Son las 9 y leo de su sistema limitar la operación diaria."
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "El software común obliga a cambiar el flujo de trabajo.",
+      "palabras": 10,
+      "textos": [
+        "Leo revisa un documento de Excel estático donde los datos de ventas se quedan flotando sin conectar.",
+        "*Datos* desconectados"
+      ],
+      "dur_s": 4.09,
+      "oido": "El software común obliga a cambiar. El flujo de trabajo."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Una plataforma estricta frena el ritmo de tu empresa.",
+      "palabras": 9,
+      "textos": [
+        "Leo mira una terminal con alertas de facturación incompleta mientras la contabilidad se desordena.",
+        "*Contabilidad* rota"
+      ],
+      "dur_s": 3.82,
+      "oido": "Una plataforma estricta frena, el ritmo de tu empresa."
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Creamos una plataforma que se adapta a tu negocio.",
+      "palabras": 9,
+      "textos": [
+        "Leo muestra una pantalla limpia donde la aplicación a medida se ajusta a su modelo sin romper nada.",
+        "*Plataforma* adaptable"
+      ],
+      "dur_s": 3.27,
+      "oido": "Creamos una plataforma que se adapta a tu negocio."
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.2,
+      "oido": "Hablemos de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-22-2033-software-a-medida-rigidez-saas.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "Son las 9 y leo de su sistema limitar la operación diaria. El software común obliga a cambiar. El flujo de trabajo. Una plataforma estricta frena, el ritmo de tu empresa. Creamos una plataforma que se adapta a tu negocio. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.95,
+  "sobra_en_la_voz": [
+    "9"
+  ],
+  "audio": {
+    "duracion_s": 18.93,
+    "habla_s": 17.02,
+    "inicio_habla_s": 0.16,
+    "pausas": 1,
+    "pausa_mas_larga_s": 0.4,
+    "respiros": 5,
+    "tono": {
+      "mediana_hz": 203,
+      "variacion_st": 3.39,
+      "rango_st": 8.67
+    },
+    "silencio_total": false,
+    "palabras_por_min": 155
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-22-2033-software-a-medida-rigidez-saas.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 18.93 s, 155 palabras/min, 1 pausas (la mayor 0.4 s), tono variacion 3.39 st, mediana 203 Hz.\n- Se oye el 95% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («9»). Transcripcion: «Son las 9 y leo de su sistema limitar la operación diaria. El software común obliga a cambiar. El flujo de trabajo. Una plataforma estricta frena, el ritmo de tu empresa. Creamos una plataforma que se adapta a tu negocio. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 4.55 s — Leo mira una pantalla con un sistema rígido que muestra una cinta métr; 2) hyperframes/oscuro 4.09 s — Leo revisa un documento de Excel estático donde los datos de ventas se; 3) hyperframes/oscuro 3.82 s — Leo mira una terminal con alertas de facturación incompleta mientras l; 4) hyperframes/oscuro 3.27 s — Leo muestra una pantalla limpia donde la aplicación a medida se ajusta; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
