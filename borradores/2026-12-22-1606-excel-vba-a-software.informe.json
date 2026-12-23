@@ -1,0 +1,107 @@
+{
+  "base": "2026-12-22-1606-excel-vba-a-software",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¡Trece años dependiendo de macros frágiles en Excel!",
+      "palabras": 8,
+      "textos": [
+        "Un usuario mira con frustración la pantalla de un computador mientras una macro en Excel se congela con un aviso de error",
+        "*Trece años* con la *macro*"
+      ],
+      "dur_s": 3.47,
+      "oido": "13 años detendiendo de macros frágiles en Excel."
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Cada actualización rompe tu archivo y frena el negocio.",
+      "palabras": 9,
+      "textos": [
+        "El archivo de Excel se cierra solo y la pantalla muestra una celda dañada con una caja de datos perdidos",
+        "*Archivos* que *fallan*"
+      ],
+      "dur_s": 4.18,
+      "oido": "Cada actualización rompe tu archivo y frena el negocio."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "JDT reemplaza tu hoja por un sistema estable.",
+      "palabras": 8,
+      "textos": [
+        "Entra una animación con el KIT de JDT mostrando un sistema a medida fluido y rápido con pestañas ordenadas",
+        "*Sistema* a *medida*"
+      ],
+      "dur_s": 3.32,
+      "oido": "JTD te reemplaza tu poja por un sistema estable."
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Tus datos quedan seguros y listos para crecer.",
+      "palabras": 8,
+      "textos": [
+        "Un tablero moderno en pantalla muestra datos claros mientras el equipo trabaja tranquilo",
+        "*Control* total"
+      ],
+      "dur_s": 2.87,
+      "oido": "Tus datos quedan seguros y listos para crecer."
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.2,
+      "oido": "Hablemos de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-22-1606-excel-vba-a-software.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "13 años detendiendo de macros frágiles en Excel. Cada actualización rompe tu archivo y frena el negocio. JTD te reemplaza tu poja por un sistema estable. Tus datos quedan seguros y listos para crecer. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.95,
+  "sobra_en_la_voz": [
+    "13",
+    "jtd"
+  ],
+  "audio": {
+    "duracion_s": 17.04,
+    "habla_s": 15.08,
+    "inicio_habla_s": 0.16,
+    "pausas": 0,
+    "pausa_mas_larga_s": 0.0,
+    "respiros": 5,
+    "tono": {
+      "mediana_hz": 190,
+      "variacion_st": 3.21,
+      "rango_st": 8.74
+    },
+    "silencio_total": false,
+    "palabras_por_min": 147
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-22-1606-excel-vba-a-software.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 17.04 s, 147 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 3.21 st, mediana 190 Hz.\n- Se oye el 95% de lo que dice el guion; ademas la voz dice 2 palabras que no estan en el guion («13 jtd»). Transcripcion: «13 años detendiendo de macros frágiles en Excel. Cada actualización rompe tu archivo y frena el negocio. JTD te reemplaza tu poja por un sistema estable. Tus datos quedan seguros y listos para crecer. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.47 s — Un usuario mira con frustración la pantalla de un computador mientras ; 2) hyperframes/oscuro 4.18 s — El archivo de Excel se cierra solo y la pantalla muestra una celda dañ; 3) hyperframes/oscuro 3.32 s — Entra una animación con el KIT de JDT mostrando un sistema a medida fl; 4) hyperframes/oscuro 2.87 s — Un tablero moderno en pantalla muestra datos claros mientras el equipo; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

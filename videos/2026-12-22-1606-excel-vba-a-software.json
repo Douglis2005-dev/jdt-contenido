@@ -1,0 +1,144 @@
+{
+  "concepto": "De macros frágiles a software propio",
+  "escenas": [
+    {
+      "escena": "Un usuario mira con frustración la pantalla de un computador mientras una macro en Excel se congela con un aviso de error",
+      "texto": "*Trece años* con la *macro*",
+      "tipo": "hyperframes",
+      "voz": "¡Trece años dependiendo de macros frágiles en Excel!",
+      "duracion": 3.471
+    },
+    {
+      "escena": "El archivo de Excel se cierra solo y la pantalla muestra una celda dañada con una caja de datos perdidos",
+      "texto": "*Archivos* que *fallan*",
+      "tipo": "hyperframes",
+      "voz": "Cada actualización rompe tu archivo y frena el negocio.",
+      "duracion": 4.178
+    },
+    {
+      "escena": "Entra una animación con el KIT de JDT mostrando un sistema a medida fluido y rápido con pestañas ordenadas",
+      "texto": "*Sistema* a *medida*",
+      "tipo": "hyperframes",
+      "voz": "JDT reemplaza tu hoja por un sistema estable.",
+      "duracion": 3.322
+    },
+    {
+      "escena": "Un tablero moderno en pantalla muestra datos claros mientras el equipo trabaja tranquilo",
+      "texto": "*Control* total",
+      "tipo": "hyperframes",
+      "voz": "Tus datos quedan seguros y listos para crecer.",
+      "duracion": 2.871
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "estudio": {
+    "escenas": [
+      {
+        "camara": "tension",
+        "corte": "iris",
+        "globos": [
+          "¡Macro bloqueada!",
+          "Error en celda"
+        ],
+        "hora": "mañana",
+        "lugar": "oficina",
+        "objetos": [
+          {
+            "donde": "derecha",
+            "que": "portatil",
+            "suena": true
+          }
+        ],
+        "personajes": [
+          {
+            "acciones": [
+              "contesta_agobio"
+            ],
+            "donde": "centro",
+            "entra": "izquierda",
+            "habla": false,
+            "quien": "dani"
+          }
+        ],
+        "titulo": "*Trece años* con la *macro*",
+        "plano": "medio"
+      },
+      {
+        "camara": "acerca",
+        "corte": "persiana",
+        "globos": [
+          "Se rompió el archivo",
+          "Negocio frenado"
+        ],
+        "hora": "tarde",
+        "lugar": "oficina",
+        "objetos": [
+          {
+            "donde": "izquierda",
+            "que": "portatil",
+            "suena": false
+          }
+        ],
+        "personajes": [
+          {
+            "acciones": [
+              "agobio"
+            ],
+            "donde": "centro",
+            "entra": "derecha",
+            "habla": false,
+            "quien": "nico"
+          }
+        ],
+        "titulo": "*Archivos* que *fallan*",
+        "plano": "medio"
+      },
+      {
+        "corte": "barrido",
+        "kit": {
+          "componente": "terminal",
+          "datos": {
+            "pruebas": 0,
+            "comando": "actualizar sistema",
+            "logs": [
+              "Leyendo datos",
+              "Creando sistema",
+              "Listo"
+            ]
+          }
+        },
+        "titulo": "*Sistema* a *medida*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "kit": {
+          "componente": "anillo",
+          "datos": {
+            "etiqueta": "Datos seguros"
+          }
+        },
+        "titulo": "*Control* total",
+        "personajes": [],
+        "globos": []
+      }
+    ]
+  },
+  "formato": "narrativo",
+  "produccion": "Fondo oscuro con glitch en la primera escena, transición a tonos blancos y azules en la plataforma nueva",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\"></div><div data-escena=\"2\"></div><div data-escena=\"3\"></div><div data-escena=\"4\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"camara\":\"tension\",\"corte\":\"iris\",\"globos\":[\"¡Macro bloqueada!\",\"Error en celda\"],\"hora\":\"mañana\",\"lugar\":\"oficina\",\"objetos\":[{\"donde\":\"derecha\",\"que\":\"portatil\",\"suena\":true}],\"personajes\":[{\"acciones\":[\"contesta_agobio\"],\"donde\":\"centro\",\"entra\":\"izquierda\",\"habla\":false,\"quien\":\"dani\"}],\"titulo\":\"*Trece años* con la *macro*\",\"plano\":\"medio\"},{\"camara\":\"acerca\",\"corte\":\"persiana\",\"globos\":[\"Se rompió el archivo\",\"Negocio frenado\"],\"hora\":\"tarde\",\"lugar\":\"oficina\",\"objetos\":[{\"donde\":\"izquierda\",\"que\":\"portatil\",\"suena\":false}],\"personajes\":[{\"acciones\":[\"agobio\"],\"donde\":\"centro\",\"entra\":\"derecha\",\"habla\":false,\"quien\":\"nico\"}],\"titulo\":\"*Archivos* que *fallan*\",\"plano\":\"medio\"},{\"corte\":\"barrido\",\"kit\":{\"componente\":\"terminal\",\"datos\":{\"pruebas\":0,\"comando\":\"actualizar sistema\",\"logs\":[\"Leyendo datos\",\"Creando sistema\",\"Listo\"]}},\"titulo\":\"*Sistema* a *medida*\",\"personajes\":[],\"globos\":[]},{\"kit\":{\"componente\":\"anillo\",\"datos\":{\"etiqueta\":\"Datos seguros\"}},\"titulo\":\"*Control* total\",\"personajes\":[],\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});KIT.fondo(tl);tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.transicion(tl,E[1].inicio,\"persiana\");KIT.transicion(tl,E[2].inicio,\"barrido\");KIT.titular(tl,3,\"*Sistema* a *medida*\",E[2].inicio,{top:250,tam:110});KIT.terminal(tl,3,E[2].inicio+.25,\"actualizar sistema\",[\"Leyendo datos\",\"Creando sistema\",\"Listo\"],{\"pruebas\":0});KIT.titular(tl,4,\"*Control* total\",E[3].inicio,{top:250,tam:110});KIT.anillo(tl,4,E[3].inicio+.25,{\"etiqueta\":\"Datos seguros\"});dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
+  "salida": "videos/2026-12-22-1606-excel-vba-a-software.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-22-1606-excel-vba-a-software.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "piper",
+  "audio_mezcla": "videos/2026-12-22-1606-excel-vba-a-software-mezcla.mp3"
+}
