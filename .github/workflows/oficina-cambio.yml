@@ -73,7 +73,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
-          key: chatterbox-mtl-v2-whisper-small   # v2: también guarda el modelo "small" de Whisper que revisa la voz
+          key: chatterbox-mtl-v3-whisper-small   # v3 del modelo de voz; también guarda el modelo "small" de Whisper que revisa la voz
       - name: Muestra con el código nuevo (voz, Reel y banner)
         if: env.MUESTRA != 'null' && env.MUESTRA != ''
         timeout-minutes: 30
@@ -82,7 +82,8 @@ jobs:
           [ -f /tmp/out/ok ] || exit 0
           python -m pip install --quiet -r oficina/requirements.txt > /tmp/out/muestra_error.txt 2>&1
           python -m pip install --quiet torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu >> /tmp/out/muestra_error.txt 2>&1 \
-            && python -m pip install --quiet chatterbox-tts >> /tmp/out/muestra_error.txt 2>&1 || true   # voz local Chatterbox (si no, Piper)
+            && python -m pip install --quiet chatterbox-tts "setuptools<81" >> /tmp/out/muestra_error.txt 2>&1 \
+            && python -m pip install --quiet --no-deps --force-reinstall "git+https://github.com/resemble-ai/chatterbox@ab55923c27757c90cfcc407baa57dc25a7d25217" >> /tmp/out/muestra_error.txt 2>&1 || true   # voz local Chatterbox (si no, Piper)
           python -m pip install --quiet faster-whisper >> /tmp/out/muestra_error.txt 2>&1 || true     # opcional: transcripción para el informe
           python -c "import os; open('/tmp/muestra.json','w',encoding='utf-8').write(os.environ['MUESTRA'])"
           python oficina_render.py /tmp/muestra.json --previa /tmp/out/muestra --sin-voz-elevenlabs > /tmp/out/muestra.json 2> /tmp/out/muestra_error.txt

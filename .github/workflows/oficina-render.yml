@@ -90,11 +90,13 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
-          key: chatterbox-mtl-v2-whisper-small   # v2: también guarda el modelo "small" de Whisper que revisa la voz
+          key: chatterbox-mtl-v3-whisper-small   # v3 del modelo de voz; también guarda el modelo "small" de Whisper que revisa la voz
       - name: Voz local · Chatterbox (torch solo CPU; si falla, la voz sale con Piper)
         run: |
           python -m pip install --quiet torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu \
-            && python -m pip install --quiet chatterbox-tts \
+            && python -m pip install --quiet chatterbox-tts "setuptools<81" \
+            && { python -m pip install --quiet --no-deps --force-reinstall "git+https://github.com/resemble-ai/chatterbox@ab55923c27757c90cfcc407baa57dc25a7d25217" \
+                 || echo "Sin el código de la versión 3: la voz local usará la 2."; } \
             || echo "Sin Chatterbox: la voz local usará Piper."
       - uses: actions/setup-node@v4
         with:

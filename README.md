@@ -4,7 +4,7 @@ Agente de contenido de JDT TECHNOLOGICS. Corre en la nube (rutinas de Claude Cod
 
 - Instrucciones del agente: `INSTRUCCIONES.md`
 - Resultados: `videos/`, `banners/`, `borradores/`
-- Motor: `render_video.py` (escenas prefabricadas, escena `libre` y `palabras`), `iconos.py` (54 iconos propios), `voz_local.py` (voz en off local: Chatterbox, que clona la voz de `recursos/voz/referencia.wav`, y Piper de respaldo con el modelo de `recursos/voz`). Solo se usa la paleta de la marca y el script rechaza escenas libres repetidas.
+- Motor: `render_video.py` (escenas prefabricadas, escena `libre` y `palabras`), `iconos.py` (54 iconos propios), `voz_local.py` (voz en off local: Chatterbox versión 3, varias tomas por frase y limpieza con `voz_limpia.py`; Piper de respaldo con el modelo de `recursos/voz`). Solo se usa la paleta de la marca y el script rechaza escenas libres repetidas.
 - Google Drive: desde 2026-11-22 el agente ya no sube nada a Drive; los archivos quedan solo en el repositorio. Si alguna vez lo necesitas a mano desde el PC: `py sincronizar_drive.py`.
 - Fuente: Montserrat (SIL Open Font License, ver `recursos/fuentes/OFL.txt`).
 - Tendencias (2026-11-18): `tendencias.md` (catálogo de estilos vigentes), `estilos.py` (elige y rota la combinación del día: estilo de video principal y de apoyo, gancho, ritmo y estilo de banner), `tendencias_vivas.md` (hallazgos web de cada ejecución) y `render_banner_html.py` (banners con 9 estilos de moda en la paleta JDT; `render_banner.py` queda de respaldo).
