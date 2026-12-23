@@ -1,0 +1,33 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>*{box-sizing:border-box;margin:0;padding:0}body{width:1080px;height:1920px;background:#0A0E27;font-family:system-ui,-apple-system,sans-serif;color:#FFFFFF;overflow:hidden;position:relative}#root{width:100%;height:100%;position:relative}.note-card{position:absolute;background:rgba(255,255,255,0.08);border:1px solid rgba(250,204,21,0.3);border-radius:16px;padding:18px 24px;font-size:28px;color:#FACC15;white-space:nowrap;box-shadow:0 8px 32px rgba(0,0,0,0.4);transform:translateZ(0)}.call-alert{position:absolute;background:rgba(250,204,21,0.2);border:2px solid #FACC15;border-radius:12px;padding:14px 20px;font-size:26px;color:#FACC15;white-space:nowrap;animation:pulse 1s ease-in-out infinite}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}.speech-bubble{position:absolute;background:rgba(255,255,255,0.1);border:1px solid rgba(250,204,21,0.4);border-radius:20px;padding:16px 22px;font-size:26px;color:#FFFFFF;max-width:300px;box-shadow:0 4px 24px rgba(0,0,0,0.3)}.speech-bubble::after{content:'';position:absolute;bottom:-10px;left:30px;border-width:10px 10px 0;border-style:solid;border-color:rgba(255,255,255,0.1) transparent;filter:drop-shadow(0 2px 2px rgba(0,0,0,0.2))}</style></head><body><div id="root" data-composition-id="main"><div data-escena="1" id="e1"></div><div data-escena="2" id="e2"></div><div data-escena="3" id="e3"></div><div data-escena="4" id="e4"></div></div><script>const tl=gsap.timeline({paused:true});const E=JDT.escenas;KIT.fondo(tl);
+// Escena 1 – Llamadas sin respuesta
+KIT.titular(tl,1,"Llamadas sin *respuesta*",E[0].inicio,{top:160,tam:110});
+const ph1=KIT.telefono(tl,1,E[0].inicio+0.15,{app:"Llamadas",filas:[["Cliente 01","Sin respuesta"],["Cliente 02","Sin respuesta"]],top:560});
+// Burbujas de llamadas alrededor del teléfono, cada una en su propia zona de top
+const bubbles=["¿Mi pedido?","¿Ya salió?","¿Llega hoy?","¿Dónde está?","Sin noticias","10 llamadas","¿Nadie contesta?","Cancelaré"];const positions=[300,340,380,420,460,500,540,580];
+bubbles.forEach((txt,i)=>{const el=document.createElement('div');el.className='speech-bubble';el.textContent=txt;el.style.opacity=0;ph1.el.appendChild(el);gsap.set(el,{y:positions[i]});tl.fromTo(el,{opacity:0,scale:0.6,y:positions[i]+30},{opacity:1,scale:1,y:positions[i],duration:0.5,ease:'back.out(1.4)'},E[0].inicio+0.3+i*0.08);});
+// Contador de 10 llamadas
+const counter=document.createElement('div');counter.style.cssText='position:absolute;top:1120px;left:50%;transform:translateX(-50%);font-size:72px;font-weight:800;color:#FACC15;text-shadow:0 0 30px rgba(250,204,21,0.6);opacity:0';counter.textContent='10 llamadas sin responder';ph1.el.appendChild(counter);tl.to(counter,{opacity:1,y:-10,duration:0.6,ease:'expo.out'},E[0].inicio+1.2);
+KIT.sacudir(tl,ph1.el,E[0].inicio+1.5);
+// Transición 1 → 2
+KIT.transicion(tl,E[1].inicio,"persiana");
+// Escena 2 – Portal web propio
+KIT.titular(tl,2,"Portal *web* propio",E[1].inicio,{top:160,tam:105});
+KIT.anillo(tl,2,E[1].inicio+0.2,{lleno:1.9,etiqueta:"Seguimiento en vivo",top:380});
+const ph2=KIT.telefono(tl,2,E[1].inicio+0.4,{app:"Portal Cliente",filas:[["Pedido #001","En camino"],["Pedido #002","Preparando"],["Pedido #003","Entregado"]],top:720});
+KIT.toca(tl,ph2.pantalla,E[1].inicio+0.8,{llegada:0.7});
+// Transición 2 → 3
+KIT.transicion(tl,E[2].inicio,"barrido");
+// Escena 3 – Avisos automáticos
+KIT.titular(tl,3,"Avisos *automáticos*",E[2].inicio,{top:170,tam:100});
+const ph3=KIT.telefono(tl,3,E[2].inicio+0.2,{app:"Notificaciones",filas:[["Cliente 01","Entregado ✓"],["Cliente 02","En ruta"],["Cliente 03","Preparando"]],top:500});
+// Notificaciones doradas ordenadas
+const notifs=["Pedido #001 entregado","Pedido #002 en tránsito","Pedido #003 confirmado"];notifs.forEach((t,i)=>{const el=document.createElement('div');el.style.cssText=`position:absolute;left:50%;transform:translateX(-50%);background:rgba(250,204,21,0.1);border:2px solid #FACC15;border-radius:14px;padding:16px 28px;font-size:28px;color:#FACC15;opacity:0;white-space:nowrap;box-shadow:0 4px 24px rgba(250,204,21,0.3)`;el.textContent=t;ph3.el.appendChild(el);const yStart=-120;const yEnd=140+i*100;tl.fromTo(el,{opacity:0,y:yStart,scale:0.8},{opacity:1,y:yEnd,scale:1,duration:0.7,ease:'expo.out'},E[2].inicio+0.5+i*0.35);tl.to(el,{opacity:0,y:yEnd+80,duration:0.4,ease:'expo.in'},E[2].inicio+E[2].duracion-1.2-i*0.2);});
+// Transición 3 → 4
+KIT.transicion(tl,E[3].inicio,"iris");
+// Escena 4 – JDT Technologics
+KIT.titular(tl,4,"JDT *Technologics*",E[3].inicio,{top:140,tam:100});
+KIT.subtitulo(tl,4,E[3].inicio+0.1,"Portales de seguimiento a medida",{resalte:"oro",top:260});
+KIT.anillo(tl,4,E[3].inicio+0.25,{lleno:1.8,etiqueta:"Clientes informados",top:400});
+const ph4=KIT.telefono(tl,4,E[3].inicio+0.45,{app:"JDT Portales",filas:[["Portal Activo","Tiempo real"]],top:700});
+KIT.descarga(tl,4,E[3].inicio+0.7,{etiqueta:"Tu portal",listo:"¡Listo para cotizar!",boton:"Hablemos",top:980});
+window.__timelines["main"]=tl;</script></body></html>

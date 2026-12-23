@@ -1,54 +1,54 @@
 {
-  "base": "2026-12-22-2004-clientes-llaman-pedido",
-  "video": "videos/2026-12-22-2004-clientes-llaman-pedido.mp4",
-  "guion": "videos/2026-12-22-2004-clientes-llaman-pedido.json",
-  "banner": "banners/2026-12-22-2004-clientes-llaman-pedido.png",
-  "audio": "videos/2026-12-22-2004-clientes-llaman-pedido.mp3",
+  "base": "2026-12-22-2024-clientes-llaman-pedido",
+  "video": "videos/2026-12-22-2024-clientes-llaman-pedido.mp4",
+  "guion": "videos/2026-12-22-2024-clientes-llaman-pedido.json",
+  "banner": "banners/2026-12-22-2024-clientes-llaman-pedido.png",
+  "audio": "videos/2026-12-22-2024-clientes-llaman-pedido.mp3",
   "voz": {
     "motor": "local",
     "voz": "Chatterbox",
     "musica": {
-      "mezcla": "videos/2026-12-22-2004-clientes-llaman-pedido-mezcla.mp3",
+      "mezcla": "videos/2026-12-22-2024-clientes-llaman-pedido-mezcla.mp3",
       "cortes": 4
     }
   },
   "motor_banner": "html",
   "estilo_banner": "bento",
-  "duracion_s": 20.31,
+  "duracion_s": 20.81,
   "informe": {
-    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 20.07 s, 117 palabras/min, 6 pausas (la mayor 1.14 s), tono variacion 5.89 st, mediana 157 Hz.\n- Se oye el 97% de lo que dice el guion. Transcripcion: «Pierdes ventas cuando nadie contesta el teléfono. Jotade de tecnologics crea un portal web propio para cada cliente. El sistema avisa de cada avance sin pausas. Ordena tu empresa con desarrollo de software a medida. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.91 s — Un KIT.telefono flotante en el centro gira suavemente mientras muestra; 2) hyperframes/oscuro 4.41 s — Un anillo brillante KIT.anillo envuelve el KIT.telefono que ahora se t; 3) hyperframes/oscuro 3.91 s — El KIT.telefono muestra notificaciones verdes ordenadas sobre KIT.nota; 4) hyperframes/oscuro 4.0 s — Un KIT.telefono elegante junto a un KIT.anillo dorado muestra en panta; 5) cierre/oscuro 3.84 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 20.56 s, 114 palabras/min, 4 pausas (la mayor 0.82 s), tono variacion 5.73 st, mediana 133 Hz.\n- Se oye el 97% de lo que dice el guion. Transcripcion: «Piedes ventas cuando nadie contesta el teléfono. Jota de Tecnolojics crea un portal web propio para cada cliente. El sistema avisa de cada avance sin pausas. Ordena tu empresa con desarrollo de software a medida. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.8 s — Un KIT.telefono flotante en el centro gira suavemente mientras muestra; 2) hyperframes/oscuro 4.42 s — Un anillo brillante KIT.anillo envuelve el KIT.telefono que ahora se t; 3) hyperframes/oscuro 4.32 s — El KIT.telefono muestra notificaciones verdes ordenadas sobre KIT.nota; 4) hyperframes/oscuro 4.16 s — Un KIT.telefono elegante junto a un KIT.anillo dorado muestra en panta; 5) cierre/oscuro 3.87 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
     "graves": [],
     "avisos": [],
-    "hoja": "borradores/2026-12-22-2004-clientes-llaman-pedido.hoja.jpg",
+    "hoja": "borradores/2026-12-22-2024-clientes-llaman-pedido.hoja.jpg",
     "coincide_con_guion": 0.97,
-    "revision": "borradores/2026-12-22-2004-clientes-llaman-pedido.revision.jpg",
+    "revision": "borradores/2026-12-22-2024-clientes-llaman-pedido.revision.jpg",
     "audio": {
-      "duracion_s": 20.07,
-      "palabras_por_min": 117,
-      "pausas": 6,
-      "pausa_mas_larga_s": 1.14,
+      "duracion_s": 20.56,
+      "palabras_por_min": 114,
+      "pausas": 4,
+      "pausa_mas_larga_s": 0.82,
       "tono": {
-        "mediana_hz": 157,
-        "variacion_st": 5.89,
-        "rango_st": 14.44
+        "mediana_hz": 133,
+        "variacion_st": 5.73,
+        "rango_st": 14.53
       }
     }
   },
   "archivos": [
-    "banners/2026-12-22-2004-clientes-llaman-pedido.caption.txt",
-    "banners/2026-12-22-2004-clientes-llaman-pedido.json",
-    "banners/2026-12-22-2004-clientes-llaman-pedido.png",
-    "borradores/2026-12-22-2004-clientes-llaman-pedido.hoja.jpg",
-    "borradores/2026-12-22-2004-clientes-llaman-pedido.informe.json",
-    "borradores/2026-12-22-2004-clientes-llaman-pedido.informe.md",
-    "borradores/2026-12-22-2004-clientes-llaman-pedido.md",
-    "borradores/2026-12-22-2004-clientes-llaman-pedido.revision.jpg",
-    "html/2026-12-22-2004-clientes-llaman-pedido-hyperframes.html",
-    "videos/2026-12-22-2004-clientes-llaman-pedido-mezcla.mp3",
-    "videos/2026-12-22-2004-clientes-llaman-pedido.caption.txt",
-    "videos/2026-12-22-2004-clientes-llaman-pedido.json",
-    "videos/2026-12-22-2004-clientes-llaman-pedido.mp3",
-    "videos/2026-12-22-2004-clientes-llaman-pedido.mp4"
+    "banners/2026-12-22-2024-clientes-llaman-pedido.caption.txt",
+    "banners/2026-12-22-2024-clientes-llaman-pedido.json",
+    "banners/2026-12-22-2024-clientes-llaman-pedido.png",
+    "borradores/2026-12-22-2024-clientes-llaman-pedido.hoja.jpg",
+    "borradores/2026-12-22-2024-clientes-llaman-pedido.informe.json",
+    "borradores/2026-12-22-2024-clientes-llaman-pedido.informe.md",
+    "borradores/2026-12-22-2024-clientes-llaman-pedido.md",
+    "borradores/2026-12-22-2024-clientes-llaman-pedido.revision.jpg",
+    "html/2026-12-22-2024-clientes-llaman-pedido-hyperframes.html",
+    "videos/2026-12-22-2024-clientes-llaman-pedido-mezcla.mp3",
+    "videos/2026-12-22-2024-clientes-llaman-pedido.caption.txt",
+    "videos/2026-12-22-2024-clientes-llaman-pedido.json",
+    "videos/2026-12-22-2024-clientes-llaman-pedido.mp3",
+    "videos/2026-12-22-2024-clientes-llaman-pedido.mp4"
   ],
   "propuesta": "hMT5cvykwMdlqKYRPnDs"
 }

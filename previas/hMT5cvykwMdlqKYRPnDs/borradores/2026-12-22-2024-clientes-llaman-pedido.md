@@ -23,4 +23,4 @@ Evita llamadas repetidas de clientes con un portal de seguimiento en tiempo real
 Detén el caos de las llamadas perdidas con un portal web propio para tu empresa. Automatiza la comunicación con tus compradores en #Bogota y potencia tus operaciones con #SoftwareAMedida y #DesarrolloWeb. @technologicsjdt
 
 ## Caption del banner
-¿Aún llevas el control de tu inventario en una libreta o en la memoria de alguien? Es hora de automatizar tu negocio para evitar pérdidas y errores costosos. Un sistema digital te ahorra tiempo y te da visibilidad real de tus productos. Guarda este tip y contáctanos en @technologicsjdt para escalar tu empresa. #InventarioPyme #SoftwareBogota #ControlDeStock
+¿Tus clientes llaman diez veces para saber si hay stock? Un sistema digital avisa el estado real de tus productos al instante, evitando confusiones y llamadas repetitivas. Guarda este tip para mejorar la atención y contáctanos en @technologicsjdt. #ControlDeStock #InventarioPyme #SoftwareBogota

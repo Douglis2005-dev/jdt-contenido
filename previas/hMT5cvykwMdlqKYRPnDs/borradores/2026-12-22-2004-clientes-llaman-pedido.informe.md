@@ -1,5 +1,0 @@
-INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
-- Voz: 20.07 s, 117 palabras/min, 6 pausas (la mayor 1.14 s), tono variacion 5.89 st, mediana 157 Hz.
-- Se oye el 97% de lo que dice el guion. Transcripcion: «Pierdes ventas cuando nadie contesta el teléfono. Jotade de tecnologics crea un portal web propio para cada cliente. El sistema avisa de cada avance sin pausas. Ordena tu empresa con desarrollo de software a medida. Hablemos de tu proyecto.»
-- Escenas: 1) hyperframes/oscuro 3.91 s — Un KIT.telefono flotante en el centro gira suavemente mientras muestra; 2) hyperframes/oscuro 4.41 s — Un anillo brillante KIT.anillo envuelve el KIT.telefono que ahora se t; 3) hyperframes/oscuro 3.91 s — El KIT.telefono muestra notificaciones verdes ordenadas sobre KIT.nota; 4) hyperframes/oscuro 4.0 s — Un KIT.telefono elegante junto a un KIT.anillo dorado muestra en panta; 5) cierre/oscuro 3.84 s — @technologicsjdt, Hablemos de tu proyecto
-- Sin alertas: las medidas estan dentro de lo comodo.
