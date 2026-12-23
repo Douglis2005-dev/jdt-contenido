@@ -1218,5 +1218,15 @@
     "url": "jdt:app-de-campo-sin-internet",
     "titulo": "¿Facturas perdidas en tu buzón?",
     "fecha": "2026-12-22T18:47:18.830881+00:00"
+  },
+  {
+    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "titulo": "La inteligencia artificial requiere retención de datos y tus datos corporativos en la nube",
+    "fecha": "2026-12-23T01:00:38.440010+00:00"
+  },
+  {
+    "url": "jdt:control-de-tus-datos",
+    "titulo": "¿Quién controla los datos de tu negocio?",
+    "fecha": "2026-12-23T01:00:38.513050+00:00"
   }
 ]

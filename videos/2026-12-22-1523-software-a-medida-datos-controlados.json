@@ -1,0 +1,152 @@
+{
+  "concepto": "Datos corporativos bajo control total con software a medida",
+  "escenas": [
+    {
+      "escena": "Pantalla dividida muestra mensaje de error de retención y hoja de cálculo caótica en rojo, con zoom de cámara lento.",
+      "texto": "¡Datos en riesgo!",
+      "tipo": "hyperframes",
+      "voz": "¿Se pierden tus datos clave en hojas de cálculo lentas?",
+      "duracion": 3.211
+    },
+    {
+      "escena": "Mapa de conexiones muestra líneas con pulso donde los datos viajan y quedan atrapados en una caja gris central.",
+      "texto": "Datos atrapados",
+      "tipo": "hyperframes",
+      "voz": "El sistema actual registra fallas graves al capturar cada movimiento.",
+      "duracion": 5.196
+    },
+    {
+      "escena": "Un tablero limpio en el celular organiza cada pieza en su sitio propio mediante una animación fluida.",
+      "texto": "Software personalizado",
+      "tipo": "hyperframes",
+      "voz": "Nuestro desarrollo a medida centraliza toda tu información de forma segura.",
+      "duracion": 5.552
+    },
+    {
+      "escena": "Vista general de la oficina con una pantalla grande mostrando flujos seguros y ordenados.",
+      "texto": "Control total negocio",
+      "tipo": "hyperframes",
+      "voz": "La plataforma avisa cada cambio y protege cada archivo clave de tu negocio.",
+      "duracion": 5.596
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "JDT *Technologics*",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.71
+    }
+  ],
+  "estudio": {
+    "escenas": [
+      {
+        "camara": "tension",
+        "corte": "iris",
+        "globos": [
+          "Error de red",
+          "¿Dónde está el archivo?"
+        ],
+        "hora": "tarde",
+        "lugar": "oficina",
+        "objetos": [
+          {
+            "donde": "centro",
+            "que": "portatil",
+            "suena": true
+          }
+        ],
+        "personajes": [
+          {
+            "acciones": [
+              "agobio",
+              "piensa"
+            ],
+            "donde": "centro",
+            "entra": "derecha",
+            "habla": true,
+            "quien": "leo"
+          }
+        ],
+        "titulo": "Datos en *riesgo*",
+        "plano": "medio"
+      },
+      {
+        "corte": "barrido",
+        "kit": {
+          "componente": "mapa",
+          "datos": {
+            "detalle": "En camino",
+            "destino": "Tu *cliente*"
+          }
+        },
+        "titulo": "Datos *atrapados*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "camara": "acerca",
+        "corte": "boton",
+        "hora": "dia",
+        "kit": {
+          "componente": "orbitas",
+          "datos": {
+            "anillos": [
+              [
+                "imagina",
+                "diseña"
+              ],
+              [
+                "construye",
+                "prueba"
+              ]
+            ]
+          }
+        },
+        "lugar": "oficina",
+        "titulo": "Software *personalizado*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "camara": "aleja",
+        "corte": "iris",
+        "hora": "dia",
+        "kit": {
+          "componente": "flujo",
+          "datos": {
+            "cubo": "JDT",
+            "nodos": [
+              [
+                "Datos",
+                "documento"
+              ],
+              [
+                "Seguridad",
+                "escudo"
+              ],
+              [
+                "JDT",
+                "rayo"
+              ]
+            ]
+          }
+        },
+        "lugar": "oficina",
+        "titulo": "Control total *negocio*",
+        "personajes": [],
+        "globos": []
+      }
+    ]
+  },
+  "formato": "problema-solucion",
+  "produccion": "Fondo azul marino con manchas de luz, tipografía blanca y amarilla, transiciones fluidas de mapa de conexiones.",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\"></div><div data-escena=\"2\"></div><div data-escena=\"3\"></div><div data-escena=\"4\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"camara\":\"tension\",\"corte\":\"iris\",\"globos\":[\"Error de red\",\"¿Dónde está el archivo?\"],\"hora\":\"tarde\",\"lugar\":\"oficina\",\"objetos\":[{\"donde\":\"centro\",\"que\":\"portatil\",\"suena\":true}],\"personajes\":[{\"acciones\":[\"agobio\",\"piensa\"],\"donde\":\"centro\",\"entra\":\"derecha\",\"habla\":true,\"quien\":\"leo\"}],\"titulo\":\"Datos en *riesgo*\",\"plano\":\"medio\"},{\"corte\":\"barrido\",\"kit\":{\"componente\":\"mapa\",\"datos\":{\"detalle\":\"En camino\",\"destino\":\"Tu *cliente*\"}},\"titulo\":\"Datos *atrapados*\",\"personajes\":[],\"globos\":[]},{\"camara\":\"acerca\",\"corte\":\"boton\",\"hora\":\"dia\",\"kit\":{\"componente\":\"orbitas\",\"datos\":{\"anillos\":[[\"imagina\",\"diseña\"],[\"construye\",\"prueba\"]]}},\"lugar\":\"oficina\",\"titulo\":\"Software *personalizado*\",\"personajes\":[],\"globos\":[]},{\"camara\":\"aleja\",\"corte\":\"iris\",\"hora\":\"dia\",\"kit\":{\"componente\":\"flujo\",\"datos\":{\"cubo\":\"JDT\",\"nodos\":[[\"Datos\",\"documento\"],[\"Seguridad\",\"escudo\"],[\"JDT\",\"rayo\"]]}},\"lugar\":\"oficina\",\"titulo\":\"Control total *negocio*\",\"personajes\":[],\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});KIT.fondo(tl);tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.transicion(tl,E[1].inicio,\"barrido\");KIT.titular(tl,2,\"Datos *atrapados*\",E[1].inicio,{top:250,tam:110});KIT.mapa(tl,2,E[1].inicio+.25,{\"detalle\":\"En camino\",\"destino\":\"Tu *cliente*\"});KIT.transicion(tl,E[2].inicio,\"boton\");KIT.titular(tl,3,\"Software *personalizado*\",E[2].inicio,{top:250,tam:110});KIT.orbitas(tl,3,E[2].inicio+.25,[[\"imagina\",\"diseña\"],[\"construye\",\"prueba\"]]);KIT.transicion(tl,E[3].inicio,\"iris\");KIT.claro(tl,4,E[3].inicio);KIT.subtitulo(tl,4,E[3].inicio+.1,\"Control total *negocio*\",{top:250});KIT.flujo(tl,4,E[3].inicio+.25,[[\"Datos\",\"documento\"],[\"Seguridad\",\"escudo\"],[\"JDT\",\"rayo\"]],{\"cubo\":\"JDT\"});dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
+  "salida": "videos/2026-12-22-1523-software-a-medida-datos-controlados.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-22-1523-software-a-medida-datos-controlados.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-22-1523-software-a-medida-datos-controlados-mezcla.mp3"
+}
