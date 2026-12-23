@@ -69,9 +69,23 @@
       for (let it = 0; it < 14; it++) { const q = this.q; q[0][0] = A[0]; q[0][1] = A[1]; if (B) { q[n - 1][0] = B[0]; q[n - 1][1] = B[1]; } for (let i = 1; i < n; i++) { const a = q[i - 1], b = q[i], x = b[0] - a[0], y = b[1] - a[1], D = Math.hypot(x, y) || 1, e = (D - this.l) / D, fa = i === 1 ? 0 : .5, fb = B && i === n - 1 ? 0 : 1 - fa; a[0] += x * e * fa; a[1] += y * e * fa; b[0] -= x * e * fb; b[1] -= y * e * fb; } }
     }
   }
+  /* Manto: la espalda de una chaqueta caída. Es una tela que cuelga de las dos mangas: si suben los brazos, sube con ellos; no se estira, pero sí se arruga. */
+  const MANTO = { vale: { nx: 12, ny: 10, ancho: 300, alto: 212, sujeta: [[26, 96], [24, 122], [16, 146]] } };
+  class Manto {
+    constructor(d) { this.d = d; this.q = null; this.lx = d.ancho / (d.nx - 1); this.ly = d.alto / (d.ny - 1); this.lc = Array.from({ length: d.nx }, (_, i) => this.ly * (.62 + .38 * Math.pow(Math.sin(Math.PI * (i + .35) / (d.nx - .3)), .8))); }   // más corta en los lados: el borde cae en curva
+    paso(h, I, D, viento) {
+      const { nx, ny, sujeta } = this.d, n = sujeta.length, pI = sujeta.map(([x, y]) => I(x, y)), pD = sujeta.map(([x, y]) => D(-x, y)), cx = (pI[0][0] + pD[0][0]) / 2, cy = (pI[0][1] + pD[0][1]) / 2;
+      if (!this.q) this.q = Array.from({ length: nx * ny }, (_, k) => { const i = k % nx, j = (k - i) / nx, u = i / (nx - 1), x = pI[0][0] + (pD[0][0] - pI[0][0]) * u, y = pI[0][1] + (pD[0][1] - pI[0][1]) * u + Math.sin(Math.PI * u) * 50 + j * this.ly; return [x, y, x, y]; });
+      const q = this.q, f = Math.exp(-2.6 * h), mx = this.c ? (cx - this.c[0]) * .45 : 0, my = this.c ? (cy - this.c[1]) * .45 : 0; this.c = [cx, cy];
+      for (const z of q) { z[0] += mx; z[2] += mx; z[1] += my; z[3] += my; const x = z[0], y = z[1]; let vx = (x - z[2]) * f, vy = (y - z[3]) * f; const v = Math.hypot(vx, vy); if (v > 7) { vx *= 7 / v; vy *= 7 / v; } z[0] = x + vx + (viento * 2.2) * h * h; z[1] = y + vy + 2600 * h * h; z[2] = x; z[3] = y; }
+      const fija = () => { for (let j = 0; j < n; j++) { q[j * nx][0] = pI[j][0]; q[j * nx][1] = pI[j][1]; const k = j * nx + nx - 1; q[k][0] = pD[j][0]; q[k][1] = pD[j][1]; } }, lib = k => { const i = k % nx, j = (k - i) / nx; return j < n && (i === 0 || i === nx - 1) ? 0 : 1; };
+      const une = (a, b, l, min) => { const A = q[a], B = q[b], x = B[0] - A[0], y = B[1] - A[1], L = Math.hypot(x, y) || 1, e = L > l ? (L - l) / L : L < l * min ? (L - l * min) / L * .35 : 0; if (!e) return; const wa = lib(a), wb = lib(b), w = wa + wb; if (!w) return; A[0] += x * e * wa / w; A[1] += y * e * wa / w; B[0] -= x * e * wb / w; B[1] -= y * e * wb / w; };
+      for (let it = 0; it < 16; it++) { fija(); for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) { const k = j * nx + i; if (i) une(k - 1, k, this.lx, .5); if (j) une(k - nx, k, this.lc[i], .92); if (j && i) une(k - nx - 1, k, Math.hypot(this.lx, this.ly) * 1.04, .5); if (j && i < nx - 1) une(k - nx + 1, k, Math.hypot(this.lx, this.ly) * 1.04, .5); } } fija();
+    }
+  }
   /* Un cuerpo en escena. geo(t) entrega, en unidades del personaje: piezas {nombre: F(x,y)->[X,Y,giro]}, caja de cada pieza, brazos (para choques), hombros, viento. */
   class Cuerpo {
-    constructor(id, cajas) { this.id = id; this.telas = {}; for (const n in cajas) this.telas[n] = new Tela(n, cajas[n]); this.cuerdas = (CUERDAS[id] || []).map(d => new Cuerda(d)); this.pend = { I: [0, 0, 0, 0], D: [0, 0, 0, 0] }; this.n = -1; }
+    constructor(id, cajas) { this.id = id; this.telas = {}; for (const n in cajas) this.telas[n] = new Tela(n, cajas[n]); this.cuerdas = (CUERDAS[id] || []).map(d => new Cuerda(d)); this.manto = MANTO[id] ? new Manto(MANTO[id]) : null; this.pend = { I: [0, 0, 0, 0], D: [0, 0, 0, 0] }; this.n = -1; }
     avanza(geo) {
       if (this.n < 0 && !this.lista) { this.lista = true; for (let i = 0; i < 45; i++) this.avanza(geo); this.n = -1; for (const n in this.telas) this.telas[n].recien = true; }   // arranca ya colgando, sin caerse en el primer cuadro
       const H = 1 / HZ, h = H / SUB, g0 = geo(this.pend);
@@ -81,6 +95,7 @@
       for (const n in this.telas) { const T = this.telas[n]; if (g.piezas[n]) { T.meta(at(g.piezas[n])); T.acelera(H); } }
       for (let i = 0; i < SUB; i++) { for (const n in this.telas) { const T = this.telas[n]; if (g.piezas[n]) T.paso(h, H, g.viento || 0, /_b[ID]$|_cara$/.test(n) ? [] : golpes); } }
       this.cuerdas.forEach(k => { const T = this.telas[k.d.de], F = at(g.piezas[k.d.de]), D = (x, y) => { const v = F(x, y), d = T.en(x, y); return [v[0] + d[0], v[1] + d[1]]; }; for (let i = 0; i < SUB; i++) k.paso(h, D, golpes); k.base = [g.ox, g.oy]; });
+      if (this.manto) { const de = n => { const T = this.telas[this.id + n], F = at(g.piezas[this.id + n]); return (x, y) => { const v = F(x, y), d = T.en(x, y); return [v[0] + d[0], v[1] + d[1]]; }; }, I = de("_bI"), D = de("_bD"); for (let i = 0; i < SUB; i++) this.manto.paso(h, I, D, (g.viento || 0)); this.manto.base = [g.ox, g.oy]; }
       this.n++;
     }
     golpes(g, HZ) { const O = [], ant = this.ant || {}, nue = {}; for (const l of ["I", "D"]) { const b = g.brazos[l], A = [b.E[0] + g.ox, b.E[1] + g.oy], B = [b.P[0] + g.ox, b.P[1] + g.oy], a = ant[l] || [A, B]; nue[l] = [A, B]; O.push({ ax: A[0], ay: A[1], bx: B[0], by: B[1], r: 44, vax: (A[0] - a[0][0]) * HZ, vay: (A[1] - a[0][1]) * HZ, vbx: (B[0] - a[1][0]) * HZ, vby: (B[1] - a[1][1]) * HZ }); } this.ant = nue; return O; }
