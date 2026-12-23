@@ -6,35 +6,35 @@
       "texto": "Facturas *pendientes*",
       "tipo": "hyperframes",
       "voz": "¿Pierdes dinero por facturas sin cobro y retrasas tu flujo?",
-      "duracion": 3.552
+      "duracion": 3.183
     },
     {
       "escena": "Una laptop muestra una web a medida sobre fondo gris. Las tarjetas de pago se rellenan solas con datos nuevos y la cámara gira suavemente.",
       "texto": "Web de *cobros*",
       "tipo": "hyperframes",
-      "voz": "Una web a medida registra pagos y actualiza tu caja manualmente.",
-      "duracion": 3.429
+      "voz": "Una web a medida registra pagos y actualiza tu caja",
+      "duracion": 5.079
     },
     {
       "escena": "Un panel digital flotante sobre fondo amarillo despliega barras de progreso y notificaciones verdes con movimiento de zoom frontal.",
       "texto": "Flujo de *caja*",
       "tipo": "hyperframes",
-      "voz": "Panel visualiza el flujo y envía avisos al instante para tu equipo.",
-      "duracion": 5.331
+      "voz": "El panel visualiza el flujo y envía avisos a tu equipo",
+      "duracion": 4.739
     },
     {
       "escena": "Un chat interactivo con burbujas de texto confirma cada transacción exitosa sobre fondo azul claro mientras la cámara retrocede y separa el texto secundario abajo.",
       "texto": "Avisos *claros*",
       "tipo": "hyperframes",
-      "voz": "El sistema avisa cada vez que entra saldo y muestra registro claro.",
-      "duracion": 4.627
+      "voz": "El sistema avisa cada vez que entra saldo y muestra registros",
+      "duracion": 4.672
     },
     {
       "subtexto": "@technologicsjdt",
       "texto": "Hablemos de tu proyecto",
       "tipo": "cierre",
       "voz": "Hablemos de tu proyecto",
-      "duracion": 3.274
+      "duracion": 3.831
     }
   ],
   "estudio": {
@@ -122,12 +122,12 @@
   "formato": "interfaz en uso",
   "produccion": "fondos azul y gris con tarjetas blancas, bordes dorados y cámara en movimiento",
   "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\"></div><div data-escena=\"2\"></div><div data-escena=\"3\"></div><div data-escena=\"4\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"corte\":\"barrido\",\"kit\":{\"componente\":\"telefono\",\"datos\":{\"app\":\"Facturas\",\"filas\":[[\"Cliente actual\",\"Pendiente\"],[\"Nuevo cliente\",\"Pendiente\"],[\"Cliente pendiente\",\"Pendiente\"]],\"queda\":\"Pendiente\",\"toca\":2}},\"titulo\":\"*Facturas* pendientes\",\"personajes\":[],\"globos\":[]},{\"corte\":\"iris\",\"kit\":{\"componente\":\"documentos\",\"datos\":{\"factura\":[\"Factura\",\"Enviada\"],\"registros\":[\"Pedido\",\"Inventario\",\"Cliente\"],\"cubo\":\"ERP\"}},\"titulo\":\"Web de *cobros*\",\"personajes\":[],\"globos\":[]},{\"corte\":\"persiana\",\"kit\":{\"componente\":\"segmentos\",\"datos\":{\"pasos\":[\"Registro\",\"Validación\",\"Cobro\"]}},\"titulo\":\"Flujo de *caja*\",\"personajes\":[],\"globos\":[]},{\"corte\":\"boton\",\"kit\":{\"componente\":\"notificacion\",\"datos\":{\"texto\":\"Nueva transacción registrada\",\"titulo\":\"Pago recibido\"}},\"titulo\":\"Avisos *claros*\",\"personajes\":[],\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});KIT.fondo(tl);tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.titular(tl,1,\"*Facturas* pendientes\",E[0].inicio,{top:250,tam:110});{const f=KIT.telefono(tl,1,E[0].inicio+.05,{\"app\":\"Facturas\",\"filas\":[[\"Cliente actual\",\"Pendiente\"],[\"Nuevo cliente\",\"Pendiente\"],[\"Cliente pendiente\",\"Pendiente\"]]});const q=f.filas[1]||f.filas[0];const m=KIT.toca(tl,q,E[0].inicio+E[0].duracion*.35,{llegada:.6});KIT.estado(tl,q,m+.1,\"Pendiente\");};KIT.transicion(tl,E[1].inicio,\"iris\");KIT.claro(tl,2,E[1].inicio);KIT.subtitulo(tl,2,E[1].inicio+.1,\"Web de *cobros*\",{top:250});KIT.documentos(tl,2,E[1].inicio+.25,{\"factura\":[\"Factura\",\"Enviada\"],\"registros\":[\"Pedido\",\"Inventario\",\"Cliente\"],\"cubo\":\"ERP\"});KIT.transicion(tl,E[2].inicio,\"persiana\");KIT.titular(tl,3,\"Flujo de *caja*\",E[2].inicio,{top:250,tam:110});KIT.segmentos(tl,3,E[2].inicio+.25,[\"Registro\",\"Validación\",\"Cobro\"]);KIT.transicion(tl,E[3].inicio,\"boton\");KIT.titular(tl,4,\"Avisos *claros*\",E[3].inicio,{top:250,tam:110});KIT.notificacion(tl,4,E[3].inicio+.25,{\"texto\":\"Nueva transacción registrada\",\"titulo\":\"Pago recibido\",\"top\":700});dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
-  "salida": "videos/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.mp4",
+  "salida": "videos/2026-12-22-1855-cobros-anotados-a-mano-la-cartera-vencida-que-na.mp4",
   "origen": "oficina de agentes",
   "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
-  "audio": "videos/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na.mp3",
+  "audio": "videos/2026-12-22-1855-cobros-anotados-a-mano-la-cartera-vencida-que-na.mp3",
   "sincronia": "exacta",
   "voz_motor": "local",
   "voz_local_motor": "chatterbox",
-  "audio_mezcla": "videos/2026-12-22-1842-cobros-anotados-a-mano-la-cartera-vencida-que-na-mezcla.mp3"
+  "audio_mezcla": "videos/2026-12-22-1855-cobros-anotados-a-mano-la-cartera-vencida-que-na-mezcla.mp3"
 }
