@@ -3,7 +3,7 @@
 - Origen: oficina de agentes (propuesta hMT5cvykwMdlqKYRPnDs), aprobada por el dueño en /admin.
 - Tipo de pieza: util · Nota del revisor: 8/10
 - Fuente: jdt:portal-de-clientes · Servicio: Software a medida (portales para clientes)
-- Voz: local (Chatterbox) · Banner: motor html, estilo bento
+- Voz: local (Chatterbox) · Banner: motor html, estilo cromo-dorado
 - Banner sobre: El inventario vive en una libreta o en la cabeza de una persona
 
 ## Quién hizo qué
@@ -23,4 +23,4 @@ Evita llamadas repetidas de clientes con un portal de seguimiento en tiempo real
 Detén el caos de las llamadas perdidas con un portal web propio para tu empresa. Automatiza la comunicación con tus compradores en #Bogota y potencia tus operaciones con #SoftwareAMedida y #DesarrolloWeb. @technologicsjdt
 
 ## Caption del banner
-¿Tus clientes llaman diez veces para saber si hay stock? Un sistema digital avisa el estado real de tus productos al instante, evitando confusiones y llamadas repetitivas. Guarda este tip para mejorar la atención y contáctanos en @technologicsjdt. #ControlDeStock #InventarioPyme #SoftwareBogota
+Cuando el inventario vive en una libreta o en la cabeza de una persona, el riesgo de perder mercancía o stock aumenta. Un sistema registra cada movimiento al instante y avisa al equipo las existencias reales. Guarda este consejo para organizar tu negocio y contáctanos en @technologicsjdt. #InventarioPyme #SoftwareBogota #AutomatizacionDeProcesos
