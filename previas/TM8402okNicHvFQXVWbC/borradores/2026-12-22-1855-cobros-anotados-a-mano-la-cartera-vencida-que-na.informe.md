@@ -1,5 +1,0 @@
-INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
-- Voz: 21.5 s, 132 palabras/min, 5 pausas (la mayor 1.1 s), tono variacion 6.52 st, mediana 145 Hz.
-- Se oye el 100% de lo que dice el guion. Transcripcion: «Pierdes dinero por facturas sin cobro y retrasas tu flujo, una web a medida de registro a pagos y actualiza tu caja. El panel visualiza el flujo y envía avisos a tu equipo. El sistema avisa cada vez que entra saldo y muestra registros. Hablemos de tu proyecto.»
-- Escenas: 1) hyperframes/oscuro 3.18 s — Un teléfono móvil vibra sobre fondo azul oscuro mostrando una lista de; 2) hyperframes/oscuro 5.08 s — Una laptop muestra una web a medida sobre fondo gris. Las tarjetas de ; 3) hyperframes/oscuro 4.74 s — Un panel digital flotante sobre fondo amarillo despliega barras de pro; 4) hyperframes/oscuro 4.67 s — Un chat interactivo con burbujas de texto confirma cada transacción ex; 5) cierre/oscuro 3.83 s — @technologicsjdt, Hablemos de tu proyecto
-- Sin alertas: las medidas estan dentro de lo comodo.

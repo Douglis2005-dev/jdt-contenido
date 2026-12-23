@@ -3,8 +3,8 @@
 - Origen: oficina de agentes (propuesta TM8402okNicHvFQXVWbC), aprobada por el dueño en /admin.
 - Tipo de pieza: util · Nota del revisor: 8/10
 - Fuente: jdt:pagos-y-cobros-a-mano · Servicio: Software a medida (integraciones con pasarelas de pago)
-- Voz: local (Chatterbox) · Banner: motor html, estilo cromo-dorado
-- Banner sobre: Adiós a la *copia manual* de datos
+- Voz: local (Chatterbox) · Banner: motor html, estilo editorial
+- Banner sobre: Controla tu *cartera vencida* sin retrasos
 
 ## Quién hizo qué
 - agente:andrea-wiwn: Andrea · gemini:gemini-3.5-flash-lite
@@ -24,4 +24,4 @@ automatización de cobros y facturas
 ¿Pierdes dinero por facturas sin cobro? Automatiza tus cobros con una web a medida y controla el flujo de caja en tiempo real. Recibe avisos instantáneos al aprobar pagos. Hablemos de tu proyecto. @technologicsjdt #SoftwareAMedida #AutomatizacionDeProcesos #Bogota
 
 ## Caption del banner
-¿Cansado de pasar datos a mano entre tus plataformas? La copia manual genera retrasos y te quita valioso tiempo operativo. Conecta tus sistemas de forma automática y asegura que la información fluya sin interrupciones. Escríbenos para conocer nuestra integración por API de JDT y lleva tu operación al siguiente nivel. @technologicsjdt #SoftwareAMedida #InventarioPyme #SoftwareBogota #IntegracionApi
+¿Te cuesta mantener al día los cobros y la cartera vencida de tus clientes? Los retrasos en los pagos afectan la liquidez de tu negocio. Registra cada ingreso a tiempo, revisa saldos de forma rápida y mantén un control claro de tus facturas pendientes. Escríbenos para conocer nuestro sistema de gestión para tu empresa. @technologicsjdt #SoftwareAMedida #CarteraVencida #SoftwareBogota #ControlDePagos
