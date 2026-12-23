@@ -3,7 +3,7 @@
 - Origen: oficina de agentes (propuesta WNpc8k5KbOlm3UWRxra4), aprobada por el dueño en /admin.
 - Tipo de pieza: util · Nota del revisor: 7/10
 - Fuente: jdt:reportes-a-mano-gerencia · Servicio: Automatización de procesos (reportes automáticos)
-- Voz: local (Chatterbox) · Banner: motor html, estilo amarillo-total
+- Voz: local (Chatterbox) · Banner: motor html, estilo bento
 - Banner sobre: Tu equipo en campo reporta por WhatsApp y fotos sueltas
 
 ## Quién hizo qué

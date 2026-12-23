@@ -6,42 +6,42 @@
       "texto": "*Dos* de la mañana en el *reporte*",
       "tipo": "hyperframes",
       "voz": "Son las dos de la mañana y sigues en el reporte.",
-      "duracion": 4.7
+      "duracion": 2.573
     },
     {
       "escena": "Vale levanta el celular del KIT frente a una bodega mal iluminada. En la pantalla del teléfono se ven los datos del turno y una línea dorada sale disparada hacia el sistema.",
       "texto": "El *celular* envía los datos",
       "tipo": "hyperframes",
-      "voz": "El sistema toma los datos del celular. Nadie vuelve a escribir la misma cifra.",
-      "duracion": 4.961
+      "voz": "El sistema toma los datos del celular y evita doble carga.",
+      "duracion": 5.031
     },
     {
       "escena": "Pantalla grande con el nombre JDT Technologics arriba en blanco. El reporte aparece solo y se llena línea por línea. Leo señala la pantalla y sonríe de lado.",
       "texto": "JDT Technologics arma el *reporte*",
       "tipo": "hyperframes",
-      "voz": "El reporte aparece listo cada mañana.",
-      "duracion": 3.035
+      "voz": "El reporte se genera solo cada mañana para tu empresa.",
+      "duracion": 3.741
     },
     {
       "escena": "El tablero del KIT se actualiza con barras azules y amarillas que suben una tras otra. Nico se recuesta en la silla con el café en la mano y suelta el aire despacio.",
       "texto": "Tablero *actualizado* y equipo tranquilo",
       "tipo": "hyperframes",
-      "voz": "El tablero se actualiza y el equipo respira.",
-      "duracion": 2.985
+      "voz": "El tablero se actualiza en vivo y el equipo respira.",
+      "duracion": 4.115
     },
     {
       "escena": "El equipo se reúne alrededor de la mesa. Cada uno mira su pantalla con datos claros y conversan con calma mientras el fondo baja el ritmo y entra luz dorada.",
       "texto": "Datos *claros* para decidir mejor",
       "tipo": "hyperframes",
-      "voz": "Tu equipo revisa los datos y decide tranquilo.",
-      "duracion": 4.22
+      "voz": "Tu equipo revisa los datos y decide con calma.",
+      "duracion": 3.531
     },
     {
       "subtexto": "@technologicsjdt",
       "texto": "Hablemos de tu proyecto",
       "tipo": "cierre",
       "voz": "Hablemos de tu proyecto.",
-      "duracion": 4.127
+      "duracion": 3.486
     }
   ],
   "estudio": {
@@ -193,12 +193,12 @@
   "formato": "beneficio de automatización",
   "produccion": "Arranque nocturno en gris y azul con vibración de reloj. La única transición con glitch es la salida del celular hacia el sistema. Cierre cálido en dorado y blanco. Subtítulos con palabras clave resaltadas en cada escena.",
   "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\"></div><div data-escena=\"2\" data-marco=\"30,-165,0.905\" style=\"transform:translate(30px,-165px) scale(0.905);transform-origin:0 0;-webkit-mask-image:linear-gradient(#000 65.1%,transparent 70.8%)\"></div><div data-escena=\"3\" data-marco=\"0,-160,1.000\" style=\"transform:translate(0px,-160px) scale(1.000);transform-origin:0 0\"></div><div data-escena=\"4\"></div><div data-escena=\"5\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"camara\":\"fija\",\"corte\":\"barrido\",\"hora\":\"noche\",\"lugar\":\"oficina\",\"personajes\":[{\"acciones\":[\"agobio\",\"habla\"],\"donde\":\"centro\",\"entra\":\"izquierda\",\"habla\":false,\"quien\":\"dani\"}],\"titulo\":\"*Dos* de la mañana\",\"plano\":\"medio\",\"globos\":[]},{\"camara\":\"acerca\",\"hora\":\"noche\",\"kit\":{\"componente\":\"telefono\",\"datos\":{\"app\":\"Turno\",\"filas\":[[\"Datos\",\"Recibidos\"]],\"queda\":\"Listo\",\"toca\":1}},\"lugar\":\"bodega\",\"personajes\":[{\"acciones\":[\"habla\",\"señala\"],\"donde\":\"centro\",\"entra\":\"derecha\",\"habla\":false,\"quien\":\"vale\"}],\"titulo\":\"*Celular* envía datos\",\"plano\":\"medio\",\"globos\":[]},{\"camara\":\"aleja\",\"corte\":\"iris\",\"hora\":\"mañana\",\"kit\":{\"componente\":\"progreso\",\"datos\":{\"items\":[\"Datos cargados\",\"Cálculos hechos\",\"Informe generado\"],\"titulo\":\"Reporte listo\"}},\"lugar\":\"oficina\",\"personajes\":[{\"acciones\":[\"señala\",\"quieto\"],\"donde\":\"centro\",\"entra\":\"izquierda\",\"habla\":false,\"quien\":\"nico\"}],\"titulo\":\"JDT arma el *reporte*\",\"plano\":\"medio\",\"globos\":[]},{\"camara\":\"fija\",\"corte\":\"persiana\",\"hora\":\"mañana\",\"kit\":{\"componente\":\"anillo\",\"datos\":{\"etiqueta\":\"Reporte listo\"}},\"lugar\":\"oficina\",\"titulo\":\"Tablero *actualizado*\",\"personajes\":[],\"globos\":[]},{\"camara\":\"acerca\",\"corte\":\"barrido\",\"hora\":\"dia\",\"lugar\":\"tienda\",\"personajes\":[{\"acciones\":[\"habla\",\"habla\"],\"donde\":\"izquierda\",\"entra\":\"derecha\",\"habla\":true,\"quien\":\"dani\"},{\"acciones\":[\"habla\",\"habla\"],\"donde\":\"derecha\",\"entra\":\"izquierda\",\"habla\":false,\"quien\":\"vale\"},{\"acciones\":[\"habla\",\"quieto\"],\"donde\":\"centro\",\"habla\":false,\"quien\":\"nico\"}],\"titulo\":\"Datos *claros*\",\"plano\":\"medio\",\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});KIT.fondo(tl);tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);{const f=KIT.telefono(tl,2,E[1].inicio+.25,{\"app\":\"Turno\",\"filas\":[[\"Datos\",\"Recibidos\"]]});const q=f.filas[0]||f.filas[0];const m=KIT.toca(tl,q,E[1].inicio+E[1].duracion*.35,{llegada:.6});KIT.estado(tl,q,m+.1,\"Listo\");};KIT.transicion(tl,E[2].inicio,\"iris\");KIT.progreso(tl,3,E[2].inicio+.25,\"Reporte listo\",[\"Datos cargados\",\"Cálculos hechos\",\"Informe generado\"]);KIT.transicion(tl,E[3].inicio,\"persiana\");KIT.titular(tl,4,\"Tablero *actualizado*\",E[3].inicio,{top:250,tam:110});KIT.anillo(tl,4,E[3].inicio+.25,{\"etiqueta\":\"Reporte listo\"});KIT.transicion(tl,E[4].inicio,\"barrido\");dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
-  "salida": "videos/2026-12-23-1010-automatiza-reportes-gerencia.mp4",
+  "salida": "videos/2026-12-23-1024-automatiza-reportes-gerencia.mp4",
   "origen": "oficina de agentes",
   "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
-  "audio": "videos/2026-12-23-1010-automatiza-reportes-gerencia.mp3",
+  "audio": "videos/2026-12-23-1024-automatiza-reportes-gerencia.mp3",
   "sincronia": "exacta",
   "voz_motor": "local",
   "voz_local_motor": "chatterbox",
-  "audio_mezcla": "videos/2026-12-23-1010-automatiza-reportes-gerencia-mezcla.mp3"
+  "audio_mezcla": "videos/2026-12-23-1024-automatiza-reportes-gerencia-mezcla.mp3"
 }

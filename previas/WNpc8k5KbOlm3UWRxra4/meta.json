@@ -1,56 +1,56 @@
 {
-  "base": "2026-12-23-1010-automatiza-reportes-gerencia",
-  "video": "videos/2026-12-23-1010-automatiza-reportes-gerencia.mp4",
-  "guion": "videos/2026-12-23-1010-automatiza-reportes-gerencia.json",
-  "banner": "banners/2026-12-23-1010-automatiza-reportes-gerencia.png",
-  "audio": "videos/2026-12-23-1010-automatiza-reportes-gerencia.mp3",
+  "base": "2026-12-23-1024-automatiza-reportes-gerencia",
+  "video": "videos/2026-12-23-1024-automatiza-reportes-gerencia.mp4",
+  "guion": "videos/2026-12-23-1024-automatiza-reportes-gerencia.json",
+  "banner": "banners/2026-12-23-1024-automatiza-reportes-gerencia.png",
+  "audio": "videos/2026-12-23-1024-automatiza-reportes-gerencia.mp3",
   "voz": {
     "motor": "local",
     "voz": "Chatterbox",
     "musica": {
-      "mezcla": "videos/2026-12-23-1010-automatiza-reportes-gerencia-mezcla.mp3",
+      "mezcla": "videos/2026-12-23-1024-automatiza-reportes-gerencia-mezcla.mp3",
       "cortes": 5
     }
   },
   "motor_banner": "html",
-  "estilo_banner": "amarillo-total",
-  "duracion_s": 24.33,
+  "estilo_banner": "bento",
+  "duracion_s": 22.78,
   "informe": {
-    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 24.03 s, 131 palabras/min, 6 pausas (la mayor 1.2 s), tono variacion 5.78 st, mediana 132 Hz.\n- Se oye el 92% de lo que dice el guion; ademas la voz dice 4 palabras que no estan en el guion («2 doble herosa ven»). Transcripcion: «Son las 2 de la mañana y sigues en el reporte. El sistema toma los datos del celular. Nadie vuelve a escribir la misma cifra. El reporte aparece listo cada mañana. El doble herosa cualifa y el equipo respira. Ven, el equipo revisa los datos y decide tranquilo. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 4.7 s — Reloj digital marca las dos de la mañana sobre una mesa gris. La lapto; 2) hyperframes/oscuro 4.96 s — Vale levanta el celular del KIT frente a una bodega mal iluminada. En ; 3) hyperframes/oscuro 3.04 s — Pantalla grande con el nombre JDT Technologics arriba en blanco. El re; 4) hyperframes/oscuro 2.98 s — El tablero del KIT se actualiza con barras azules y amarillas que sube; 5) hyperframes/oscuro 4.22 s — El equipo se reúne alrededor de la mesa. Cada uno mira su pantalla con; 6) cierre/oscuro 4.13 s — @technologicsjdt, Hablemos de tu proyecto\n- GRAVE: Escena 4 (hyperframes): la voz solo se oye el 62% del texto. Hay que regenerar esa voz.",
-    "graves": [
-      "Escena 4 (hyperframes): la voz solo se oye el 62% del texto. Hay que regenerar esa voz."
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 22.48 s, 151 palabras/min, 6 pausas (la mayor 1.18 s), tono variacion 5.82 st, mediana 156 Hz.\n- Se oye el 98% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («2»). Transcripcion: «Son las 2 de la mañana y sigues en el reporte. El sistema toma los datos del celular y evita doble carga. El reporte se genera solo cada mañana para tu empresa. El tablero se actualiza en vivo y el equipo respira. Y tu equipo revisa los datos y decide con calma. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 2.57 s — Reloj digital marca las dos de la mañana sobre una mesa gris. La lapto; 2) hyperframes/oscuro 5.03 s — Vale levanta el celular del KIT frente a una bodega mal iluminada. En ; 3) hyperframes/oscuro 3.74 s — Pantalla grande con el nombre JDT Technologics arriba en blanco. El re; 4) hyperframes/oscuro 4.12 s — El tablero del KIT se actualiza con barras azules y amarillas que sube; 5) hyperframes/oscuro 3.53 s — El equipo se reúne alrededor de la mesa. Cada uno mira su pantalla con; 6) cierre/oscuro 3.49 s — @technologicsjdt, Hablemos de tu proyecto\n- Aviso: La escena 1 (hyperframes) tiene 11 palabras en 2.57 s: no alcanza a decirse con calma.",
+    "graves": [],
+    "avisos": [
+      "La escena 1 (hyperframes) tiene 11 palabras en 2.57 s: no alcanza a decirse con calma."
     ],
-    "avisos": [],
-    "hoja": "borradores/2026-12-23-1010-automatiza-reportes-gerencia.hoja.jpg",
-    "coincide_con_guion": 0.92,
-    "revision": "borradores/2026-12-23-1010-automatiza-reportes-gerencia.revision.jpg",
+    "hoja": "borradores/2026-12-23-1024-automatiza-reportes-gerencia.hoja.jpg",
+    "coincide_con_guion": 0.98,
+    "revision": "borradores/2026-12-23-1024-automatiza-reportes-gerencia.revision.jpg",
     "audio": {
-      "duracion_s": 24.03,
-      "palabras_por_min": 131,
+      "duracion_s": 22.48,
+      "palabras_por_min": 151,
       "pausas": 6,
-      "pausa_mas_larga_s": 1.2,
+      "pausa_mas_larga_s": 1.18,
       "tono": {
-        "mediana_hz": 132,
-        "variacion_st": 5.78,
-        "rango_st": 14.3
+        "mediana_hz": 156,
+        "variacion_st": 5.82,
+        "rango_st": 14.74
       }
     }
   },
   "archivos": [
-    "banners/2026-12-23-1010-automatiza-reportes-gerencia.caption.txt",
-    "banners/2026-12-23-1010-automatiza-reportes-gerencia.json",
-    "banners/2026-12-23-1010-automatiza-reportes-gerencia.png",
-    "borradores/2026-12-23-1010-automatiza-reportes-gerencia.hoja.jpg",
-    "borradores/2026-12-23-1010-automatiza-reportes-gerencia.informe.json",
-    "borradores/2026-12-23-1010-automatiza-reportes-gerencia.informe.md",
-    "borradores/2026-12-23-1010-automatiza-reportes-gerencia.md",
-    "borradores/2026-12-23-1010-automatiza-reportes-gerencia.revision.jpg",
-    "html/2026-12-23-1010-automatiza-reportes-gerencia-hyperframes.html",
-    "videos/2026-12-23-1010-automatiza-reportes-gerencia-mezcla.mp3",
-    "videos/2026-12-23-1010-automatiza-reportes-gerencia.caption.txt",
-    "videos/2026-12-23-1010-automatiza-reportes-gerencia.json",
-    "videos/2026-12-23-1010-automatiza-reportes-gerencia.mp3",
-    "videos/2026-12-23-1010-automatiza-reportes-gerencia.mp4"
+    "banners/2026-12-23-1024-automatiza-reportes-gerencia.caption.txt",
+    "banners/2026-12-23-1024-automatiza-reportes-gerencia.json",
+    "banners/2026-12-23-1024-automatiza-reportes-gerencia.png",
+    "borradores/2026-12-23-1024-automatiza-reportes-gerencia.hoja.jpg",
+    "borradores/2026-12-23-1024-automatiza-reportes-gerencia.informe.json",
+    "borradores/2026-12-23-1024-automatiza-reportes-gerencia.informe.md",
+    "borradores/2026-12-23-1024-automatiza-reportes-gerencia.md",
+    "borradores/2026-12-23-1024-automatiza-reportes-gerencia.revision.jpg",
+    "html/2026-12-23-1024-automatiza-reportes-gerencia-hyperframes.html",
+    "videos/2026-12-23-1024-automatiza-reportes-gerencia-mezcla.mp3",
+    "videos/2026-12-23-1024-automatiza-reportes-gerencia.caption.txt",
+    "videos/2026-12-23-1024-automatiza-reportes-gerencia.json",
+    "videos/2026-12-23-1024-automatiza-reportes-gerencia.mp3",
+    "videos/2026-12-23-1024-automatiza-reportes-gerencia.mp4"
   ],
   "propuesta": "WNpc8k5KbOlm3UWRxra4"
 }
