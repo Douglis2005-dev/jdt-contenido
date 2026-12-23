@@ -1,6 +1,6 @@
 /* JDT Estudio · director: convierte la DIRECCIÓN de Lia (JSON) en película. ESTUDIO.dirige(direccion, escenas) -> dibuja(t). */
 (() => {
-  const E = window.JDTE, { W, H, ORO, ORO2, TINTA, mz, lim, suave, pista, CURVA, rnd, tono, caja, elipse, en, traza, curva, texto, pieza, persona, P, NEGRO } = E;
+  const E = window.JDTE, { W, H, ORO, ORO2, TINTA, mz, lim, suave, pista, CURVA, rnd, tono, caja, elipse, en, traza, curva, texto, pieza, persona, fisica, P, NEGRO } = E;
   let c; const usa = x => { c = x; E.usa(x); };
   const PI = Math.PI, sen = Math.sin;
   const f = (d, col, { s = null, l = null, dx = -14, dy = -9, b = 0 } = {}) => pieza(d, col, { som: s, luz: l, dx, dy, borde: b });
@@ -45,7 +45,7 @@
   const CANAL = { cara: [-.08, 20, .92, 0], cadera: [-.1, 9, .74, .06], torso: [-.06, 9.6, .66, .07], cabeza: [-.02, 11, .62, .05], a: [-.05, 9.4, .74, .035], b: [0, 9.8, .68, .02], h: [.05, 11, .52, 0] };   // retraso, rapidez, freno, impulso
   const avance = (n, x) => { const [r, w, z, i] = CANAL[n]; return resorte(x - r, w, z) - i * campana(x, r - .02, .12); };
   const ANTES = .22;
-  const DE = { ladeo: "cabeza", cabX: "cabeza", cabY: "cabeza", inclina: "torso", estira: "torso", cadX: "cadera", cadY: "cadera", salto: "cadera", rot: "cadera" };
+  const DE = { ladeo: "cabeza", cabX: "cabeza", cabY: "cabeza", inclina: "torso", estira: "torso", giroC: "cabeza", nodC: "cabeza", giroT: "torso", homb: "torso", cadX: "cadera", cadY: "cadera", salto: "cadera", rot: "cadera" };
   /* Vaivén orgánico, nunca igual dos veces: suma de ondas que no coinciden (-1 a 1). */
   const vida = (t, n) => (sen(t * 1.13 + n * 5.1) + sen(t * 1.87 + n * 2.7) * .6 + sen(t * 3.1 + n * 7.9) * .25) / 1.85;
   /* Pasa por una lista de posiciones, una cada «cada» segundos, con llegada de resorte: así se gesticula al hablar. */
@@ -59,7 +59,7 @@
   function pisada(f) { f = ((f % 1) + 1) % 1; if (f < .6) { const u = f / .6, ta = suave((u - .68) / .32); return [mz(ZANCADA, -ZANCADA, u), -15 * ta, mz(-.2, 0, suave(u / .16)) + .34 * ta]; } const u = (f - .6) / .4; return [mz(-ZANCADA, ZANCADA, suave(u)), -15 * (1 - suave(u / .3)) - 56 * Math.pow(sen(PI * u), .9), mz(.34, -.2, suave(u))]; }
 
   /* ============================================================ ACCIONES. k: avance 0..1 · t: segundos en la acción · v: volumen de la voz */
-  const REPOSO = { manoI: [-84, 366], manoD: [102, 388], codoI: [-124, 200, 0], codoD: [140, 212, 0], poseI: "suelta", poseD: "suelta", rotI: 0, rotD: 0, ladeo: 0, cabX: 0, cabY: 0, ojo: 1, miraX: .1, miraY: 0, ceja: 0, pena: 0, bravo: 0, abre: 0, sonrisa: .6, rubor: 0, ojeras: 0, salto: 0, rot: 0, paso: 0, dx: 0, inclina: 0, estira: 0, cadX: 0, cadY: 0 };
+  const REPOSO = { manoI: [-84, 366], manoD: [102, 388], codoI: [-124, 200, 0], codoD: [140, 212, 0], poseI: "suelta", poseD: "suelta", rotI: 0, rotD: 0, ladeo: 0, cabX: 0, cabY: 0, ojo: 1, miraX: .1, miraY: 0, ceja: 0, pena: 0, bravo: 0, abre: 0, sonrisa: .6, rubor: 0, ojeras: 0, salto: 0, rot: 0, paso: 0, dx: 0, inclina: 0, estira: 0, cadX: 0, cadY: 0, giroC: 0, nodC: 0, giroT: 0, homb: 0 };
   const ACCION = {
     quieto: (k, t) => ({ ladeo: vida(t, 1) * .025, sonrisa: .7, cadX: vida(t * .6, 4) * 9, inclina: vida(t * .7, 2) * .012 }),
     habla: (k, t, v) => { const [x, y, r, cx, i] = gestos(t, 1.05, [[178, 104, .34, 6, .02], [150, 164, .12, -5, -.012], [196, 66, .42, 9, .034], [160, 138, .2, 0, .008]]); return { manoD: [x + vida(t, 3) * 6, y - v * 13], codoD: [130, 206, 1], poseD: "gesto", rotD: r + v * .12, manoI: [-52, 272 + vida(t, 6) * 7], abre: v, sonrisa: .55, ceja: .25 + v * .6, ladeo: vida(t * 1.5, 1) * .045 + i * .6, cabY: v * 4.5, inclina: i + v * .012, cadX: cx }; },
@@ -103,10 +103,20 @@
   const mezclar = (a, b, x) => { const o = {}, K = {}; for (const n in { ...REPOSO, ...a, ...b }) { const u = a[n] ?? REPOSO[n], y = b[n] ?? REPOSO[n], q = DE[n] || "cara", k = K[q] ??= avance(q, x), z = lim(k); o[n] = Array.isArray(y) && typeof y[0] === "number" && Array.isArray(u) ? y.map((v, i) => mz(u[i], v, z)) : typeof y === "number" && typeof u === "number" ? mz(u, y, DE[n] ? k : z) : z > .5 ? y : u; } return o; };
   /* Gestos sueltos que pueden arrancar ya en movimiento cuando abre la escena (no los que tienen algo en las manos). */
   const LIBRE = new Set(["habla", "saluda", "presenta", "idea", "celebra", "señala", "pulgar", "paz", "sorpresa", "enojo", "cruza", "piensa"]);
+  /* Actuación: la misma acción nunca sale igual. Cada tanto el cuerpo cambia de apoyo, voltea y sube un hombro, con tiempos y tamaños distintos según la escena; la cabeza sigue a los ojos y asiente con la voz. */
+  const FIRME = new Set(["teclea", "empaca", "entrega", "recibe", "lleva_caja", "agobio", "celebra"]);
+  function apoyos(x, n) { let u = 0, i = 0, A = [0, 0, 0, 0], B = [0, 0, 0, 0], u0 = 0; const de = i => [(rnd(n + i * 3.1) - .5) * 2, (rnd(n + i * 5.3 + 1) - .5) * 2, (rnd(n + i * 7.7 + 2) - .5) * 2, rnd(n + i * 9.1 + 3)]; B = de(0); while (i < 60) { const s = .75 + rnd(n + i * 2.3) * 1.25; if (x < u + s) break; u += s; i++; } u0 = u; if (i) { A = de(i - 1); B = de(i); } const k = i ? resorte(x - u0, 8.2, .7) - .05 * campana(x - u0, .03, .09) : 1; return B.map((v, q) => mz(A[q], v, k)); }
+  function actua(o, x, v, n, f) {
+    const am = .9 + rnd(n + 4) * .35, [p, g, l, h] = apoyos(x, n), q = FIRME.has(o.ac) ? .35 : o.paso ? .12 : 1;
+    o.inclina = o.inclina * 1.3 * am + g * .022 * q; o.ladeo = o.ladeo * 1.3 * am + l * .035 * q - p * .02 * q; o.cadX = o.cadX * 1.35 * am + p * 13 * q; o.cadY += Math.abs(p) * 3 * q;
+    o.giroC += lim(o.miraX * .62 + g * .4 * q + vida(x * .9, n) * .16, -1.1, 1.1); o.nodC += lim(o.miraY * .75 + v * .42 - .1 + vida(x * 1.2, n + 2) * .14, -1, 1.2); o.giroT += lim(o.miraX * .3 + g * .75 * q + p * .3 * q, -1.1, 1.1); o.homb += (h * 5 * q + v * 3) * (o.paso ? .3 : 1) + (o.pena > .5 ? 5 : 0);
+    if (o.paso) { const w = f * 2 * PI; o.giroT += Math.cos(w) * .75; o.cadX += Math.cos(w + .4) * 7; o.ladeo += Math.cos(w - .6) * .016; o.nodC += Math.cos((f - .16) * 4 * PI) * .16; }
+    return o;
+  }
   /* Encadena las acciones de un personaje repartiendo el tiempo. llega: segundos que tarda en entrar caminando · fase: por dónde va el paso. */
   function pose(ac, t, d, voz, llega = 0, fase = t => t * .86, sem = 0) {
     const L = llega ? ["camina", ...ac] : ac, n = ac.length, paso = (d - llega) / n, B = L.map((_, i) => llega ? (i ? llega + (i - 1) * paso : 0) : i * paso); let i = 0; while (i < L.length - 1 && t >= B[i + 1] - ANTES) i++;
-    const v = voz(t), uno = j => { const t0 = B[j], dj = (B[j + 1] ?? d) - t0; return { ...REPOSO, ac: L[j], ...(ACCION[L[j]] || ACCION.quieto)(lim((t - t0) / dj), Math.max(0, t - t0) + (j ? 0 : .25), v, L[j] === "camina" ? fase(t) : undefined) }; };
+    const v = voz(t), uno = j => { const t0 = B[j], dj = (B[j + 1] ?? d) - t0, x = Math.max(0, t - t0), ritmo = L[j] === "camina" ? 1 : .92 + rnd(sem * 3 + j * 11) * .2; return actua({ ...REPOSO, ac: L[j], ...(ACCION[L[j]] || ACCION.quieto)(lim((t - t0) / dj), x * ritmo + (j ? 0 : .25), v, L[j] === "camina" ? fase(t) : undefined) }, x, v, sem * 13 + j * 5, L[j] === "camina" ? fase(t) : 0); };
     let r; const b = uno(i);
     if (i > 0 || LIBRE.has(L[0])) { const a = i ? uno(i - 1) : { ...REPOSO, ac: "quieto", manoI: b.manoI[1] < 300 && b.poseI === "suelta" ? b.manoI : REPOSO.manoI, codoI: b.codoI || REPOSO.codoI }, x = i ? t - B[i] : t + .1, ks = { a: avance("a", x), b: avance("b", x), h: avance("h", x) }, giro = Math.abs(b.ladeo - a.ladeo) + Math.abs(b.miraX - a.miraX) * .05; r = { ...mezclar(a, b, x), trans: { a, b, k: lim(suave(x / TRANS)), ks: x < 1.3 ? ks : null } }; r.cabY += 90 * giro * campana(x, .12, .11); if (i && rnd(i * 7 + sem) > .35) r.ojo *= 1 - campana(x, .05, .07); }   // al girar, la cabeza baja en arco y casi siempre se parpadea
     else r = { ...b, trans: { a: b, b, k: 1 } };
@@ -147,7 +157,9 @@
   /* ============================================================ MONTAJE */
   const PLANO = { entero: { esc: 1.1, y: 700, x: [310, 540, 780], z: 1 }, medio: { esc: 1.62, y: 925, x: [330, 560, 790], z: 1 }, presenta: { esc: 1.42, y: 1420, x: [300, 540, 780], z: 1.1 }, cerca: { esc: 2.35, y: 1130, x: [400, 540, 680], z: 1.25 } }, DONDE = { izquierda: 0, centro: 1, derecha: 2 };
   const Q = 4, chico = [0, 1].map(() => { const k = document.createElement("canvas"); k.width = W / Q; k.height = H / Q; return k.getContext("2d"); });
+  let PELI = 0;
   function dirige(dir, tiempos, volumen) {
+    const peli = ++PELI;
     const lienzo = document.getElementById("jdt-pelicula"), principal = lienzo.getContext("2d"), escenas = dir.escenas;
     const vozDe = (ini, d) => t => { const T = ini + t; if (volumen?.length) return lim((volumen[Math.floor(T * 30)] || 0) * 1.15); return t > d - .25 ? 0 : lim(.1 + .9 * Math.abs(sen(t * 13) * sen(t * 5.3 + 1))); };
     function pinta(e, i, t, d) {
@@ -163,12 +175,16 @@
       cam(() => {
         (e.personajes || []).slice(0, 3).forEach((p, j) => {
           const voz = p.habla === false ? () => 0 : vozDe(tiempos[i].inicio, d), pos = DONDE[p.donde] ?? (doble && n === 1 ? i % 2 * 2 : n === 1 ? 1 : j === 0 ? 0 : 2), izq = p.entra === "izquierda", xf = pl.x[pos] + (n > 1 ? (pos - 1) * 34 : 0) + (e.pantalla && n === 1 && p.donde == null ? -250 : 0);
-          const lejos = 860 + (izq ? xf - 540 : 540 - xf) * .5, conCaja = p.acciones.some(a => a === "entrega" || a === "recibe") || p.acciones[0] === "lleva_caja", tE = p.entra ? Math.min(1.7, d * .42) : 0, u = tE ? lim(t / tE) : 1, av = 1 - Math.pow(1 - u, 1.55), x = xf + (1 - av) * (izq ? -lejos : lejos);
+          const lejos = 860 + (izq ? xf - 540 : 540 - xf) * .5, conCaja = p.acciones.some(a => a === "entrega" || a === "recibe") || p.acciones[0] === "lleva_caja", tE = p.entra ? Math.min(1.7, d * .42) : 0;
           const fase = tE ? T => { const w = lim(T / tE); return (1 - Math.pow(1 - w, 1.55)) * lejos / pl.esc / CICLO + .32; } : T => anda(T) / pl.esc / CICLO;
-          const s = estado(p.acciones, t, d, voz, conCaja ? 0 : tE, fase, i * 3 + j), and = tE ? 1 - suave((t - tE + .3) / .34) : s.paso && (p.acciones.length === 1) ? 1 : s.paso ? lim(s.trans.b.paso ? s.trans.k : 1 - s.trans.k) : 0;
           const mira = p.mira || (doble && n === 1 ? (pos === 2 ? "izquierda" : "derecha") : n > 1 ? (pos === 2 ? "izquierda" : "derecha") : "derecha"), sg = tE && (izq ? 1 : -1) !== (mira === "izquierda" ? -1 : 1) ? -1 : 1;
-          const F = fase(t), P1 = pisada(F * sg), P2 = pisada(F * sg + .5), pie = q => [q[0] * and, q[1] * and], piernas = mesaY ? null : { I: mas(pie(P1), s, 0), D: mas(pie(P2), s, 1), rot: [P1[2] * and, P2[2] * and] };
-          figs.push({ p, s: { ...s, t: t + j * 1.7, x, y: pl.y, esc: pl.esc, espejo: mira === "izquierda", piernas }, l: mira === "izquierda" ? -1 : 1 });
+          /* Todo el personaje en un instante cualquiera de la escena: lo usa el cuadro que se dibuja y también el simulador de ropa y pelo. */
+          const enT = t => {
+            const u = tE ? lim(t / tE) : 1, av = 1 - Math.pow(1 - u, 1.55), x = xf + (1 - av) * (izq ? -lejos : lejos), s = estado(p.acciones, t, d, voz, conCaja ? 0 : tE, fase, i * 3 + j), and = tE ? 1 - suave((t - tE + .3) / .34) : s.paso && (p.acciones.length === 1) ? 1 : s.paso ? lim(s.trans.b.paso ? s.trans.k : 1 - s.trans.k) : 0;
+            const F = fase(t), P1 = pisada(F * sg), P2 = pisada(F * sg + .5), pie = q => [q[0] * and, q[1] * and], piernas = mesaY ? null : { I: mas(pie(P1), s, 0), D: mas(pie(P2), s, 1), rot: [P1[2] * and, P2[2] * and] };
+            return { ...s, t: t + j * 1.7, x, y: pl.y, esc: pl.esc, espejo: mira === "izquierda", piernas, viento: p === va ? -(anda(t + .02) - anda(Math.max(0, t - .02))) / (t < .02 ? t + .02 : .04) / pl.esc * (mira === "izquierda" ? -1 : 1) : 0 };
+          };
+          figs.push({ p, s: { ...enT(t), fis: fisica(`${peli}/${i}/${j}`, p.quien, t, enT) }, l: mira === "izquierda" ? -1 : 1 });
         });
         /* Entrega: la caja viaja sola entre los dos; cada uno pone su brazo de adelante por encima, así nunca hay manos sueltas. */
         const da = figs.find(f => f.p.acciones.includes("entrega")), re = figs.find(f => f.p.acciones.includes("recibe")); let cj = null;
@@ -195,6 +211,9 @@
   }
   /* Un personaje suelto, para revisar poses y cambios de pose. */
   const mas = (q, s, i) => { const z = s.pies && s.trans.b.pies ? s.pies[i] : null; return z ? [q[0] + z[0], q[1] + z[1]] : q; };      // pies recogidos en el aire
-  const prueba = (quien, acciones, t, d, x, y, esc, voz = () => .5) => { c = E.lienzo(); const ac = [].concat(acciones), s = estado(ac, t, d, voz), F = t * .86, a = pisada(F), b = pisada(F + .5), k = s.paso ? 1 : 0; persona(quien, { ...s, t, x, y, esc, piernas: { I: mas([a[0] * k, a[1] * k], s, 0), D: mas([b[0] * k, b[1] * k], s, 1), rot: [a[2] * k, b[2] * k] }, objeto: objetos(s, t) }); };
+  const prueba = (quien, acciones, t, d, x, y, esc, voz = () => .5, suelto = true) => {
+    c = E.lienzo(); const ac = [].concat(acciones), enT = t => { const s = estado(ac, t, d, voz), F = t * .86, a = pisada(F), b = pisada(F + .5), k = s.paso ? lim(s.trans.b.paso ? s.trans.k : 1 - s.trans.k) : 0; return { ...s, t, x, y, esc, viento: -k * 300, piernas: { I: mas([a[0] * k, a[1] * k], s, 0), D: mas([b[0] * k, b[1] * k], s, 1), rot: [a[2] * k, b[2] * k] } }; }, s = enT(t);
+    persona(quien, { ...s, fis: suelto ? fisica(`prueba/${quien}/${ac}/${d}/${x}/${esc}`, quien, t, enT) : null, objeto: objetos(s, t) });
+  };
   window.ESTUDIO = { dirige, prueba, ACCIONES: Object.keys(ACCION), LUGARES: Object.keys(LUGAR), PLANOS: Object.keys(PLANO).filter(p => p !== "presenta"), PERSONAJES: Object.keys(E.ELENCO) };
 })();

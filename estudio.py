@@ -17,7 +17,7 @@ import shutil
 import subprocess
 from pathlib import Path
 
-ARCHIVOS = ["jdt-estudio-caras.js", "jdt-estudio.js", "jdt-estudio-director.js"]
+ARCHIVOS = ["jdt-estudio-caras.js", "jdt-estudio-fisica.js", "jdt-estudio.js", "jdt-estudio-director.js"]
 # Estas listas son las mismas del director (lo comprueba tests/test_estudio.py).
 PERSONAJES = ["leo", "dani", "vale", "nico"]
 LUGARES = ["tienda", "oficina", "bodega", "calle"]
