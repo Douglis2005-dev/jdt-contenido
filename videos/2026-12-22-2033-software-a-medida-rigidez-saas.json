@@ -1,0 +1,211 @@
+{
+  "concepto": "El sistema genérico obliga a cambiar procesos mientras el desarrollo a la medida se adapta al flujo",
+  "escenas": [
+    {
+      "escena": "Leo mira una pantalla con un sistema rígido que muestra una cinta métrica encogiéndose sobre su escritorio.",
+      "texto": "*Sistema* rígido",
+      "tipo": "hyperframes",
+      "voz": "Son las nueve y Leo ve su sistema limitar la operación diaria.",
+      "duracion": 4.549
+    },
+    {
+      "escena": "Leo revisa un documento de Excel estático donde los datos de ventas se quedan flotando sin conectar.",
+      "texto": "*Datos* desconectados",
+      "tipo": "hyperframes",
+      "voz": "El software común obliga a cambiar el flujo de trabajo.",
+      "duracion": 4.088
+    },
+    {
+      "escena": "Leo mira una terminal con alertas de facturación incompleta mientras la contabilidad se desordena.",
+      "texto": "*Contabilidad* rota",
+      "tipo": "hyperframes",
+      "voz": "Una plataforma estricta frena el ritmo de tu empresa.",
+      "duracion": 3.818
+    },
+    {
+      "escena": "Leo muestra una pantalla limpia donde la aplicación a medida se ajusta a su modelo sin romper nada.",
+      "texto": "*Plataforma* adaptable",
+      "tipo": "hyperframes",
+      "voz": "Creamos una plataforma que se adapta a tu negocio.",
+      "duracion": 3.272
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "estudio": {
+    "escenas": [
+      {
+        "camara": "acerca",
+        "hora": "mañana",
+        "kit": {
+          "componente": "cubo",
+          "datos": {
+            "entrada": "gira",
+            "texto": "Sistema rígido",
+            "tono": "azul"
+          }
+        },
+        "lugar": "oficina",
+        "personajes": [
+          {
+            "acciones": [
+              "agobio",
+              "teclea"
+            ],
+            "donde": "centro",
+            "entra": "izquierda",
+            "habla": false,
+            "quien": "leo"
+          }
+        ],
+        "plano": "medio",
+        "titulo": "*Sistema* rígido",
+        "globos": []
+      },
+      {
+        "camara": "fija",
+        "corte": "iris",
+        "hora": "dia",
+        "kit": {
+          "componente": "notas",
+          "datos": {
+            "palabras": [
+              "Ventas",
+              "Clientes",
+              "Pendientes",
+              "Sin conexión"
+            ]
+          }
+        },
+        "lugar": "oficina",
+        "personajes": [
+          {
+            "acciones": [
+              "piensa"
+            ],
+            "donde": "izquierda",
+            "entra": "izquierda",
+            "habla": false,
+            "quien": "leo"
+          }
+        ],
+        "plano": "cerca",
+        "titulo": "*Datos* desconectados",
+        "globos": []
+      },
+      {
+        "camara": "sigue",
+        "corte": "barrido",
+        "hora": "dia",
+        "kit": {
+          "componente": "kanban",
+          "datos": {
+            "cubo": "Contabilidad",
+            "columnas": [
+              [
+                "Nuevos",
+                [
+                  [
+                    "Factura",
+                    ""
+                  ],
+                  [
+                    "Proceso",
+                    ""
+                  ]
+                ]
+              ],
+              [
+                "En proceso",
+                [
+                  [
+                    "Revisión",
+                    ""
+                  ]
+                ]
+              ],
+              [
+                "Bloqueadas",
+                [
+                  [
+                    "Alerta",
+                    ""
+                  ],
+                  [
+                    "Error",
+                    ""
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        "lugar": "oficina",
+        "personajes": [
+          {
+            "acciones": [
+              "piensa"
+            ],
+            "donde": "derecha",
+            "entra": "derecha",
+            "habla": false,
+            "quien": "leo"
+          }
+        ],
+        "plano": "entero",
+        "titulo": "*Contabilidad* rota",
+        "globos": []
+      },
+      {
+        "camara": "aleja",
+        "corte": "persiana",
+        "hora": "tarde",
+        "lugar": "oficina",
+        "personajes": [
+          {
+            "acciones": [
+              "presenta",
+              "habla"
+            ],
+            "donde": "centro",
+            "entra": "derecha",
+            "habla": true,
+            "pantalla": {
+              "pasos": [
+                "Revisión",
+                "Ajuste",
+                "Listo"
+              ],
+              "pregunta": "Estado del flujo",
+              "respuesta": [
+                "Sistema actualizado",
+                "Operación fluida"
+              ],
+              "titulo": "Plataforma a medida"
+            },
+            "quien": "leo"
+          }
+        ],
+        "plano": "medio",
+        "titulo": "*Plataforma* adaptable",
+        "globos": []
+      }
+    ]
+  },
+  "formato": "util",
+  "produccion": "fondos azul marino y gris con manchas de luz, texto blanco",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\" data-marco=\"0,-255,1.000\" style=\"transform:translate(0px,-255px) scale(1.000);transform-origin:0 0\"></div><div data-escena=\"2\" data-marco=\"220,139,0.593\" style=\"transform:translate(220px,139px) scale(0.593);transform-origin:0 0\"></div><div data-escena=\"3\" data-marco=\"146,-5,0.729\" style=\"transform:translate(146px,-5px) scale(0.729);transform-origin:0 0\"></div><div data-escena=\"4\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"camara\":\"acerca\",\"hora\":\"mañana\",\"kit\":{\"componente\":\"cubo\",\"datos\":{\"entrada\":\"gira\",\"texto\":\"Sistema rígido\",\"tono\":\"azul\"}},\"lugar\":\"oficina\",\"personajes\":[{\"acciones\":[\"agobio\",\"teclea\"],\"donde\":\"centro\",\"entra\":\"izquierda\",\"habla\":false,\"quien\":\"leo\"}],\"plano\":\"medio\",\"titulo\":\"*Sistema* rígido\",\"globos\":[]},{\"camara\":\"fija\",\"corte\":\"iris\",\"hora\":\"dia\",\"kit\":{\"componente\":\"notas\",\"datos\":{\"palabras\":[\"Ventas\",\"Clientes\",\"Pendientes\",\"Sin conexión\"]}},\"lugar\":\"oficina\",\"personajes\":[{\"acciones\":[\"piensa\"],\"donde\":\"izquierda\",\"entra\":\"izquierda\",\"habla\":false,\"quien\":\"leo\"}],\"plano\":\"cerca\",\"titulo\":\"*Datos* desconectados\",\"globos\":[]},{\"camara\":\"sigue\",\"corte\":\"barrido\",\"hora\":\"dia\",\"kit\":{\"componente\":\"kanban\",\"datos\":{\"cubo\":\"Contabilidad\",\"columnas\":[[\"Nuevos\",[[\"Factura\",\"\"],[\"Proceso\",\"\"]]],[\"En proceso\",[[\"Revisión\",\"\"]]],[\"Bloqueadas\",[[\"Alerta\",\"\"],[\"Error\",\"\"]]]]}},\"lugar\":\"oficina\",\"personajes\":[{\"acciones\":[\"piensa\"],\"donde\":\"derecha\",\"entra\":\"derecha\",\"habla\":false,\"quien\":\"leo\"}],\"plano\":\"entero\",\"titulo\":\"*Contabilidad* rota\",\"globos\":[]},{\"camara\":\"aleja\",\"corte\":\"persiana\",\"hora\":\"tarde\",\"lugar\":\"oficina\",\"personajes\":[{\"acciones\":[\"presenta\",\"habla\"],\"donde\":\"centro\",\"entra\":\"derecha\",\"habla\":true,\"pantalla\":{\"pasos\":[\"Revisión\",\"Ajuste\",\"Listo\"],\"pregunta\":\"Estado del flujo\",\"respuesta\":[\"Sistema actualizado\",\"Operación fluida\"],\"titulo\":\"Plataforma a medida\"},\"quien\":\"leo\"}],\"plano\":\"medio\",\"titulo\":\"*Plataforma* adaptable\",\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.cubo(tl,1,E[0].inicio+.05,\"Sistema rígido\",{\"entrada\":\"gira\",\"tono\":\"azul\"});KIT.transicion(tl,E[1].inicio,\"iris\");KIT.notas(tl,2,[\"Ventas\",\"Clientes\",\"Pendientes\",\"Sin conexión\"],E[1].inicio+.25,E[1].duracion-.6);KIT.transicion(tl,E[2].inicio,\"barrido\");KIT.kanban(tl,3,E[2].inicio+.25,{\"cubo\":\"Contabilidad\",\"columnas\":[[\"Nuevos\",[[\"Factura\",\"\"],[\"Proceso\",\"\"]]],[\"En proceso\",[[\"Revisión\",\"\"]]],[\"Bloqueadas\",[[\"Alerta\",\"\"],[\"Error\",\"\"]]]]});KIT.transicion(tl,E[3].inicio,\"persiana\");dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
+  "salida": "videos/2026-12-22-2033-software-a-medida-rigidez-saas.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-22-2033-software-a-medida-rigidez-saas.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "piper",
+  "audio_mezcla": "videos/2026-12-22-2033-software-a-medida-rigidez-saas-mezcla.mp3"
+}
