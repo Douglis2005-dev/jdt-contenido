@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 19.24 s, 188 palabras/min, 4 pausas (la mayor 0.5 s), tono variacion 5.53 st, mediana 136 Hz.
+- Se oye el 100% de lo que dice el guion. Transcripcion: «Empezar a programar sin definir el proyecto te hace perder tiempo y dinero. En la primera reunión, analizamos tu idea y elegimos si necesitas aplicación o web. Desarrollamos el sistema a la medida de tu negocio con total transparencia. Entregamos la solución lista para operar desde el primer día. Hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro 3.84 s — Dani sostiene hojas llenas de notas confusas sobre un escritorio y mir; 2) hyperframes/oscuro 5.06 s — Leo y Vale analizan un diagrama de flujo en una pantalla grande, decid; 3) hyperframes/oscuro 4.16 s — Nico teclea líneas de código ágiles en una laptop con componentes visu; 4) hyperframes/oscuro 2.98 s — Dani entrega una tablet brillante con la plataforma funcionando mientr; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.

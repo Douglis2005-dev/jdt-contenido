@@ -1,0 +1,104 @@
+{
+  "base": "2026-12-23-2116-como-trabaja-jdt-proceso",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Empezar a programar sin definir el proyecto te hace perder tiempo y dinero?",
+      "palabras": 13,
+      "textos": [
+        "Dani sostiene hojas llenas de notas confusas sobre un escritorio y mira a la cámara con duda antes de empezar.",
+        "*Definición* técnica"
+      ],
+      "dur_s": 3.84,
+      "oido": "Empezar a programar sin definir el proyecto te hace perder tiempo y dinero."
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "En la primera reunión analizamos tu idea y elegimos si necesitas aplicación o web.",
+      "palabras": 14,
+      "textos": [
+        "Leo y Vale analizan un diagrama de flujo en una pantalla grande, decidiendo si el sistema será web o app.",
+        "Analizamos tu *idea*"
+      ],
+      "dur_s": 5.06,
+      "oido": "En la primera reunión, analizamos tu idea y elegimos si necesitas aplicación o web."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Desarrollamos el sistema a la medida de tu negocio con total transparencia.",
+      "palabras": 12,
+      "textos": [
+        "Nico teclea líneas de código ágiles en una laptop con componentes visuales de desarrollo flotando.",
+        "Desarrollo a la *medida*"
+      ],
+      "dur_s": 4.16,
+      "oido": "Desarrollamos el sistema a la medida de tu negocio con total transparencia."
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Entregamos la solución lista para operar desde el primer día.",
+      "palabras": 10,
+      "textos": [
+        "Dani entrega una tablet brillante con la plataforma funcionando mientras sonríe satisfecho.",
+        "Entrega *eficiente*"
+      ],
+      "dur_s": 2.98,
+      "oido": "Entregamos la solución lista para operar desde el primer día."
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.2,
+      "oido": "Hablemos de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-23-2116-como-trabaja-jdt-proceso.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "Empezar a programar sin definir el proyecto te hace perder tiempo y dinero. En la primera reunión, analizamos tu idea y elegimos si necesitas aplicación o web. Desarrollamos el sistema a la medida de tu negocio con total transparencia. Entregamos la solución lista para operar desde el primer día. Hablemos de tu proyecto.",
+  "coincide_con_guion": 1.0,
+  "sobra_en_la_voz": [],
+  "audio": {
+    "duracion_s": 19.24,
+    "habla_s": 16.94,
+    "inicio_habla_s": 0.16,
+    "pausas": 4,
+    "pausa_mas_larga_s": 0.5,
+    "respiros": 4,
+    "tono": {
+      "mediana_hz": 136,
+      "variacion_st": 5.53,
+      "rango_st": 15.46
+    },
+    "silencio_total": false,
+    "palabras_por_min": 188
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-23-2116-como-trabaja-jdt-proceso.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 19.24 s, 188 palabras/min, 4 pausas (la mayor 0.5 s), tono variacion 5.53 st, mediana 136 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «Empezar a programar sin definir el proyecto te hace perder tiempo y dinero. En la primera reunión, analizamos tu idea y elegimos si necesitas aplicación o web. Desarrollamos el sistema a la medida de tu negocio con total transparencia. Entregamos la solución lista para operar desde el primer día. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.84 s — Dani sostiene hojas llenas de notas confusas sobre un escritorio y mir; 2) hyperframes/oscuro 5.06 s — Leo y Vale analizan un diagrama de flujo en una pantalla grande, decid; 3) hyperframes/oscuro 4.16 s — Nico teclea líneas de código ágiles en una laptop con componentes visu; 4) hyperframes/oscuro 2.98 s — Dani entrega una tablet brillante con la plataforma funcionando mientr; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
