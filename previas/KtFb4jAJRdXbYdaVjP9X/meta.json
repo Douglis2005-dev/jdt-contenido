@@ -1,54 +1,54 @@
 {
-  "base": "2026-12-24-1101-datos-bajo-tu-control",
-  "video": "videos/2026-12-24-1101-datos-bajo-tu-control.mp4",
-  "guion": "videos/2026-12-24-1101-datos-bajo-tu-control.json",
-  "banner": "banners/2026-12-24-1101-datos-bajo-tu-control.png",
-  "audio": "videos/2026-12-24-1101-datos-bajo-tu-control.mp3",
+  "base": "2026-12-24-1249-datos-bajo-tu-control",
+  "video": "videos/2026-12-24-1249-datos-bajo-tu-control.mp4",
+  "guion": "videos/2026-12-24-1249-datos-bajo-tu-control.json",
+  "banner": "banners/2026-12-24-1249-datos-bajo-tu-control.png",
+  "audio": "videos/2026-12-24-1249-datos-bajo-tu-control.mp3",
   "voz": {
     "motor": "local",
     "voz": "Chatterbox",
     "musica": {
-      "mezcla": "videos/2026-12-24-1101-datos-bajo-tu-control-mezcla.mp3",
-      "cortes": 6
+      "mezcla": "videos/2026-12-24-1249-datos-bajo-tu-control-mezcla.mp3",
+      "cortes": 5
     }
   },
   "motor_banner": "html",
   "estilo_banner": "amarillo-total",
-  "duracion_s": 21.24,
+  "duracion_s": 19.91,
   "informe": {
-    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 20.59 s, 154 palabras/min, 6 pausas (la mayor 0.6 s), tono variacion 5.33 st, mediana 138 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «Cada mes pierdes tiempo valioso. Analizamos tus fallas operativas para crear el plan. Desarrollamos una plataforma propia adaptada a tu negocio. Integramos cada proceso para que todo funcione bien. Entregamos una solución completa, lista para funcionar. El control operativo vuelve a ser tuyo. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 2.4 s — Fondo azul marino oscuro. Tipografía cinética gigante en color blanco ; 2) hyperframes/oscuro 3.02 s — Marquesina gigante pasando de derecha a izquierda a alta velocidad con; 3) hyperframes/oscuro 3.39 s — Interfaz de terminal oscura. Texto verde neón estático en la pantalla ; 4) hyperframes/oscuro 3.24 s — Fondo negro con un contador grande en blanco que sube de forma abstrac; 5) hyperframes/oscuro 2.94 s — Fondo amarillo brillante. Un candado digital vectorial se abre mediant; 6) hyperframes/oscuro 2.4 s — Interfaz terminal clara en modo luminoso con un cursor verde parpadean; 7) cierre/oscuro 3.2 s — @technologicsjdt, HABLEMOS\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 19.61 s, 166 palabras/min, 5 pausas (la mayor 0.5 s), tono variacion 5.82 st, mediana 145 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «Tu muro de pago falla por la nueva API. Analizamos tus fallas operativas para crear el plan. Desarrollamos una plataforma propia adaptada a tu negocio. Integramos cada proceso para que el sistema avisa y registra las fallas. Entregamos una solución completa, lista para funcionar. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 2.68 s — Fondo azul marino oscuro. La cámara hace un zoom agresivo hacia una pa; 2) hyperframes/oscuro 3.02 s — Fondo amarillo brillante con un paneo de izquierda a derecha mientras ; 3) hyperframes/oscuro 3.39 s — Fondo azul marino con una pantalla de código limpia en tono blanco y g; 4) hyperframes/oscuro 4.38 s — Fondo amarillo brillante con un tablero digital que muestra líneas de ; 5) hyperframes/oscuro 2.94 s — Fondo azul marino con un panel limpio que muestra la interfaz final li; 6) cierre/oscuro 3.2 s — @technologicsjdt, HABLEMOS\n- Sin alertas: las medidas estan dentro de lo comodo.",
     "graves": [],
     "avisos": [],
-    "hoja": "borradores/2026-12-24-1101-datos-bajo-tu-control.hoja.jpg",
+    "hoja": "borradores/2026-12-24-1249-datos-bajo-tu-control.hoja.jpg",
     "coincide_con_guion": 1.0,
-    "revision": "borradores/2026-12-24-1101-datos-bajo-tu-control.revision.jpg",
+    "revision": "borradores/2026-12-24-1249-datos-bajo-tu-control.revision.jpg",
     "audio": {
-      "duracion_s": 20.59,
-      "palabras_por_min": 154,
-      "pausas": 6,
-      "pausa_mas_larga_s": 0.6,
+      "duracion_s": 19.61,
+      "palabras_por_min": 166,
+      "pausas": 5,
+      "pausa_mas_larga_s": 0.5,
       "tono": {
-        "mediana_hz": 138,
-        "variacion_st": 5.33,
-        "rango_st": 14.11
+        "mediana_hz": 145,
+        "variacion_st": 5.82,
+        "rango_st": 15.46
       }
     }
   },
   "archivos": [
-    "banners/2026-12-24-1101-datos-bajo-tu-control.caption.txt",
-    "banners/2026-12-24-1101-datos-bajo-tu-control.json",
-    "banners/2026-12-24-1101-datos-bajo-tu-control.png",
-    "borradores/2026-12-24-1101-datos-bajo-tu-control.hoja.jpg",
-    "borradores/2026-12-24-1101-datos-bajo-tu-control.informe.json",
-    "borradores/2026-12-24-1101-datos-bajo-tu-control.informe.md",
-    "borradores/2026-12-24-1101-datos-bajo-tu-control.md",
-    "borradores/2026-12-24-1101-datos-bajo-tu-control.revision.jpg",
-    "html/2026-12-24-1101-datos-bajo-tu-control-hyperframes.html",
-    "videos/2026-12-24-1101-datos-bajo-tu-control-mezcla.mp3",
-    "videos/2026-12-24-1101-datos-bajo-tu-control.caption.txt",
-    "videos/2026-12-24-1101-datos-bajo-tu-control.json",
-    "videos/2026-12-24-1101-datos-bajo-tu-control.mp3",
-    "videos/2026-12-24-1101-datos-bajo-tu-control.mp4"
+    "banners/2026-12-24-1249-datos-bajo-tu-control.caption.txt",
+    "banners/2026-12-24-1249-datos-bajo-tu-control.json",
+    "banners/2026-12-24-1249-datos-bajo-tu-control.png",
+    "borradores/2026-12-24-1249-datos-bajo-tu-control.hoja.jpg",
+    "borradores/2026-12-24-1249-datos-bajo-tu-control.informe.json",
+    "borradores/2026-12-24-1249-datos-bajo-tu-control.informe.md",
+    "borradores/2026-12-24-1249-datos-bajo-tu-control.md",
+    "borradores/2026-12-24-1249-datos-bajo-tu-control.revision.jpg",
+    "html/2026-12-24-1249-datos-bajo-tu-control-hyperframes.html",
+    "videos/2026-12-24-1249-datos-bajo-tu-control-mezcla.mp3",
+    "videos/2026-12-24-1249-datos-bajo-tu-control.caption.txt",
+    "videos/2026-12-24-1249-datos-bajo-tu-control.json",
+    "videos/2026-12-24-1249-datos-bajo-tu-control.mp3",
+    "videos/2026-12-24-1249-datos-bajo-tu-control.mp4"
   ],
   "propuesta": "KtFb4jAJRdXbYdaVjP9X"
 }
