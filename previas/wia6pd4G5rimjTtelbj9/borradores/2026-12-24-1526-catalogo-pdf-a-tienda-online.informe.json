@@ -1,0 +1,104 @@
+{
+  "base": "2026-12-24-1526-catalogo-pdf-a-tienda-online",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "El archivo pesado frena ventas todo el tiempo.",
+      "palabras": 8,
+      "textos": [
+        "Un documento grande en la pantalla con texto blanco sobre fondo azul marino muestra un archivo pesado girando lentamente y cayendo.",
+        "*PDF* pesado"
+      ],
+      "dur_s": 3.04,
+      "oido": "El archivo pesado frena ventas todo el tiempo."
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Tus precios desactualizados obligan a negociar todo por chat.",
+      "palabras": 9,
+      "textos": [
+        "Un chat con globos amarillos y blancos rebota en la pantalla mostrando una larga lista de mensajes sin responder.",
+        "Precios *desactualizados*"
+      ],
+      "dur_s": 3.78,
+      "oido": "Tus precios desactualizados obligan a negociar todo por chat."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Tus pedidos quedan en visto cuando el sistema no registra nada.",
+      "palabras": 11,
+      "textos": [
+        "Una pantalla brillante con letras blancas muestra alertas de pedidos que se quedan sin registrar en el sistema.",
+        "Pedidos en *visto*"
+      ],
+      "dur_s": 3.19,
+      "oido": "Tus pedidos quedan en visto cuando el sistema no registra nada."
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Pasa a una tienda web que organiza tus datos.",
+      "palabras": 9,
+      "textos": [
+        "Un flujo de datos ordenado en color amarillo y blanco se desplaza suavemente hacia el centro de la pantalla mostrando una tienda limpia.",
+        "*JDT* transforma tu venta"
+      ],
+      "dur_s": 2.67,
+      "oido": "Pasa a una tienda web que organiza tus datos."
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.2,
+      "oido": "Hablemos de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-24-1526-catalogo-pdf-a-tienda-online.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "El archivo pesado frena ventas todo el tiempo. Tus precios desactualizados obligan a negociar todo por chat. Tus pedidos quedan en visto cuando el sistema no registra nada. Pasa a una tienda web que organiza tus datos. Hablemos de tu proyecto.",
+  "coincide_con_guion": 1.0,
+  "sobra_en_la_voz": [],
+  "audio": {
+    "duracion_s": 15.88,
+    "habla_s": 13.72,
+    "inicio_habla_s": 0.16,
+    "pausas": 4,
+    "pausa_mas_larga_s": 0.44,
+    "respiros": 4,
+    "tono": {
+      "mediana_hz": 148,
+      "variacion_st": 5.74,
+      "rango_st": 14.9
+    },
+    "silencio_total": false,
+    "palabras_por_min": 179
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-24-1526-catalogo-pdf-a-tienda-online.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 15.88 s, 179 palabras/min, 4 pausas (la mayor 0.44 s), tono variacion 5.74 st, mediana 148 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «El archivo pesado frena ventas todo el tiempo. Tus precios desactualizados obligan a negociar todo por chat. Tus pedidos quedan en visto cuando el sistema no registra nada. Pasa a una tienda web que organiza tus datos. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.04 s — Un documento grande en la pantalla con texto blanco sobre fondo azul m; 2) hyperframes/oscuro 3.78 s — Un chat con globos amarillos y blancos rebota en la pantalla mostrando; 3) hyperframes/oscuro 3.19 s — Una pantalla brillante con letras blancas muestra alertas de pedidos q; 4) hyperframes/oscuro 2.67 s — Un flujo de datos ordenado en color amarillo y blanco se desplaza suav; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
