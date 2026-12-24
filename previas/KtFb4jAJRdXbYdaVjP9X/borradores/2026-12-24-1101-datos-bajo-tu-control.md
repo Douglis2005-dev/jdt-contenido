@@ -3,7 +3,7 @@
 - Origen: oficina de agentes (propuesta KtFb4jAJRdXbYdaVjP9X), aprobada por el dueño en /admin.
 - Tipo de pieza: util · Nota del revisor: 6/10
 - Fuente: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942 · Servicio: Software a medida (datos bajo tu control)
-- Voz: local (Chatterbox) · Banner: motor html, estilo editorial
+- Voz: local (Chatterbox) · Banner: motor html, estilo amarillo-total
 - Banner sobre: Clientes que escriben todos los días para preguntar cómo va su caso
 
 ## Quién hizo qué
@@ -20,9 +20,7 @@
 Explotación de la dependencia de terceros: te roban datos, alcance y control. Solución: sistema a medida.
 
 ## Caption del Reel
-¿Tus datos viven en una nube que no es tuya? Cuando dependes de plataformas ajenas, pagas por leer tu propia información y soportas cambios súbitos en las reglas.
-
-La solución definitiva es contar con un desarrollo propio que te otorgue el dominio total de tu operación en Bogotá.
+¿Tu empresa pierde tiempo valioso por culpa de procesos lentos? Analizamos tu operación para crear un sistema a la medida que registra cada tarea con total orden. Diseñamos, desarrollamos y entregamos una plataforma propia para que recuperes el control de tu negocio en Bogotá.
 
 @technologicsjdt
 

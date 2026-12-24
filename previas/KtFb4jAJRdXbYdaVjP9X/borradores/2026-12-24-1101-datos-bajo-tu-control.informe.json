@@ -1,0 +1,132 @@
+{
+  "base": "2026-12-24-1101-datos-bajo-tu-control",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Cada mes pierdes tiempo valioso.",
+      "palabras": 5,
+      "textos": [
+        "Fondo azul marino oscuro. Tipografía cinética gigante en color blanco que vibra en el centro al ritmo de la voz.",
+        "TIEMPO PERDIDO"
+      ],
+      "dur_s": 2.4,
+      "oido": "Cada mes pierdes tiempo valioso."
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Analizamos tus fallas operativas para crear el plan.",
+      "palabras": 8,
+      "textos": [
+        "Marquesina gigante pasando de derecha a izquierda a alta velocidad con texto negro sobre fondo amarillo brillante y alto contraste.",
+        "ANALIZAMOS"
+      ],
+      "dur_s": 3.02,
+      "oido": "Analizamos tus fallas operativas para crear el plan."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Desarrollamos una plataforma propia adaptada a tu negocio.",
+      "palabras": 8,
+      "textos": [
+        "Interfaz de terminal oscura. Texto verde neón estático en la pantalla con desplazamiento fluido de cámara hacia el frente.",
+        "DESARROLLAMOS"
+      ],
+      "dur_s": 3.39,
+      "oido": "Desarrollamos una plataforma propia adaptada a tu negocio."
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Integramos cada proceso para que todo funcione bien.",
+      "palabras": 8,
+      "textos": [
+        "Fondo negro con un contador grande en blanco que sube de forma abstracta sin mostrar ninguna cifra exacta.",
+        "INTEGRAMOS"
+      ],
+      "dur_s": 3.24,
+      "oido": "Integramos cada proceso para que todo funcione bien."
+    },
+    {
+      "n": 5,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Entregamos una solución completa lista para funcionar.",
+      "palabras": 7,
+      "textos": [
+        "Fondo amarillo brillante. Un candado digital vectorial se abre mediante un destello suave dejando ver la interfaz lista.",
+        "ENTREGAMOS"
+      ],
+      "dur_s": 2.94,
+      "oido": "Entregamos una solución completa, lista para funcionar."
+    },
+    {
+      "n": 6,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "El control operativo vuelve a ser tuyo.",
+      "palabras": 7,
+      "textos": [
+        "Interfaz terminal clara en modo luminoso con un cursor verde parpadeando y movimiento sutil de cámara.",
+        "CONTROL TOTAL"
+      ],
+      "dur_s": 2.4,
+      "oido": "El control operativo vuelve a ser tuyo."
+    },
+    {
+      "n": 7,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "HABLEMOS"
+      ],
+      "dur_s": 3.2,
+      "oido": "Hablemos de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-24-1101-datos-bajo-tu-control.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "Cada mes pierdes tiempo valioso. Analizamos tus fallas operativas para crear el plan. Desarrollamos una plataforma propia adaptada a tu negocio. Integramos cada proceso para que todo funcione bien. Entregamos una solución completa, lista para funcionar. El control operativo vuelve a ser tuyo. Hablemos de tu proyecto.",
+  "coincide_con_guion": 1.0,
+  "sobra_en_la_voz": [],
+  "audio": {
+    "duracion_s": 20.59,
+    "habla_s": 18.3,
+    "inicio_habla_s": 0.16,
+    "pausas": 6,
+    "pausa_mas_larga_s": 0.6,
+    "respiros": 7,
+    "tono": {
+      "mediana_hz": 138,
+      "variacion_st": 5.33,
+      "rango_st": 14.11
+    },
+    "silencio_total": false,
+    "palabras_por_min": 154
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-24-1101-datos-bajo-tu-control.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 20.59 s, 154 palabras/min, 6 pausas (la mayor 0.6 s), tono variacion 5.33 st, mediana 138 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «Cada mes pierdes tiempo valioso. Analizamos tus fallas operativas para crear el plan. Desarrollamos una plataforma propia adaptada a tu negocio. Integramos cada proceso para que todo funcione bien. Entregamos una solución completa, lista para funcionar. El control operativo vuelve a ser tuyo. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 2.4 s — Fondo azul marino oscuro. Tipografía cinética gigante en color blanco ; 2) hyperframes/oscuro 3.02 s — Marquesina gigante pasando de derecha a izquierda a alta velocidad con; 3) hyperframes/oscuro 3.39 s — Interfaz de terminal oscura. Texto verde neón estático en la pantalla ; 4) hyperframes/oscuro 3.24 s — Fondo negro con un contador grande en blanco que sube de forma abstrac; 5) hyperframes/oscuro 2.94 s — Fondo amarillo brillante. Un candado digital vectorial se abre mediant; 6) hyperframes/oscuro 2.4 s — Interfaz terminal clara en modo luminoso con un cursor verde parpadean; 7) cierre/oscuro 3.2 s — @technologicsjdt, HABLEMOS\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

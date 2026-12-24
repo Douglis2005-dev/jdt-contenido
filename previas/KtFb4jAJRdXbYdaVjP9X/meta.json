@@ -1,56 +1,54 @@
 {
-  "base": "2026-12-24-1048-datos-bajo-tu-control",
-  "video": "videos/2026-12-24-1048-datos-bajo-tu-control.mp4",
-  "guion": "videos/2026-12-24-1048-datos-bajo-tu-control.json",
-  "banner": "banners/2026-12-24-1048-datos-bajo-tu-control.png",
-  "audio": "videos/2026-12-24-1048-datos-bajo-tu-control.mp3",
+  "base": "2026-12-24-1101-datos-bajo-tu-control",
+  "video": "videos/2026-12-24-1101-datos-bajo-tu-control.mp4",
+  "guion": "videos/2026-12-24-1101-datos-bajo-tu-control.json",
+  "banner": "banners/2026-12-24-1101-datos-bajo-tu-control.png",
+  "audio": "videos/2026-12-24-1101-datos-bajo-tu-control.mp3",
   "voz": {
     "motor": "local",
     "voz": "Chatterbox",
     "musica": {
-      "mezcla": "videos/2026-12-24-1048-datos-bajo-tu-control-mezcla.mp3",
+      "mezcla": "videos/2026-12-24-1101-datos-bajo-tu-control-mezcla.mp3",
       "cortes": 6
     }
   },
   "motor_banner": "html",
-  "estilo_banner": "editorial",
-  "duracion_s": 18.86,
+  "estilo_banner": "amarillo-total",
+  "duracion_s": 21.24,
   "informe": {
-    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 17.76 s, 162 palabras/min, 6 pausas (la mayor 0.96 s), tono variacion 5.41 st, mediana 133 Hz.\n- Se oye el 83% de lo que dice el guion; ademas la voz dice 6 palabras que no estan en el guion («9 cuadrafentas 3 1 2 3»). Transcripcion: «Son las 9 y cuadrafentas. 3 fallas que frenan tu negocio. 1. Tus datos viajan en nubes ajenas. 2. Ellos cambian las reglas del juego. 3. No tienes el código. Con sistema propio, el control es tuyo. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 2.4 s — Fondo azul marino oscuro. Tipografía cinética gigante en color blanco ; 2) hyperframes/oscuro 2.4 s — Marquesina gigante pasando de derecha a izquierda a alta velocidad con; 3) hyperframes/oscuro 2.4 s — Interfaz de terminal oscura. Texto verde neón estático en la pantalla ; 4) hyperframes/oscuro 2.4 s — Fondo negro con un contador grande en blanco que sube de forma abstrac; 5) hyperframes/oscuro 2.4 s — Fondo amarillo brillante. Un candado digital vectorial se abre mediant; 6) hyperframes/oscuro 2.56 s — Interfaz terminal clara en modo luminoso con un cursor verde parpadean; 7) cierre/oscuro 3.2 s — @technologicsjdt, HABLEMOS\n- GRAVE: Escena 1 (hyperframes): la voz solo se oye el 50% del texto. Hay que regenerar esa voz.",
-    "graves": [
-      "Escena 1 (hyperframes): la voz solo se oye el 50% del texto. Hay que regenerar esa voz."
-    ],
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 20.59 s, 154 palabras/min, 6 pausas (la mayor 0.6 s), tono variacion 5.33 st, mediana 138 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «Cada mes pierdes tiempo valioso. Analizamos tus fallas operativas para crear el plan. Desarrollamos una plataforma propia adaptada a tu negocio. Integramos cada proceso para que todo funcione bien. Entregamos una solución completa, lista para funcionar. El control operativo vuelve a ser tuyo. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 2.4 s — Fondo azul marino oscuro. Tipografía cinética gigante en color blanco ; 2) hyperframes/oscuro 3.02 s — Marquesina gigante pasando de derecha a izquierda a alta velocidad con; 3) hyperframes/oscuro 3.39 s — Interfaz de terminal oscura. Texto verde neón estático en la pantalla ; 4) hyperframes/oscuro 3.24 s — Fondo negro con un contador grande en blanco que sube de forma abstrac; 5) hyperframes/oscuro 2.94 s — Fondo amarillo brillante. Un candado digital vectorial se abre mediant; 6) hyperframes/oscuro 2.4 s — Interfaz terminal clara en modo luminoso con un cursor verde parpadean; 7) cierre/oscuro 3.2 s — @technologicsjdt, HABLEMOS\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
     "avisos": [],
-    "hoja": "borradores/2026-12-24-1048-datos-bajo-tu-control.hoja.jpg",
-    "coincide_con_guion": 0.83,
-    "revision": "borradores/2026-12-24-1048-datos-bajo-tu-control.revision.jpg",
+    "hoja": "borradores/2026-12-24-1101-datos-bajo-tu-control.hoja.jpg",
+    "coincide_con_guion": 1.0,
+    "revision": "borradores/2026-12-24-1101-datos-bajo-tu-control.revision.jpg",
     "audio": {
-      "duracion_s": 17.76,
-      "palabras_por_min": 162,
+      "duracion_s": 20.59,
+      "palabras_por_min": 154,
       "pausas": 6,
-      "pausa_mas_larga_s": 0.96,
+      "pausa_mas_larga_s": 0.6,
       "tono": {
-        "mediana_hz": 133,
-        "variacion_st": 5.41,
-        "rango_st": 14.4
+        "mediana_hz": 138,
+        "variacion_st": 5.33,
+        "rango_st": 14.11
       }
     }
   },
   "archivos": [
-    "banners/2026-12-24-1048-datos-bajo-tu-control.caption.txt",
-    "banners/2026-12-24-1048-datos-bajo-tu-control.json",
-    "banners/2026-12-24-1048-datos-bajo-tu-control.png",
-    "borradores/2026-12-24-1048-datos-bajo-tu-control.hoja.jpg",
-    "borradores/2026-12-24-1048-datos-bajo-tu-control.informe.json",
-    "borradores/2026-12-24-1048-datos-bajo-tu-control.informe.md",
-    "borradores/2026-12-24-1048-datos-bajo-tu-control.md",
-    "borradores/2026-12-24-1048-datos-bajo-tu-control.revision.jpg",
-    "html/2026-12-24-1048-datos-bajo-tu-control-hyperframes.html",
-    "videos/2026-12-24-1048-datos-bajo-tu-control-mezcla.mp3",
-    "videos/2026-12-24-1048-datos-bajo-tu-control.caption.txt",
-    "videos/2026-12-24-1048-datos-bajo-tu-control.json",
-    "videos/2026-12-24-1048-datos-bajo-tu-control.mp3",
-    "videos/2026-12-24-1048-datos-bajo-tu-control.mp4"
+    "banners/2026-12-24-1101-datos-bajo-tu-control.caption.txt",
+    "banners/2026-12-24-1101-datos-bajo-tu-control.json",
+    "banners/2026-12-24-1101-datos-bajo-tu-control.png",
+    "borradores/2026-12-24-1101-datos-bajo-tu-control.hoja.jpg",
+    "borradores/2026-12-24-1101-datos-bajo-tu-control.informe.json",
+    "borradores/2026-12-24-1101-datos-bajo-tu-control.informe.md",
+    "borradores/2026-12-24-1101-datos-bajo-tu-control.md",
+    "borradores/2026-12-24-1101-datos-bajo-tu-control.revision.jpg",
+    "html/2026-12-24-1101-datos-bajo-tu-control-hyperframes.html",
+    "videos/2026-12-24-1101-datos-bajo-tu-control-mezcla.mp3",
+    "videos/2026-12-24-1101-datos-bajo-tu-control.caption.txt",
+    "videos/2026-12-24-1101-datos-bajo-tu-control.json",
+    "videos/2026-12-24-1101-datos-bajo-tu-control.mp3",
+    "videos/2026-12-24-1101-datos-bajo-tu-control.mp4"
   ],
   "propuesta": "KtFb4jAJRdXbYdaVjP9X"
 }
