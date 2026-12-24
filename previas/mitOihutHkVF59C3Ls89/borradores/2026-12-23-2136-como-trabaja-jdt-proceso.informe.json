@@ -1,5 +1,5 @@
 {
-  "base": "2026-12-23-2116-como-trabaja-jdt-proceso",
+  "base": "2026-12-23-2136-como-trabaja-jdt-proceso",
   "escenas": [
     {
       "n": 1,
@@ -73,7 +73,7 @@
     }
   ],
   "avisos_del_informe": [],
-  "hoja": "borradores/2026-12-23-2116-como-trabaja-jdt-proceso.hoja.jpg",
+  "hoja": "borradores/2026-12-23-2136-como-trabaja-jdt-proceso.hoja.jpg",
   "audio_medido": "voz sola",
   "transcripcion": "Empezar a programar sin definir el proyecto te hace perder tiempo y dinero. En la primera reunión, analizamos tu idea y elegimos si necesitas aplicación o web. Desarrollamos el sistema a la medida de tu negocio con total transparencia. Entregamos la solución lista para operar desde el primer día. Hablemos de tu proyecto.",
   "coincide_con_guion": 1.0,
@@ -96,7 +96,7 @@
   "graves": [],
   "avisos": [],
   "banner": {
-    "archivo": "banners/2026-12-23-2116-como-trabaja-jdt-proceso.png",
+    "archivo": "banners/2026-12-23-2136-como-trabaja-jdt-proceso.png",
     "ancho": 1080,
     "alto": 1350
   },

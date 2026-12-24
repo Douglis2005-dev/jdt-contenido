@@ -23,5 +23,5 @@ Del papel a la pantalla: nuestro proceso paso a paso
 ¿Empezar a programar sin definir el proyecto te hace perder tiempo y dinero? En JDT Technologics te acompañamos desde la primera reunión para definir si tu solución es una aplicación, una web o una automatización. Analizamos, desarrollamos y entregamos un sistema a la medida exacta de tu empresa. @technologicsjdt #SoftwareAMedida #AutomatizacionDeProcess #DesarrolloWeb #Bogota #SoftwareBogota
 
 ## Caption del banner
-¿Tus pagos y pedidos se pierden entre mensajes de WhatsApp? Con nuestro sistema, cada transacción se registra automáticamente, se notifica al instante y se centraliza en una hoja de cálculo. Mantén el control y reduce errores. Descubre cómo simplificar tu flujo de trabajo. @technologicsjdt
-#SoftwareBogota #ProcesosEficientes #AutomatizacionDeProcesos
+¿Te pierdes pagos entre mensajes de WhatsApp? Centraliza las transacciones en Excel, activa recordatorios automáticos y monitorea saldos diarios para evitar pérdidas. Asegura la continuidad de tu negocio y reduce el riesgo de errores humanos. @technologicsjdt
+#SoftwareBogota #AutomatizacionDeProcesos #PedidosEnWhatsApp

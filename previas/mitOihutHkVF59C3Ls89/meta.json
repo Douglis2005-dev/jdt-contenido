@@ -1,14 +1,14 @@
 {
-  "base": "2026-12-23-2116-como-trabaja-jdt-proceso",
-  "video": "videos/2026-12-23-2116-como-trabaja-jdt-proceso.mp4",
-  "guion": "videos/2026-12-23-2116-como-trabaja-jdt-proceso.json",
-  "banner": "banners/2026-12-23-2116-como-trabaja-jdt-proceso.png",
-  "audio": "videos/2026-12-23-2116-como-trabaja-jdt-proceso.mp3",
+  "base": "2026-12-23-2136-como-trabaja-jdt-proceso",
+  "video": "videos/2026-12-23-2136-como-trabaja-jdt-proceso.mp4",
+  "guion": "videos/2026-12-23-2136-como-trabaja-jdt-proceso.json",
+  "banner": "banners/2026-12-23-2136-como-trabaja-jdt-proceso.png",
+  "audio": "videos/2026-12-23-2136-como-trabaja-jdt-proceso.mp3",
   "voz": {
     "motor": "local",
     "voz": "Chatterbox",
     "musica": {
-      "mezcla": "videos/2026-12-23-2116-como-trabaja-jdt-proceso-mezcla.mp3",
+      "mezcla": "videos/2026-12-23-2136-como-trabaja-jdt-proceso-mezcla.mp3",
       "cortes": 4
     }
   },
@@ -19,9 +19,9 @@
     "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 19.24 s, 188 palabras/min, 4 pausas (la mayor 0.5 s), tono variacion 5.53 st, mediana 136 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «Empezar a programar sin definir el proyecto te hace perder tiempo y dinero. En la primera reunión, analizamos tu idea y elegimos si necesitas aplicación o web. Desarrollamos el sistema a la medida de tu negocio con total transparencia. Entregamos la solución lista para operar desde el primer día. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.84 s — Dani sostiene hojas llenas de notas confusas sobre un escritorio y mir; 2) hyperframes/oscuro 5.06 s — Leo y Vale analizan un diagrama de flujo en una pantalla grande, decid; 3) hyperframes/oscuro 4.16 s — Nico teclea líneas de código ágiles en una laptop con componentes visu; 4) hyperframes/oscuro 2.98 s — Dani entrega una tablet brillante con la plataforma funcionando mientr; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
     "graves": [],
     "avisos": [],
-    "hoja": "borradores/2026-12-23-2116-como-trabaja-jdt-proceso.hoja.jpg",
+    "hoja": "borradores/2026-12-23-2136-como-trabaja-jdt-proceso.hoja.jpg",
     "coincide_con_guion": 1.0,
-    "revision": "borradores/2026-12-23-2116-como-trabaja-jdt-proceso.revision.jpg",
+    "revision": "borradores/2026-12-23-2136-como-trabaja-jdt-proceso.revision.jpg",
     "audio": {
       "duracion_s": 19.24,
       "palabras_por_min": 188,
@@ -35,20 +35,20 @@
     }
   },
   "archivos": [
-    "banners/2026-12-23-2116-como-trabaja-jdt-proceso.caption.txt",
-    "banners/2026-12-23-2116-como-trabaja-jdt-proceso.json",
-    "banners/2026-12-23-2116-como-trabaja-jdt-proceso.png",
-    "borradores/2026-12-23-2116-como-trabaja-jdt-proceso.hoja.jpg",
-    "borradores/2026-12-23-2116-como-trabaja-jdt-proceso.informe.json",
-    "borradores/2026-12-23-2116-como-trabaja-jdt-proceso.informe.md",
-    "borradores/2026-12-23-2116-como-trabaja-jdt-proceso.md",
-    "borradores/2026-12-23-2116-como-trabaja-jdt-proceso.revision.jpg",
-    "html/2026-12-23-2116-como-trabaja-jdt-proceso-hyperframes.html",
-    "videos/2026-12-23-2116-como-trabaja-jdt-proceso-mezcla.mp3",
-    "videos/2026-12-23-2116-como-trabaja-jdt-proceso.caption.txt",
-    "videos/2026-12-23-2116-como-trabaja-jdt-proceso.json",
-    "videos/2026-12-23-2116-como-trabaja-jdt-proceso.mp3",
-    "videos/2026-12-23-2116-como-trabaja-jdt-proceso.mp4"
+    "banners/2026-12-23-2136-como-trabaja-jdt-proceso.caption.txt",
+    "banners/2026-12-23-2136-como-trabaja-jdt-proceso.json",
+    "banners/2026-12-23-2136-como-trabaja-jdt-proceso.png",
+    "borradores/2026-12-23-2136-como-trabaja-jdt-proceso.hoja.jpg",
+    "borradores/2026-12-23-2136-como-trabaja-jdt-proceso.informe.json",
+    "borradores/2026-12-23-2136-como-trabaja-jdt-proceso.informe.md",
+    "borradores/2026-12-23-2136-como-trabaja-jdt-proceso.md",
+    "borradores/2026-12-23-2136-como-trabaja-jdt-proceso.revision.jpg",
+    "html/2026-12-23-2136-como-trabaja-jdt-proceso-hyperframes.html",
+    "videos/2026-12-23-2136-como-trabaja-jdt-proceso-mezcla.mp3",
+    "videos/2026-12-23-2136-como-trabaja-jdt-proceso.caption.txt",
+    "videos/2026-12-23-2136-como-trabaja-jdt-proceso.json",
+    "videos/2026-12-23-2136-como-trabaja-jdt-proceso.mp3",
+    "videos/2026-12-23-2136-como-trabaja-jdt-proceso.mp4"
   ],
   "propuesta": "mitOihutHkVF59C3Ls89"
 }
