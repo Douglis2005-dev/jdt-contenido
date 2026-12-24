@@ -1283,5 +1283,15 @@
     "url": "jdt:pedidos-por-whatsapp",
     "titulo": "Pedidos y pagos que se pierden entre mensajes de WhatsApp",
     "fecha": "2026-12-24T11:10:30.779004+00:00"
+  },
+  {
+    "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+    "titulo": "Samsung mueve SmartThings API access detrás de un muro de pago",
+    "fecha": "2026-12-24T18:20:21.980292+00:00"
+  },
+  {
+    "url": "jdt:clientes-que-piden-estado",
+    "titulo": "Clientes que escriben todos los días para preguntar cómo va su caso",
+    "fecha": "2026-12-24T18:20:22.038051+00:00"
   }
 ]
