@@ -1,5 +1,5 @@
 {
-  "base": "2026-12-24-1537-catalogo-pdf-a-tienda-online",
+  "base": "2026-12-24-1549-catalogo-pdf-a-tienda-online",
   "escenas": [
     {
       "n": 1,
@@ -73,7 +73,7 @@
     }
   ],
   "avisos_del_informe": [],
-  "hoja": "borradores/2026-12-24-1537-catalogo-pdf-a-tienda-online.hoja.jpg",
+  "hoja": "borradores/2026-12-24-1549-catalogo-pdf-a-tienda-online.hoja.jpg",
   "audio_medido": "voz sola",
   "transcripcion": "El archivo pesado frena ventas todo el tiempo. Tus precios desactualizados obligan a negociar todo por chat. Tus pedidos quedan en visto cuando el sistema no registra nada. Pasa a una tienda web que organiza tus datos. Hablemos de tu proyecto.",
   "coincide_con_guion": 1.0,
@@ -96,7 +96,7 @@
   "graves": [],
   "avisos": [],
   "banner": {
-    "archivo": "banners/2026-12-24-1537-catalogo-pdf-a-tienda-online.png",
+    "archivo": "banners/2026-12-24-1549-catalogo-pdf-a-tienda-online.png",
     "ancho": 1080,
     "alto": 1350
   },

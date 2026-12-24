@@ -3,7 +3,7 @@
 - Origen: oficina de agentes (propuesta wia6pd4G5rimjTtelbj9), aprobada por el dueño en /admin.
 - Tipo de pieza: util · Nota del revisor: 8/10
 - Fuente: jdt:catalogo-y-tienda-online · Servicio: Desarrollo web (catálogos y tiendas online)
-- Voz: local (Chatterbox) · Banner: motor html, estilo amarillo-total
+- Voz: local (Chatterbox) · Banner: motor html, estilo bento
 - Banner sobre: Citas y reservas que se pierden entre mensajes de chat
 
 ## Quién hizo qué
@@ -35,8 +35,8 @@ Hablemos de tu proyecto.
 #SoftwareAMedida #AutomatizacionDeProcesos #TiendaOnline #DesarrolloWeb #Bogota
 
 ## Caption del banner
-¿Tus citas se pierden entre mensajes? Descubre cómo un sistema de reservas directo dentro de WhatsApp elimina el caos y ahorra tiempo. Conecta todo en un solo calendario, confirma turnos con un clic y nunca más pierdas un mensaje.
+¿Quieres vender más sin complicaciones? Descubre cómo crear catálogos PDF y una tienda online en cuestión de minutos, integrándola directamente en tu WhatsApp. Llega a tus clientes con material visual profesional y convierte cada mensaje en una oportunidad de venta.
 
-Hablemos de tu proyecto y transforma tu gestión de reservas. @technologicsjdt
+Hablemos de tu proyecto y lleva tu negocio al siguiente nivel. @technologicsjdt
 
 #SoftwareBogota #AutomatizacionDeProcesos #WhatsAppBiz
