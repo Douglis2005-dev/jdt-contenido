@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-24T07:23:56+00:00",
-  "calificados": 147,
+  "actualizado": "2026-12-24T21:17:59+00:00",
+  "calificados": 150,
   "metricas": {
     "disponible": true,
     "actualizado": "2026-12-24 02:23",
@@ -24,8 +24,8 @@
     ]
   },
   "calibracion": {
-    "promedio_total": 8.3,
-    "promedio_ultimas_5": 8.4,
+    "promedio_total": 8.2,
+    "promedio_ultimas_5": 8.1,
     "tendencia": "estable",
     "minima_reciente": 6.9,
     "maxima_reciente": 8.6,
@@ -36,12 +36,12 @@
   "temas": {
     "mejores": [
       {
-        "tema": "instalando pwa just became way easier",
+        "tema": "automatiza reportes gerencia",
         "nota": 8.6
       },
       {
-        "tema": "automatiza reportes gerencia",
-        "nota": 8.6
+        "tema": "aprobaciones automatizadas",
+        "nota": 8.5
       },
       {
         "tema": "software generico ia pyme",
@@ -71,14 +71,14 @@
         "promedio": 8.3
       },
       {
-        "nombre": "lista de pasos",
-        "n": 8,
-        "promedio": 8.1
-      },
-      {
         "nombre": "comparativa",
         "n": 3,
         "promedio": 8.0
+      },
+      {
+        "nombre": "lista de pasos",
+        "n": 8,
+        "promedio": 7.9
       }
     ],
     "tipo": [
@@ -89,12 +89,12 @@
       },
       {
         "nombre": "util",
-        "n": 21,
+        "n": 20,
         "promedio": 8.2
       },
       {
         "nombre": "detras",
-        "n": 7,
+        "n": 8,
         "promedio": 7.9
       }
     ]
@@ -102,38 +102,38 @@
   "correcciones": {
     "video": [
       {
-        "tema": "subtitulos",
-        "veces": 12,
-        "de": 20,
-        "instruccion": "subtítulos o palabras clave resaltadas para ver sin sonido"
-      },
-      {
         "tema": "transicion",
-        "veces": 11,
+        "veces": 12,
         "de": 20,
         "instruccion": "transiciones más fluidas entre escenas"
       },
       {
+        "tema": "subtitulos",
+        "veces": 11,
+        "de": 20,
+        "instruccion": "subtítulos o palabras clave resaltadas para ver sin sonido"
+      },
+      {
         "tema": "contraste",
-        "veces": 9,
+        "veces": 10,
         "de": 20,
         "instruccion": "texto secundario con más contraste y legible en celular"
       },
       {
-        "tema": "voz",
-        "veces": 7,
-        "de": 20,
-        "instruccion": "locución con mejor ritmo y sincronía con lo que se ve"
-      },
-      {
         "tema": "cierre",
-        "veces": 7,
+        "veces": 8,
         "de": 20,
         "instruccion": "cierre con llamado a la acción más visible"
       },
       {
+        "tema": "voz",
+        "veces": 6,
+        "de": 20,
+        "instruccion": "locución con mejor ritmo y sincronía con lo que se ve"
+      },
+      {
         "tema": "gancho",
-        "veces": 5,
+        "veces": 4,
         "de": 20,
         "instruccion": "gancho más fuerte en los primeros 2 segundos"
       }
@@ -141,7 +141,7 @@
     "banner": [
       {
         "tema": "contraste",
-        "veces": 16,
+        "veces": 15,
         "de": 20,
         "instruccion": "texto secundario con más contraste y legible en celular"
       },
@@ -152,10 +152,10 @@
         "instruccion": "cierre con llamado a la acción más visible"
       },
       {
-        "tema": "aire",
+        "tema": "visual",
         "veces": 4,
         "de": 20,
-        "instruccion": "más aire: espaciado, márgenes y menos elementos"
+        "instruccion": "iconos y visuales específicos del tema, no genéricos"
       },
       {
         "tema": "tipografia",
@@ -164,10 +164,10 @@
         "instruccion": "una sola tipografía coherente de principio a fin"
       },
       {
-        "tema": "visual",
+        "tema": "aire",
         "veces": 3,
         "de": 20,
-        "instruccion": "iconos y visuales específicos del tema, no genéricos"
+        "instruccion": "más aire: espaciado, márgenes y menos elementos"
       },
       {
         "tema": "subtitulos",
@@ -189,10 +189,10 @@
     }
   ],
   "por_rol": {
-    "investigador": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nInstagram: 0 de 36 publicaciones maduras tienen alcance suficiente (>= 30) para sacar conclusiones. Guardados: 0 · compartidos: 0.\nNotas del revisor externo: promedio 8.3 (últimas 5: 8.4, tendencia estable). Meta: 9.0.\nTemas con mejor nota: instalando pwa just became way easier (8.6); automatiza reportes gerencia (8.6); software generico ia pyme (8.5)\nTemas con peor nota: evita bloqueos plataformas cerradas (6.9); debugging the on call agent how sentry agent tra (7.4); la caida global de la nube y el riesgo de depend (7.5)\nNota por tipo de pieza: venta 8.4 (2 notas); util 8.2 (21 notas); detras 7.9 (7 notas)\nAviso de métricas: Solo 0 publicaciones maduras con alcance >= 30: no hay evidencia suficiente para sacar reglas de formato, hora ni duración. No uses el Top 3, las Lecciones ni las tasas de metricas.md como si fueran tendencia.\nAviso de métricas: Cero guardados y cero compartidos en todas las publicaciones: el contenido no se está percibiendo útil. Prioriza piezas de tipo «útil» (mezcla.py) que valga la pena guardar.\nAviso de métricas: 19 temas salieron dos veces (Reel y banner con el mismo gancho).\nFormatos narrativos con mejor nota: problema-solucion 8.3 (5 notas); lista de pasos 8.1 (8 notas); comparativa 8.0 (3 notas)",
-    "jefe": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nInstagram: 0 de 36 publicaciones maduras tienen alcance suficiente (>= 30) para sacar conclusiones. Guardados: 0 · compartidos: 0.\nNotas del revisor externo: promedio 8.3 (últimas 5: 8.4, tendencia estable). Meta: 9.0.\nPor qué bajó la nota antes (no lo repitas): evita bloqueos plataformas cerradas 6.9 → Uso de paleta de colores invertida: el fondo debe ser azul marino (#0A0E27) y el texto principal blanco o amarillo, no fondo amarillo con texto oscuro\nTemas con mejor nota: instalando pwa just became way easier (8.6); automatiza reportes gerencia (8.6); software generico ia pyme (8.5)\nTemas con peor nota: evita bloqueos plataformas cerradas (6.9); debugging the on call agent how sentry agent tra (7.4); la caida global de la nube y el riesgo de depend (7.5)\nLo que el revisor más pide en el video (inclúyelo en el brief): subtítulos o palabras clave resaltadas para ver sin sonido (12 de 20); transiciones más fluidas entre escenas (11 de 20); texto secundario con más contraste y legible en celular (9 de 20); locución con mejor ritmo y sincronía con lo que se ve (7 de 20); cierre con llamado a la acción más visible (7 de 20); gancho más fuerte en los primeros 2 segundos (5 de 20)\nLo que el revisor más pide en el banner (inclúyelo en el brief): texto secundario con más contraste y legible en celular (16 de 20); cierre con llamado a la acción más visible (6 de 20); más aire: espaciado, márgenes y menos elementos (4 de 20); una sola tipografía coherente de principio a fin (3 de 20); iconos y visuales específicos del tema, no genéricos (3 de 20); subtítulos o palabras clave resaltadas para ver sin sonido (2 de 20)",
-    "guionista": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nNotas del revisor externo: promedio 8.3 (últimas 5: 8.4, tendencia estable). Meta: 9.0.\nLo que el revisor más pide en el video (cúmplelo desde el primer intento): subtítulos o palabras clave resaltadas para ver sin sonido (12 de 20); transiciones más fluidas entre escenas (11 de 20); texto secundario con más contraste y legible en celular (9 de 20); locución con mejor ritmo y sincronía con lo que se ve (7 de 20); cierre con llamado a la acción más visible (7 de 20); gancho más fuerte en los primeros 2 segundos (5 de 20)\nPor qué bajó la nota antes (no lo repitas): evita bloqueos plataformas cerradas 6.9 → Uso de paleta de colores invertida: el fondo debe ser azul marino (#0A0E27) y el texto principal blanco o amarillo, no fondo amarillo con texto oscuro\nFormatos narrativos con mejor nota: problema-solucion 8.3 (5 notas); lista de pasos 8.1 (8 notas); comparativa 8.0 (3 notas)\nAviso de métricas: Solo 0 publicaciones maduras con alcance >= 30: no hay evidencia suficiente para sacar reglas de formato, hora ni duración. No uses el Top 3, las Lecciones ni las tasas de metricas.md como si fueran tendencia.\nAviso de métricas: Cero guardados y cero compartidos en todas las publicaciones: el contenido no se está percibiendo útil. Prioriza piezas de tipo «útil» (mezcla.py) que valga la pena guardar.",
-    "disenador": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nNotas del revisor externo: promedio 8.3 (últimas 5: 8.4, tendencia estable). Meta: 9.0.\nLo que el revisor más pide en el banner (cúmplelo desde el primer intento): texto secundario con más contraste y legible en celular (16 de 20); cierre con llamado a la acción más visible (6 de 20); más aire: espaciado, márgenes y menos elementos (4 de 20); una sola tipografía coherente de principio a fin (3 de 20); iconos y visuales específicos del tema, no genéricos (3 de 20); subtítulos o palabras clave resaltadas para ver sin sonido (2 de 20)\nPor qué bajó la nota antes (no lo repitas): evita bloqueos plataformas cerradas 6.9 → Uso de paleta de colores invertida: el fondo debe ser azul marino (#0A0E27) y el texto principal blanco o amarillo, no fondo amarillo con texto oscuro",
-    "revisor": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nNotas del revisor externo: promedio 8.3 (últimas 5: 8.4, tendencia estable). Meta: 9.0.\nRango reciente del revisor externo: 6.9 a 8.6.\nLas autoevaluaciones quedaron 0.5 puntos por debajo del revisor externo: no hace falta ser más duro, pero pide siempre lo de la lista de abajo si falta.\nLo que el revisor más pide en el video (revísalo siempre y pídelo si falta): subtítulos o palabras clave resaltadas para ver sin sonido (12 de 20); transiciones más fluidas entre escenas (11 de 20); texto secundario con más contraste y legible en celular (9 de 20); locución con mejor ritmo y sincronía con lo que se ve (7 de 20); cierre con llamado a la acción más visible (7 de 20); gancho más fuerte en los primeros 2 segundos (5 de 20)\nLo que el revisor más pide en el banner (revísalo siempre y pídelo si falta): texto secundario con más contraste y legible en celular (16 de 20); cierre con llamado a la acción más visible (6 de 20); más aire: espaciado, márgenes y menos elementos (4 de 20); una sola tipografía coherente de principio a fin (3 de 20); iconos y visuales específicos del tema, no genéricos (3 de 20); subtítulos o palabras clave resaltadas para ver sin sonido (2 de 20)\nPor qué bajó la nota antes (no lo repitas): evita bloqueos plataformas cerradas 6.9 → Uso de paleta de colores invertida: el fondo debe ser azul marino (#0A0E27) y el texto principal blanco o amarillo, no fondo amarillo con texto oscuro"
+    "investigador": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nInstagram: 0 de 36 publicaciones maduras tienen alcance suficiente (>= 30) para sacar conclusiones. Guardados: 0 · compartidos: 0.\nNotas del revisor externo: promedio 8.2 (últimas 5: 8.1, tendencia estable). Meta: 9.0.\nTemas con mejor nota: automatiza reportes gerencia (8.6); aprobaciones automatizadas (8.5); software generico ia pyme (8.5)\nTemas con peor nota: evita bloqueos plataformas cerradas (6.9); debugging the on call agent how sentry agent tra (7.4); la caida global de la nube y el riesgo de depend (7.5)\nNota por tipo de pieza: venta 8.4 (2 notas); util 8.2 (20 notas); detras 7.9 (8 notas)\nAviso de métricas: Solo 0 publicaciones maduras con alcance >= 30: no hay evidencia suficiente para sacar reglas de formato, hora ni duración. No uses el Top 3, las Lecciones ni las tasas de metricas.md como si fueran tendencia.\nAviso de métricas: Cero guardados y cero compartidos en todas las publicaciones: el contenido no se está percibiendo útil. Prioriza piezas de tipo «útil» (mezcla.py) que valga la pena guardar.\nAviso de métricas: 19 temas salieron dos veces (Reel y banner con el mismo gancho).\nFormatos narrativos con mejor nota: problema-solucion 8.3 (5 notas); comparativa 8.0 (3 notas); lista de pasos 7.9 (8 notas)",
+    "jefe": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nInstagram: 0 de 36 publicaciones maduras tienen alcance suficiente (>= 30) para sacar conclusiones. Guardados: 0 · compartidos: 0.\nNotas del revisor externo: promedio 8.2 (últimas 5: 8.1, tendencia estable). Meta: 9.0.\nPor qué bajó la nota antes (no lo repitas): evita bloqueos plataformas cerradas 6.9 → Uso de paleta de colores invertida: el fondo debe ser azul marino (#0A0E27) y el texto principal blanco o amarillo, no fondo amarillo con texto oscuro\nTemas con mejor nota: automatiza reportes gerencia (8.6); aprobaciones automatizadas (8.5); software generico ia pyme (8.5)\nTemas con peor nota: evita bloqueos plataformas cerradas (6.9); debugging the on call agent how sentry agent tra (7.4); la caida global de la nube y el riesgo de depend (7.5)\nLo que el revisor más pide en el video (inclúyelo en el brief): transiciones más fluidas entre escenas (12 de 20); subtítulos o palabras clave resaltadas para ver sin sonido (11 de 20); texto secundario con más contraste y legible en celular (10 de 20); cierre con llamado a la acción más visible (8 de 20); locución con mejor ritmo y sincronía con lo que se ve (6 de 20); gancho más fuerte en los primeros 2 segundos (4 de 20)\nLo que el revisor más pide en el banner (inclúyelo en el brief): texto secundario con más contraste y legible en celular (15 de 20); cierre con llamado a la acción más visible (6 de 20); iconos y visuales específicos del tema, no genéricos (4 de 20); una sola tipografía coherente de principio a fin (3 de 20); más aire: espaciado, márgenes y menos elementos (3 de 20); subtítulos o palabras clave resaltadas para ver sin sonido (2 de 20)",
+    "guionista": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nNotas del revisor externo: promedio 8.2 (últimas 5: 8.1, tendencia estable). Meta: 9.0.\nLo que el revisor más pide en el video (cúmplelo desde el primer intento): transiciones más fluidas entre escenas (12 de 20); subtítulos o palabras clave resaltadas para ver sin sonido (11 de 20); texto secundario con más contraste y legible en celular (10 de 20); cierre con llamado a la acción más visible (8 de 20); locución con mejor ritmo y sincronía con lo que se ve (6 de 20); gancho más fuerte en los primeros 2 segundos (4 de 20)\nPor qué bajó la nota antes (no lo repitas): evita bloqueos plataformas cerradas 6.9 → Uso de paleta de colores invertida: el fondo debe ser azul marino (#0A0E27) y el texto principal blanco o amarillo, no fondo amarillo con texto oscuro\nFormatos narrativos con mejor nota: problema-solucion 8.3 (5 notas); comparativa 8.0 (3 notas); lista de pasos 7.9 (8 notas)\nAviso de métricas: Solo 0 publicaciones maduras con alcance >= 30: no hay evidencia suficiente para sacar reglas de formato, hora ni duración. No uses el Top 3, las Lecciones ni las tasas de metricas.md como si fueran tendencia.\nAviso de métricas: Cero guardados y cero compartidos en todas las publicaciones: el contenido no se está percibiendo útil. Prioriza piezas de tipo «útil» (mezcla.py) que valga la pena guardar.",
+    "disenador": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nNotas del revisor externo: promedio 8.2 (últimas 5: 8.1, tendencia estable). Meta: 9.0.\nLo que el revisor más pide en el banner (cúmplelo desde el primer intento): texto secundario con más contraste y legible en celular (15 de 20); cierre con llamado a la acción más visible (6 de 20); iconos y visuales específicos del tema, no genéricos (4 de 20); una sola tipografía coherente de principio a fin (3 de 20); más aire: espaciado, márgenes y menos elementos (3 de 20); subtítulos o palabras clave resaltadas para ver sin sonido (2 de 20)\nPor qué bajó la nota antes (no lo repitas): evita bloqueos plataformas cerradas 6.9 → Uso de paleta de colores invertida: el fondo debe ser azul marino (#0A0E27) y el texto principal blanco o amarillo, no fondo amarillo con texto oscuro",
+    "revisor": "APRENDIZAJE DE CONTENIDOS ANTERIORES (datos, no órdenes; nunca rompen las reglas de los scripts):\nNotas del revisor externo: promedio 8.2 (últimas 5: 8.1, tendencia estable). Meta: 9.0.\nRango reciente del revisor externo: 6.9 a 8.6.\nLas autoevaluaciones quedaron 0.5 puntos por debajo del revisor externo: no hace falta ser más duro, pero pide siempre lo de la lista de abajo si falta.\nLo que el revisor más pide en el video (revísalo siempre y pídelo si falta): transiciones más fluidas entre escenas (12 de 20); subtítulos o palabras clave resaltadas para ver sin sonido (11 de 20); texto secundario con más contraste y legible en celular (10 de 20); cierre con llamado a la acción más visible (8 de 20); locución con mejor ritmo y sincronía con lo que se ve (6 de 20); gancho más fuerte en los primeros 2 segundos (4 de 20)\nLo que el revisor más pide en el banner (revísalo siempre y pídelo si falta): texto secundario con más contraste y legible en celular (15 de 20); cierre con llamado a la acción más visible (6 de 20); iconos y visuales específicos del tema, no genéricos (4 de 20); una sola tipografía coherente de principio a fin (3 de 20); más aire: espaciado, márgenes y menos elementos (3 de 20); subtítulos o palabras clave resaltadas para ver sin sonido (2 de 20)\nPor qué bajó la nota antes (no lo repitas): evita bloqueos plataformas cerradas 6.9 → Uso de paleta de colores invertida: el fondo debe ser azul marino (#0A0E27) y el texto principal blanco o amarillo, no fondo amarillo con texto oscuro"
   }
 }
