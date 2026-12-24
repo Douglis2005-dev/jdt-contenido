@@ -1,27 +1,27 @@
 {
-  "base": "2026-12-24-1526-catalogo-pdf-a-tienda-online",
-  "video": "videos/2026-12-24-1526-catalogo-pdf-a-tienda-online.mp4",
-  "guion": "videos/2026-12-24-1526-catalogo-pdf-a-tienda-online.json",
-  "banner": "banners/2026-12-24-1526-catalogo-pdf-a-tienda-online.png",
-  "audio": "videos/2026-12-24-1526-catalogo-pdf-a-tienda-online.mp3",
+  "base": "2026-12-24-1537-catalogo-pdf-a-tienda-online",
+  "video": "videos/2026-12-24-1537-catalogo-pdf-a-tienda-online.mp4",
+  "guion": "videos/2026-12-24-1537-catalogo-pdf-a-tienda-online.json",
+  "banner": "banners/2026-12-24-1537-catalogo-pdf-a-tienda-online.png",
+  "audio": "videos/2026-12-24-1537-catalogo-pdf-a-tienda-online.mp3",
   "voz": {
     "motor": "local",
     "voz": "Chatterbox",
     "musica": {
-      "mezcla": "videos/2026-12-24-1526-catalogo-pdf-a-tienda-online-mezcla.mp3",
+      "mezcla": "videos/2026-12-24-1537-catalogo-pdf-a-tienda-online-mezcla.mp3",
       "cortes": 4
     }
   },
   "motor_banner": "html",
-  "estilo_banner": "cromo-dorado",
+  "estilo_banner": "amarillo-total",
   "duracion_s": 16.13,
   "informe": {
     "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 15.88 s, 179 palabras/min, 4 pausas (la mayor 0.44 s), tono variacion 5.74 st, mediana 148 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «El archivo pesado frena ventas todo el tiempo. Tus precios desactualizados obligan a negociar todo por chat. Tus pedidos quedan en visto cuando el sistema no registra nada. Pasa a una tienda web que organiza tus datos. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.04 s — Un documento grande en la pantalla con texto blanco sobre fondo azul m; 2) hyperframes/oscuro 3.78 s — Un chat con globos amarillos y blancos rebota en la pantalla mostrando; 3) hyperframes/oscuro 3.19 s — Una pantalla brillante con letras blancas muestra alertas de pedidos q; 4) hyperframes/oscuro 2.67 s — Un flujo de datos ordenado en color amarillo y blanco se desplaza suav; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
     "graves": [],
     "avisos": [],
-    "hoja": "borradores/2026-12-24-1526-catalogo-pdf-a-tienda-online.hoja.jpg",
+    "hoja": "borradores/2026-12-24-1537-catalogo-pdf-a-tienda-online.hoja.jpg",
     "coincide_con_guion": 1.0,
-    "revision": "borradores/2026-12-24-1526-catalogo-pdf-a-tienda-online.revision.jpg",
+    "revision": "borradores/2026-12-24-1537-catalogo-pdf-a-tienda-online.revision.jpg",
     "audio": {
       "duracion_s": 15.88,
       "palabras_por_min": 179,
@@ -35,20 +35,20 @@
     }
   },
   "archivos": [
-    "banners/2026-12-24-1526-catalogo-pdf-a-tienda-online.caption.txt",
-    "banners/2026-12-24-1526-catalogo-pdf-a-tienda-online.json",
-    "banners/2026-12-24-1526-catalogo-pdf-a-tienda-online.png",
-    "borradores/2026-12-24-1526-catalogo-pdf-a-tienda-online.hoja.jpg",
-    "borradores/2026-12-24-1526-catalogo-pdf-a-tienda-online.informe.json",
-    "borradores/2026-12-24-1526-catalogo-pdf-a-tienda-online.informe.md",
-    "borradores/2026-12-24-1526-catalogo-pdf-a-tienda-online.md",
-    "borradores/2026-12-24-1526-catalogo-pdf-a-tienda-online.revision.jpg",
-    "html/2026-12-24-1526-catalogo-pdf-a-tienda-online-hyperframes.html",
-    "videos/2026-12-24-1526-catalogo-pdf-a-tienda-online-mezcla.mp3",
-    "videos/2026-12-24-1526-catalogo-pdf-a-tienda-online.caption.txt",
-    "videos/2026-12-24-1526-catalogo-pdf-a-tienda-online.json",
-    "videos/2026-12-24-1526-catalogo-pdf-a-tienda-online.mp3",
-    "videos/2026-12-24-1526-catalogo-pdf-a-tienda-online.mp4"
+    "banners/2026-12-24-1537-catalogo-pdf-a-tienda-online.caption.txt",
+    "banners/2026-12-24-1537-catalogo-pdf-a-tienda-online.json",
+    "banners/2026-12-24-1537-catalogo-pdf-a-tienda-online.png",
+    "borradores/2026-12-24-1537-catalogo-pdf-a-tienda-online.hoja.jpg",
+    "borradores/2026-12-24-1537-catalogo-pdf-a-tienda-online.informe.json",
+    "borradores/2026-12-24-1537-catalogo-pdf-a-tienda-online.informe.md",
+    "borradores/2026-12-24-1537-catalogo-pdf-a-tienda-online.md",
+    "borradores/2026-12-24-1537-catalogo-pdf-a-tienda-online.revision.jpg",
+    "html/2026-12-24-1537-catalogo-pdf-a-tienda-online-hyperframes.html",
+    "videos/2026-12-24-1537-catalogo-pdf-a-tienda-online-mezcla.mp3",
+    "videos/2026-12-24-1537-catalogo-pdf-a-tienda-online.caption.txt",
+    "videos/2026-12-24-1537-catalogo-pdf-a-tienda-online.json",
+    "videos/2026-12-24-1537-catalogo-pdf-a-tienda-online.mp3",
+    "videos/2026-12-24-1537-catalogo-pdf-a-tienda-online.mp4"
   ],
   "propuesta": "wia6pd4G5rimjTtelbj9"
 }

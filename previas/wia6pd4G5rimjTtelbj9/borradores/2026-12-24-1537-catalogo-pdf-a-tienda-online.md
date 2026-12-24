@@ -3,7 +3,7 @@
 - Origen: oficina de agentes (propuesta wia6pd4G5rimjTtelbj9), aprobada por el dueño en /admin.
 - Tipo de pieza: util · Nota del revisor: 8/10
 - Fuente: jdt:catalogo-y-tienda-online · Servicio: Desarrollo web (catálogos y tiendas online)
-- Voz: local (Chatterbox) · Banner: motor html, estilo cromo-dorado
+- Voz: local (Chatterbox) · Banner: motor html, estilo amarillo-total
 - Banner sobre: Citas y reservas que se pierden entre mensajes de chat
 
 ## Quién hizo qué
