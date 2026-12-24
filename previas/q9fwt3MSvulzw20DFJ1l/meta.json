@@ -1,0 +1,54 @@
+{
+  "base": "2026-12-24-0559-proceso-trabajo-jdt",
+  "video": "videos/2026-12-24-0559-proceso-trabajo-jdt.mp4",
+  "guion": "videos/2026-12-24-0559-proceso-trabajo-jdt.json",
+  "banner": "banners/2026-12-24-0559-proceso-trabajo-jdt.png",
+  "audio": "videos/2026-12-24-0559-proceso-trabajo-jdt.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-24-0559-proceso-trabajo-jdt-mezcla.mp3",
+      "cortes": 3
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "cromo-dorado",
+  "duracion_s": 14.0,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 13.8 s, 188 palabras/min, 3 pausas (la mayor 0.5 s), tono variacion 5.23 st, mediana 132 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «¿Qué pasa en la primera reunión donde revisamos tu proceso actual? Diseñamos el sistema exacto que tu negocio necesita para operar mejor. Entregamos la herramienta lista para usar y con soporte completo. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.39 s — Un tablero gigante muestra un mapa de ideas confusas con notas adhesiv; 2) hyperframes/oscuro 3.9 s — Una pantalla muestra el diseño de una aplicación a la medida con boton; 3) hyperframes/oscuro 3.31 s — Un equipo celebra frente a un monitor donde el sistema final ya está f; 4) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu *proyecto*\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-24-0559-proceso-trabajo-jdt.hoja.jpg",
+    "coincide_con_guion": 1.0,
+    "revision": "borradores/2026-12-24-0559-proceso-trabajo-jdt.revision.jpg",
+    "audio": {
+      "duracion_s": 13.8,
+      "palabras_por_min": 188,
+      "pausas": 3,
+      "pausa_mas_larga_s": 0.5,
+      "tono": {
+        "mediana_hz": 132,
+        "variacion_st": 5.23,
+        "rango_st": 13.84
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-24-0559-proceso-trabajo-jdt.caption.txt",
+    "banners/2026-12-24-0559-proceso-trabajo-jdt.json",
+    "banners/2026-12-24-0559-proceso-trabajo-jdt.png",
+    "borradores/2026-12-24-0559-proceso-trabajo-jdt.hoja.jpg",
+    "borradores/2026-12-24-0559-proceso-trabajo-jdt.informe.json",
+    "borradores/2026-12-24-0559-proceso-trabajo-jdt.informe.md",
+    "borradores/2026-12-24-0559-proceso-trabajo-jdt.md",
+    "borradores/2026-12-24-0559-proceso-trabajo-jdt.revision.jpg",
+    "html/2026-12-24-0559-proceso-trabajo-jdt-hyperframes.html",
+    "videos/2026-12-24-0559-proceso-trabajo-jdt-mezcla.mp3",
+    "videos/2026-12-24-0559-proceso-trabajo-jdt.caption.txt",
+    "videos/2026-12-24-0559-proceso-trabajo-jdt.json",
+    "videos/2026-12-24-0559-proceso-trabajo-jdt.mp3",
+    "videos/2026-12-24-0559-proceso-trabajo-jdt.mp4"
+  ],
+  "propuesta": "q9fwt3MSvulzw20DFJ1l"
+}
