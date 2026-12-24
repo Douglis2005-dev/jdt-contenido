@@ -19,6 +19,7 @@ from pathlib import Path
 
 ARCHIVOS = ["jdt-estudio-caras.js", "jdt-estudio-fisica.js", "jdt-estudio-manos.js", "jdt-estudio.js", "jdt-estudio-director.js"]
 # Estas listas son las mismas del director (lo comprueba tests/test_estudio.py).
+GLOBO_MAX = 28                                   # letras que caben en un globo de diálogo
 PERSONAJES = ["leo", "dani", "vale", "nico"]
 LUGARES = ["tienda", "oficina", "bodega", "calle"]
 CON_MESA = {"tienda", "oficina"}
@@ -115,6 +116,7 @@ def normalizar(direccion: dict, escenas: list[dict]) -> dict:
     if animar and len(recetas) > len(animar):
         recetas = recetas[:len(animar)]                    # casi siempre lo que sobra es el cierre, que lo pone el sistema
     salida = []
+    dichos = rc.numeros_en(" ".join(str(e.get("voz", "")) for e in escenas or [] if isinstance(e, dict)))
     for i, e in enumerate(recetas):
         texto = str((animar[i] if i < len(animar) else {}).get("texto") or "")
         e["kit"] = _kit(e.get("kit"))
@@ -166,7 +168,8 @@ def normalizar(direccion: dict, escenas: list[dict]) -> dict:
             for k in ("respuesta", "pasos"):
                 if isinstance(e["pantalla"].get(k), str):
                     e["pantalla"][k] = [e["pantalla"][k]]
-        e["globos"] = [] if e["kit"] else [g for g in (e.get("globos") or []) if isinstance(g, str) and g.strip()][:6]
+        # Un globo que no cabe se quita (el título ya dice de qué va la escena): devolverlo costaba una vuelta completa del equipo.
+        e["globos"] = [] if e["kit"] else [g for g in (e.get("globos") or []) if isinstance(g, str) and g.strip() and len(g) <= GLOBO_MAX][:6]
         if isinstance(e.get("aviso"), str):
             e["aviso"] = {"titulo": e["aviso"], "texto": ""}
         if not e["kit"] or ambos or not isinstance(e.get("aviso"), dict):
@@ -174,6 +177,8 @@ def normalizar(direccion: dict, escenas: list[dict]) -> dict:
         e["titulo"] = "" if CATALOGO.get((e["kit"] or {}).get("componente"), {}).get("es_titulo") and not gente else str(e.get("titulo") or texto)
         if len(e["titulo"].replace("*", "")) > 40 and texto and len(texto.replace("*", "")) <= 40:
             e["titulo"] = texto
+        if _cifras(e["titulo"]) - dichos and texto and not _cifras(texto) - dichos:
+            e["titulo"] = texto                            # el título inventó una cifra y el texto del guion no: manda el guion
         for k in ("titulo", "globos", "pantalla", "kit", "aviso"):
             if e.get(k):
                 nombre = e["kit"]["componente"] if k == "kit" else None
@@ -195,9 +200,16 @@ def _ejemplo(nombre: str) -> str:
     return json.dumps({"componente": nombre, "datos": CATALOGO[nombre]["datos"]}, ensure_ascii=False)
 
 
+_ORDEN = r"(?:pasos?|fases?|etapas?|partes?|puntos?|claves?|razon(?:es)?|razón|consejos?|opcion(?:es)?|opción|errores|error|reglas?|n[uú]mero)"
+
+
 def _cifras(texto: str) -> set[float]:
-    """Cifras que el espectador leería como un dato. «Cliente 02» solo numera una fila y «una app» es un artículo: no cuentan."""
+    """Cifras que el espectador leería como un dato. «Cliente 02» solo numera una fila y «una app» es un artículo: no cuentan.
+    Tampoco el orden de una lista («Paso dos: desarrollamos», «Fase 3», «2. Diseñamos»): eso tumbó una pieza el 2026-12-24.
+    «Ahorra dos pasos» o «Paso 1: 30 % menos» sí llevan un dato y se siguen revisando."""
     import reglas_contenido as rc
+    texto = re.sub(rf"(?i)\b{_ORDEN}\s+\*?(?:dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|10|[1-9])\b\*?(?![\d.,]*\d|\s*(?:%|mil\b|veces\b|h\b|min))", " ", str(texto or ""))
+    texto = re.sub(r"^\s*\*?[1-9]\s*[.):·-]\*?\s+(?=\D)", "", texto)
     sin_numerar = re.sub(r"(?<=[^\W\d_]) (?:n[.º°]+ ?|# ?)?0\d{1,3}(?![\d.,:%]| ?(?:%|h\b|min|mil))", "", str(texto or ""))
     return rc.numeros_en(sin_numerar) - {1.0}
 
@@ -233,15 +245,15 @@ def revisar(direccion: dict, guion: dict, n: int) -> list[str]:
                     if raras:
                         errores.append(f"escena {i}: «{nombre}» muestra cifras que la voz no dice ({', '.join(raras)}): usa las de la voz o cambia a un componente sin cifras")
         for g in e.get("globos") or []:
-            if len(g) > 28:
-                errores.append(f"escena {i}: el globo «{g[:40]}» es muy largo (máx. 28 letras)")
+            if len(g) > GLOBO_MAX:
+                errores.append(f"escena {i}: el globo «{g[:40]}» es muy largo (máx. {GLOBO_MAX} letras)")
         if len(str(e.get("titulo") or "").replace("*", "")) > 40:
             errores.append(f"escena {i}: el título pasa de 40 letras; déjalo en 2 a 5 palabras")
         for t in _textos(e):
             errores += [f"escena {i}: el texto «{t[:60]}» {x}" for x in rc.promesas(t)]
             raras = [x for x in _cifras(t) if x not in dichos]
             if raras:
-                errores.append(f"escena {i}: «{t[:60]}» muestra cifras que la voz no dice ({', '.join(map(str, raras))})")
+                errores.append(f"escena {i}: «{t[:60]}» muestra cifras que la voz no dice ({', '.join(f'{x:g}' for x in raras)}): escribe ese texto sin números (si es el título, cambia el campo \"titulo\")")
     # Que el video cuente algo: ni todas las escenas iguales ni el protagonista haciendo siempre lo mismo.
     vistas = [(e.get("lugar"), e.get("plano"), (e.get("kit") or {}).get("componente"), tuple((e.get("personajes") or [{}])[0].get("acciones") or [])) for e in escenas]
     if n > 2 and len({v[:3] for v in vistas}) < 2:

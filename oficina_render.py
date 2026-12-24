@@ -64,6 +64,25 @@ def slug_limpio(texto: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:48] or "contenido"
 
 
+def acortar_punto(punto: str, maximo: int = 32) -> str:
+    """«Configura notificaciones automáticas» (36) -> «Configura notificaciones». Quita como mucho dos palabras del final (sin
+    dejar una preposición colgando); si ni así cabe, lo deja igual y el control se lo devuelve al diseñador."""
+    if len(punto) <= maximo:
+        return punto
+    palabras = punto.split()
+    corte, colgantes = palabras[:], set("a al con de del el en la las los mas más o para por que sin su sus tu tus un una y".split())
+    for _ in range(2):
+        corte.pop()
+        while corte and corte[-1].lower().strip(",;:") in colgantes:
+            corte.pop()
+        nuevo = " ".join(corte).rstrip(" ,;:")
+        if len(corte) < 2:
+            break
+        if len(nuevo) <= maximo:
+            return nuevo + ("*" if nuevo.count("*") % 2 else "")
+    return punto
+
+
 def normalizar(p: dict) -> dict:
     """Arregla solo lo mecánico del guion antes de validar y renderizar (pedido del dueño, 2026-12-02).
 
@@ -93,7 +112,7 @@ def normalizar(p: dict) -> dict:
             if isinstance(banner_p.get(campo), str):
                 banner_p[campo] = reglas_contenido.poner_tildes(banner_p[campo])
         if isinstance(banner_p.get("puntos"), list):
-            banner_p["puntos"] = [reglas_contenido.poner_tildes(x) if isinstance(x, str) else x for x in banner_p["puntos"]]
+            banner_p["puntos"] = [acortar_punto(reglas_contenido.poner_tildes(x)) if isinstance(x, str) else x for x in banner_p["puntos"]]
     escenas = (p.get("guion") or {}).get("escenas") or []
     for e in escenas:
         for campo in ("voz", "texto"):

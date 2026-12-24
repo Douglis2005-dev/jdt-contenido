@@ -151,6 +151,34 @@ console.log(JSON.stringify([ESTUDIO.PERSONAJES,ESTUDIO.LUGARES,ESTUDIO.PLANOS,ES
             self.assertIn(nombre, GUIA)
 
 
+class ProduccionDetenidaTest(unittest.TestCase):
+    """Lo que detuvo dos piezas la noche del 2026-12-23: el orden de los pasos contaba como cifra inventada, y un globo y un punto largos."""
+    def test_el_orden_de_los_pasos_no_es_una_cifra(self):
+        for t in ("Paso dos: *desarrollamos* a la medida", "Fase 3", "Paso *tres*: entregamos", "2. Diseñamos tu sistema", "Error 2: anotar a mano"):
+            self.assertEqual(estudio._cifras(t), set(), t)
+
+    def test_un_dato_de_verdad_se_sigue_revisando(self):
+        for t, n in (("Ahorra 30 horas", 30), ("Ahorra dos pasos", 2), ("Paso 2: 40 % menos", 40), ("Punto 3 mil", 3), ("50 clientes", 50), ("Fase 2.5", 2.5)):
+            self.assertIn(n, estudio._cifras(t), t)
+
+    def test_si_el_titulo_inventa_una_cifra_manda_el_texto_del_guion(self):
+        fichas = copy.deepcopy(DIRECCION["escenas"][:1]); fichas[0]["titulo"] = "Ahorra 45 horas"
+        e = estudio.normalizar({"escenas": fichas}, guion(fichas)["escenas"])["escenas"][0]
+        self.assertEqual(e["titulo"], "Llamadas")
+
+    def test_un_globo_que_no_cabe_se_quita(self):
+        ficha = {"personajes": [{"quien": "leo", "acciones": ["habla"]}], "globos": ["¿Cómo organizar estas notas confusas?", "¿Y ahora?"]}
+        self.assertEqual(estudio.normalizar({"escenas": [ficha]}, [])["escenas"][0]["globos"], ["¿Y ahora?"])
+
+    def test_punto_del_banner_se_acorta_sin_dejar_una_preposicion(self):
+        c = oficina_render.acortar_punto
+        self.assertEqual(c("Configura notificaciones automáticas"), "Configura notificaciones")
+        self.assertEqual(c("Recibe todos tus pagos sin demoras"), "Recibe todos tus pagos")
+        self.assertEqual(c("Registra cada pago"), "Registra cada pago")
+        largo = "Un punto larguísimo que de ninguna manera cabe en el banner"
+        self.assertEqual(c(largo), largo)
+
+
 class SonidoTest(unittest.TestCase):
     def test_boca_y_efectos(self):
         import numpy as np
