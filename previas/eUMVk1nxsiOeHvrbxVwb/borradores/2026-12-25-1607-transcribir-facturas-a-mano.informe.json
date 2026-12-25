@@ -1,5 +1,5 @@
 {
-  "base": "2026-12-25-1553-transcribir-facturas-a-mano",
+  "base": "2026-12-25-1607-transcribir-facturas-a-mano",
   "escenas": [
     {
       "n": 1,
@@ -87,7 +87,7 @@
     }
   ],
   "avisos_del_informe": [],
-  "hoja": "borradores/2026-12-25-1553-transcribir-facturas-a-mano.hoja.jpg",
+  "hoja": "borradores/2026-12-25-1607-transcribir-facturas-a-mano.hoja.jpg",
   "audio_medido": "voz sola",
   "transcripcion": "Son facturas acumuladas en papel esperando turno. Ves errores recurrentes al pasar números al sistema. Gastas horas de personal valioso, copiando datos. Usa Inteligencia Artificial con Revisión Humana para procesar cada documento. JDT Technologics automatiza documentos en segundos. Hablemos de tu proyecto.",
   "coincide_con_guion": 1.0,
@@ -110,7 +110,7 @@
   "graves": [],
   "avisos": [],
   "banner": {
-    "archivo": "banners/2026-12-25-1553-transcribir-facturas-a-mano.png",
+    "archivo": "banners/2026-12-25-1607-transcribir-facturas-a-mano.png",
     "ancho": 1080,
     "alto": 1350
   },
