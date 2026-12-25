@@ -3,7 +3,7 @@
 - Origen: oficina de agentes (propuesta eUMVk1nxsiOeHvrbxVwb), aprobada por el dueño en /admin.
 - Tipo de pieza: util · Nota del revisor: 8/10
 - Fuente: jdt:documentos-a-mano · Servicio: Automatización con IA (extraer datos de documentos, con revisión humana)
-- Voz: local (Chatterbox) · Banner: motor html, estilo amarillo-total
+- Voz: local (Chatterbox) · Banner: motor html, estilo editorial
 - Banner sobre: Aprobaciones que se quedan atascadas en una cadena de correos
 
 ## Quién hizo qué
@@ -23,5 +23,4 @@ Mapa de conexiones que muestra cómo JDT Technologics automatiza facturas y docu
 ¿Tienes facturas acumuladas en papel y errores al pasar datos? JDT Technologics automatiza la extracción de documentos con inteligencia artificial. Hablemos de tu proyecto. @technologicsjdt #AutomatizacionDeProcesos #SoftwareAMedida #Bogota #DocumentosDigitales
 
 ## Caption del banner
-¡No dejes que los procesos se queden estancados! Con formularios y CRM integrados, agiliza tus aprobaciones y ahorra tiempo. Descubre cómo mejorar la eficiencia en tu negocio. @technologicsjdt 
-#SoftwareBogota #AutomatizacionDeProcesos #EficienciaEmpresarial
+¿Tus aprobaciones se pierden en el correo? Descubre cómo estructurar flujos claros y automáticos para que cada decisión llegue rápido y el sistema avise, revise y registre cada paso. Implementa roles, notificaciones y un proceso definido y verás la diferencia en tu productividad. @technologicsjdt #AprobacionesEficientes #SoftwareBogota #AutomatizacionDeProcesos #GestiónEmpresarial
