@@ -1,0 +1,54 @@
+{
+  "base": "2026-12-25-1535-transcribir-facturas-a-mano",
+  "video": "videos/2026-12-25-1535-transcribir-facturas-a-mano.mp4",
+  "guion": "videos/2026-12-25-1535-transcribir-facturas-a-mano.json",
+  "banner": "banners/2026-12-25-1535-transcribir-facturas-a-mano.png",
+  "audio": "videos/2026-12-25-1535-transcribir-facturas-a-mano.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-25-1535-transcribir-facturas-a-mano-mezcla.mp3",
+      "cortes": 5
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "amarillo-total",
+  "duracion_s": 20.72,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 20.42 s, 139 palabras/min, 5 pausas (la mayor 0.48 s), tono variacion 5.08 st, mediana 142 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «Son facturas acumuladas en papel esperando turno. Ves errores recurrentes al pasar números al sistema. Gastas horas de personal valioso, copiando datos. Usa Inteligencia Artificial con Revisión Humana para procesar cada documento. JDT Technologics automatiza documentos en segundos. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.14 s — Pantalla dividida con zoom inicial y cámara en movimiento: factura fís; 2) hyperframes/oscuro 2.92 s — Animación de conexion sobre fondo blanco: nodos luminosos se conectan ; 3) hyperframes/oscuro 3.2 s — Escena de notificaciones sobre fondo gris: alertas de tiempo flotan y ; 4) hyperframes/oscuro 4.32 s — Escena libre con movimiento de cámara: la cámara recorre iconos que or; 5) hyperframes/oscuro 3.64 s — Animación de conexion sobre fondo amarillo: una pantalla muestra el se; 6) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-25-1535-transcribir-facturas-a-mano.hoja.jpg",
+    "coincide_con_guion": 1.0,
+    "revision": "borradores/2026-12-25-1535-transcribir-facturas-a-mano.revision.jpg",
+    "audio": {
+      "duracion_s": 20.42,
+      "palabras_por_min": 139,
+      "pausas": 5,
+      "pausa_mas_larga_s": 0.48,
+      "tono": {
+        "mediana_hz": 142,
+        "variacion_st": 5.08,
+        "rango_st": 13.36
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-25-1535-transcribir-facturas-a-mano.caption.txt",
+    "banners/2026-12-25-1535-transcribir-facturas-a-mano.json",
+    "banners/2026-12-25-1535-transcribir-facturas-a-mano.png",
+    "borradores/2026-12-25-1535-transcribir-facturas-a-mano.hoja.jpg",
+    "borradores/2026-12-25-1535-transcribir-facturas-a-mano.informe.json",
+    "borradores/2026-12-25-1535-transcribir-facturas-a-mano.informe.md",
+    "borradores/2026-12-25-1535-transcribir-facturas-a-mano.md",
+    "borradores/2026-12-25-1535-transcribir-facturas-a-mano.revision.jpg",
+    "html/2026-12-25-1535-transcribir-facturas-a-mano-hyperframes.html",
+    "videos/2026-12-25-1535-transcribir-facturas-a-mano-mezcla.mp3",
+    "videos/2026-12-25-1535-transcribir-facturas-a-mano.caption.txt",
+    "videos/2026-12-25-1535-transcribir-facturas-a-mano.json",
+    "videos/2026-12-25-1535-transcribir-facturas-a-mano.mp3",
+    "videos/2026-12-25-1535-transcribir-facturas-a-mano.mp4"
+  ],
+  "propuesta": "eUMVk1nxsiOeHvrbxVwb"
+}

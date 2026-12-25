@@ -1,0 +1,27 @@
+# Facturas y documentos que alguien transcribe dato por dato
+
+- Origen: oficina de agentes (propuesta eUMVk1nxsiOeHvrbxVwb), aprobada por el dueño en /admin.
+- Tipo de pieza: util · Nota del revisor: 8/10
+- Fuente: jdt:documentos-a-mano · Servicio: Automatización con IA (extraer datos de documentos, con revisión humana)
+- Voz: local (Chatterbox) · Banner: motor html, estilo amarillo-total
+- Banner sobre: Aprobaciones que se quedan atascadas en una cadena de correos
+
+## Quién hizo qué
+- agente:andrea-wiwn: Andrea · cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast
+- agente:maria-9aho: Maria · gemini:gemini-3.5-flash-lite
+- animador: Lía · groq:qwen/qwen3.8-27b
+- disenador: Pablo · groq:openai/gpt-oss-20b
+- guionista: Victoria · gemini:gemini-3.5-flash-lite
+- investigador: Andrés · gemini:gemini-3.5-flash-lite
+- jefe: Teno · gemini:gemini-3.8-flash
+- revisor: Tomás · cloudflare:@cf/openai/gpt-oss-120b
+
+## Concepto
+Mapa de conexiones que muestra cómo JDT Technologics automatiza facturas y documentos mediante inteligencia artificial
+
+## Caption del Reel
+¿Tienes facturas acumuladas en papel y errores al pasar datos? JDT Technologics automatiza la extracción de documentos con inteligencia artificial. Hablemos de tu proyecto. @technologicsjdt #AutomatizacionDeProcesos #SoftwareAMedida #Bogota #DocumentosDigitales
+
+## Caption del banner
+¡No dejes que los procesos se queden estancados! Con formularios y CRM integrados, agiliza tus aprobaciones y ahorra tiempo. Descubre cómo mejorar la eficiencia en tu negocio. @technologicsjdt 
+#SoftwareBogota #AutomatizacionDeProcesos #EficienciaEmpresarial

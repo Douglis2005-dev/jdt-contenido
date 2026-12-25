@@ -1,0 +1,152 @@
+{
+  "concepto": "Mapa de conexiones que muestra cómo JDT Technologics automatiza facturas y documentos mediante inteligencia artificial",
+  "escenas": [
+    {
+      "escena": "Pantalla dividida con zoom inicial y cámara en movimiento: factura física ilegible a la izquierda y celda con error a la derecha.",
+      "texto": "Facturas acumuladas en *papel*.",
+      "tipo": "hyperframes",
+      "voz": "Son facturas acumuladas en papel esperando turno.",
+      "duracion": 3.14
+    },
+    {
+      "escena": "Animación de conexion sobre fondo blanco: nodos luminosos se conectan con líneas de pulso y muestran datos viajando por la red con movimiento de cámara.",
+      "texto": "Errores al pasar a *Excel*.",
+      "tipo": "hyperframes",
+      "voz": "Ves errores recurrentes al pasar números al sistema.",
+      "duracion": 2.92
+    },
+    {
+      "escena": "Escena de notificaciones sobre fondo gris: alertas de tiempo flotan y rodean a un personaje agobiado entre documentos.",
+      "texto": "Horas copiando *datos*.",
+      "tipo": "hyperframes",
+      "voz": "Gastas horas de personal valioso copiando datos.",
+      "duracion": 3.2
+    },
+    {
+      "escena": "Escena libre con movimiento de cámara: la cámara recorre iconos que orbitan una pantalla central con un proceso automatizado.",
+      "texto": "Proceso con *inteligencia artificial*.",
+      "tipo": "hyperframes",
+      "voz": "Usa inteligencia artificial con revisión humana para procesar cada documento.",
+      "duracion": 4.32
+    },
+    {
+      "escena": "Animación de conexion sobre fondo amarillo: una pantalla muestra el servicio de automatización mientras el mapa de conexiones se completa con un pulso final.",
+      "texto": "Automatización con *IA*.",
+      "tipo": "hyperframes",
+      "voz": "JDT Technologics automatiza documentos en segundos.",
+      "duracion": 3.64
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "estudio": {
+    "escenas": [
+      {
+        "corte": "barrido",
+        "personajes": [
+          {
+            "acciones": [
+              "agobio",
+              "habla"
+            ],
+            "donde": "centro",
+            "entra": "izquierda",
+            "habla": false,
+            "quien": "nico"
+          }
+        ],
+        "titulo": "*Facturas* en papel",
+        "lugar": "tienda",
+        "plano": "medio",
+        "globos": []
+      },
+      {
+        "corte": "iris",
+        "kit": {
+          "componente": "buscador",
+          "datos": {
+            "resultado": "Clientes *pendientes*",
+            "consulta": "¿Quién me debe?"
+          }
+        },
+        "titulo": "Errores al pasar a *Excel*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "corte": "persiana",
+        "kit": {
+          "componente": "tareas",
+          "datos": {
+            "items": [
+              "Revisar pedidos",
+              "Asignar ruta",
+              "Avisar al cliente"
+            ],
+            "pedido": "Organiza mis entregas",
+            "titulo": "Entregas de *hoy*"
+          }
+        },
+        "titulo": "Horas copiando *datos*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "corte": "boton",
+        "kit": {
+          "componente": "cubo",
+          "datos": {
+            "entrada": "gira",
+            "texto": "IA",
+            "tono": "oro"
+          }
+        },
+        "titulo": "Proceso con *IA*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "corte": "barrido",
+        "kit": {
+          "componente": "flujo",
+          "datos": {
+            "cubo": "JDT",
+            "nodos": [
+              [
+                "Formulario",
+                "documento"
+              ],
+              [
+                "IA",
+                "engranaje"
+              ],
+              [
+                "WhatsApp",
+                "chat"
+              ]
+            ]
+          }
+        },
+        "titulo": "Automatización con *IA*",
+        "personajes": [],
+        "globos": []
+      }
+    ]
+  },
+  "formato": "util",
+  "produccion": "Fondo azul con nodos en amarillo y blanco en movimiento",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\"></div><div data-escena=\"2\"></div><div data-escena=\"3\"></div><div data-escena=\"4\"></div><div data-escena=\"5\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"corte\":\"barrido\",\"personajes\":[{\"acciones\":[\"agobio\",\"habla\"],\"donde\":\"centro\",\"entra\":\"izquierda\",\"habla\":false,\"quien\":\"nico\"}],\"titulo\":\"*Facturas* en papel\",\"lugar\":\"tienda\",\"plano\":\"medio\",\"globos\":[]},{\"corte\":\"iris\",\"kit\":{\"componente\":\"buscador\",\"datos\":{\"resultado\":\"Clientes *pendientes*\",\"consulta\":\"¿Quién me debe?\"}},\"titulo\":\"Errores al pasar a *Excel*\",\"personajes\":[],\"globos\":[]},{\"corte\":\"persiana\",\"kit\":{\"componente\":\"tareas\",\"datos\":{\"items\":[\"Revisar pedidos\",\"Asignar ruta\",\"Avisar al cliente\"],\"pedido\":\"Organiza mis entregas\",\"titulo\":\"Entregas de *hoy*\"}},\"titulo\":\"Horas copiando *datos*\",\"personajes\":[],\"globos\":[]},{\"corte\":\"boton\",\"kit\":{\"componente\":\"cubo\",\"datos\":{\"entrada\":\"gira\",\"texto\":\"IA\",\"tono\":\"oro\"}},\"titulo\":\"Proceso con *IA*\",\"personajes\":[],\"globos\":[]},{\"corte\":\"barrido\",\"kit\":{\"componente\":\"flujo\",\"datos\":{\"cubo\":\"JDT\",\"nodos\":[[\"Formulario\",\"documento\"],[\"IA\",\"engranaje\"],[\"WhatsApp\",\"chat\"]]}},\"titulo\":\"Automatización con *IA*\",\"personajes\":[],\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});KIT.fondo(tl);tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.transicion(tl,E[1].inicio,\"iris\");KIT.titular(tl,2,\"Errores al pasar a *Excel*\",E[1].inicio,{top:250,tam:110});KIT.buscador(tl,2,E[1].inicio+.25,\"¿Quién me debe?\",{\"resultado\":\"Clientes *pendientes*\",\"top\":640});KIT.transicion(tl,E[2].inicio,\"persiana\");KIT.titular(tl,3,\"Horas copiando *datos*\",E[2].inicio,{top:250,tam:110});KIT.tareas(tl,3,E[2].inicio+.25,\"Organiza mis entregas\",\"Entregas de *hoy*\",[\"Revisar pedidos\",\"Asignar ruta\",\"Avisar al cliente\"]);KIT.transicion(tl,E[3].inicio,\"boton\");KIT.claro(tl,4,E[3].inicio);KIT.subtitulo(tl,4,E[3].inicio+.1,\"Proceso con *IA*\",{top:250});KIT.cubo(tl,4,E[3].inicio+.25,\"IA\",{\"entrada\":\"gira\",\"tono\":\"oro\"});KIT.transicion(tl,E[4].inicio,\"barrido\");KIT.claro(tl,5,E[4].inicio);KIT.subtitulo(tl,5,E[4].inicio+.1,\"Automatización con *IA*\",{top:250});KIT.flujo(tl,5,E[4].inicio+.25,[[\"Formulario\",\"documento\"],[\"IA\",\"engranaje\"],[\"WhatsApp\",\"chat\"]],{\"cubo\":\"JDT\"});dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
+  "salida": "videos/2026-12-25-1535-transcribir-facturas-a-mano.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-25-1535-transcribir-facturas-a-mano.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-25-1535-transcribir-facturas-a-mano-mezcla.mp3"
+}
