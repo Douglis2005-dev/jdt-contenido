@@ -1303,5 +1303,15 @@
     "url": "jdt:reservas-por-chat",
     "titulo": "Citas y reservas que se pierden entre mensajes de chat",
     "fecha": "2026-12-25T00:15:32.189815+00:00"
+  },
+  {
+    "url": "jdt:documentos-a-mano",
+    "titulo": "Facturas y documentos que alguien transcribe dato por dato",
+    "fecha": "2026-12-25T21:28:44.456645+00:00"
+  },
+  {
+    "url": "jdt:aprobaciones-por-correo",
+    "titulo": "Aprobaciones que se quedan atascadas en una cadena de correos",
+    "fecha": "2026-12-25T21:28:44.508444+00:00"
   }
 ]

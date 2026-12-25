@@ -1,0 +1,118 @@
+{
+  "base": "2026-12-25-1607-transcribir-facturas-a-mano",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Son facturas acumuladas en papel esperando turno.",
+      "palabras": 7,
+      "textos": [
+        "Pantalla dividida con zoom inicial y cámara en movimiento: factura física ilegible a la izquierda y celda con error a la derecha.",
+        "Facturas acumuladas en *papel*."
+      ],
+      "dur_s": 3.14,
+      "oido": "Son facturas acumuladas en papel esperando turno."
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Ves errores recurrentes al pasar números al sistema.",
+      "palabras": 8,
+      "textos": [
+        "Animación de conexion sobre fondo blanco: nodos luminosos se conectan con líneas de pulso y muestran datos viajando por la red con movimiento de cámara.",
+        "Errores al pasar a *Excel*."
+      ],
+      "dur_s": 2.92,
+      "oido": "Ves errores recurrentes al pasar números al sistema."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Gastas horas de personal valioso copiando datos.",
+      "palabras": 7,
+      "textos": [
+        "Escena de notificaciones sobre fondo gris: alertas de tiempo flotan y rodean a un personaje agobiado entre documentos.",
+        "Horas copiando *datos*."
+      ],
+      "dur_s": 3.2,
+      "oido": "Gastas horas de personal valioso, copiando datos."
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Usa inteligencia artificial con revisión humana para procesar cada documento.",
+      "palabras": 10,
+      "textos": [
+        "Escena libre con movimiento de cámara: la cámara recorre iconos que orbitan una pantalla central con un proceso automatizado.",
+        "Proceso con *inteligencia artificial*."
+      ],
+      "dur_s": 4.32,
+      "oido": "Usa Inteligencia Artificial con Revisión Humana para procesar cada documento."
+    },
+    {
+      "n": 5,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "JDT Technologics automatiza documentos en segundos.",
+      "palabras": 6,
+      "textos": [
+        "Animación de conexion sobre fondo amarillo: una pantalla muestra el servicio de automatización mientras el mapa de conexiones se completa con un pulso final.",
+        "Automatización con *IA*."
+      ],
+      "dur_s": 3.64,
+      "oido": "JDT Technologics automatiza documentos en segundos."
+    },
+    {
+      "n": 6,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.2,
+      "oido": "Hablemos de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-25-1607-transcribir-facturas-a-mano.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "Son facturas acumuladas en papel esperando turno. Ves errores recurrentes al pasar números al sistema. Gastas horas de personal valioso, copiando datos. Usa Inteligencia Artificial con Revisión Humana para procesar cada documento. JDT Technologics automatiza documentos en segundos. Hablemos de tu proyecto.",
+  "coincide_con_guion": 1.0,
+  "sobra_en_la_voz": [],
+  "audio": {
+    "duracion_s": 20.42,
+    "habla_s": 18.12,
+    "inicio_habla_s": 0.16,
+    "pausas": 5,
+    "pausa_mas_larga_s": 0.48,
+    "respiros": 5,
+    "tono": {
+      "mediana_hz": 142,
+      "variacion_st": 5.08,
+      "rango_st": 13.36
+    },
+    "silencio_total": false,
+    "palabras_por_min": 139
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-25-1607-transcribir-facturas-a-mano.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 20.42 s, 139 palabras/min, 5 pausas (la mayor 0.48 s), tono variacion 5.08 st, mediana 142 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «Son facturas acumuladas en papel esperando turno. Ves errores recurrentes al pasar números al sistema. Gastas horas de personal valioso, copiando datos. Usa Inteligencia Artificial con Revisión Humana para procesar cada documento. JDT Technologics automatiza documentos en segundos. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.14 s — Pantalla dividida con zoom inicial y cámara en movimiento: factura fís; 2) hyperframes/oscuro 2.92 s — Animación de conexion sobre fondo blanco: nodos luminosos se conectan ; 3) hyperframes/oscuro 3.2 s — Escena de notificaciones sobre fondo gris: alertas de tiempo flotan y ; 4) hyperframes/oscuro 4.32 s — Escena libre con movimiento de cámara: la cámara recorre iconos que or; 5) hyperframes/oscuro 3.64 s — Animación de conexion sobre fondo amarillo: una pantalla muestra el se; 6) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
