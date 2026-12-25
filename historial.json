@@ -1293,5 +1293,15 @@
     "url": "jdt:clientes-que-piden-estado",
     "titulo": "Clientes que escriben todos los días para preguntar cómo va su caso",
     "fecha": "2026-12-24T18:20:22.038051+00:00"
+  },
+  {
+    "url": "jdt:catalogo-y-tienda-online",
+    "titulo": "De catálogos en PDF a tiendas online que sí venden",
+    "fecha": "2026-12-25T00:15:32.134051+00:00"
+  },
+  {
+    "url": "jdt:reservas-por-chat",
+    "titulo": "Citas y reservas que se pierden entre mensajes de chat",
+    "fecha": "2026-12-25T00:15:32.189815+00:00"
   }
 ]

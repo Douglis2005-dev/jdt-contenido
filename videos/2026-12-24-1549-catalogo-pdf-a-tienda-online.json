@@ -1,0 +1,162 @@
+{
+  "concepto": "Tres señales de que tu PDF frena ventas y cómo una tienda web organiza tus pedidos",
+  "escenas": [
+    {
+      "escena": "Un documento grande en la pantalla con texto blanco sobre fondo azul marino muestra un archivo pesado girando lentamente y cayendo.",
+      "texto": "*PDF* pesado",
+      "tipo": "hyperframes",
+      "voz": "El archivo pesado frena ventas todo el tiempo.",
+      "duracion": 3.04
+    },
+    {
+      "escena": "Un chat con globos amarillos y blancos rebota en la pantalla mostrando una larga lista de mensajes sin responder.",
+      "texto": "Precios *desactualizados*",
+      "tipo": "hyperframes",
+      "voz": "Tus precios desactualizados obligan a negociar todo por chat.",
+      "duracion": 3.78
+    },
+    {
+      "escena": "Una pantalla brillante con letras blancas muestra alertas de pedidos que se quedan sin registrar en el sistema.",
+      "texto": "Pedidos en *visto*",
+      "tipo": "hyperframes",
+      "voz": "Tus pedidos quedan en visto cuando el sistema no registra nada.",
+      "duracion": 3.19
+    },
+    {
+      "escena": "Un flujo de datos ordenado en color amarillo y blanco se desplaza suavemente hacia el centro de la pantalla mostrando una tienda limpia.",
+      "texto": "*JDT* transforma tu venta",
+      "tipo": "hyperframes",
+      "voz": "Pasa a una tienda web que organiza tus datos.",
+      "duracion": 2.67
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "estudio": {
+    "escenas": [
+      {
+        "corte": "barrido",
+        "kit": {
+          "componente": "documentos",
+          "datos": {
+            "factura": [
+              "Factura",
+              "Enviada"
+            ],
+            "registros": [
+              "Pedido",
+              "Inventario",
+              "Cliente"
+            ],
+            "cubo": "ERP"
+          }
+        },
+        "titulo": "*PDF* pesado",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "corte": "iris",
+        "kit": {
+          "componente": "chat",
+          "datos": {
+            "pregunta": "¿Cuánto cuesta hoy?",
+            "respuesta": [
+              "Preguntar por chat",
+              "Esperando respuesta"
+            ]
+          }
+        },
+        "titulo": "Precios *desactualizados*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "corte": "persiana",
+        "kit": {
+          "componente": "kanban",
+          "datos": {
+            "cubo": "CRM",
+            "columnas": [
+              [
+                "Sin registrar",
+                [
+                  [
+                    "Pedido A",
+                    ""
+                  ],
+                  [
+                    "Pedido B",
+                    ""
+                  ]
+                ]
+              ],
+              [
+                "En visto",
+                [
+                  [
+                    "Pedido C",
+                    ""
+                  ]
+                ]
+              ],
+              [
+                "Sin datos",
+                [
+                  [
+                    "Pedido D",
+                    ""
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        "titulo": "Pedidos en *visto*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "kit": {
+          "componente": "menu3d",
+          "datos": {
+            "items": [
+              [
+                "Tienda web",
+                "carrito"
+              ],
+              [
+                "Precios al día",
+                "moneda"
+              ],
+              [
+                "Pedidos listos",
+                "usuario"
+              ]
+            ],
+            "titulo": "Tu *tienda*"
+          }
+        },
+        "titulo": "*JDT* transforma tu venta",
+        "personajes": [],
+        "globos": []
+      }
+    ]
+  },
+  "formato": "tipografía cinética",
+  "produccion": "Fondo azul marino con tipografía cinética en blanco y amarillo utilizando solo el kit de componentes de documento, chat y pantalla",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\"></div><div data-escena=\"2\"></div><div data-escena=\"3\"></div><div data-escena=\"4\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"corte\":\"barrido\",\"kit\":{\"componente\":\"documentos\",\"datos\":{\"factura\":[\"Factura\",\"Enviada\"],\"registros\":[\"Pedido\",\"Inventario\",\"Cliente\"],\"cubo\":\"ERP\"}},\"titulo\":\"*PDF* pesado\",\"personajes\":[],\"globos\":[]},{\"corte\":\"iris\",\"kit\":{\"componente\":\"chat\",\"datos\":{\"pregunta\":\"¿Cuánto cuesta hoy?\",\"respuesta\":[\"Preguntar por chat\",\"Esperando respuesta\"]}},\"titulo\":\"Precios *desactualizados*\",\"personajes\":[],\"globos\":[]},{\"corte\":\"persiana\",\"kit\":{\"componente\":\"kanban\",\"datos\":{\"cubo\":\"CRM\",\"columnas\":[[\"Sin registrar\",[[\"Pedido A\",\"\"],[\"Pedido B\",\"\"]]],[\"En visto\",[[\"Pedido C\",\"\"]]],[\"Sin datos\",[[\"Pedido D\",\"\"]]]]}},\"titulo\":\"Pedidos en *visto*\",\"personajes\":[],\"globos\":[]},{\"kit\":{\"componente\":\"menu3d\",\"datos\":{\"items\":[[\"Tienda web\",\"carrito\"],[\"Precios al día\",\"moneda\"],[\"Pedidos listos\",\"usuario\"]],\"titulo\":\"Tu *tienda*\"}},\"titulo\":\"*JDT* transforma tu venta\",\"personajes\":[],\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});KIT.fondo(tl);tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.claro(tl,1,E[0].inicio);KIT.subtitulo(tl,1,E[0].inicio+.1,\"*PDF* pesado\",{top:250});KIT.documentos(tl,1,E[0].inicio+.05,{\"factura\":[\"Factura\",\"Enviada\"],\"registros\":[\"Pedido\",\"Inventario\",\"Cliente\"],\"cubo\":\"ERP\"});KIT.transicion(tl,E[1].inicio,\"iris\");KIT.titular(tl,2,\"Precios *desactualizados*\",E[1].inicio,{top:250,tam:110});KIT.chat(tl,2,E[1].inicio+.25,\"¿Cuánto cuesta hoy?\",[\"Preguntar por chat\",\"Esperando respuesta\"]);KIT.transicion(tl,E[2].inicio,\"persiana\");KIT.claro(tl,3,E[2].inicio);KIT.subtitulo(tl,3,E[2].inicio+.1,\"Pedidos en *visto*\",{top:250});KIT.kanban(tl,3,E[2].inicio+.25,{\"cubo\":\"CRM\",\"columnas\":[[\"Sin registrar\",[[\"Pedido A\",\"\"],[\"Pedido B\",\"\"]]],[\"En visto\",[[\"Pedido C\",\"\"]]],[\"Sin datos\",[[\"Pedido D\",\"\"]]]]});KIT.titular(tl,4,\"*JDT* transforma tu venta\",E[3].inicio,{top:250,tam:110});KIT.menu3d(tl,4,E[3].inicio+.25,[[\"Tienda web\",\"carrito\"],[\"Precios al día\",\"moneda\"],[\"Pedidos listos\",\"usuario\"]],{\"titulo\":\"Tu *tienda*\"});dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
+  "salida": "videos/2026-12-24-1549-catalogo-pdf-a-tienda-online.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-24-1549-catalogo-pdf-a-tienda-online.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-24-1549-catalogo-pdf-a-tienda-online-mezcla.mp3"
+}
