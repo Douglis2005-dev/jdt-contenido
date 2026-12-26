@@ -1,5 +1,5 @@
 {
-  "base": "2026-12-26-1001-integrar-sin-copiar-y-pegar",
+  "base": "2026-12-26-1017-integrar-sin-copiar-y-pegar",
   "escenas": [
     {
       "n": 1,
@@ -69,7 +69,7 @@
         "*Sistema a medida*"
       ],
       "dur_s": 2.99,
-      "oido": "JDT, crea el sistema ideal para tu negocio."
+      "oido": "J de T, crea el sistema ideal para tu negocio."
     },
     {
       "n": 6,
@@ -87,11 +87,14 @@
     }
   ],
   "avisos_del_informe": [],
-  "hoja": "borradores/2026-12-26-1001-integrar-sin-copiar-y-pegar.hoja.jpg",
+  "hoja": "borradores/2026-12-26-1017-integrar-sin-copiar-y-pegar.hoja.jpg",
   "audio_medido": "voz sola",
-  "transcripcion": "Son las nueve y tu equipo sigue copiando filas a mano. Primero, preparas toda la base limpia para evitar fallas. Segundo, conectas la vía directa para que todo pase sin demoras. Tercero, dejas que el proceso corra solo y ganes más tiempo libre. JDT, crea el sistema ideal para tu negocio. Hablemos de tu proyecto.",
-  "coincide_con_guion": 1.0,
-  "sobra_en_la_voz": [],
+  "transcripcion": "Son las nueve y tu equipo sigue copiando filas a mano. Primero, preparas toda la base limpia para evitar fallas. Segundo, conectas la vía directa para que todo pase sin demoras. Tercero, dejas que el proceso corra solo y ganes más tiempo libre. J de T, crea el sistema ideal para tu negocio. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.98,
+  "sobra_en_la_voz": [
+    "j",
+    "t"
+  ],
   "audio": {
     "duracion_s": 20.49,
     "habla_s": 18.18,
@@ -110,9 +113,9 @@
   "graves": [],
   "avisos": [],
   "banner": {
-    "archivo": "banners/2026-12-26-1001-integrar-sin-copiar-y-pegar.png",
+    "archivo": "banners/2026-12-26-1017-integrar-sin-copiar-y-pegar.png",
     "ancho": 1080,
     "alto": 1350
   },
-  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 20.49 s, 182 palabras/min, 5 pausas (la mayor 0.48 s), tono variacion 5.7 st, mediana 140 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «Son las nueve y tu equipo sigue copiando filas a mano. Primero, preparas toda la base limpia para evitar fallas. Segundo, conectas la vía directa para que todo pase sin demoras. Tercero, dejas que el proceso corra solo y ganes más tiempo libre. JDT, crea el sistema ideal para tu negocio. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.4 s — Un teléfono sobre una superficie gris con camara en movimiento lateral; 2) hyperframes/oscuro 3.27 s — Un panel web interactivo sobre fondo azul con camara de acercamiento f; 3) hyperframes/oscuro 3.67 s — Una interfaz de celular con notificaciones blancas que fluyen por la p; 4) hyperframes/oscuro 3.96 s — Una terminal oscura con un movimiento de cámara lateral fluido que mue; 5) hyperframes/oscuro 2.99 s — Un panel libre sobre fondo amarillo brillante donde un gráfico animado; 6) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 20.49 s, 182 palabras/min, 5 pausas (la mayor 0.48 s), tono variacion 5.7 st, mediana 140 Hz.\n- Se oye el 98% de lo que dice el guion; ademas la voz dice 2 palabras que no estan en el guion («j t»). Transcripcion: «Son las nueve y tu equipo sigue copiando filas a mano. Primero, preparas toda la base limpia para evitar fallas. Segundo, conectas la vía directa para que todo pase sin demoras. Tercero, dejas que el proceso corra solo y ganes más tiempo libre. J de T, crea el sistema ideal para tu negocio. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.4 s — Un teléfono sobre una superficie gris con camara en movimiento lateral; 2) hyperframes/oscuro 3.27 s — Un panel web interactivo sobre fondo azul con camara de acercamiento f; 3) hyperframes/oscuro 3.67 s — Una interfaz de celular con notificaciones blancas que fluyen por la p; 4) hyperframes/oscuro 3.96 s — Una terminal oscura con un movimiento de cámara lateral fluido que mue; 5) hyperframes/oscuro 2.99 s — Un panel libre sobre fondo amarillo brillante donde un gráfico animado; 6) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
 }
