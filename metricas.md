@@ -1,8 +1,8 @@
 ---
-actualizado: 2026-12-25 02:39 (hora de Colombia)
+actualizado: 2026-12-26 02:14 (hora de Colombia)
 fuente: API de Instagram, flujo n8n «JDT - Métricas de Instagram»
 publicaciones_analizadas: 50
-publicaciones_maduras: 39
+publicaciones_maduras: 38
 datos_completos: metricas.json
 ---
 # Métricas de Instagram (@technologicsjdt)
@@ -13,29 +13,29 @@ datos_completos: metricas.json
 > El objetivo es llegar a más gente: importan alcance a no seguidores, compartidos, guardados y seguidores ganados.
 
 ## Cuenta
-- Seguidores: 8 · Publicaciones: 205
-- Últimos 28 días: 1306 vistas · alcance 338 · visitas al perfil 31 · cuentas que interactuaron 4 · interacciones 212
+- Seguidores: 8 · Publicaciones: 206
+- Últimos 28 días: 1333 vistas · alcance 362 · visitas al perfil 32 · cuentas que interactuaron 4 · interacciones 212
 - Seguidores nuevos (neto diario, 28 días): –
 
 ## Lecciones para el próximo contenido
-- Mejor formato por puntaje: Imagen/banner (58.3) frente a Reel (26.2).
+- Mejor formato por puntaje: Imagen/banner (58.3) frente a Reel (27.3).
 - Franja de publicación con mejor respuesta: Noche (18-24); la más floja: Tarde (12-18).
-- Caption con pregunta: puntaje 44.9 (14 pubs) frente a 41.4 sin eso (25 pubs).
-- Caption largo (más de 45 palabras): puntaje 50.9 (16 pubs) frente a 36.9 sin eso (23 pubs).
+- Caption con pregunta: puntaje 44.9 (14 pubs) frente a 42.8 sin eso (24 pubs).
+- Caption largo (más de 45 palabras): puntaje 50.9 (16 pubs) frente a 38.3 sin eso (22 pubs).
 - Mayor retención en Reels: «¿Tu página web trae clientes o solo adorna? 👀» (8.6 s de media).
-- 34.9% de las vistas de los últimos 28 días vienen de gente que NO te sigue: ese es el indicador de «llegar a más gente».
+- 36.3% de las vistas de los últimos 28 días vienen de gente que NO te sigue: ese es el indicador de «llegar a más gente».
 
 ## Vistas: seguidores vs. no seguidores (28 días)
 | Origen | Valor | % |
 |---|---|---|
-| FOLLOWER | 850 | 65.1% |
-| NON_FOLLOWER | 456 | 34.9% |
+| FOLLOWER | 849 | 63.7% |
+| NON_FOLLOWER | 484 | 36.3% |
 
 ## Vistas por formato (28 días)
 | Formato | Valor | % |
 |---|---|---|
-| REEL | 978 | 74.9% |
-| POST | 328 | 25.1% |
+| REEL | 1006 | 75.5% |
+| POST | 327 | 24.5% |
 
 ## Audiencia (seguidores)
 **Edad**
@@ -59,9 +59,9 @@ _Sin datos._
 3. «¿Tu negocio se detiene cuando la nube global falla? No dependas de plataformas cerradas qu» · Imagen/banner · 5 vistas · alcance 1 · guardado 0.0% · compartido 0.0% · https://www.instagram.com/p/DhEC7Lpjeeg/
 
 ## Las 3 más flojas (maduras)
-1. «Evita pérdidas al automatizar tu negocio combinando tecnología segura y supervisión consta» · Reel · 24 vistas · alcance 16 · guardado 0.0% · compartido 0.0% · https://www.instagram.com/reel/DhAGEKtuk1Q/
-2. «¿Tu proyecto quedó paralizado por una suspensión inesperada? Descubre los pasos críticos p» · Reel · 11 vistas · alcance 11 · guardado 0.0% · compartido 0.0% · https://www.instagram.com/reel/DhGnanFvJ0V/
-3. «¿Pierdes pedidos por mensajes y no los encuentras en tu sistema?» · Reel · 8 vistas · alcance 6 · guardado 0.0% · compartido 0.0% · https://www.instagram.com/reel/DhECycigaY9/
+1. «¿Tu proyecto quedó paralizado por una suspensión inesperada? Descubre los pasos críticos p» · Reel · 11 vistas · alcance 11 · guardado 0.0% · compartido 0.0% · https://www.instagram.com/reel/DhGnanFvJ0V/
+2. «¿Pierdes pedidos por mensajes y no los encuentras en tu sistema?» · Reel · 8 vistas · alcance 6 · guardado 0.0% · compartido 0.0% · https://www.instagram.com/reel/DhECycigaY9/
+3. «¿Cansado de aprobaciones atrapadas en correos? En @technologicsjdt diseñamos flujos a medi» · Reel · 7 vistas · alcance 6 · guardado 0.0% · compartido 0.0% · https://www.instagram.com/reel/DhJHRTPx49m/
 
 ## Qué comenta la gente (en las 3 mejores)
 _Sin comentarios disponibles (o falta el permiso de comentarios)._
@@ -88,26 +88,25 @@ _Sin comentarios disponibles (o falta el permiso de comentarios)._
 | Deja de perder tiempo buscando información en hoja | 8 | 1.9 s | 0.0% | 1.60× | 0.2 min | https://www.instagram.com/reel/DhECyccAf1U/ |
 | Guarda este video si pierdes citas y reservas impo | 2 | 1.7 s | 0.0% | 1.00× | 0.1 min | https://www.instagram.com/reel/DhGnao6vWeu/ |
 | ¿Pierdes pedidos por mensajes y no los encuentras  | 8 | 1.4 s | 0.0% | 1.33× | 0.1 min | https://www.instagram.com/reel/DhECycigaY9/ |
-| Evita pérdidas al automatizar tu negocio combinand | 24 | 1.1 s | 0.0% | 1.50× | 0.3 min | https://www.instagram.com/reel/DhAGEKtuk1Q/ |
 
 ## Por formato
 | Formato | Pubs | Vistas prom. | Alcance prom. | Interacción | Guardado | Compartido | Seguir | Puntaje |
 |---|---|---|---|---|---|---|---|---|
 | Imagen/banner | 20 | 4 | 2 | 58.3% | 0.0% | 0.0% | 0.0% | 58.3 |
-| Reel | 19 | 7 | 5 | 26.2% | 0.0% | 0.0% | – | 26.2 |
+| Reel | 18 | 7 | 5 | 27.3% | 0.0% | 0.0% | – | 27.3 |
 
 ## Por franja horaria
 | Franja | Pubs | Vistas prom. | Alcance prom. | Interacción | Guardado | Compartido | Seguir | Puntaje |
 |---|---|---|---|---|---|---|---|---|
 | Noche (18-24) | 8 | 4 | 3 | 50.8% | 0.0% | 0.0% | 0.0% | 50.8 |
-| Madrugada (0-6) | 6 | 6 | 4 | 42.7% | 0.0% | 0.0% | 0.0% | 42.7 |
+| Madrugada (0-6) | 5 | 3 | 2 | 50.0% | 0.0% | 0.0% | 0.0% | 50.0 |
 | Tarde (12-18) | 25 | 6 | 4 | 40.0% | 0.0% | 0.0% | 0.0% | 40.0 |
 
 ## Por día de la semana
 | Día | Pubs | Vistas prom. | Alcance prom. | Interacción | Guardado | Compartido | Seguir | Puntaje |
 |---|---|---|---|---|---|---|---|---|
+| miércoles | 13 | 3 | 2 | 50.5% | 0.0% | 0.0% | 0.0% | 50.5 |
 | jueves | 8 | 7 | 3 | 48.8% | 0.0% | 0.0% | 0.0% | 48.8 |
-| miércoles | 14 | 5 | 3 | 47.4% | 0.0% | 0.0% | 0.0% | 47.4 |
 | viernes | 9 | 5 | 4 | 41.2% | 0.0% | 0.0% | 0.0% | 41.2 |
 | lunes | 6 | 6 | 4 | 33.1% | 0.0% | 0.0% | 0.0% | 33.1 |
 | sábado | 2 | 6 | 5 | 20.8% | 0.0% | 0.0% | – | 20.8 |
@@ -115,9 +114,10 @@ _Sin comentarios disponibles (o falta el permiso de comentarios)._
 ## Detalle por publicación (últimos 60 días)
 | Publicado (Bogotá) | Formato | Gancho | Vistas | Alcance | Likes | Coment. | Guardados | Compart. | Seguidores nuevos | Visitas perfil | Interacción | Retención | Salto | Pasó el inicio | Maduro |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-24 16:18 | Reel | ¿Las planillas desordenadas frenan el ritmo de tu  | 4 | 2 | 0 | 0 | 0 | 0 | – | – | 0.0% | 1.9 s | 100.0% | 0.0% | en curso |
-| 2026-12-24 16:18 | Reel | Conoce nuestro método de trabajo en JDT Technologi | 7 | 4 | 0 | 0 | 0 | 0 | – | – | 0.0% | 3.7 s | 75.0% | 25.0% | en curso |
-| 2026-12-24 16:18 | Reel | ¿Tu muro de pago falla por cambios en la API? JDT  | 6 | 5 | 0 | 0 | 0 | 0 | – | – | 0.0% | 1.9 s | 66.7% | 33.3% | en curso |
+| 2026-12-25 16:19 | Reel | Guarda esta lista si tus clientes todavía te piden | 5 | 5 | 0 | 0 | 0 | 0 | – | – | 0.0% | 2.4 s | 60.0% | 40.0% | en curso |
+| 2026-12-24 16:18 | Reel | ¿Las planillas desordenadas frenan el ritmo de tu  | 8 | 7 | 0 | 0 | 0 | 0 | – | – | 0.0% | 1.6 s | 100.0% | 0.0% | en curso |
+| 2026-12-24 16:18 | Reel | Conoce nuestro método de trabajo en JDT Technologi | 15 | 11 | 0 | 0 | 0 | 0 | – | – | 0.0% | 2.9 s | 72.7% | 27.3% | en curso |
+| 2026-12-24 16:18 | Reel | ¿Tu muro de pago falla por cambios en la API? JDT  | 23 | 23 | 0 | 0 | 0 | 0 | – | – | 0.0% | 1.8 s | 82.6% | 17.4% | en curso |
 | 2026-12-23 16:18 | Reel | ¿Llevas trece años sufriendo con macros lentas y a | 3 | 2 | 0 | 0 | 0 | 0 | – | – | 0.0% | 4.6 s | 50.0% | 50.0% | en curso |
 | 2026-12-23 16:18 | Reel | ¿A las dos de la mañana armando el mismo reporte?  | 4 | 3 | 1 | 0 | 0 | 0 | – | – | 33.3% | 7.2 s | 66.7% | 33.3% | en curso |
 | 2026-12-23 16:18 | Reel | ¿Pierdes dinero por facturas sin cobro? Automatiza | 2 | 2 | 0 | 0 | 0 | 0 | – | – | 0.0% | 5.4 s | 50.0% | 50.0% | en curso |
@@ -164,5 +164,4 @@ _Sin comentarios disponibles (o falta el permiso de comentarios)._
 | 2026-12-16 02:45 | Imagen/banner | ¿Tus sistemas trabajan solos y la información no s | 3 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 50.0% | – | – | – | sí |
 | 2026-12-16 02:45 | Imagen/banner | Deja de perder tiempo valioso pasando datos a mano | 3 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 50.0% | – | – | – | sí |
 | 2026-12-16 02:45 | Imagen/banner | ¿Cuentas cuántas suscripciones de plataformas paga | 2 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 50.0% | – | – | – | sí |
-| 2026-12-16 02:44 | Reel | Evita pérdidas al automatizar tu negocio combinand | 24 | 16 | 1 | 0 | 0 | 0 | – | – | 6.3% | 1.1 s | 100.0% | 0.0% | sí |
 
