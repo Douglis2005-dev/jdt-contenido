@@ -1313,5 +1313,15 @@
     "url": "jdt:aprobaciones-por-correo",
     "titulo": "Aprobaciones que se quedan atascadas en una cadena de correos",
     "fecha": "2026-12-25T21:28:44.508444+00:00"
+  },
+  {
+    "url": "jdt:integrar-sin-copiar-y-pegar",
+    "titulo": "Pasar datos de Excel a la plataforma a mano todos los días",
+    "fecha": "2026-12-26T18:03:42.455802+00:00"
+  },
+  {
+    "url": "jdt:datos-que-no-son-tuyos",
+    "titulo": "Tu información vive en la nube de otro y no puedes exportarla fácil",
+    "fecha": "2026-12-26T18:03:42.508622+00:00"
   }
 ]
