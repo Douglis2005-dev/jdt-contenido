@@ -1,5 +1,5 @@
 {
-  "base": "2026-12-26-0944-integrar-sin-copiar-y-pegar",
+  "base": "2026-12-26-1001-integrar-sin-copiar-y-pegar",
   "escenas": [
     {
       "n": 1,
@@ -87,7 +87,7 @@
     }
   ],
   "avisos_del_informe": [],
-  "hoja": "borradores/2026-12-26-0944-integrar-sin-copiar-y-pegar.hoja.jpg",
+  "hoja": "borradores/2026-12-26-1001-integrar-sin-copiar-y-pegar.hoja.jpg",
   "audio_medido": "voz sola",
   "transcripcion": "Son las nueve y tu equipo sigue copiando filas a mano. Primero, preparas toda la base limpia para evitar fallas. Segundo, conectas la vía directa para que todo pase sin demoras. Tercero, dejas que el proceso corra solo y ganes más tiempo libre. JDT, crea el sistema ideal para tu negocio. Hablemos de tu proyecto.",
   "coincide_con_guion": 1.0,
@@ -110,7 +110,7 @@
   "graves": [],
   "avisos": [],
   "banner": {
-    "archivo": "banners/2026-12-26-0944-integrar-sin-copiar-y-pegar.png",
+    "archivo": "banners/2026-12-26-1001-integrar-sin-copiar-y-pegar.png",
     "ancho": 1080,
     "alto": 1350
   },
