@@ -1,0 +1,151 @@
+{
+  "concepto": "Del papel a los datos: transformar listas manuales en reportes automáticos",
+  "escenas": [
+    {
+      "escena": "Dani sostiene una libreta física ajada con anotaciones de cobros y cuentas pendientes escritas a mano.",
+      "texto": "Cuentas en *papel*",
+      "tipo": "hyperframes",
+      "voz": "Son las diez de la noche y revisas cuentas en un papel antiguo.",
+      "duracion": 3.35
+    },
+    {
+      "escena": "Una lista digital en pantalla se actualiza en tiempo real mientras el documento físico se desvanece de la escena.",
+      "texto": "Lista *digital*",
+      "tipo": "hyperframes",
+      "voz": "Una lista digital organiza cada cobro sin perder el tiempo valioso.",
+      "duracion": 3.89
+    },
+    {
+      "escena": "Un terminal muestra flujos de datos donde las cifras manuales se convierten en un reporte limpio y ordenado.",
+      "texto": "Proceso *automático*",
+      "tipo": "hyperframes",
+      "voz": "El nuevo sistema procesa tus registros en un flujo claro para tu gran negocio.",
+      "duracion": 4.13
+    },
+    {
+      "escena": "Zona superior con el logo institucional separado y un botón dorado central.",
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.2
+    }
+  ],
+  "estudio": {
+    "escenas": [
+      {
+        "corte": "barrido",
+        "globos": [],
+        "kit": {
+          "componente": "notas",
+          "datos": {
+            "palabras": [
+              "Cobro pendiente",
+              "Cobro",
+              "Pendiente",
+              "Error"
+            ]
+          }
+        },
+        "personajes": [
+          {
+            "acciones": [
+              "contesta_agobio",
+              "piensa"
+            ],
+            "donde": "centro",
+            "entra": "izquierda",
+            "habla": false,
+            "quien": "dani"
+          }
+        ],
+        "titulo": "Cuentas en *papel*",
+        "lugar": "oficina",
+        "plano": "medio"
+      },
+      {
+        "corte": "iris",
+        "globos": [],
+        "kit": {
+          "componente": "telefono",
+          "datos": {
+            "app": "Cobros",
+            "filas": [
+              [
+                "Cobro A",
+                "Pendiente"
+              ],
+              [
+                "Cobro B",
+                "Pendiente"
+              ],
+              [
+                "Cobro C",
+                "ok:Entregado"
+              ]
+            ],
+            "queda": "Entregado",
+            "toca": 2
+          }
+        },
+        "personajes": [
+          {
+            "acciones": [
+              "habla",
+              "quieto"
+            ],
+            "donde": "centro",
+            "entra": "derecha",
+            "habla": false,
+            "quien": "dani"
+          }
+        ],
+        "titulo": "Lista *digital*",
+        "lugar": "oficina",
+        "plano": "medio"
+      },
+      {
+        "corte": "persiana",
+        "globos": [],
+        "kit": {
+          "componente": "terminal",
+          "datos": {
+            "pruebas": 0,
+            "comando": "generar reporte",
+            "logs": [
+              "Leyendo notas",
+              "Consolidando datos",
+              "Creando reporte"
+            ]
+          }
+        },
+        "personajes": [
+          {
+            "acciones": [
+              "celebra",
+              "habla"
+            ],
+            "donde": "centro",
+            "entra": "derecha",
+            "habla": false,
+            "quien": "dani"
+          }
+        ],
+        "titulo": "Proceso *automático*",
+        "lugar": "oficina",
+        "plano": "medio"
+      }
+    ]
+  },
+  "formato": "vendedor_directo",
+  "produccion": "Estilo minimalista combinando fondo oscuro y amarillo para contraste visual. Zona superior reservada exclusivamente para el logo.",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\" data-marco=\"220,139,0.593\" style=\"transform:translate(220px,139px) scale(0.593);transform-origin:0 0\"></div><div data-escena=\"2\" data-marco=\"30,-165,0.905\" style=\"transform:translate(30px,-165px) scale(0.905);transform-origin:0 0;-webkit-mask-image:linear-gradient(#000 65.1%,transparent 70.8%)\"></div><div data-escena=\"3\" data-marco=\"0,-160,1.000\" style=\"transform:translate(0px,-160px) scale(1.000);transform-origin:0 0\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"corte\":\"barrido\",\"globos\":[],\"kit\":{\"componente\":\"notas\",\"datos\":{\"palabras\":[\"Cobro pendiente\",\"Cobro\",\"Pendiente\",\"Error\"]}},\"personajes\":[{\"acciones\":[\"contesta_agobio\",\"piensa\"],\"donde\":\"centro\",\"entra\":\"izquierda\",\"habla\":false,\"quien\":\"dani\"}],\"titulo\":\"Cuentas en *papel*\",\"lugar\":\"oficina\",\"plano\":\"medio\"},{\"corte\":\"iris\",\"globos\":[],\"kit\":{\"componente\":\"telefono\",\"datos\":{\"app\":\"Cobros\",\"filas\":[[\"Cobro A\",\"Pendiente\"],[\"Cobro B\",\"Pendiente\"],[\"Cobro C\",\"ok:Entregado\"]],\"queda\":\"Entregado\",\"toca\":2}},\"personajes\":[{\"acciones\":[\"habla\",\"quieto\"],\"donde\":\"centro\",\"entra\":\"derecha\",\"habla\":false,\"quien\":\"dani\"}],\"titulo\":\"Lista *digital*\",\"lugar\":\"oficina\",\"plano\":\"medio\"},{\"corte\":\"persiana\",\"globos\":[],\"kit\":{\"componente\":\"terminal\",\"datos\":{\"pruebas\":0,\"comando\":\"generar reporte\",\"logs\":[\"Leyendo notas\",\"Consolidando datos\",\"Creando reporte\"]}},\"personajes\":[{\"acciones\":[\"celebra\",\"habla\"],\"donde\":\"centro\",\"entra\":\"derecha\",\"habla\":false,\"quien\":\"dani\"}],\"titulo\":\"Proceso *automático*\",\"lugar\":\"oficina\",\"plano\":\"medio\"}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.notas(tl,1,[\"Cobro pendiente\",\"Cobro\",\"Pendiente\",\"Error\"],E[0].inicio+.05,E[0].duracion-.6);KIT.transicion(tl,E[1].inicio,\"iris\");{const f=KIT.telefono(tl,2,E[1].inicio+.25,{\"app\":\"Cobros\",\"filas\":[[\"Cobro A\",\"Pendiente\"],[\"Cobro B\",\"Pendiente\"],[\"Cobro C\",\"ok:Entregado\"]]});const q=f.filas[1]||f.filas[0];const m=KIT.toca(tl,q,E[1].inicio+E[1].duracion*.35,{llegada:.6});KIT.estado(tl,q,m+.1,\"Entregado\");};KIT.transicion(tl,E[2].inicio,\"persiana\");KIT.terminal(tl,3,E[2].inicio+.25,\"generar reporte\",[\"Leyendo notas\",\"Consolidando datos\",\"Creando reporte\"],{\"pruebas\":0});dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
+  "salida": "videos/2026-12-26-1614-reportes-automaticos-gerencia.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 5 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-26-1614-reportes-automaticos-gerencia.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-26-1614-reportes-automaticos-gerencia-mezcla.mp3"
+}

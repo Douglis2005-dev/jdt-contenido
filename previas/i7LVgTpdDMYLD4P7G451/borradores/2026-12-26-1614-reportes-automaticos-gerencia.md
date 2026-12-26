@@ -3,7 +3,7 @@
 - Origen: oficina de agentes (propuesta i7LVgTpdDMYLD4P7G451), aprobada por el dueño en /admin.
 - Tipo de pieza: venta · Nota del revisor: 5/10
 - Fuente: jdt:gerencia-espera-el-informe · Servicio: Automatización de procesos (reportes automáticos)
-- Voz: local (Chatterbox) · Banner: motor html, estilo cromo-dorado
+- Voz: local (Chatterbox) · Banner: motor html, estilo amarillo-total
 - Banner sobre: Tu sitio se ve bien, pero no llega ni a un contacto al mes
 
 ## Quién hizo qué
@@ -29,4 +29,4 @@ Datos actualizados
 #SoftwareAMedida #AutomatizacionDeProcesos #SoftwareBogota
 
 ## Caption del banner
-¿Tu sitio luce genial pero no genera contactos? La causa suele ser la falta de llamadas claras y pruebas de usabilidad. Con ajustes simples puedes duplicar tus leads en semanas. Contáctanos y transforma tu web @technologicsjdt #SitioWeb #GeneracionDeLeads #Bogota #SoftwareJDT
+Tu sitio se ve bien, pero no convierte visitas en contactos. Optimiza la llamada a acción, prueba A/B y analiza el funnel para reducir la fuga de usuarios. Ajusta tu estrategia y mejora la captación de leads. Hablemos de tu proyecto @technologicsjdt #SitioWeb #MarketingDigital #Bogota #TecnologiaWeb
