@@ -1,0 +1,118 @@
+{
+  "base": "2026-12-26-0944-integrar-sin-copiar-y-pegar",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Son las nueve y tu equipo sigue copiando filas a mano.",
+      "palabras": 11,
+      "textos": [
+        "Un teléfono sobre una superficie gris con camara en movimiento lateral muestra una celda de Excel abierta con filas largas parpadeando en rojo mientras un dedo presiona la pantalla para corregir.",
+        "*Nueve en punto* copiando filas"
+      ],
+      "dur_s": 3.4,
+      "oido": "Son las nueve y tu equipo sigue copiando filas a mano."
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Primero preparas toda la base limpia para evitar fallas.",
+      "palabras": 9,
+      "textos": [
+        "Un panel web interactivo sobre fondo azul con camara de acercamiento fluido donde se marca con un borde blanco brillante la base limpia de datos cargada.",
+        "Prepara la *base limpia*"
+      ],
+      "dur_s": 3.27,
+      "oido": "Primero, preparas toda la base limpia para evitar fallas."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Segundo conectas la vía directa para que todo pase sin demoras.",
+      "palabras": 11,
+      "textos": [
+        "Una interfaz de celular con notificaciones blancas que fluyen por la pantalla conectando la vía directa.",
+        "Conecta la *vía directa*"
+      ],
+      "dur_s": 3.67,
+      "oido": "Segundo, conectas la vía directa para que todo pase sin demoras."
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Tercero dejas que el proceso corra solo y ganes más tiempo libre.",
+      "palabras": 12,
+      "textos": [
+        "Una terminal oscura con un movimiento de cámara lateral fluido que muestra el proceso corriendo solo.",
+        "Proceso *automatizado*"
+      ],
+      "dur_s": 3.96,
+      "oido": "Tercero, dejas que el proceso corra solo y ganes más tiempo libre."
+    },
+    {
+      "n": 5,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "JDT crea el sistema ideal para tu negocio.",
+      "palabras": 8,
+      "textos": [
+        "Un panel libre sobre fondo amarillo brillante donde un gráfico animado muestra el sistema final en uso.",
+        "*Sistema a medida*"
+      ],
+      "dur_s": 2.99,
+      "oido": "JDT, crea el sistema ideal para tu negocio."
+    },
+    {
+      "n": 6,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.2,
+      "oido": "Hablemos de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-26-0944-integrar-sin-copiar-y-pegar.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "Son las nueve y tu equipo sigue copiando filas a mano. Primero, preparas toda la base limpia para evitar fallas. Segundo, conectas la vía directa para que todo pase sin demoras. Tercero, dejas que el proceso corra solo y ganes más tiempo libre. JDT, crea el sistema ideal para tu negocio. Hablemos de tu proyecto.",
+  "coincide_con_guion": 1.0,
+  "sobra_en_la_voz": [],
+  "audio": {
+    "duracion_s": 20.49,
+    "habla_s": 18.18,
+    "inicio_habla_s": 0.16,
+    "pausas": 5,
+    "pausa_mas_larga_s": 0.48,
+    "respiros": 6,
+    "tono": {
+      "mediana_hz": 140,
+      "variacion_st": 5.7,
+      "rango_st": 15.12
+    },
+    "silencio_total": false,
+    "palabras_por_min": 182
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-26-0944-integrar-sin-copiar-y-pegar.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 20.49 s, 182 palabras/min, 5 pausas (la mayor 0.48 s), tono variacion 5.7 st, mediana 140 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «Son las nueve y tu equipo sigue copiando filas a mano. Primero, preparas toda la base limpia para evitar fallas. Segundo, conectas la vía directa para que todo pase sin demoras. Tercero, dejas que el proceso corra solo y ganes más tiempo libre. JDT, crea el sistema ideal para tu negocio. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.4 s — Un teléfono sobre una superficie gris con camara en movimiento lateral; 2) hyperframes/oscuro 3.27 s — Un panel web interactivo sobre fondo azul con camara de acercamiento f; 3) hyperframes/oscuro 3.67 s — Una interfaz de celular con notificaciones blancas que fluyen por la p; 4) hyperframes/oscuro 3.96 s — Una terminal oscura con un movimiento de cámara lateral fluido que mue; 5) hyperframes/oscuro 2.99 s — Un panel libre sobre fondo amarillo brillante donde un gráfico animado; 6) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
