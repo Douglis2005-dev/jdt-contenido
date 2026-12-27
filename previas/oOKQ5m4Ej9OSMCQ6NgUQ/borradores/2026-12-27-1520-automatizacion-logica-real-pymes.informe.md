@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 15.44 s, 167 palabras/min, 3 pausas (la mayor 0.46 s), tono variacion 5.04 st, mediana 152 Hz.
+- Se oye el 97% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («jtt»). Transcripcion: «Un bot estándar falla cuando tu negocio tiene reglas complejas. Primer error, confiar en sistemas cerrados que no entienden tu operación. JTT Technologics crea software a medida que evoluciona junto a tu negocio. Hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro 3.85 s — Pantalla dividida con un bot de chat en rojo fallando al procesar dato; 2) hyperframes/oscuro 3.84 s — Marquesina animada que muestra tres errores comunes al confiar en auto; 3) hyperframes/oscuro 4.55 s — Panel de control limpio de JDT Technologics mostrando software a medid; 4) cierre/oscuro 3.2 s — azul, @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.

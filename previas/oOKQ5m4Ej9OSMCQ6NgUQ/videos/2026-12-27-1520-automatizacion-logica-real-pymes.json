@@ -1,0 +1,154 @@
+{
+  "concepto": "Los bots genéricos fallan con la lógica real del negocio y necesitas software a medida",
+  "escenas": [
+    {
+      "escena": "Pantalla dividida con un bot de chat en rojo fallando al procesar datos complejos de inventario y la pyme en caos.",
+      "fondo": "oscuro",
+      "texto": "Bots genéricos fallan hoy",
+      "tipo": "hyperframes",
+      "voz": "Un bot estándar falla cuando tu negocio tiene reglas complejas.",
+      "duracion": 3.85
+    },
+    {
+      "escena": "Marquesina animada que muestra tres errores comunes al confiar en automatizaciones cerradas.",
+      "fondo": "azul",
+      "texto": "Paso uno evita sistemas cerrados",
+      "tipo": "hyperframes",
+      "voz": "Primer error confiar en sistemas cerrados que no entienden tu operación.",
+      "duracion": 3.84
+    },
+    {
+      "escena": "Panel de control limpio de JDT Technologics mostrando software a medida funcionando con orden.",
+      "fondo": "oscuro",
+      "texto": "JDT Technologics solución a medida",
+      "tipo": "hyperframes",
+      "voz": "JDT Technologics crea software a medida que evoluciona junto a tu negocio.",
+      "duracion": 4.55
+    },
+    {
+      "fondo": "azul",
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "estudio": {
+    "escenas": [
+      {
+        "corte": "barrido",
+        "kit": {
+          "componente": "buscador",
+          "datos": {
+            "resultado": "Error en lógica *estándar*",
+            "consulta": "Regla compleja de inventario"
+          }
+        },
+        "titulo": "Bots genéricos *fallan*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "corte": "iris",
+        "kit": {
+          "componente": "segmentos",
+          "datos": {
+            "pasos": [
+              "Confiar en sistemas cerrados",
+              "Ignorar operación real",
+              "Fallar en la lógica"
+            ]
+          }
+        },
+        "titulo": "Paso uno *evita* sistemas cerrados",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "camara": "fija",
+        "corte": "persiana",
+        "kit": {
+          "componente": "menu3d",
+          "datos": {
+            "items": [
+              [
+                "Operación",
+                "engranaje"
+              ],
+              [
+                "Evolución",
+                "gráfica"
+              ],
+              [
+                "A medida",
+                "escudo"
+              ]
+            ],
+            "titulo": "Software *JDT*"
+          }
+        },
+        "titulo": "JDT *solución* a medida",
+        "personajes": [],
+        "globos": []
+      }
+    ]
+  },
+  "formato": "lista de pasos",
+  "produccion": "pantalla dividida con paleta azul marino y transiciones fluidas",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\"></div><div data-escena=\"2\"></div><div data-escena=\"3\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"corte\":\"barrido\",\"kit\":{\"componente\":\"buscador\",\"datos\":{\"resultado\":\"Error en lógica *estándar*\",\"consulta\":\"Regla compleja de inventario\"}},\"titulo\":\"Bots genéricos *fallan*\",\"personajes\":[],\"globos\":[]},{\"corte\":\"iris\",\"kit\":{\"componente\":\"segmentos\",\"datos\":{\"pasos\":[\"Confiar en sistemas cerrados\",\"Ignorar operación real\",\"Fallar en la lógica\"]}},\"titulo\":\"Paso uno *evita* sistemas cerrados\",\"personajes\":[],\"globos\":[]},{\"camara\":\"fija\",\"corte\":\"persiana\",\"kit\":{\"componente\":\"menu3d\",\"datos\":{\"items\":[[\"Operación\",\"engranaje\"],[\"Evolución\",\"gráfica\"],[\"A medida\",\"escudo\"]],\"titulo\":\"Software *JDT*\"}},\"titulo\":\"JDT *solución* a medida\",\"personajes\":[],\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});KIT.fondo(tl);tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.titular(tl,1,\"Bots genéricos *fallan*\",E[0].inicio,{top:250,tam:110});KIT.buscador(tl,1,E[0].inicio+.05,\"Regla compleja de inventario\",{\"resultado\":\"Error en lógica *estándar*\",\"top\":640});KIT.transicion(tl,E[1].inicio,\"iris\");KIT.titular(tl,2,\"Paso uno *evita* sistemas cerrados\",E[1].inicio,{top:250,tam:110});KIT.segmentos(tl,2,E[1].inicio+.25,[\"Confiar en sistemas cerrados\",\"Ignorar operación real\",\"Fallar en la lógica\"]);KIT.transicion(tl,E[2].inicio,\"persiana\");KIT.titular(tl,3,\"JDT *solución* a medida\",E[2].inicio,{top:250,tam:110});KIT.menu3d(tl,3,E[2].inicio+.25,[[\"Operación\",\"engranaje\"],[\"Evolución\",\"gráfica\"],[\"A medida\",\"escudo\"]],{\"titulo\":\"Software *JDT*\"});dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
+  "salida": "videos/2026-12-27-1520-automatizacion-logica-real-pymes.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-27-1520-automatizacion-logica-real-pymes.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "efectos": {
+    "motor": "reales",
+    "sonidos": [
+      {
+        "t": 0.3,
+        "que": "entra buscador",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 3.9,
+        "que": "corte iris",
+        "fuente": "earshot"
+      },
+      {
+        "t": 4.2,
+        "que": "entra segmentos",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 7.79,
+        "que": "corte persiana",
+        "fuente": "earshot"
+      },
+      {
+        "t": 8.09,
+        "que": "entra menu3d",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 12.39,
+        "que": "corte",
+        "fuente": "earshot"
+      },
+      {
+        "t": 12.84,
+        "que": "subida al logo",
+        "fuente": "earshot"
+      },
+      {
+        "t": 12.84,
+        "que": "logo",
+        "fuente": "earshot"
+      }
+    ]
+  },
+  "audio_mezcla": "videos/2026-12-27-1520-automatizacion-logica-real-pymes-mezcla.mp3",
+  "musica": "tecno-limpio"
+}

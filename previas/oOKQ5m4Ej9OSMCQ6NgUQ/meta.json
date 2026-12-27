@@ -1,0 +1,56 @@
+{
+  "base": "2026-12-27-1520-automatizacion-logica-real-pymes",
+  "video": "videos/2026-12-27-1520-automatizacion-logica-real-pymes.mp4",
+  "guion": "videos/2026-12-27-1520-automatizacion-logica-real-pymes.json",
+  "banner": "banners/2026-12-27-1520-automatizacion-logica-real-pymes.png",
+  "audio": "videos/2026-12-27-1520-automatizacion-logica-real-pymes.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-27-1520-automatizacion-logica-real-pymes-mezcla.mp3",
+      "cortes": 3,
+      "efectos": "reales",
+      "estilo": "tecno-limpio"
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "vidrio-liquido",
+  "duracion_s": 15.64,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 15.44 s, 167 palabras/min, 3 pausas (la mayor 0.46 s), tono variacion 5.04 st, mediana 152 Hz.\n- Se oye el 97% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («jtt»). Transcripcion: «Un bot estándar falla cuando tu negocio tiene reglas complejas. Primer error, confiar en sistemas cerrados que no entienden tu operación. JTT Technologics crea software a medida que evoluciona junto a tu negocio. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.85 s — Pantalla dividida con un bot de chat en rojo fallando al procesar dato; 2) hyperframes/oscuro 3.84 s — Marquesina animada que muestra tres errores comunes al confiar en auto; 3) hyperframes/oscuro 4.55 s — Panel de control limpio de JDT Technologics mostrando software a medid; 4) cierre/oscuro 3.2 s — azul, @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-27-1520-automatizacion-logica-real-pymes.hoja.jpg",
+    "coincide_con_guion": 0.97,
+    "revision": "borradores/2026-12-27-1520-automatizacion-logica-real-pymes.revision.jpg",
+    "audio": {
+      "duracion_s": 15.44,
+      "palabras_por_min": 167,
+      "pausas": 3,
+      "pausa_mas_larga_s": 0.46,
+      "tono": {
+        "mediana_hz": 152,
+        "variacion_st": 5.04,
+        "rango_st": 13.82
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-27-1520-automatizacion-logica-real-pymes.caption.txt",
+    "banners/2026-12-27-1520-automatizacion-logica-real-pymes.json",
+    "banners/2026-12-27-1520-automatizacion-logica-real-pymes.png",
+    "borradores/2026-12-27-1520-automatizacion-logica-real-pymes.hoja.jpg",
+    "borradores/2026-12-27-1520-automatizacion-logica-real-pymes.informe.json",
+    "borradores/2026-12-27-1520-automatizacion-logica-real-pymes.informe.md",
+    "borradores/2026-12-27-1520-automatizacion-logica-real-pymes.md",
+    "borradores/2026-12-27-1520-automatizacion-logica-real-pymes.revision.jpg",
+    "html/2026-12-27-1520-automatizacion-logica-real-pymes-hyperframes.html",
+    "videos/2026-12-27-1520-automatizacion-logica-real-pymes-mezcla.mp3",
+    "videos/2026-12-27-1520-automatizacion-logica-real-pymes.caption.txt",
+    "videos/2026-12-27-1520-automatizacion-logica-real-pymes.json",
+    "videos/2026-12-27-1520-automatizacion-logica-real-pymes.mp3",
+    "videos/2026-12-27-1520-automatizacion-logica-real-pymes.mp4"
+  ],
+  "propuesta": "oOKQ5m4Ej9OSMCQ6NgUQ"
+}
