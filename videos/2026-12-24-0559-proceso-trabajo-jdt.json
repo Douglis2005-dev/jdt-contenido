@@ -1,0 +1,97 @@
+{
+  "concepto": "Cómo trabaja JDT desde el análisis hasta la entrega",
+  "escenas": [
+    {
+      "escena": "Un tablero gigante muestra un mapa de ideas confusas con notas adhesivas tachadas. Una mano dibuja líneas claras conectando los puntos clave.",
+      "texto": "Paso uno: *analizamos* tu proceso",
+      "tipo": "hyperframes",
+      "voz": "¿Qué pasa en la primera reunión donde revisamos tu proceso actual?",
+      "duracion": 3.39
+    },
+    {
+      "escena": "Una pantalla muestra el diseño de una aplicación a la medida con botones y flujos claros. Una barra de carga avanza del cero al cien por ciento.",
+      "texto": "Paso dos: *desarrollamos* a la medida",
+      "tipo": "hyperframes",
+      "voz": "Diseñamos el sistema exacto que tu negocio necesita para operar mejor.",
+      "duracion": 3.9
+    },
+    {
+      "escena": "Un equipo celebra frente a un monitor donde el sistema final ya está funcionando con datos reales y sin errores.",
+      "texto": "Paso tres: *entregamos* el sistema",
+      "tipo": "hyperframes",
+      "voz": "Entregamos la herramienta lista para usar y con soporte completo.",
+      "duracion": 3.31
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu *proyecto*",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.2
+    }
+  ],
+  "estudio": {
+    "escenas": [
+      {
+        "corte": "barrido",
+        "kit": {
+          "componente": "notas",
+          "datos": {
+            "palabras": [
+              "Proceso",
+              "Revisar",
+              "Actual",
+              "Analizar"
+            ]
+          }
+        },
+        "titulo": "Paso uno: *analizamos* tu proceso",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "corte": "iris",
+        "kit": {
+          "componente": "pantallas",
+          "datos": {
+            "web": "Tu página",
+            "filas": [
+              "Pedidos",
+              "Clientes",
+              "Pagos"
+            ],
+            "app": "Tu app"
+          }
+        },
+        "titulo": "Paso dos: *desarrollamos* a la medida",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "corte": "persiana",
+        "kit": {
+          "componente": "confirmado",
+          "datos": {
+            "monto": "",
+            "nombre": "Cliente X",
+            "texto": "Herramienta lista"
+          }
+        },
+        "titulo": "Paso tres: *entregamos* el sistema",
+        "personajes": [],
+        "globos": []
+      }
+    ]
+  },
+  "formato": "proceso paso a paso",
+  "produccion": "Fondo limpio con estaciones numeradas y líneas que conectan cada paso del proceso",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\"></div><div data-escena=\"2\"></div><div data-escena=\"3\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"corte\":\"barrido\",\"kit\":{\"componente\":\"notas\",\"datos\":{\"palabras\":[\"Proceso\",\"Revisar\",\"Actual\",\"Analizar\"]}},\"titulo\":\"Paso uno: *analizamos* tu proceso\",\"personajes\":[],\"globos\":[]},{\"corte\":\"iris\",\"kit\":{\"componente\":\"pantallas\",\"datos\":{\"web\":\"Tu página\",\"filas\":[\"Pedidos\",\"Clientes\",\"Pagos\"],\"app\":\"Tu app\"}},\"titulo\":\"Paso dos: *desarrollamos* a la medida\",\"personajes\":[],\"globos\":[]},{\"corte\":\"persiana\",\"kit\":{\"componente\":\"confirmado\",\"datos\":{\"monto\":\"\",\"nombre\":\"Cliente X\",\"texto\":\"Herramienta lista\"}},\"titulo\":\"Paso tres: *entregamos* el sistema\",\"personajes\":[],\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});KIT.fondo(tl);tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.titular(tl,1,\"Paso uno: *analizamos* tu proceso\",E[0].inicio,{top:250,tam:110});KIT.notas(tl,1,[\"Proceso\",\"Revisar\",\"Actual\",\"Analizar\"],E[0].inicio+.05,E[0].duracion-.6);KIT.transicion(tl,E[1].inicio,\"iris\");KIT.claro(tl,2,E[1].inicio);KIT.subtitulo(tl,2,E[1].inicio+.1,\"Paso dos: *desarrollamos* a la medida\",{top:250});KIT.pantallas(tl,2,E[1].inicio+.25,{\"web\":\"Tu página\",\"filas\":[\"Pedidos\",\"Clientes\",\"Pagos\"],\"app\":\"Tu app\"});KIT.transicion(tl,E[2].inicio,\"persiana\");KIT.claro(tl,3,E[2].inicio);KIT.subtitulo(tl,3,E[2].inicio+.1,\"Paso tres: *entregamos* el sistema\",{top:250});KIT.confirmado(tl,3,E[2].inicio+.25,{\"monto\":\"\",\"nombre\":\"Cliente X\",\"texto\":\"Herramienta lista\"});dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
+  "salida": "videos/2026-12-24-0559-proceso-trabajo-jdt.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-24-0559-proceso-trabajo-jdt.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-24-0559-proceso-trabajo-jdt-mezcla.mp3"
+}

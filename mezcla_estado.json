@@ -483,5 +483,60 @@
     "id": "2026-12-22-1051-facturacion-ia-automatizada",
     "tipo": "util",
     "fecha": "2026-12-22T18:47:18.864788+00:00"
+  },
+  {
+    "id": "2026-12-22-1523-software-a-medida-datos-controlados",
+    "tipo": "venta",
+    "fecha": "2026-12-23T01:00:38.552238+00:00"
+  },
+  {
+    "id": "2026-12-22-1908-cobros-anotados-a-mano-la-cartera-vencida-que-na",
+    "tipo": "util",
+    "fecha": "2026-12-23T01:01:48.844821+00:00"
+  },
+  {
+    "id": "2026-12-22-1606-excel-vba-a-software",
+    "tipo": "util",
+    "fecha": "2026-12-23T01:16:18.024210+00:00"
+  },
+  {
+    "id": "2026-12-22-2033-software-a-medida-rigidez-saas",
+    "tipo": "util",
+    "fecha": "2026-12-23T03:27:26.795291+00:00"
+  },
+  {
+    "id": "2026-12-23-1024-automatiza-reportes-gerencia",
+    "tipo": "util",
+    "fecha": "2026-12-23T15:43:38.713765+00:00"
+  },
+  {
+    "id": "2026-12-23-1621-como-trabajamos-proceso-jdt",
+    "tipo": "detras",
+    "fecha": "2026-12-23T21:37:58.122775+00:00"
+  },
+  {
+    "id": "2026-12-24-0559-proceso-trabajo-jdt",
+    "tipo": "detras",
+    "fecha": "2026-12-24T11:10:30.813112+00:00"
+  },
+  {
+    "id": "2026-12-24-1249-datos-bajo-tu-control",
+    "tipo": "util",
+    "fecha": "2026-12-24T18:20:22.070625+00:00"
+  },
+  {
+    "id": "2026-12-24-1549-catalogo-pdf-a-tienda-online",
+    "tipo": "util",
+    "fecha": "2026-12-25T00:15:32.221738+00:00"
+  },
+  {
+    "id": "2026-12-25-1607-transcribir-facturas-a-mano",
+    "tipo": "util",
+    "fecha": "2026-12-25T21:28:44.536682+00:00"
+  },
+  {
+    "id": "2026-12-26-1017-integrar-sin-copiar-y-pegar",
+    "tipo": "util",
+    "fecha": "2026-12-26T18:03:42.537161+00:00"
   }
 ]

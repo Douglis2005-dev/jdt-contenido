@@ -1,0 +1,90 @@
+{
+  "base": "2026-12-24-0559-proceso-trabajo-jdt",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Qué pasa en la primera reunión donde revisamos tu proceso actual?",
+      "palabras": 11,
+      "textos": [
+        "Un tablero gigante muestra un mapa de ideas confusas con notas adhesivas tachadas. Una mano dibuja líneas claras conectando los puntos clave.",
+        "Paso uno: *analizamos* tu proceso"
+      ],
+      "dur_s": 3.39,
+      "oido": "¿Qué pasa en la primera reunión donde revisamos tu proceso actual?"
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Diseñamos el sistema exacto que tu negocio necesita para operar mejor.",
+      "palabras": 11,
+      "textos": [
+        "Una pantalla muestra el diseño de una aplicación a la medida con botones y flujos claros. Una barra de carga avanza del cero al cien por ciento.",
+        "Paso dos: *desarrollamos* a la medida"
+      ],
+      "dur_s": 3.9,
+      "oido": "Diseñamos el sistema exacto que tu negocio necesita para operar mejor."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Entregamos la herramienta lista para usar y con soporte completo.",
+      "palabras": 10,
+      "textos": [
+        "Un equipo celebra frente a un monitor donde el sistema final ya está funcionando con datos reales y sin errores.",
+        "Paso tres: *entregamos* el sistema"
+      ],
+      "dur_s": 3.31,
+      "oido": "Entregamos la herramienta lista para usar y con soporte completo."
+    },
+    {
+      "n": 4,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu *proyecto*"
+      ],
+      "dur_s": 3.2,
+      "oido": "Hablemos de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-24-0559-proceso-trabajo-jdt.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "¿Qué pasa en la primera reunión donde revisamos tu proceso actual? Diseñamos el sistema exacto que tu negocio necesita para operar mejor. Entregamos la herramienta lista para usar y con soporte completo. Hablemos de tu proyecto.",
+  "coincide_con_guion": 1.0,
+  "sobra_en_la_voz": [],
+  "audio": {
+    "duracion_s": 13.8,
+    "habla_s": 11.52,
+    "inicio_habla_s": 0.14,
+    "pausas": 3,
+    "pausa_mas_larga_s": 0.5,
+    "respiros": 3,
+    "tono": {
+      "mediana_hz": 132,
+      "variacion_st": 5.23,
+      "rango_st": 13.84
+    },
+    "silencio_total": false,
+    "palabras_por_min": 188
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-24-0559-proceso-trabajo-jdt.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 13.8 s, 188 palabras/min, 3 pausas (la mayor 0.5 s), tono variacion 5.23 st, mediana 132 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «¿Qué pasa en la primera reunión donde revisamos tu proceso actual? Diseñamos el sistema exacto que tu negocio necesita para operar mejor. Entregamos la herramienta lista para usar y con soporte completo. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.39 s — Un tablero gigante muestra un mapa de ideas confusas con notas adhesiv; 2) hyperframes/oscuro 3.9 s — Una pantalla muestra el diseño de una aplicación a la medida con boton; 3) hyperframes/oscuro 3.31 s — Un equipo celebra frente a un monitor donde el sistema final ya está f; 4) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu *proyecto*\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 19.68 s, 158 palabras/min, 2 pausas (la mayor 0.66 s), tono variacion 5.4 st, mediana 152 Hz.
+- Se oye el 98% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («jtt»). Transcripcion: «¿Pierdes horas cada semana con datos enredados y procesos lentos? En JTT Technologics evaluamos tu negocio para decidir si necesitas una aplicación web, móvil o una automatización. Nuestros expertos analizan tus necesidades y te ofrecen la solución exacta para mejorar la eficiencia. Y hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro 4.41 s — Formato de caos. Leo se agobia frente a un escritorio abarrotado de pa; 2) hyperframes/oscuro 6.13 s — Formato libre. Dani revisa un sistema limpio en una tablet mientras el; 3) hyperframes/oscuro 5.94 s — Formato libre. Vale y Nico discuten frente a un tablero con diagramas ; 4) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.

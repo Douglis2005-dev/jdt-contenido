@@ -96,6 +96,13 @@ class RecetaTest(unittest.TestCase):
         self.assertIn("escena 1", self.errores(lambda e: e[0].update(titulo="Tus ventas crecen hoy")))
         self.assertIn("una sola vez", self.errores(lambda e: e[1].update(kit=e[2]["kit"])))
 
+    def test_numerar_filas_no_es_inventar_cifras(self):
+        for t in ("Cliente 02", "Factura 03 cobrada", "Pedido #014", "Una sola app", "Cobro n.º 05"):
+            self.assertEqual(estudio._cifras(t), set(), t)
+        for t, v in (("Pedido 35", 35), ("Ahorra 05%", 5), ("Reunión 08:00", 8), ("Subió 0,5", .5), ("Dos horas", 2), ("Cobra $450.000", 450000)):
+            self.assertIn(float(v), estudio._cifras(t), t)
+        self.assertNotIn("cifras", self.errores(lambda e: e[2]["kit"]["datos"].update(app="Cliente 02")))
+
     def test_sin_montos_inventados(self):
         for nombre, dato in (("confirmado", '"monto":""'), ("terminal", '"pruebas":0'), ("documentos", '"Enviada"')):
             h = estudio.html({"escenas": arregla({"kit": {"componente": nombre, "datos": CATALOGO[nombre]["datos"]}})})
@@ -142,6 +149,34 @@ console.log(JSON.stringify([ESTUDIO.PERSONAJES,ESTUDIO.LUGARES,ESTUDIO.PLANOS,ES
         self.assertEqual(json.loads(r.stdout), [sorted(x) for x in (estudio.PERSONAJES, estudio.LUGARES, estudio.PLANOS, estudio.ACCIONES)])
         for nombre in estudio.PERSONAJES + estudio.LUGARES + estudio.ACCIONES + estudio.OBJETOS + estudio.CORTES + list(CATALOGO):
             self.assertIn(nombre, GUIA)
+
+
+class ProduccionDetenidaTest(unittest.TestCase):
+    """Lo que detuvo dos piezas la noche del 2026-12-23: el orden de los pasos contaba como cifra inventada, y un globo y un punto largos."""
+    def test_el_orden_de_los_pasos_no_es_una_cifra(self):
+        for t in ("Paso dos: *desarrollamos* a la medida", "Fase 3", "Paso *tres*: entregamos", "2. Diseñamos tu sistema", "Error 2: anotar a mano"):
+            self.assertEqual(estudio._cifras(t), set(), t)
+
+    def test_un_dato_de_verdad_se_sigue_revisando(self):
+        for t, n in (("Ahorra 30 horas", 30), ("Ahorra dos pasos", 2), ("Paso 2: 40 % menos", 40), ("Punto 3 mil", 3), ("50 clientes", 50), ("Fase 2.5", 2.5)):
+            self.assertIn(n, estudio._cifras(t), t)
+
+    def test_si_el_titulo_inventa_una_cifra_manda_el_texto_del_guion(self):
+        fichas = copy.deepcopy(DIRECCION["escenas"][:1]); fichas[0]["titulo"] = "Ahorra 45 horas"
+        e = estudio.normalizar({"escenas": fichas}, guion(fichas)["escenas"])["escenas"][0]
+        self.assertEqual(e["titulo"], "Llamadas")
+
+    def test_un_globo_que_no_cabe_se_quita(self):
+        ficha = {"personajes": [{"quien": "leo", "acciones": ["habla"]}], "globos": ["¿Cómo organizar estas notas confusas?", "¿Y ahora?"]}
+        self.assertEqual(estudio.normalizar({"escenas": [ficha]}, [])["escenas"][0]["globos"], ["¿Y ahora?"])
+
+    def test_punto_del_banner_se_acorta_sin_dejar_una_preposicion(self):
+        c = oficina_render.acortar_punto
+        self.assertEqual(c("Configura notificaciones automáticas"), "Configura notificaciones")
+        self.assertEqual(c("Recibe todos tus pagos sin demoras"), "Recibe todos tus pagos")
+        self.assertEqual(c("Registra cada pago"), "Registra cada pago")
+        largo = "Un punto larguísimo que de ninguna manera cabe en el banner"
+        self.assertEqual(c(largo), largo)
 
 
 class SonidoTest(unittest.TestCase):

@@ -1218,5 +1218,110 @@
     "url": "jdt:app-de-campo-sin-internet",
     "titulo": "¿Facturas perdidas en tu buzón?",
     "fecha": "2026-12-22T18:47:18.830881+00:00"
+  },
+  {
+    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "titulo": "La inteligencia artificial requiere retención de datos y tus datos corporativos en la nube",
+    "fecha": "2026-12-23T01:00:38.440010+00:00"
+  },
+  {
+    "url": "jdt:control-de-tus-datos",
+    "titulo": "¿Quién controla los datos de tu negocio?",
+    "fecha": "2026-12-23T01:00:38.513050+00:00"
+  },
+  {
+    "url": "jdt:pagos-y-cobros-a-mano",
+    "titulo": "Cobros anotados a mano: la cartera vencida que nadie sabe recuperar",
+    "fecha": "2026-12-23T01:01:48.807574+00:00"
+  },
+  {
+    "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+    "titulo": "Dejar de usar Excel VBA tras 13 años: el fin de las macros frágiles y el salto al software a medida",
+    "fecha": "2026-12-23T01:16:17.909117+00:00"
+  },
+  {
+    "url": "jdt:pagos-y-cobros-a-mano",
+    "titulo": "Cobros que se siguen en un cuaderno y la cartera se vuelve un misterio",
+    "fecha": "2026-12-23T01:16:17.983120+00:00"
+  },
+  {
+    "url": "jdt:software-generico-se-queda-corto",
+    "titulo": "Software a medida vs software genérico: cómo la rigidez del SaaS obliga a re‑diseñar tus procesos",
+    "fecha": "2026-12-23T03:27:26.684525+00:00"
+  },
+  {
+    "url": "jdt:software-generico-se-queda-corto",
+    "titulo": "¿Tu proceso sufre por software genérico?",
+    "fecha": "2026-12-23T03:27:26.756184+00:00"
+  },
+  {
+    "url": "jdt:reportes-a-mano-gerencia",
+    "titulo": "Automatiza tus reportes de gerencia con compresión de modelos: un giro inteligente para ahorrar costos y tiempo",
+    "fecha": "2026-12-23T15:43:38.619111+00:00"
+  },
+  {
+    "url": "jdt:equipo-en-campo-sin-app",
+    "titulo": "Tu equipo en campo reporta por WhatsApp y fotos sueltas",
+    "fecha": "2026-12-23T15:43:38.679946+00:00"
+  },
+  {
+    "url": "jdt:como-trabaja-jdt",
+    "titulo": "Cómo decidimos si tu negocio necesita web, app o automatización",
+    "fecha": "2026-12-23T21:37:58.010154+00:00"
+  },
+  {
+    "url": "jdt:hojas-de-calculo-dispersas",
+    "titulo": "Tu negocio vive en diez hojas de cálculo que nadie cuadra",
+    "fecha": "2026-12-23T21:37:58.082787+00:00"
+  },
+  {
+    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "titulo": "We are entering the software singularity",
+    "fecha": "2026-12-24T11:10:30.719453+00:00"
+  },
+  {
+    "url": "jdt:pedidos-por-whatsapp",
+    "titulo": "Pedidos y pagos que se pierden entre mensajes de WhatsApp",
+    "fecha": "2026-12-24T11:10:30.779004+00:00"
+  },
+  {
+    "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+    "titulo": "Samsung mueve SmartThings API access detrás de un muro de pago",
+    "fecha": "2026-12-24T18:20:21.980292+00:00"
+  },
+  {
+    "url": "jdt:clientes-que-piden-estado",
+    "titulo": "Clientes que escriben todos los días para preguntar cómo va su caso",
+    "fecha": "2026-12-24T18:20:22.038051+00:00"
+  },
+  {
+    "url": "jdt:catalogo-y-tienda-online",
+    "titulo": "De catálogos en PDF a tiendas online que sí venden",
+    "fecha": "2026-12-25T00:15:32.134051+00:00"
+  },
+  {
+    "url": "jdt:reservas-por-chat",
+    "titulo": "Citas y reservas que se pierden entre mensajes de chat",
+    "fecha": "2026-12-25T00:15:32.189815+00:00"
+  },
+  {
+    "url": "jdt:documentos-a-mano",
+    "titulo": "Facturas y documentos que alguien transcribe dato por dato",
+    "fecha": "2026-12-25T21:28:44.456645+00:00"
+  },
+  {
+    "url": "jdt:aprobaciones-por-correo",
+    "titulo": "Aprobaciones que se quedan atascadas en una cadena de correos",
+    "fecha": "2026-12-25T21:28:44.508444+00:00"
+  },
+  {
+    "url": "jdt:integrar-sin-copiar-y-pegar",
+    "titulo": "Pasar datos de Excel a la plataforma a mano todos los días",
+    "fecha": "2026-12-26T18:03:42.455802+00:00"
+  },
+  {
+    "url": "jdt:datos-que-no-son-tuyos",
+    "titulo": "Tu información vive en la nube de otro y no puedes exportarla fácil",
+    "fecha": "2026-12-26T18:03:42.508622+00:00"
   }
 ]

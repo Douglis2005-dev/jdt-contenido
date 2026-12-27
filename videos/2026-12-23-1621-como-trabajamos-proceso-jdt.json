@@ -1,0 +1,144 @@
+{
+  "concepto": "Del caos al orden en tus procesos de negocio con sistemas a la medida.",
+  "escenas": [
+    {
+      "escena": "Formato de caos. Leo se agobia frente a un escritorio abarrotado de papeles revueltos y notificaciones rojas en pantalla. El logotipo de JDT Technologics parpadea en la esquina superior con manchas de luz lavanda y vibración sutil.",
+      "texto": "*Excel* lento y caótico",
+      "tipo": "hyperframes",
+      "voz": "¿Pierdes horas cada semana con datos enredados y procesos lentos?",
+      "duracion": 4.409
+    },
+    {
+      "escena": "Formato libre. Dani revisa un sistema limpio en una tablet mientras el KIT de teléfono muestra notificaciones organizadas. Fondo amarillo brillante con chips de datos fluidos por los bordes.",
+      "texto": "*Sistemas* a la medida",
+      "tipo": "hyperframes",
+      "voz": "En JDT Technologics evaluamos tu negocio para decidir si necesitas una aplicación web, móvil o una automatización.",
+      "duracion": 6.129
+    },
+    {
+      "escena": "Formato libre. Vale y Nico discuten frente a un tablero con diagramas de flujo entre sistemas.",
+      "texto": "*Análisis* personalizado",
+      "tipo": "hyperframes",
+      "voz": "Nuestros expertos analizan tus necesidades y te ofrecen la solución exacta para mejorar la eficiencia.",
+      "duracion": 5.939
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "estudio": {
+    "escenas": [
+      {
+        "corte": "barrido",
+        "kit": {
+          "componente": "buscador",
+          "datos": {
+            "resultado": "Resultado *ordenado*",
+            "consulta": "¿Dónde está mi información?"
+          }
+        },
+        "personajes": [
+          {
+            "acciones": [
+              "agobio",
+              "piensa"
+            ],
+            "donde": "centro",
+            "entra": "izquierda",
+            "habla": false,
+            "quien": "vale"
+          }
+        ],
+        "titulo": "*Caos* de datos",
+        "lugar": "oficina",
+        "plano": "medio",
+        "globos": []
+      },
+      {
+        "corte": "iris",
+        "kit": {
+          "componente": "menu3d",
+          "datos": {
+            "items": [
+              [
+                "Pedidos",
+                "carrito"
+              ],
+              [
+                "Reportes",
+                "gráfica"
+              ],
+              [
+                "Clientes",
+                "usuario"
+              ]
+            ],
+            "titulo": "Tu *app* a medida"
+          }
+        },
+        "personajes": [
+          {
+            "acciones": [
+              "presenta",
+              "habla"
+            ],
+            "donde": "derecha",
+            "entra": "derecha",
+            "habla": false,
+            "quien": "nico"
+          }
+        ],
+        "titulo": "*Solución* a medida",
+        "lugar": "oficina",
+        "plano": "medio",
+        "globos": []
+      },
+      {
+        "corte": "persiana",
+        "kit": {
+          "componente": "tareas",
+          "datos": {
+            "items": [
+              "Mapear datos",
+              "Definir flujos",
+              "Optimizar tiempos"
+            ],
+            "pedido": "Analizar proceso",
+            "titulo": "Mejora *hoy*"
+          }
+        },
+        "personajes": [
+          {
+            "acciones": [
+              "habla",
+              "habla"
+            ],
+            "donde": "izquierda",
+            "entra": "derecha",
+            "habla": false,
+            "quien": "dani"
+          }
+        ],
+        "titulo": "*Análisis* preciso",
+        "lugar": "oficina",
+        "plano": "medio",
+        "globos": []
+      }
+    ]
+  },
+  "formato": "9:16",
+  "produccion": "Tono profesional y cercano. Variedad de fondos entre oscuro y amarillo brillante. Transiciones dinámicas con movimiento de cámara.",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\" data-marco=\"0,260,1.000\" style=\"transform:translate(0px,260px) scale(1.000);transform-origin:0 0\"></div><div data-escena=\"2\" data-marco=\"0,-75,1.000\" style=\"transform:translate(0px,-75px) scale(1.000);transform-origin:0 0\"></div><div data-escena=\"3\" data-marco=\"0,-165,1.000\" style=\"transform:translate(0px,-165px) scale(1.000);transform-origin:0 0\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"corte\":\"barrido\",\"kit\":{\"componente\":\"buscador\",\"datos\":{\"resultado\":\"Resultado *ordenado*\",\"consulta\":\"¿Dónde está mi información?\"}},\"personajes\":[{\"acciones\":[\"agobio\",\"piensa\"],\"donde\":\"centro\",\"entra\":\"izquierda\",\"habla\":false,\"quien\":\"vale\"}],\"titulo\":\"*Caos* de datos\",\"lugar\":\"oficina\",\"plano\":\"medio\",\"globos\":[]},{\"corte\":\"iris\",\"kit\":{\"componente\":\"menu3d\",\"datos\":{\"items\":[[\"Pedidos\",\"carrito\"],[\"Reportes\",\"gráfica\"],[\"Clientes\",\"usuario\"]],\"titulo\":\"Tu *app* a medida\"}},\"personajes\":[{\"acciones\":[\"presenta\",\"habla\"],\"donde\":\"derecha\",\"entra\":\"derecha\",\"habla\":false,\"quien\":\"nico\"}],\"titulo\":\"*Solución* a medida\",\"lugar\":\"oficina\",\"plano\":\"medio\",\"globos\":[]},{\"corte\":\"persiana\",\"kit\":{\"componente\":\"tareas\",\"datos\":{\"items\":[\"Mapear datos\",\"Definir flujos\",\"Optimizar tiempos\"],\"pedido\":\"Analizar proceso\",\"titulo\":\"Mejora *hoy*\"}},\"personajes\":[{\"acciones\":[\"habla\",\"habla\"],\"donde\":\"izquierda\",\"entra\":\"derecha\",\"habla\":false,\"quien\":\"dani\"}],\"titulo\":\"*Análisis* preciso\",\"lugar\":\"oficina\",\"plano\":\"medio\",\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.buscador(tl,1,E[0].inicio+.05,\"¿Dónde está mi información?\",{\"resultado\":\"Resultado *ordenado*\"});KIT.transicion(tl,E[1].inicio,\"iris\");KIT.menu3d(tl,2,E[1].inicio+.25,[[\"Pedidos\",\"carrito\"],[\"Reportes\",\"gráfica\"],[\"Clientes\",\"usuario\"]],{\"titulo\":\"Tu *app* a medida\"});KIT.transicion(tl,E[2].inicio,\"persiana\");KIT.tareas(tl,3,E[2].inicio+.25,\"Analizar proceso\",\"Mejora *hoy*\",[\"Mapear datos\",\"Definir flujos\",\"Optimizar tiempos\"]);dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
+  "salida": "videos/2026-12-23-1621-como-trabajamos-proceso-jdt.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-23-1621-como-trabajamos-proceso-jdt.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-23-1621-como-trabajamos-proceso-jdt-mezcla.mp3"
+}

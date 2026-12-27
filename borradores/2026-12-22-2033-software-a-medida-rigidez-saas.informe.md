@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 18.93 s, 155 palabras/min, 1 pausas (la mayor 0.4 s), tono variacion 3.39 st, mediana 203 Hz.
+- Se oye el 95% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («9»). Transcripcion: «Son las 9 y leo de su sistema limitar la operación diaria. El software común obliga a cambiar. El flujo de trabajo. Una plataforma estricta frena, el ritmo de tu empresa. Creamos una plataforma que se adapta a tu negocio. Hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro 4.55 s — Leo mira una pantalla con un sistema rígido que muestra una cinta métr; 2) hyperframes/oscuro 4.09 s — Leo revisa un documento de Excel estático donde los datos de ventas se; 3) hyperframes/oscuro 3.82 s — Leo mira una terminal con alertas de facturación incompleta mientras l; 4) hyperframes/oscuro 3.27 s — Leo muestra una pantalla limpia donde la aplicación a medida se ajusta; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.

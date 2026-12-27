@@ -1,0 +1,104 @@
+{
+  "base": "2026-12-22-1523-software-a-medida-datos-controlados",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Se pierden tus datos clave en hojas de cálculo lentas?",
+      "palabras": 10,
+      "textos": [
+        "Pantalla dividida muestra mensaje de error de retención y hoja de cálculo caótica en rojo, con zoom de cámara lento.",
+        "¡Datos en riesgo!"
+      ],
+      "dur_s": 3.21,
+      "oido": "Se pierden tus datos clave en hojas de cálculo lentas."
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "El sistema actual registra fallas graves al capturar cada movimiento.",
+      "palabras": 10,
+      "textos": [
+        "Mapa de conexiones muestra líneas con pulso donde los datos viajan y quedan atrapados en una caja gris central.",
+        "Datos atrapados"
+      ],
+      "dur_s": 5.2,
+      "oido": "El sistema actual registra fallas graves al capturar cada movimiento. El..."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Nuestro desarrollo a medida centraliza toda tu información de forma segura.",
+      "palabras": 11,
+      "textos": [
+        "Un tablero limpio en el celular organiza cada pieza en su sitio propio mediante una animación fluida.",
+        "Software personalizado"
+      ],
+      "dur_s": 5.55,
+      "oido": "Nuestro desarrollo a medida centraliza toda tu información de forma segura. La"
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "La plataforma avisa cada cambio y protege cada archivo clave de tu negocio.",
+      "palabras": 13,
+      "textos": [
+        "Vista general de la oficina con una pantalla grande mostrando flujos seguros y ordenados.",
+        "Control total negocio"
+      ],
+      "dur_s": 5.6,
+      "oido": "plataforma avisa cada cambio y protege cada archivo clave de tu negocio. Hablemos"
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "JDT *Technologics*"
+      ],
+      "dur_s": 3.71,
+      "oido": "de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-22-1523-software-a-medida-datos-controlados.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "Se pierden tus datos clave en hojas de cálculo lentas. El sistema actual registra fallas graves al capturar cada movimiento. El... Nuestro desarrollo a medida centraliza toda tu información de forma segura. La plataforma avisa cada cambio y protege cada archivo clave de tu negocio. Hablemos de tu proyecto.",
+  "coincide_con_guion": 1.0,
+  "sobra_en_la_voz": [],
+  "audio": {
+    "duracion_s": 23.26,
+    "habla_s": 22.64,
+    "inicio_habla_s": 0.16,
+    "pausas": 8,
+    "pausa_mas_larga_s": 0.92,
+    "respiros": 13,
+    "tono": {
+      "mediana_hz": 150,
+      "variacion_st": 5.96,
+      "rango_st": 14.66
+    },
+    "silencio_total": false,
+    "palabras_por_min": 127
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-22-1523-software-a-medida-datos-controlados.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 23.26 s, 127 palabras/min, 8 pausas (la mayor 0.92 s), tono variacion 5.96 st, mediana 150 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «Se pierden tus datos clave en hojas de cálculo lentas. El sistema actual registra fallas graves al capturar cada movimiento. El... Nuestro desarrollo a medida centraliza toda tu información de forma segura. La plataforma avisa cada cambio y protege cada archivo clave de tu negocio. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.21 s — Pantalla dividida muestra mensaje de error de retención y hoja de cálc; 2) hyperframes/oscuro 5.2 s — Mapa de conexiones muestra líneas con pulso donde los datos viajan y q; 3) hyperframes/oscuro 5.55 s — Un tablero limpio en el celular organiza cada pieza en su sitio propio; 4) hyperframes/oscuro 5.6 s — Vista general de la oficina con una pantalla grande mostrando flujos s; 5) cierre/oscuro 3.71 s — @technologicsjdt, JDT *Technologics*\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

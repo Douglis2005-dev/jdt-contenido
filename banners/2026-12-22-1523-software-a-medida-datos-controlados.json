@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "SEGURIDAD",
+  "icono": "candado",
+  "puntos": [
+    "Define políticas de acceso",
+    "Audita permisos trimestralmente",
+    "Encripta datos en reposo"
+  ],
+  "subtitulo": "Con software a medida, la información pertenece a tu empresa",
+  "titulo": "¿Quién controla los *datos* de tu *negocio*?",
+  "salida": "banners/2026-12-22-1523-software-a-medida-datos-controlados.png",
+  "estilo": "vidrio-liquido"
+}

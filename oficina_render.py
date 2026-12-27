@@ -43,6 +43,7 @@ import shutil
 import subprocess
 import sys
 import urllib.request
+import zlib
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -62,6 +63,25 @@ def slug_limpio(texto: str) -> str:
     import unicodedata
     t = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:48] or "contenido"
+
+
+def acortar_punto(punto: str, maximo: int = 32) -> str:
+    """«Configura notificaciones automáticas» (36) -> «Configura notificaciones». Quita como mucho dos palabras del final (sin
+    dejar una preposición colgando); si ni así cabe, lo deja igual y el control se lo devuelve al diseñador."""
+    if len(punto) <= maximo:
+        return punto
+    palabras = punto.split()
+    corte, colgantes = palabras[:], set("a al con de del el en la las los mas más o para por que sin su sus tu tus un una y".split())
+    for _ in range(2):
+        corte.pop()
+        while corte and corte[-1].lower().strip(",;:") in colgantes:
+            corte.pop()
+        nuevo = " ".join(corte).rstrip(" ,;:")
+        if len(corte) < 2:
+            break
+        if len(nuevo) <= maximo:
+            return nuevo + ("*" if nuevo.count("*") % 2 else "")
+    return punto
 
 
 def normalizar(p: dict) -> dict:
@@ -93,7 +113,7 @@ def normalizar(p: dict) -> dict:
             if isinstance(banner_p.get(campo), str):
                 banner_p[campo] = reglas_contenido.poner_tildes(banner_p[campo])
         if isinstance(banner_p.get("puntos"), list):
-            banner_p["puntos"] = [reglas_contenido.poner_tildes(x) if isinstance(x, str) else x for x in banner_p["puntos"]]
+            banner_p["puntos"] = [acortar_punto(reglas_contenido.poner_tildes(x)) if isinstance(x, str) else x for x in banner_p["puntos"]]
     escenas = (p.get("guion") or {}).get("escenas") or []
     for e in escenas:
         for campo in ("voz", "texto"):
@@ -249,6 +269,34 @@ def poner_voz(guion: dict, ruta_json: Path, permitir_elevenlabs: bool) -> dict:
 
 
 # ---------- Principal ----------
+def musica_reciente(ruta_json: Path) -> list[str]:
+    """Los estilos de música de los últimos Reels publicados, del más viejo al más nuevo."""
+    usados = []
+    for f in sorted((CARPETA / "videos").glob("20*.json"))[-12:]:
+        try:
+            if f != ruta_json:
+                usados.append(json.loads(f.read_text(encoding="utf-8")).get("musica"))
+        except (OSError, ValueError, AttributeError):
+            continue
+    return [u for u in usados if isinstance(u, str)]
+
+
+def poner_sonidos_reales(guion: dict, durs: list[float], args: list[str], voz: Path, mezcla: Path) -> dict | None:
+    """Efectos grabados (earshot, real-sfx y Openverse) sobre la música sin efectos; None si no se pudo y toca usar los sintéticos."""
+    import sonidos_reales
+    if not sonidos_reales.disponible():
+        return None
+    import tempfile
+    with tempfile.TemporaryDirectory(prefix="jdt-sonidos-") as tmp:
+        try:
+            base = Path(tmp) / "musica.mp3"
+            correr(*[str(base) if a == args[4] else a for a in args], "--sin-efectos")
+            return sonidos_reales.mezclar(guion, durs, base, voz, mezcla, Path(tmp) / "trabajo")
+        except Exception as err:                           # noqa: BLE001 - nunca tumba el Reel
+            print(f"AVISO: sin sonidos reales ({err}); van los efectos de siempre.", file=sys.stderr)
+            return None
+
+
 def poner_musica(guion: dict, ruta_json: Path) -> dict | None:
     """Música de fondo, whoosh en cada cambio de escena e impacto cuando aterriza el logo del cierre (musica.py).
 
@@ -275,10 +323,20 @@ def poner_musica(guion: dict, ruta_json: Path) -> dict | None:
                 "--cortes", cortes, "--logo", f"{logo:.2f}", "--duracion", f"{acum:.2f}", "--retardo", "0"]
         if ritmo:
             args += ["--ritmo", ritmo]
-        correr(*args)
+        import musica
+        semilla = zlib.crc32((ruta_json.stem + str(guion.get("concepto", ""))).encode())
+        estilo = musica.elegir(semilla, musica_reciente(ruta_json))
+        args += ["--estilo", estilo, "--semilla", str(semilla)]
+        guion.pop("efectos", None)
+        efectos = poner_sonidos_reales(guion, durs, args, voz, mezcla)
+        if efectos:
+            guion["efectos"] = efectos                     # con esto JDT Estudio no vuelve a poner los sintéticos encima
+        else:
+            correr(*args)
         guion["audio_mezcla"] = mezcla.relative_to(CARPETA).as_posix()
+        guion["musica"] = estilo                           # con esto el siguiente Reel elige otra
         ruta_json.write_text(json.dumps(guion, ensure_ascii=False, indent=2), encoding="utf-8")
-        return {"mezcla": guion["audio_mezcla"], "cortes": len(inicios) - 1}
+        return {"mezcla": guion["audio_mezcla"], "cortes": len(inicios) - 1, "efectos": "reales" if efectos else "sinteticos", "estilo": estilo}
     except Exception as err:                               # noqa: BLE001 - sin música, pero con video
         print(f"AVISO: no pude mezclar la música ({err}); el video sale con la voz sola.", file=sys.stderr)
         return None

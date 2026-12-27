@@ -1,0 +1,144 @@
+{
+  "concepto": "El muro de pago falla por cambios en la API. JDT analiza, desarrolla y entrega un sistema que avisa y registra las fallas.",
+  "escenas": [
+    {
+      "escena": "Fondo azul marino oscuro. La cámara hace un zoom agresivo hacia una pantalla con el logotipo de SmartThings y un aviso rojo de muro de pago bloqueado.",
+      "texto": "*FALLA* EN EL MURO",
+      "tipo": "hyperframes",
+      "voz": "Tu muro de pago falla por la nueva API.",
+      "duracion": 2.68
+    },
+    {
+      "escena": "Fondo amarillo brillante con un paneo de izquierda a derecha mientras una tarjeta flotante muestra el nombre JDT TECHNOLOGICS y el servicio de desarrollo a la medida.",
+      "texto": "*JDT* TECHNOLOGICS",
+      "tipo": "hyperframes",
+      "voz": "Analizamos tus fallas operativas para crear el plan.",
+      "duracion": 3.02
+    },
+    {
+      "escena": "Fondo azul marino con una pantalla de código limpia en tono blanco y gris que se desplaza suavemente hacia el frente.",
+      "texto": "*DESARROLLAMOS* LA PLATAFORMA",
+      "tipo": "hyperframes",
+      "voz": "Desarrollamos una plataforma propia adaptada a tu negocio.",
+      "duracion": 3.39
+    },
+    {
+      "escena": "Fondo amarillo brillante con un tablero digital que muestra líneas de conexión entre procesos y un indicador que avisa y registra cada evento.",
+      "texto": "*INTEGRAMOS* PROCESOS",
+      "tipo": "hyperframes",
+      "voz": "Integramos cada proceso para que el sistema avisa y registra las fallas.",
+      "duracion": 4.38
+    },
+    {
+      "escena": "Fondo azul marino con un panel limpio que muestra la interfaz final lista para que el cliente la use en su empresa.",
+      "texto": "*ENTREGAMOS* LA SOLUCIÓN",
+      "tipo": "hyperframes",
+      "voz": "Entregamos una solución completa lista para funcionar.",
+      "duracion": 2.94
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "HABLEMOS",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "estudio": {
+    "escenas": [
+      {
+        "kit": {
+          "componente": "notificacion",
+          "datos": {
+            "texto": "Tu muro de pago falla",
+            "titulo": "API rechazada"
+          }
+        },
+        "titulo": "*FALLA* EN EL MURO",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "kit": {
+          "componente": "anillo",
+          "datos": {
+            "etiqueta": "Análisis operativo"
+          }
+        },
+        "titulo": "*JDT* TECHNOLOGICS",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "kit": {
+          "componente": "descarga",
+          "datos": {
+            "boton": "Abrir",
+            "etiqueta": "Desarrollando a la medida",
+            "listo": "¡Plataforma lista!"
+          }
+        },
+        "titulo": "*DESARROLLAMOS* LA PLATAFORMA",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "kit": {
+          "componente": "radial",
+          "datos": {
+            "palabras": [
+              "conecta",
+              "avisa",
+              "registra",
+              "actúa"
+            ]
+          }
+        },
+        "titulo": "*INTEGRAMOS* PROCESOS",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "kit": {
+          "componente": "pantallas",
+          "datos": {
+            "web": "Panel de control",
+            "filas": [
+              "Pedidos",
+              "Clientes",
+              "Pagos"
+            ],
+            "app": "Plataforma JDT"
+          }
+        },
+        "personajes": [
+          {
+            "acciones": [
+              "presenta",
+              "habla"
+            ],
+            "donde": "centro",
+            "entra": "derecha",
+            "habla": true,
+            "quien": "nico"
+          }
+        ],
+        "titulo": "*ENTREGAMOS* LA SOLUCIÓN",
+        "lugar": "oficina",
+        "plano": "medio",
+        "globos": []
+      }
+    ]
+  },
+  "formato": "lista de pasos",
+  "produccion": "Combinación dinámica de fondos oscuros y luminosos con zoom y paneo para evitar monotonía.",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\"></div><div data-escena=\"2\"></div><div data-escena=\"3\"></div><div data-escena=\"4\"></div><div data-escena=\"5\" data-marco=\"34,-293,0.911\" style=\"transform:translate(34px,-293px) scale(0.911);transform-origin:0 0\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"kit\":{\"componente\":\"notificacion\",\"datos\":{\"texto\":\"Tu muro de pago falla\",\"titulo\":\"API rechazada\"}},\"titulo\":\"*FALLA* EN EL MURO\",\"personajes\":[],\"globos\":[]},{\"kit\":{\"componente\":\"anillo\",\"datos\":{\"etiqueta\":\"Análisis operativo\"}},\"titulo\":\"*JDT* TECHNOLOGICS\",\"personajes\":[],\"globos\":[]},{\"kit\":{\"componente\":\"descarga\",\"datos\":{\"boton\":\"Abrir\",\"etiqueta\":\"Desarrollando a la medida\",\"listo\":\"¡Plataforma lista!\"}},\"titulo\":\"*DESARROLLAMOS* LA PLATAFORMA\",\"personajes\":[],\"globos\":[]},{\"kit\":{\"componente\":\"radial\",\"datos\":{\"palabras\":[\"conecta\",\"avisa\",\"registra\",\"actúa\"]}},\"titulo\":\"*INTEGRAMOS* PROCESOS\",\"personajes\":[],\"globos\":[]},{\"kit\":{\"componente\":\"pantallas\",\"datos\":{\"web\":\"Panel de control\",\"filas\":[\"Pedidos\",\"Clientes\",\"Pagos\"],\"app\":\"Plataforma JDT\"}},\"personajes\":[{\"acciones\":[\"presenta\",\"habla\"],\"donde\":\"centro\",\"entra\":\"derecha\",\"habla\":true,\"quien\":\"nico\"}],\"titulo\":\"*ENTREGAMOS* LA SOLUCIÓN\",\"lugar\":\"oficina\",\"plano\":\"medio\",\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});KIT.fondo(tl);tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.titular(tl,1,\"*FALLA* EN EL MURO\",E[0].inicio,{top:250,tam:110});KIT.notificacion(tl,1,E[0].inicio+.05,{\"texto\":\"Tu muro de pago falla\",\"titulo\":\"API rechazada\",\"top\":700});KIT.titular(tl,2,\"*JDT* TECHNOLOGICS\",E[1].inicio,{top:250,tam:110});KIT.anillo(tl,2,E[1].inicio+.25,{\"etiqueta\":\"Análisis operativo\"});KIT.titular(tl,3,\"*DESARROLLAMOS* LA PLATAFORMA\",E[2].inicio,{top:250,tam:110});KIT.descarga(tl,3,E[2].inicio+.25,{\"boton\":\"Abrir\",\"etiqueta\":\"Desarrollando a la medida\",\"listo\":\"¡Plataforma lista!\"});KIT.titular(tl,4,\"*INTEGRAMOS* PROCESOS\",E[3].inicio,{top:250,tam:110});KIT.radial(tl,4,E[3].inicio+.25,[\"conecta\",\"avisa\",\"registra\",\"actúa\"]);KIT.pantallas(tl,5,E[4].inicio+.25,{\"web\":\"Panel de control\",\"filas\":[\"Pedidos\",\"Clientes\",\"Pagos\"],\"app\":\"Plataforma JDT\"});dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
+  "salida": "videos/2026-12-24-1249-datos-bajo-tu-control.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-24-1249-datos-bajo-tu-control.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "audio_mezcla": "videos/2026-12-24-1249-datos-bajo-tu-control-mezcla.mp3"
+}

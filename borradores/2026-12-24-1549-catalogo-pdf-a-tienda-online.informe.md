@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 15.88 s, 179 palabras/min, 4 pausas (la mayor 0.44 s), tono variacion 5.74 st, mediana 148 Hz.
+- Se oye el 100% de lo que dice el guion. Transcripcion: «El archivo pesado frena ventas todo el tiempo. Tus precios desactualizados obligan a negociar todo por chat. Tus pedidos quedan en visto cuando el sistema no registra nada. Pasa a una tienda web que organiza tus datos. Hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro 3.04 s — Un documento grande en la pantalla con texto blanco sobre fondo azul m; 2) hyperframes/oscuro 3.78 s — Un chat con globos amarillos y blancos rebota en la pantalla mostrando; 3) hyperframes/oscuro 3.19 s — Una pantalla brillante con letras blancas muestra alertas de pedidos q; 4) hyperframes/oscuro 2.67 s — Un flujo de datos ordenado en color amarillo y blanco se desplaza suav; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.
