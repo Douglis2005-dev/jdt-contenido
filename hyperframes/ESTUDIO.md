@@ -48,6 +48,7 @@ Solo hace falta `titulo` y `personajes`, `kit` o los dos. Lo demás es opcional.
 | `globos` | hasta 6 frases de máximo 28 letras |
 | `pantalla` | un personaje junto a un celular grande: `titulo`, `pregunta`, `respuesta`, y `pasos` o `barras` |
 | `kit` | `{"componente": "...", "datos": {...}}` con uno de la tabla de abajo |
+| `sonido` | opcional: un sonido real de lo que se ve, en inglés y en 1 a 4 palabras (`"cash register"`, `"page turning"`), o `{"que": "packing tape", "cuando": "medio"}` con `inicio`, `medio` o `final`. Si no existe, la escena sale sin él. Cortes, globos, avisos, teléfono, teclado y logo ya suenan solos |
 | `aviso` | solo en escenas de `kit` sin personajes: `{"titulo": "...", "texto": "..."}`, un aviso que llega al celular |
 
 ## Componentes del KIT

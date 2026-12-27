@@ -329,7 +329,7 @@ def proyecto(guion: dict, destino: Path, audio: Path | None) -> tuple[Path, list
     if direccion:                                         # JDT Estudio: bocas con la voz y sonidos de lo que se ve
         voz = CARPETA / str(guion.get("audio") or "")
         vol = estudio.volumen(voz if guion.get("audio") and voz.is_file() else audio)
-        if audio and audio.exists():
+        if audio and audio.exists() and not guion.get("efectos"):   # con sonidos reales ya vienen en la mezcla
             audio = estudio.efectos(direccion, duraciones(guion, audio), audio, destino / "assets" / "mezcla-estudio.mp3")
     if audio and audio.exists():
         rel = f"assets/audio{audio.suffix.lower()}"

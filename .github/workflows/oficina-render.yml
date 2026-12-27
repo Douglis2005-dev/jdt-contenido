@@ -108,6 +108,13 @@ jobs:
           npm ci --prefix hyperframes/plantilla --no-audit --no-fund
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           echo "PUPPETEER_EXECUTABLE_PATH=$(command -v google-chrome || command -v google-chrome-stable)" >> "$GITHUB_ENV"
+      - name: Caché de los sonidos reales
+        uses: actions/cache@v4
+        with:
+          path: ~/.sonidos
+          key: sonidos-${{ hashFiles('oficina/instalar_sonidos.sh') }}
+      - name: Sonidos reales · earshot y real-sfx (si falla, van los efectos sintéticos)
+        run: bash oficina/instalar_sonidos.sh || echo "Sin sonidos reales; el Reel sale con los efectos de siempre."
       - name: Transcriptor para el informe de inspección (opcional)
         run: python -m pip install --quiet faster-whisper || echo "Sin faster-whisper; el informe irá sin transcripción."
       - name: Render de la vista previa

@@ -4,6 +4,7 @@ Uso:
     python3 musica.py --voz videos/X.mp3 --salida videos/X-mezcla.mp3 --cortes 4.2,8.2,12.2,16.2 --logo 16.2 [--duracion 26] [--retardo 0.3]
   --cortes   segundos donde hay transicion: lleva un "whoosh" en cada uno
   --logo     segundo en que aparece el logo: riser antes e impacto grave al llegar (opcional)
+  --sin-efectos  solo la musica (al mismo volumen que con efectos): los cortes y el logo los pone sonidos_reales.py
   --ritmo    t_ini,t_fin  (opcional) bombo y hi-hat en ese tramo (por ejemplo la parte de servicios)
 La musica baja sola cuando habla la voz (sidechain) y hay un limitador al final. Luego se usa la mezcla como --audio
 en render_html.py (con --retardo 0, porque la mezcla ya incluye el retardo de la voz).
@@ -93,6 +94,7 @@ def main():
                 if h + 2000 < n:
                     out[h:h + 2000] += .05 * np.random.default_rng(k).normal(0, 1, 2000) * np.exp(-np.arange(2000) / 300)
             k += 1
+    solo_musica = out.copy()                             # out sigue sumando los efectos: con ellos se fija el volumen
     # whooshes en cada corte
     for c in [float(x) for x in (arg("--cortes") or "").split(",") if x]:
         L = int(.7 * SR)
@@ -118,11 +120,16 @@ def main():
         L = int(1.2 * SR)
         if a > 0 and a + L < n:
             tt = np.arange(L) / SR
-            out[a:a + L] += .03 * np.sin(2 * np.pi * f * tt) * np.exp(-tt * 3)
+            brillo = .03 * np.sin(2 * np.pi * f * tt) * np.exp(-tt * 3)
+            out[a:a + L] += brillo
+            solo_musica[a:a + L] += brillo
     out = np.tanh(out * 1.2)
+    tope = np.abs(out).max() + 1e-9
+    if "--sin-efectos" in sys.argv:
+        out = np.tanh(solo_musica * 1.2)
     base = Path(arg("--salida", "mezcla.mp3")).resolve()
     wav = base.with_suffix(".musica.wav")
-    wavfile.write(wav, SR, (out / (np.abs(out).max() + 1e-9) * .9 * 32767).astype(np.int16))
+    wavfile.write(wav, SR, (out / tope * .9 * 32767).astype(np.int16))
     ms = int(retardo * 1000)
     filtro = (f"[0:a]adelay={ms}|{ms},apad,asplit=2[v1][v2];[1:a]volume=0.9[m];[m][v2]sidechaincompress=threshold=0.03:ratio=10:attack=20:release=400[md];"
               f"[v1][md]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.95[o]")

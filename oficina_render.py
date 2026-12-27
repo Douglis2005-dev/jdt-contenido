@@ -268,6 +268,22 @@ def poner_voz(guion: dict, ruta_json: Path, permitir_elevenlabs: bool) -> dict:
 
 
 # ---------- Principal ----------
+def poner_sonidos_reales(guion: dict, durs: list[float], args: list[str], voz: Path, mezcla: Path) -> dict | None:
+    """Efectos grabados (earshot, real-sfx y Openverse) sobre la música sin efectos; None si no se pudo y toca usar los sintéticos."""
+    import sonidos_reales
+    if not sonidos_reales.disponible():
+        return None
+    import tempfile
+    with tempfile.TemporaryDirectory(prefix="jdt-sonidos-") as tmp:
+        try:
+            base = Path(tmp) / "musica.mp3"
+            correr(*[str(base) if a == args[4] else a for a in args], "--sin-efectos")
+            return sonidos_reales.mezclar(guion, durs, base, voz, mezcla, Path(tmp) / "trabajo")
+        except Exception as err:                           # noqa: BLE001 - nunca tumba el Reel
+            print(f"AVISO: sin sonidos reales ({err}); van los efectos de siempre.", file=sys.stderr)
+            return None
+
+
 def poner_musica(guion: dict, ruta_json: Path) -> dict | None:
     """Música de fondo, whoosh en cada cambio de escena e impacto cuando aterriza el logo del cierre (musica.py).
 
@@ -294,10 +310,15 @@ def poner_musica(guion: dict, ruta_json: Path) -> dict | None:
                 "--cortes", cortes, "--logo", f"{logo:.2f}", "--duracion", f"{acum:.2f}", "--retardo", "0"]
         if ritmo:
             args += ["--ritmo", ritmo]
-        correr(*args)
+        guion.pop("efectos", None)
+        efectos = poner_sonidos_reales(guion, durs, args, voz, mezcla)
+        if efectos:
+            guion["efectos"] = efectos                     # con esto JDT Estudio no vuelve a poner los sintéticos encima
+        else:
+            correr(*args)
         guion["audio_mezcla"] = mezcla.relative_to(CARPETA).as_posix()
         ruta_json.write_text(json.dumps(guion, ensure_ascii=False, indent=2), encoding="utf-8")
-        return {"mezcla": guion["audio_mezcla"], "cortes": len(inicios) - 1}
+        return {"mezcla": guion["audio_mezcla"], "cortes": len(inicios) - 1, "efectos": "reales" if efectos else "sinteticos"}
     except Exception as err:                               # noqa: BLE001 - sin música, pero con video
         print(f"AVISO: no pude mezclar la música ({err}); el video sale con la voz sola.", file=sys.stderr)
         return None

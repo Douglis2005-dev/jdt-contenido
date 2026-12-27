@@ -109,6 +109,7 @@ def normalizar(direccion: dict, escenas: list[dict]) -> dict:
     """Deja la receta lista para dibujar. Todo lo mecánico (nombres mal escritos, lo que falta, lo que no cabe junto) se arregla aquí;
     a Lia solo se le devuelve lo que es de contenido (cifras que nadie dice, promesas, textos largos)."""
     import reglas_contenido as rc
+    import sonidos_reales
     tildes = lambda v: rc.poner_tildes(v) if isinstance(v, str) else [tildes(x) for x in v] if isinstance(v, list) else {a: tildes(b) for a, b in v.items()} if isinstance(v, dict) else v
     animar = [e for e in escenas or [] if isinstance(e, dict) and e.get("tipo") != "cierre"]
     recetas = (direccion or {}).get("escenas") if isinstance(direccion, dict) else direccion
@@ -170,6 +171,7 @@ def normalizar(direccion: dict, escenas: list[dict]) -> dict:
                     e["pantalla"][k] = [e["pantalla"][k]]
         # Un globo que no cabe se quita (el título ya dice de qué va la escena): devolverlo costaba una vuelta completa del equipo.
         e["globos"] = [] if e["kit"] else [g for g in (e.get("globos") or []) if isinstance(g, str) and g.strip() and len(g) <= GLOBO_MAX][:6]
+        e["sonido"] = sonidos_reales.limpiar_pedido(e.get("sonido"))     # lo que no se entienda se quita, sin devolverle la ficha
         if isinstance(e.get("aviso"), str):
             e["aviso"] = {"titulo": e["aviso"], "texto": ""}
         if not e["kit"] or ambos or not isinstance(e.get("aviso"), dict):
