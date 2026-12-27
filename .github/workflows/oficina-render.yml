@@ -112,7 +112,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.sonidos
-          key: sonidos-${{ hashFiles('oficina/instalar_sonidos.sh') }}
+          key: sonidos-${{ hashFiles('oficina/instalar_sonidos.sh', 'musica.py') }}
       - name: Sonidos reales · earshot y real-sfx (si falla, van los efectos sintéticos)
         run: bash oficina/instalar_sonidos.sh || echo "Sin sonidos reales; el Reel sale con los efectos de siempre."
       - name: Transcriptor para el informe de inspección (opcional)

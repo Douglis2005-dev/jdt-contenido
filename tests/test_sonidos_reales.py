@@ -88,3 +88,47 @@ def test_con_sonidos_reales_el_estudio_no_repite_los_suyos(tmp_path, monkeypatch
     for i, extra in enumerate(({}, {"efectos": {"motor": "reales"}})):
         h.proyecto({**GUION, "estudio": r, "hyperframes": estudio.html(r), **extra}, tmp_path / f"p{i}", audio)
     assert llamadas == [1]
+
+
+# ---------- La música cambia de un Reel a otro ----------
+import musica
+import numpy as np
+
+
+def test_no_repite_ninguna_de_las_ultimas_seis():
+    usados = []
+    for semilla in range(200):
+        nuevo = musica.elegir(semilla * 7919, usados)
+        assert nuevo not in usados[-6:]
+        usados.append(nuevo)
+    assert set(usados) == set(musica.ESTILOS)
+
+
+@pytest.mark.parametrize("grabadas", [True, False])
+def test_todos_los_estilos_suenan_y_al_mismo_volumen(grabadas, monkeypatch, tmp_path):
+    if not grabadas:
+        monkeypatch.setattr(musica, "NOTAS", tmp_path)       # sin earshot instalado también hay música, y distinta
+    musica._muestra.cache_clear()
+    for estilo in musica.ESTILOS:
+        y = musica.componer(estilo, 5, 14.0, [3.0, 11.0], 11.5)
+        assert len(y) == 14 * musica.SR and np.isfinite(y).all() and np.abs(y).max() < 1.12
+        assert .09 < np.sqrt(np.mean(y[: 11 * musica.SR] ** 2)) < .14
+    musica._muestra.cache_clear()
+
+
+def test_la_semilla_cambia_la_musica_y_es_repetible():
+    uno, igual, otro = (musica.componer("lofi-calmado", s_, 12.0) for s_ in (1, 1, 2))
+    assert np.array_equal(uno, igual) and not np.allclose(uno, otro)
+
+
+def test_patrones_de_16_pasos():
+    for e in musica.ESTILOS.values():
+        assert all(len(p) == 16 for p in [*e["dibujos"], *e["bateria"].values()]) and all(len(a) == 4 for a in e["acordes"])
+
+
+def test_lee_la_musica_de_los_reels_anteriores(tmp_path, monkeypatch):
+    (tmp_path / "videos").mkdir()
+    for i, m in enumerate(["lofi-calmado", None, "tecno-limpio"]):
+        (tmp_path / "videos" / f"2026-12-0{i + 1}-x.json").write_text(json.dumps({"musica": m} if m else {}))
+    monkeypatch.setattr(oficina_render, "CARPETA", tmp_path)
+    assert oficina_render.musica_reciente(tmp_path / "videos" / "nuevo.json") == ["lofi-calmado", "tecno-limpio"]

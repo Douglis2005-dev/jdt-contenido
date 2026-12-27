@@ -43,6 +43,7 @@ import shutil
 import subprocess
 import sys
 import urllib.request
+import zlib
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -268,6 +269,18 @@ def poner_voz(guion: dict, ruta_json: Path, permitir_elevenlabs: bool) -> dict:
 
 
 # ---------- Principal ----------
+def musica_reciente(ruta_json: Path) -> list[str]:
+    """Los estilos de música de los últimos Reels publicados, del más viejo al más nuevo."""
+    usados = []
+    for f in sorted((CARPETA / "videos").glob("20*.json"))[-12:]:
+        try:
+            if f != ruta_json:
+                usados.append(json.loads(f.read_text(encoding="utf-8")).get("musica"))
+        except (OSError, ValueError, AttributeError):
+            continue
+    return [u for u in usados if isinstance(u, str)]
+
+
 def poner_sonidos_reales(guion: dict, durs: list[float], args: list[str], voz: Path, mezcla: Path) -> dict | None:
     """Efectos grabados (earshot, real-sfx y Openverse) sobre la música sin efectos; None si no se pudo y toca usar los sintéticos."""
     import sonidos_reales
@@ -310,6 +323,10 @@ def poner_musica(guion: dict, ruta_json: Path) -> dict | None:
                 "--cortes", cortes, "--logo", f"{logo:.2f}", "--duracion", f"{acum:.2f}", "--retardo", "0"]
         if ritmo:
             args += ["--ritmo", ritmo]
+        import musica
+        semilla = zlib.crc32((ruta_json.stem + str(guion.get("concepto", ""))).encode())
+        estilo = musica.elegir(semilla, musica_reciente(ruta_json))
+        args += ["--estilo", estilo, "--semilla", str(semilla)]
         guion.pop("efectos", None)
         efectos = poner_sonidos_reales(guion, durs, args, voz, mezcla)
         if efectos:
@@ -317,8 +334,9 @@ def poner_musica(guion: dict, ruta_json: Path) -> dict | None:
         else:
             correr(*args)
         guion["audio_mezcla"] = mezcla.relative_to(CARPETA).as_posix()
+        guion["musica"] = estilo                           # con esto el siguiente Reel elige otra
         ruta_json.write_text(json.dumps(guion, ensure_ascii=False, indent=2), encoding="utf-8")
-        return {"mezcla": guion["audio_mezcla"], "cortes": len(inicios) - 1, "efectos": "reales" if efectos else "sinteticos"}
+        return {"mezcla": guion["audio_mezcla"], "cortes": len(inicios) - 1, "efectos": "reales" if efectos else "sinteticos", "estilo": estilo}
     except Exception as err:                               # noqa: BLE001 - sin música, pero con video
         print(f"AVISO: no pude mezclar la música ({err}); el video sale con la voz sola.", file=sys.stderr)
         return None
