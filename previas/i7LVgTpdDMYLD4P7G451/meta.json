@@ -1,15 +1,17 @@
 {
-  "base": "2026-12-26-1614-reportes-automaticos-gerencia",
-  "video": "videos/2026-12-26-1614-reportes-automaticos-gerencia.mp4",
-  "guion": "videos/2026-12-26-1614-reportes-automaticos-gerencia.json",
-  "banner": "banners/2026-12-26-1614-reportes-automaticos-gerencia.png",
-  "audio": "videos/2026-12-26-1614-reportes-automaticos-gerencia.mp3",
+  "base": "2026-12-27-1221-reportes-automaticos-gerencia",
+  "video": "videos/2026-12-27-1221-reportes-automaticos-gerencia.mp4",
+  "guion": "videos/2026-12-27-1221-reportes-automaticos-gerencia.json",
+  "banner": "banners/2026-12-27-1221-reportes-automaticos-gerencia.png",
+  "audio": "videos/2026-12-27-1221-reportes-automaticos-gerencia.mp3",
   "voz": {
     "motor": "local",
     "voz": "Chatterbox",
     "musica": {
-      "mezcla": "videos/2026-12-26-1614-reportes-automaticos-gerencia-mezcla.mp3",
-      "cortes": 3
+      "mezcla": "videos/2026-12-27-1221-reportes-automaticos-gerencia-mezcla.mp3",
+      "cortes": 3,
+      "efectos": "reales",
+      "estilo": "latino-suave"
     }
   },
   "motor_banner": "html",
@@ -22,9 +24,9 @@
       "La voz va muy rapida: 206 palabras por minuto (comodo: 105-190).",
       "La escena 1 (hyperframes) tiene 13 palabras en 3.35 s: no alcanza a decirse con calma."
     ],
-    "hoja": "borradores/2026-12-26-1614-reportes-automaticos-gerencia.hoja.jpg",
+    "hoja": "borradores/2026-12-27-1221-reportes-automaticos-gerencia.hoja.jpg",
     "coincide_con_guion": 0.98,
-    "revision": "borradores/2026-12-26-1614-reportes-automaticos-gerencia.revision.jpg",
+    "revision": "borradores/2026-12-27-1221-reportes-automaticos-gerencia.revision.jpg",
     "audio": {
       "duracion_s": 14.57,
       "palabras_por_min": 206,
@@ -38,20 +40,20 @@
     }
   },
   "archivos": [
-    "banners/2026-12-26-1614-reportes-automaticos-gerencia.caption.txt",
-    "banners/2026-12-26-1614-reportes-automaticos-gerencia.json",
-    "banners/2026-12-26-1614-reportes-automaticos-gerencia.png",
-    "borradores/2026-12-26-1614-reportes-automaticos-gerencia.hoja.jpg",
-    "borradores/2026-12-26-1614-reportes-automaticos-gerencia.informe.json",
-    "borradores/2026-12-26-1614-reportes-automaticos-gerencia.informe.md",
-    "borradores/2026-12-26-1614-reportes-automaticos-gerencia.md",
-    "borradores/2026-12-26-1614-reportes-automaticos-gerencia.revision.jpg",
-    "html/2026-12-26-1614-reportes-automaticos-gerencia-hyperframes.html",
-    "videos/2026-12-26-1614-reportes-automaticos-gerencia-mezcla.mp3",
-    "videos/2026-12-26-1614-reportes-automaticos-gerencia.caption.txt",
-    "videos/2026-12-26-1614-reportes-automaticos-gerencia.json",
-    "videos/2026-12-26-1614-reportes-automaticos-gerencia.mp3",
-    "videos/2026-12-26-1614-reportes-automaticos-gerencia.mp4"
+    "banners/2026-12-27-1221-reportes-automaticos-gerencia.caption.txt",
+    "banners/2026-12-27-1221-reportes-automaticos-gerencia.json",
+    "banners/2026-12-27-1221-reportes-automaticos-gerencia.png",
+    "borradores/2026-12-27-1221-reportes-automaticos-gerencia.hoja.jpg",
+    "borradores/2026-12-27-1221-reportes-automaticos-gerencia.informe.json",
+    "borradores/2026-12-27-1221-reportes-automaticos-gerencia.informe.md",
+    "borradores/2026-12-27-1221-reportes-automaticos-gerencia.md",
+    "borradores/2026-12-27-1221-reportes-automaticos-gerencia.revision.jpg",
+    "html/2026-12-27-1221-reportes-automaticos-gerencia-hyperframes.html",
+    "videos/2026-12-27-1221-reportes-automaticos-gerencia-mezcla.mp3",
+    "videos/2026-12-27-1221-reportes-automaticos-gerencia.caption.txt",
+    "videos/2026-12-27-1221-reportes-automaticos-gerencia.json",
+    "videos/2026-12-27-1221-reportes-automaticos-gerencia.mp3",
+    "videos/2026-12-27-1221-reportes-automaticos-gerencia.mp4"
   ],
   "propuesta": "i7LVgTpdDMYLD4P7G451"
 }
