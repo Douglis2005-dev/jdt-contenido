@@ -1,29 +1,29 @@
 {
-  "base": "2026-12-28-0947-sistemas-que-no-se-hablan",
-  "video": "videos/2026-12-28-0947-sistemas-que-no-se-hablan.mp4",
-  "guion": "videos/2026-12-28-0947-sistemas-que-no-se-hablan.json",
-  "banner": "banners/2026-12-28-0947-sistemas-que-no-se-hablan.png",
-  "audio": "videos/2026-12-28-0947-sistemas-que-no-se-hablan.mp3",
+  "base": "2026-12-28-0959-sistemas-que-no-se-hablan",
+  "video": "videos/2026-12-28-0959-sistemas-que-no-se-hablan.mp4",
+  "guion": "videos/2026-12-28-0959-sistemas-que-no-se-hablan.json",
+  "banner": "banners/2026-12-28-0959-sistemas-que-no-se-hablan.png",
+  "audio": "videos/2026-12-28-0959-sistemas-que-no-se-hablan.mp3",
   "voz": {
     "motor": "local",
     "voz": "Chatterbox",
     "musica": {
-      "mezcla": "videos/2026-12-28-0947-sistemas-que-no-se-hablan-mezcla.mp3",
+      "mezcla": "videos/2026-12-28-0959-sistemas-que-no-se-hablan-mezcla.mp3",
       "cortes": 4,
       "efectos": "reales",
-      "estilo": "marimba-optimista"
+      "estilo": "guitarra-cercana"
     }
   },
   "motor_banner": "html",
-  "estilo_banner": "amarillo-total",
+  "estilo_banner": "vidrio-liquido",
   "duracion_s": 17.91,
   "informe": {
     "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 17.51 s, 172 palabras/min, 4 pausas (la mayor 0.56 s), tono variacion 5.84 st, mediana 162 Hz.\n- Se oye el 98% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («9»). Transcripcion: «Son las 9 y todavía cuadras el Excel con miedo a fallar. Conectamos tu ERP con el CRM para mejorar el flujo de trabajo. Los datos fluyen sin demoras en toda la compañía. Recupera tu tiempo de valor para crecer. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.38 s — Pantalla desenfocada con notificaciones apilándose rápidamente, estéti; 2) hyperframes/oscuro 5.37 s — Texto grande en blanco sobre fondo azul eléctrico, animación de flujo ; 3) hyperframes/oscuro 3.16 s — Pantalla dividida: izquierda con tareas repetitivas, derecha con autom; 4) hyperframes/oscuro 2.4 s — Escritorio despejado con luz suave, interfaz limpia de JDT Technologic; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
     "graves": [],
     "avisos": [],
-    "hoja": "borradores/2026-12-28-0947-sistemas-que-no-se-hablan.hoja.jpg",
+    "hoja": "borradores/2026-12-28-0959-sistemas-que-no-se-hablan.hoja.jpg",
     "coincide_con_guion": 0.98,
-    "revision": "borradores/2026-12-28-0947-sistemas-que-no-se-hablan.revision.jpg",
+    "revision": "borradores/2026-12-28-0959-sistemas-que-no-se-hablan.revision.jpg",
     "audio": {
       "duracion_s": 17.51,
       "palabras_por_min": 172,
@@ -37,20 +37,20 @@
     }
   },
   "archivos": [
-    "banners/2026-12-28-0947-sistemas-que-no-se-hablan.caption.txt",
-    "banners/2026-12-28-0947-sistemas-que-no-se-hablan.json",
-    "banners/2026-12-28-0947-sistemas-que-no-se-hablan.png",
-    "borradores/2026-12-28-0947-sistemas-que-no-se-hablan.hoja.jpg",
-    "borradores/2026-12-28-0947-sistemas-que-no-se-hablan.informe.json",
-    "borradores/2026-12-28-0947-sistemas-que-no-se-hablan.informe.md",
-    "borradores/2026-12-28-0947-sistemas-que-no-se-hablan.md",
-    "borradores/2026-12-28-0947-sistemas-que-no-se-hablan.revision.jpg",
-    "html/2026-12-28-0947-sistemas-que-no-se-hablan-hyperframes.html",
-    "videos/2026-12-28-0947-sistemas-que-no-se-hablan-mezcla.mp3",
-    "videos/2026-12-28-0947-sistemas-que-no-se-hablan.caption.txt",
-    "videos/2026-12-28-0947-sistemas-que-no-se-hablan.json",
-    "videos/2026-12-28-0947-sistemas-que-no-se-hablan.mp3",
-    "videos/2026-12-28-0947-sistemas-que-no-se-hablan.mp4"
+    "banners/2026-12-28-0959-sistemas-que-no-se-hablan.caption.txt",
+    "banners/2026-12-28-0959-sistemas-que-no-se-hablan.json",
+    "banners/2026-12-28-0959-sistemas-que-no-se-hablan.png",
+    "borradores/2026-12-28-0959-sistemas-que-no-se-hablan.hoja.jpg",
+    "borradores/2026-12-28-0959-sistemas-que-no-se-hablan.informe.json",
+    "borradores/2026-12-28-0959-sistemas-que-no-se-hablan.informe.md",
+    "borradores/2026-12-28-0959-sistemas-que-no-se-hablan.md",
+    "borradores/2026-12-28-0959-sistemas-que-no-se-hablan.revision.jpg",
+    "html/2026-12-28-0959-sistemas-que-no-se-hablan-hyperframes.html",
+    "videos/2026-12-28-0959-sistemas-que-no-se-hablan-mezcla.mp3",
+    "videos/2026-12-28-0959-sistemas-que-no-se-hablan.caption.txt",
+    "videos/2026-12-28-0959-sistemas-que-no-se-hablan.json",
+    "videos/2026-12-28-0959-sistemas-que-no-se-hablan.mp3",
+    "videos/2026-12-28-0959-sistemas-que-no-se-hablan.mp4"
   ],
   "propuesta": "JuwTzi8WDDKHcaqe8T9q"
 }

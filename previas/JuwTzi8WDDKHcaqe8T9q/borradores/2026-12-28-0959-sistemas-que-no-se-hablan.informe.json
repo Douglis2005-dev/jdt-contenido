@@ -1,5 +1,5 @@
 {
-  "base": "2026-12-28-0947-sistemas-que-no-se-hablan",
+  "base": "2026-12-28-0959-sistemas-que-no-se-hablan",
   "escenas": [
     {
       "n": 1,
@@ -73,7 +73,7 @@
     }
   ],
   "avisos_del_informe": [],
-  "hoja": "borradores/2026-12-28-0947-sistemas-que-no-se-hablan.hoja.jpg",
+  "hoja": "borradores/2026-12-28-0959-sistemas-que-no-se-hablan.hoja.jpg",
   "audio_medido": "voz sola",
   "transcripcion": "Son las 9 y todavía cuadras el Excel con miedo a fallar. Conectamos tu ERP con el CRM para mejorar el flujo de trabajo. Los datos fluyen sin demoras en toda la compañía. Recupera tu tiempo de valor para crecer. Hablemos de tu proyecto.",
   "coincide_con_guion": 0.98,
@@ -98,7 +98,7 @@
   "graves": [],
   "avisos": [],
   "banner": {
-    "archivo": "banners/2026-12-28-0947-sistemas-que-no-se-hablan.png",
+    "archivo": "banners/2026-12-28-0959-sistemas-que-no-se-hablan.png",
     "ancho": 1080,
     "alto": 1350
   },
