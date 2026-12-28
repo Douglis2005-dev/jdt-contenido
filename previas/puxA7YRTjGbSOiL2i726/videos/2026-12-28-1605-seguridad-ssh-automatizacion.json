@@ -1,0 +1,299 @@
+{
+  "concepto": "Antes y después de la automatización de parches",
+  "escenas": [
+    {
+      "escena": "Pantalla dividida muestra alarma roja sobre servidor caótico y lado derecho con panel limpio",
+      "texto": "*alarma*",
+      "tipo": "hyperframes",
+      "voz": "Son las diez y el servidor muestra alarmas rojas",
+      "duracion": 3.47
+    },
+    {
+      "escena": "Leo sacude papeles en oficina desordenada mientras cámara se mueve lateralmente",
+      "texto": "*tiempo*",
+      "tipo": "hyperframes",
+      "voz": "El parche manual consume horas y pone en riesgo tu negocio",
+      "duracion": 3.56
+    },
+    {
+      "escena": "Dani activa herramienta JDT y bloques de código caen formando murallas digitales limpias",
+      "texto": "*automático*",
+      "tipo": "hyperframes",
+      "voz": "JDT despliega actualización automática y refuerza cada nodo del sistema",
+      "duracion": 4.728
+    },
+    {
+      "escena": "Vale observa dashboard limpio con indicadores verdes y contador subiendo costos bajo control",
+      "texto": "*seguro*",
+      "tipo": "hyperframes",
+      "voz": "Dashboard limpio muestra costos bajo control y operación estable",
+      "duracion": 4.02
+    },
+    {
+      "escena": "Nico muestra mapa comparado antes y después, alertas desaparecen y el flujo fluye sin interrupciones",
+      "texto": "*tranquilidad*",
+      "tipo": "hyperframes",
+      "voz": "Flujo continuo elimina alertas y avisa cuando surge algún problema",
+      "duracion": 3.68
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.2
+    }
+  ],
+  "estudio": {
+    "escenas": [
+      {
+        "corte": "barrido",
+        "kit": {
+          "componente": "anillo",
+          "datos": {
+            "etiqueta": "Alarmas"
+          }
+        },
+        "sonido": {
+          "que": "alarm",
+          "cuando": "inicio"
+        },
+        "titulo": "*alarma*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "corte": "persiana",
+        "objetos": [
+          {
+            "donde": "derecha",
+            "que": "portatil",
+            "suena": true
+          }
+        ],
+        "personajes": [
+          {
+            "acciones": [
+              "agobio",
+              "piensa"
+            ],
+            "donde": "centro",
+            "entra": "izquierda",
+            "habla": false,
+            "quien": "leo"
+          }
+        ],
+        "sonido": {
+          "que": "keyboard",
+          "cuando": "inicio"
+        },
+        "titulo": "*tiempo*",
+        "lugar": "tienda",
+        "plano": "medio",
+        "globos": []
+      },
+      {
+        "corte": "iris",
+        "kit": {
+          "componente": "flujo",
+          "datos": {
+            "cubo": "JDT",
+            "nodos": [
+              [
+                "Código",
+                "engranaje"
+              ],
+              [
+                "Muralla",
+                "panel"
+              ],
+              [
+                "Sistema",
+                "cloud"
+              ]
+            ]
+          }
+        },
+        "personajes": [
+          {
+            "acciones": [
+              "presenta",
+              "celebra"
+            ],
+            "donde": "centro",
+            "entra": "derecha",
+            "habla": false,
+            "quien": "dani"
+          }
+        ],
+        "sonido": {
+          "que": "whoosh",
+          "cuando": "inicio"
+        },
+        "titulo": "*automático*",
+        "lugar": "oficina",
+        "plano": "medio",
+        "globos": []
+      },
+      {
+        "corte": "persiana",
+        "kit": {
+          "componente": "radial",
+          "datos": {
+            "palabras": [
+              "estable",
+              "control"
+            ]
+          }
+        },
+        "personajes": [
+          {
+            "acciones": [
+              "habla",
+              "quieto"
+            ],
+            "donde": "centro",
+            "entra": "izquierda",
+            "habla": false,
+            "quien": "vale"
+          }
+        ],
+        "sonido": {
+          "que": "ping",
+          "cuando": "inicio"
+        },
+        "titulo": "*seguro*",
+        "lugar": "oficina",
+        "plano": "medio",
+        "globos": []
+      },
+      {
+        "corte": "iris",
+        "kit": {
+          "componente": "mapa",
+          "datos": {
+            "detalle": "Flujo sin alertas",
+            "destino": "Cliente"
+          }
+        },
+        "personajes": [
+          {
+            "acciones": [
+              "presenta",
+              "habla"
+            ],
+            "donde": "centro",
+            "entra": "derecha",
+            "habla": false,
+            "quien": "nico"
+          }
+        ],
+        "sonido": {
+          "que": "swipe",
+          "cuando": "inicio"
+        },
+        "titulo": "*tranquilidad*",
+        "lugar": "oficina",
+        "plano": "medio",
+        "globos": []
+      }
+    ]
+  },
+  "formato": "narración util",
+  "produccion": "look dividido con fondo amarillo y escena oscura en pantalla",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\"></div><div data-escena=\"2\"></div><div data-escena=\"3\" data-marco=\"-5,-335,1.000\" style=\"transform:translate(-5px,-335px) scale(1.000);transform-origin:0 0\"></div><div data-escena=\"4\" data-marco=\"117,-31,0.783\" style=\"transform:translate(117px,-31px) scale(0.783);transform-origin:0 0\"></div><div data-escena=\"5\" data-marco=\"87,-102,0.874\" style=\"transform:translate(87px,-102px) scale(0.874);transform-origin:0 0\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"corte\":\"barrido\",\"kit\":{\"componente\":\"anillo\",\"datos\":{\"etiqueta\":\"Alarmas\"}},\"sonido\":{\"que\":\"alarm\",\"cuando\":\"inicio\"},\"titulo\":\"*alarma*\",\"personajes\":[],\"globos\":[]},{\"corte\":\"persiana\",\"objetos\":[{\"donde\":\"derecha\",\"que\":\"portatil\",\"suena\":true}],\"personajes\":[{\"acciones\":[\"agobio\",\"piensa\"],\"donde\":\"centro\",\"entra\":\"izquierda\",\"habla\":false,\"quien\":\"leo\"}],\"sonido\":{\"que\":\"keyboard\",\"cuando\":\"inicio\"},\"titulo\":\"*tiempo*\",\"lugar\":\"tienda\",\"plano\":\"medio\",\"globos\":[]},{\"corte\":\"iris\",\"kit\":{\"componente\":\"flujo\",\"datos\":{\"cubo\":\"JDT\",\"nodos\":[[\"Código\",\"engranaje\"],[\"Muralla\",\"panel\"],[\"Sistema\",\"cloud\"]]}},\"personajes\":[{\"acciones\":[\"presenta\",\"celebra\"],\"donde\":\"centro\",\"entra\":\"derecha\",\"habla\":false,\"quien\":\"dani\"}],\"sonido\":{\"que\":\"whoosh\",\"cuando\":\"inicio\"},\"titulo\":\"*automático*\",\"lugar\":\"oficina\",\"plano\":\"medio\",\"globos\":[]},{\"corte\":\"persiana\",\"kit\":{\"componente\":\"radial\",\"datos\":{\"palabras\":[\"estable\",\"control\"]}},\"personajes\":[{\"acciones\":[\"habla\",\"quieto\"],\"donde\":\"centro\",\"entra\":\"izquierda\",\"habla\":false,\"quien\":\"vale\"}],\"sonido\":{\"que\":\"ping\",\"cuando\":\"inicio\"},\"titulo\":\"*seguro*\",\"lugar\":\"oficina\",\"plano\":\"medio\",\"globos\":[]},{\"corte\":\"iris\",\"kit\":{\"componente\":\"mapa\",\"datos\":{\"detalle\":\"Flujo sin alertas\",\"destino\":\"Cliente\"}},\"personajes\":[{\"acciones\":[\"presenta\",\"habla\"],\"donde\":\"centro\",\"entra\":\"derecha\",\"habla\":false,\"quien\":\"nico\"}],\"sonido\":{\"que\":\"swipe\",\"cuando\":\"inicio\"},\"titulo\":\"*tranquilidad*\",\"lugar\":\"oficina\",\"plano\":\"medio\",\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});KIT.fondo(tl);tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.titular(tl,1,\"*alarma*\",E[0].inicio,{top:250,tam:110});KIT.anillo(tl,1,E[0].inicio+.05,{\"etiqueta\":\"Alarmas\"});KIT.transicion(tl,E[1].inicio,\"persiana\");KIT.transicion(tl,E[2].inicio,\"iris\");KIT.flujo(tl,3,E[2].inicio+.25,[[\"Código\",\"engranaje\"],[\"Muralla\",\"panel\"],[\"Sistema\",\"cloud\"]],{\"cubo\":\"JDT\"});KIT.transicion(tl,E[3].inicio,\"persiana\");KIT.radial(tl,4,E[3].inicio+.25,[\"estable\",\"control\"]);KIT.transicion(tl,E[4].inicio,\"iris\");KIT.mapa(tl,5,E[4].inicio+.25,{\"detalle\":\"Flujo sin alertas\",\"destino\":\"Cliente\"});dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
+  "salida": "videos/2026-12-28-1605-seguridad-ssh-automatizacion.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-28-1605-seguridad-ssh-automatizacion.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "efectos": {
+    "motor": "reales",
+    "sonidos": [
+      {
+        "t": 0.3,
+        "que": "entra anillo",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 0.35,
+        "que": "pedido: alarm",
+        "fuente": "earshot"
+      },
+      {
+        "t": 3.52,
+        "que": "corte persiana",
+        "fuente": "earshot"
+      },
+      {
+        "t": 3.87,
+        "que": "pedido: keyboard",
+        "fuente": "earshot"
+      },
+      {
+        "t": 7.13,
+        "que": "corte iris",
+        "fuente": "earshot"
+      },
+      {
+        "t": 7.43,
+        "que": "entra flujo",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 7.512,
+        "que": "pedido: whoosh",
+        "fuente": "earshot"
+      },
+      {
+        "t": 11.908,
+        "que": "corte persiana",
+        "fuente": "earshot"
+      },
+      {
+        "t": 12.208,
+        "que": "entra radial",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 12.258,
+        "que": "pedido: ping",
+        "fuente": "earshot"
+      },
+      {
+        "t": 15.978,
+        "que": "corte iris",
+        "fuente": "earshot"
+      },
+      {
+        "t": 16.278,
+        "que": "entra mapa",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 16.328,
+        "que": "pedido: swipe",
+        "fuente": "earshot"
+      },
+      {
+        "t": 19.708,
+        "que": "corte",
+        "fuente": "earshot"
+      },
+      {
+        "t": 20.158,
+        "que": "subida al logo",
+        "fuente": "earshot"
+      },
+      {
+        "t": 20.158,
+        "que": "logo",
+        "fuente": "earshot"
+      }
+    ]
+  },
+  "audio_mezcla": "videos/2026-12-28-1605-seguridad-ssh-automatizacion-mezcla.mp3",
+  "musica": "cuerdas-con-pulso"
+}

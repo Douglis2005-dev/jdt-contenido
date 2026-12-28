@@ -1,0 +1,15 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "CONSEJO",
+  "fondo": "#0A0E27",
+  "icono": "candado",
+  "puntos": [
+    "Diseña flujos con supervisión",
+    "Verifica respuestas críticas",
+    "Ajusta la IA con feedback"
+  ],
+  "subtitulo": "La supervisión humana asegura precisión y confianza",
+  "titulo": "¿Una *IA* que responde por ti con revisión?",
+  "salida": "banners/2026-12-28-1605-seguridad-ssh-automatizacion.png",
+  "estilo": "editorial"
+}
