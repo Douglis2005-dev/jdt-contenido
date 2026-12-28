@@ -1,0 +1,106 @@
+{
+  "base": "2026-12-28-0947-sistemas-que-no-se-hablan",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Son las nueve y todavía cuadras el Excel con miedo a fallar.",
+      "palabras": 12,
+      "textos": [
+        "Pantalla desenfocada con notificaciones apilándose rápidamente, estética oscura y caótica. Leo revisa su celular, agobiado.",
+        "Perdiendo horas en datos"
+      ],
+      "dur_s": 3.38,
+      "oido": "Son las 9 y todavía cuadras el Excel con miedo a fallar."
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Conectamos tu ERP con el CRM para mejorar el flujo de trabajo.",
+      "palabras": 12,
+      "textos": [
+        "Texto grande en blanco sobre fondo azul eléctrico, animación de flujo de datos lineal. Vale muestra en su pantalla los sistemas.",
+        "Conecta tus sistemas"
+      ],
+      "dur_s": 5.37,
+      "oido": "Conectamos tu ERP con el CRM para mejorar el flujo de trabajo."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Los datos fluyen sin demoras en toda la compañía.",
+      "palabras": 9,
+      "textos": [
+        "Pantalla dividida: izquierda con tareas repetitivas, derecha con automatización fluida. Nico trabaja en su computadora.",
+        "Flujo automático"
+      ],
+      "dur_s": 3.16,
+      "oido": "Los datos fluyen sin demoras en toda la compañía."
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Recupera tu tiempo de valor para crecer.",
+      "palabras": 7,
+      "textos": [
+        "Escritorio despejado con luz suave, interfaz limpia de JDT Technologics en primer plano. Dani y Leo celebran.",
+        "Recupera tu tiempo"
+      ],
+      "dur_s": 2.4,
+      "oido": "Recupera tu tiempo de valor para crecer."
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto.",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.2,
+      "oido": "Hablemos de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-28-0947-sistemas-que-no-se-hablan.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "Son las 9 y todavía cuadras el Excel con miedo a fallar. Conectamos tu ERP con el CRM para mejorar el flujo de trabajo. Los datos fluyen sin demoras en toda la compañía. Recupera tu tiempo de valor para crecer. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.98,
+  "sobra_en_la_voz": [
+    "9"
+  ],
+  "audio": {
+    "duracion_s": 17.51,
+    "habla_s": 15.32,
+    "inicio_habla_s": 0.18,
+    "pausas": 4,
+    "pausa_mas_larga_s": 0.56,
+    "respiros": 5,
+    "tono": {
+      "mediana_hz": 162,
+      "variacion_st": 5.84,
+      "rango_st": 15.01
+    },
+    "silencio_total": false,
+    "palabras_por_min": 172
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-28-0947-sistemas-que-no-se-hablan.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 17.51 s, 172 palabras/min, 4 pausas (la mayor 0.56 s), tono variacion 5.84 st, mediana 162 Hz.\n- Se oye el 98% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («9»). Transcripcion: «Son las 9 y todavía cuadras el Excel con miedo a fallar. Conectamos tu ERP con el CRM para mejorar el flujo de trabajo. Los datos fluyen sin demoras en toda la compañía. Recupera tu tiempo de valor para crecer. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.38 s — Pantalla desenfocada con notificaciones apilándose rápidamente, estéti; 2) hyperframes/oscuro 5.37 s — Texto grande en blanco sobre fondo azul eléctrico, animación de flujo ; 3) hyperframes/oscuro 3.16 s — Pantalla dividida: izquierda con tareas repetitivas, derecha con autom; 4) hyperframes/oscuro 2.4 s — Escritorio despejado con luz suave, interfaz limpia de JDT Technologic; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
