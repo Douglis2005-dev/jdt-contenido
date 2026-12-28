@@ -1323,5 +1323,15 @@
     "url": "jdt:datos-que-no-son-tuyos",
     "titulo": "Tu información vive en la nube de otro y no puedes exportarla fácil",
     "fecha": "2026-12-26T18:03:42.508622+00:00"
+  },
+  {
+    "url": "jdt:gerencia-espera-el-informe",
+    "titulo": "Gerencia espera el informe y nadie sabe qué cifra es la correcta",
+    "fecha": "2026-12-27T17:43:00.170595+00:00"
+  },
+  {
+    "url": "jdt:la-pagina-que-no-convierte",
+    "titulo": "Tu sitio se ve bien, pero no llega ni a un contacto al mes",
+    "fecha": "2026-12-27T17:43:00.236142+00:00"
   }
 ]

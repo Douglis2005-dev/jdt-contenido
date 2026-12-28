@@ -98,6 +98,12 @@ VIDEO = {
                   "(SVG con stroke-dashoffset): flechas, circulos y subrayados amarillos que marcan lo importante.",
         "pillow": "escena 'libre' con lineas y flechas",
     },
+    "estilo_marco_dorado": {
+        "nombre": "Marco dorado",
+        "por_que": "Estilo elegante con detalles dorados y paleta sobria.",
+        "receta": "Marco exterior con variable '--dorado' y panel central.",
+        "pillow": "escena 'panel'",
+    },
     "mascota-con-actitud": {
         "nombre": "Personaje con actitud",
         "por_que": "Los personajes expresivos y las mascotas simples humanizan el contenido de marca y se comparten mas.",
