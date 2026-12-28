@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 17.51 s, 172 palabras/min, 4 pausas (la mayor 0.56 s), tono variacion 5.84 st, mediana 162 Hz.
+- Se oye el 98% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («9»). Transcripcion: «Son las 9 y todavía cuadras el Excel con miedo a fallar. Conectamos tu ERP con el CRM para mejorar el flujo de trabajo. Los datos fluyen sin demoras en toda la compañía. Recupera tu tiempo de valor para crecer. Hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro 3.38 s — Pantalla desenfocada con notificaciones apilándose rápidamente, estéti; 2) hyperframes/oscuro 5.37 s — Texto grande en blanco sobre fondo azul eléctrico, animación de flujo ; 3) hyperframes/oscuro 3.16 s — Pantalla dividida: izquierda con tareas repetitivas, derecha con autom; 4) hyperframes/oscuro 2.4 s — Escritorio despejado con luz suave, interfaz limpia de JDT Technologic; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.

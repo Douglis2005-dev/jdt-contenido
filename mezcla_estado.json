@@ -543,5 +543,10 @@
     "id": "2026-12-27-1221-reportes-automaticos-gerencia",
     "tipo": "venta",
     "fecha": "2026-12-27T17:43:00.272482+00:00"
+  },
+  {
+    "id": "2026-12-28-1014-sistemas-que-no-se-hablan",
+    "tipo": "util",
+    "fecha": "2026-12-28T16:53:02.730314+00:00"
   }
 ]
