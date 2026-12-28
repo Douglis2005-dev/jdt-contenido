@@ -3,7 +3,7 @@
 - Origen: oficina de agentes (propuesta JuwTzi8WDDKHcaqe8T9q), aprobada por el dueño en /admin.
 - Tipo de pieza: util · Nota del revisor: 5/10
 - Fuente: jdt:sistemas-que-no-se-hablan · Servicio: Software a medida (integraciones por API)
-- Voz: local (Chatterbox) · Banner: motor html, estilo vidrio-liquido
+- Voz: local (Chatterbox) · Banner: motor html, estilo bento
 - Banner sobre: Contabilidad, ERP y CRM que no se hablan: copiar y pegar todo el día
 
 ## Quién hizo qué
@@ -29,4 +29,4 @@ Escríbenos para una asesoría.
 #SoftwareAMedida #AutomatizacionDeProcesos #Bogota #SoftwareBogota
 
 ## Caption del banner
-¿Tu negocio necesita un ERP o CRM que simplifique la gestión? Con JDT TECHNOLOGICS obtienes un sistema integrado que centraliza inventario, automatiza ventas y unifica el soporte al cliente. Descubre cómo optimizar procesos, reducir errores y aumentar la productividad con una solución a medida. Conversemos y lleva tu negocio al siguiente nivel. @technologicsjdt #SoftwareAMedida #AutomatizacionDeProcesos #SoftwareBogota
+¿Necesitas un ERP y CRM que simplifiquen tu contabilidad y gestión de clientes? JDT TECHNOLOGICS integra facturación, cierres contables y soporte al cliente en una plataforma única. Descubre cómo reducir errores, acelerar procesos y mejorar tu flujo de caja. @technologicsjdt #SoftwareAMedida #AutomatizacionDeProcesos #SoftwareBogota
