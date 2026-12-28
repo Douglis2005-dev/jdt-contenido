@@ -53,6 +53,7 @@ ESTILOS = {
     "cromo-dorado": "Letras doradas con volumen 3D sobre cuadricula en perspectiva y sol dorado (retrofuturismo).",
     "editorial": "Pagina de revista clara con titular enorme, lineas finas, notas al pie y subrayado a mano (editorial / zine).",
     "terminal-ui": "Ventana de interfaz con lineas de codigo y cursor: producto en pantalla (UI en movimiento).",
+    "estilo_marco_dorado": "Marco elegante con detalles dorados y paleta sobria de JDT Technologics.",
 }
 
 # --------------------------------------------------------------------------- utilidades
@@ -136,6 +137,16 @@ def _pie(b, logo, invertido=False, color_cta=None):
 
 def _sub(b, cls="sub", minimo=22, extra=""):
     return (f"<div class='{cls}' data-fit data-min='{minimo}' {extra}>{_esc(b['subtitulo'])}</div>") if b.get("subtitulo") else ""
+
+
+def estilo_marco_dorado(b, logo, ico):
+    css = """
+body { background:#0A0E27; border:8px solid var(--dorado); --dorado:#EAB308; }
+.panel-dorado { position:absolute; left:60px; right:60px; top:200px; bottom:180px; border:3px solid var(--amarillo); padding:40px; display:flex; flex-direction:column; justify-content:center; }
+.panel-dorado .t { font-size:80px; }
+"""
+    h = f"<div class='marca' style='left:70px;top:105px'><i></i>JDT TECHNOLOGICS</div><div class='panel-dorado'><div class='t' data-fit data-min='40'>{_rico(b['titulo'])}</div>{_sub(b)}</div>{_pie(b, logo)}"
+    return css, h
 
 
 def _sub_span(b):
@@ -394,10 +405,12 @@ FUNCIONES = {
     "vidrio-liquido": estilo_vidrio_liquido, "tipografia-gigante": estilo_tipografia_gigante, "bento": estilo_bento,
     "amarillo-total": estilo_amarillo_total, "collage-recorte": estilo_collage, "neobrutal": estilo_neobrutal,
     "cromo-dorado": estilo_cromo_dorado, "editorial": estilo_editorial, "terminal-ui": estilo_terminal,
+    "estilo_marco_dorado": estilo_marco_dorado,
 }
 # color del icono segun el fondo de cada estilo
 COLOR_ICONO = {"vidrio-liquido": AMARILLO, "tipografia-gigante": AMARILLO, "bento": NAVY, "amarillo-total": NAVY,
-               "collage-recorte": NAVY, "neobrutal": NAVY, "cromo-dorado": NAVY, "editorial": AMARILLO, "terminal-ui": AMARILLO}
+               "collage-recorte": NAVY, "neobrutal": NAVY, "cromo-dorado": NAVY, "editorial": AMARILLO, "terminal-ui": AMARILLO,
+               "estilo_marco_dorado": AMARILLO}
 
 AJUSTAR_JS = """
 () => {
