@@ -3,7 +3,7 @@
 - Origen: oficina de agentes (propuesta puxA7YRTjGbSOiL2i726), aprobada por el dueño en /admin.
 - Tipo de pieza: util · Nota del revisor: 8/10
 - Fuente: jdt:control-de-tus-datos · Servicio: Software a medida (más control sobre tus datos)
-- Voz: local (Chatterbox) · Banner: motor html, estilo bento
+- Voz: local (Chatterbox) · Banner: motor html, estilo cromo-dorado
 - Banner sobre: ¿Una IA que responde por ti sin que nadie revise? Mejor con revisión humana
 
 ## Quién hizo qué
@@ -23,4 +23,4 @@ Antes y después de la automatización de parches
 ¿Tu servidor aún depende de parches manuales? Cada minuto perdido aumenta el riesgo y el costo. JDT automatiza actualizaciones y avisa sobre incidencias en tiempo real. Hablemos de tu proyecto @technologicsjdt #SoftwareAMedida #AutomatizacionDeProcesos #Bogota #SoftwareBogota
 
 ## Caption del banner
-Descubre cómo una IA con revisión humana mejora la calidad de tus respuestas sin sacrificar velocidad. La combinación de automatización y control humano registra precisión y confiabilidad, ideal para atención al cliente y soporte técnico. ¡No dejes que la IA actúe sola, incluye supervisión humana! Contáctanos para saber cómo implementarlo. @technologicsjdt #AutomatizacionDeProcesos #SoftwareBogota #JDTInnovacion
+Mantén tu infraestructura segura con la última actualización de OpenSSH 10.7. Aplica los parches de manera controlada, revisa compatibilidades y registra la continuidad operativa. No dejes tu servidor vulnerable. @technologicsjdt #SoftwareAMedida #ParcheoSeguro #SoftwareBogota

@@ -1,5 +1,5 @@
 {
-  "base": "2026-12-28-1624-seguridad-ssh-automatizacion",
+  "base": "2026-12-28-1645-seguridad-ssh-automatizacion",
   "escenas": [
     {
       "n": 1,
@@ -41,7 +41,7 @@
         "*automático*"
       ],
       "dur_s": 4.73,
-      "oido": "J de T despliega actualización automática y refuerza cada nodo del sistema."
+      "oido": "JDT despliega actualización automática y refuerza cada nodo del sistema."
     },
     {
       "n": 4,
@@ -69,7 +69,7 @@
         "*tranquilidad*"
       ],
       "dur_s": 3.68,
-      "oido": "Flujo continuo elimina alertas y avisa cuando surge algún problema."
+      "oido": "Flujo continuo, elimina alertas y avisa cuando surge algún problema."
     },
     {
       "n": 6,
@@ -87,14 +87,12 @@
     }
   ],
   "avisos_del_informe": [],
-  "hoja": "borradores/2026-12-28-1624-seguridad-ssh-automatizacion.hoja.jpg",
+  "hoja": "borradores/2026-12-28-1645-seguridad-ssh-automatizacion.hoja.jpg",
   "audio_medido": "voz sola",
-  "transcripcion": "Son las 10 y el servidor muestra alarmas rojas. El parche manual consume horas y pone en riesgo tu negocio. J de T despliega actualización automática y refuerza cada nodo del sistema. Dashboard limpio muestra costos bajo control y operación estable. Flujo continuo elimina alertas y avisa cuando surge algún problema. Hablemos de tu proyecto.",
-  "coincide_con_guion": 0.96,
+  "transcripcion": "Son las 10 y el servidor muestra alarmas rojas. El parche manual consume horas y pone en riesgo tu negocio. JDT despliega actualización automática y refuerza cada nodo del sistema. Dashboard limpio muestra costos bajo control y operación estable. Flujo continuo, elimina alertas y avisa cuando surge algún problema. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.98,
   "sobra_en_la_voz": [
-    "10",
-    "j",
-    "t"
+    "10"
   ],
   "audio": {
     "duracion_s": 22.66,
@@ -114,9 +112,9 @@
   "graves": [],
   "avisos": [],
   "banner": {
-    "archivo": "banners/2026-12-28-1624-seguridad-ssh-automatizacion.png",
+    "archivo": "banners/2026-12-28-1645-seguridad-ssh-automatizacion.png",
     "ancho": 1080,
     "alto": 1350
   },
-  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 22.66 s, 156 palabras/min, 5 pausas (la mayor 0.44 s), tono variacion 5.24 st, mediana 154 Hz.\n- Se oye el 96% de lo que dice el guion; ademas la voz dice 3 palabras que no estan en el guion («10 j t»). Transcripcion: «Son las 10 y el servidor muestra alarmas rojas. El parche manual consume horas y pone en riesgo tu negocio. J de T despliega actualización automática y refuerza cada nodo del sistema. Dashboard limpio muestra costos bajo control y operación estable. Flujo continuo elimina alertas y avisa cuando surge algún problema. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.47 s — Pantalla dividida muestra alarma roja sobre servidor caótico y lado de; 2) hyperframes/oscuro 3.56 s — Leo sacude papeles en oficina desordenada mientras cámara se mueve lat; 3) hyperframes/oscuro 4.73 s — Dani activa herramienta JDT y bloques de código caen formando murallas; 4) hyperframes/oscuro 4.02 s — Vale observa dashboard limpio con indicadores verdes y contador subien; 5) hyperframes/oscuro 3.68 s — Nico muestra mapa comparado antes y después, alertas desaparecen y el ; 6) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 22.66 s, 156 palabras/min, 5 pausas (la mayor 0.44 s), tono variacion 5.24 st, mediana 154 Hz.\n- Se oye el 98% de lo que dice el guion; ademas la voz dice 1 palabra que no estan en el guion («10»). Transcripcion: «Son las 10 y el servidor muestra alarmas rojas. El parche manual consume horas y pone en riesgo tu negocio. JDT despliega actualización automática y refuerza cada nodo del sistema. Dashboard limpio muestra costos bajo control y operación estable. Flujo continuo, elimina alertas y avisa cuando surge algún problema. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.47 s — Pantalla dividida muestra alarma roja sobre servidor caótico y lado de; 2) hyperframes/oscuro 3.56 s — Leo sacude papeles en oficina desordenada mientras cámara se mueve lat; 3) hyperframes/oscuro 4.73 s — Dani activa herramienta JDT y bloques de código caen formando murallas; 4) hyperframes/oscuro 4.02 s — Vale observa dashboard limpio con indicadores verdes y contador subien; 5) hyperframes/oscuro 3.68 s — Nico muestra mapa comparado antes y después, alertas desaparecen y el ; 6) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
 }

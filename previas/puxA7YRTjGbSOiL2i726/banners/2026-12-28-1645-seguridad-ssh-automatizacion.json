@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "CONSEJO",
+  "icono": "nube",
+  "puntos": [
+    "Verifica la compatibilidad antes",
+    "Aplica parches en modo de prueba",
+    "Reinicia sin afectar usuarios"
+  ],
+  "subtitulo": "Parchea tu servidor y mantén la seguridad al día",
+  "titulo": "Actualiza *OpenSSH* 10.7 sin interrupciones",
+  "salida": "banners/2026-12-28-1645-seguridad-ssh-automatizacion.png",
+  "estilo": "cromo-dorado"
+}

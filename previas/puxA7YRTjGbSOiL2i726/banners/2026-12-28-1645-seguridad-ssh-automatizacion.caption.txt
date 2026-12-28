@@ -1,0 +1,1 @@
+Mantén tu infraestructura segura con la última actualización de OpenSSH 10.7. Aplica los parches de manera controlada, revisa compatibilidades y registra la continuidad operativa. No dejes tu servidor vulnerable. @technologicsjdt #SoftwareAMedida #ParcheoSeguro #SoftwareBogota
