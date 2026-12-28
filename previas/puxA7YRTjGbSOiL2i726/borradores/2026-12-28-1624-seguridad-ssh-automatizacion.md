@@ -3,7 +3,7 @@
 - Origen: oficina de agentes (propuesta puxA7YRTjGbSOiL2i726), aprobada por el dueño en /admin.
 - Tipo de pieza: util · Nota del revisor: 8/10
 - Fuente: jdt:control-de-tus-datos · Servicio: Software a medida (más control sobre tus datos)
-- Voz: local (Chatterbox) · Banner: motor html, estilo editorial
+- Voz: local (Chatterbox) · Banner: motor html, estilo bento
 - Banner sobre: ¿Una IA que responde por ti sin que nadie revise? Mejor con revisión humana
 
 ## Quién hizo qué
