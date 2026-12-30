@@ -1,0 +1,121 @@
+{
+  "base": "2026-12-30-1138-control-inventario-pymes",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Pierdes ventas al ver alerta roja en tu negocio.",
+      "palabras": 9,
+      "textos": [
+        "Un cajero observa una pantalla con una alerta roja que parpadea",
+        "*Alerta* *error*"
+      ],
+      "dur_s": 2.96,
+      "oido": "Pierdes ventas al ver alerta roja en tu negocio."
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Buscas stock entre papeles y no hallas inventario negocio.",
+      "palabras": 9,
+      "textos": [
+        "El cajero busca entre papeles desordenados en busca de un stock real",
+        "*Stock* *papeles*"
+      ],
+      "dur_s": 3.43,
+      "oido": "Buscas Toc entre papeles y no hayas inventario negocio."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "JDT muestra tablero con faltantes al instante negocio.",
+      "palabras": 8,
+      "textos": [
+        "JDT despliega en una pantalla un tablero digital que muestra faltantes al instante",
+        "*Tablero* *faltantes*"
+      ],
+      "dur_s": 3.8,
+      "oido": "JDT. Muestra tablero con faltantes al instante negocio."
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Escaneas productos y actualizas inventario al instante negocio.",
+      "palabras": 8,
+      "textos": [
+        "El cajero escanea productos y el inventario se actualiza en tiempo real en la pantalla",
+        "*Escaneo* *inventario*"
+      ],
+      "dur_s": 4.01,
+      "oido": "Escaneas, productos y actualizas inventario al instante negocio."
+    },
+    {
+      "n": 5,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Nuestro sistema bloquea fraude y protege tu negocio.",
+      "palabras": 8,
+      "textos": [
+        "El móvil vibra y bloquea la venta con un sistema que evita el fraude",
+        "*Bloqueo* *venta*"
+      ],
+      "dur_s": 2.92,
+      "oido": "Nuestro sistema bloquea fraude y protege tu negocio."
+    },
+    {
+      "n": 6,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "JDT protege tu negocio. Hablemos de tu proyecto.",
+      "palabras": 8,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 4.21,
+      "oido": "JDT. Protege tu negocio. Hablemos de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-30-1138-control-inventario-pymes.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "Pierdes ventas al ver alerta roja en tu negocio. Buscas Toc entre papeles y no hayas inventario negocio. JDT. Muestra tablero con faltantes al instante negocio. Escaneas, productos y actualizas inventario al instante negocio. Nuestro sistema bloquea fraude y protege tu negocio. JDT. Protege tu negocio. Hablemos de tu proyecto.",
+  "coincide_con_guion": 0.96,
+  "sobra_en_la_voz": [
+    "toc",
+    "hayas"
+  ],
+  "audio": {
+    "duracion_s": 21.33,
+    "habla_s": 20.52,
+    "inicio_habla_s": 0.18,
+    "pausas": 6,
+    "pausa_mas_larga_s": 0.42,
+    "respiros": 8,
+    "tono": {
+      "mediana_hz": 140,
+      "variacion_st": 5.78,
+      "rango_st": 15.26
+    },
+    "silencio_total": false,
+    "palabras_por_min": 146
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-30-1138-control-inventario-pymes.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 21.33 s, 146 palabras/min, 6 pausas (la mayor 0.42 s), tono variacion 5.78 st, mediana 140 Hz.\n- Se oye el 96% de lo que dice el guion; ademas la voz dice 2 palabras que no estan en el guion («toc hayas»). Transcripcion: «Pierdes ventas al ver alerta roja en tu negocio. Buscas Toc entre papeles y no hayas inventario negocio. JDT. Muestra tablero con faltantes al instante negocio. Escaneas, productos y actualizas inventario al instante negocio. Nuestro sistema bloquea fraude y protege tu negocio. JDT. Protege tu negocio. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 2.96 s — Un cajero observa una pantalla con una alerta roja que parpadea, *Aler; 2) hyperframes/oscuro 3.43 s — El cajero busca entre papeles desordenados en busca de un stock real, ; 3) hyperframes/oscuro 3.8 s — JDT despliega en una pantalla un tablero digital que muestra faltantes; 4) hyperframes/oscuro 4.01 s — El cajero escanea productos y el inventario se actualiza en tiempo rea; 5) hyperframes/oscuro 2.92 s — El móvil vibra y bloquea la venta con un sistema que evita el fraude, ; 6) cierre/oscuro 4.21 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

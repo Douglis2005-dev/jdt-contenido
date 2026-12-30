@@ -1,0 +1,56 @@
+{
+  "base": "2026-12-30-1138-control-inventario-pymes",
+  "video": "videos/2026-12-30-1138-control-inventario-pymes.mp4",
+  "guion": "videos/2026-12-30-1138-control-inventario-pymes.json",
+  "banner": "banners/2026-12-30-1138-control-inventario-pymes.png",
+  "audio": "videos/2026-12-30-1138-control-inventario-pymes.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-30-1138-control-inventario-pymes-mezcla.mp3",
+      "cortes": 5,
+      "efectos": "reales",
+      "estilo": "marimba-optimista"
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "cromo-dorado",
+  "duracion_s": 21.63,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 21.33 s, 146 palabras/min, 6 pausas (la mayor 0.42 s), tono variacion 5.78 st, mediana 140 Hz.\n- Se oye el 96% de lo que dice el guion; ademas la voz dice 2 palabras que no estan en el guion («toc hayas»). Transcripcion: «Pierdes ventas al ver alerta roja en tu negocio. Buscas Toc entre papeles y no hayas inventario negocio. JDT. Muestra tablero con faltantes al instante negocio. Escaneas, productos y actualizas inventario al instante negocio. Nuestro sistema bloquea fraude y protege tu negocio. JDT. Protege tu negocio. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 2.96 s — Un cajero observa una pantalla con una alerta roja que parpadea, *Aler; 2) hyperframes/oscuro 3.43 s — El cajero busca entre papeles desordenados en busca de un stock real, ; 3) hyperframes/oscuro 3.8 s — JDT despliega en una pantalla un tablero digital que muestra faltantes; 4) hyperframes/oscuro 4.01 s — El cajero escanea productos y el inventario se actualiza en tiempo rea; 5) hyperframes/oscuro 2.92 s — El móvil vibra y bloquea la venta con un sistema que evita el fraude, ; 6) cierre/oscuro 4.21 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-30-1138-control-inventario-pymes.hoja.jpg",
+    "coincide_con_guion": 0.96,
+    "revision": "borradores/2026-12-30-1138-control-inventario-pymes.revision.jpg",
+    "audio": {
+      "duracion_s": 21.33,
+      "palabras_por_min": 146,
+      "pausas": 6,
+      "pausa_mas_larga_s": 0.42,
+      "tono": {
+        "mediana_hz": 140,
+        "variacion_st": 5.78,
+        "rango_st": 15.26
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-30-1138-control-inventario-pymes.caption.txt",
+    "banners/2026-12-30-1138-control-inventario-pymes.json",
+    "banners/2026-12-30-1138-control-inventario-pymes.png",
+    "borradores/2026-12-30-1138-control-inventario-pymes.hoja.jpg",
+    "borradores/2026-12-30-1138-control-inventario-pymes.informe.json",
+    "borradores/2026-12-30-1138-control-inventario-pymes.informe.md",
+    "borradores/2026-12-30-1138-control-inventario-pymes.md",
+    "borradores/2026-12-30-1138-control-inventario-pymes.revision.jpg",
+    "html/2026-12-30-1138-control-inventario-pymes-hyperframes.html",
+    "videos/2026-12-30-1138-control-inventario-pymes-mezcla.mp3",
+    "videos/2026-12-30-1138-control-inventario-pymes.caption.txt",
+    "videos/2026-12-30-1138-control-inventario-pymes.json",
+    "videos/2026-12-30-1138-control-inventario-pymes.mp3",
+    "videos/2026-12-30-1138-control-inventario-pymes.mp4"
+  ],
+  "propuesta": "wLWFQM4D2pThG395KSHw"
+}
