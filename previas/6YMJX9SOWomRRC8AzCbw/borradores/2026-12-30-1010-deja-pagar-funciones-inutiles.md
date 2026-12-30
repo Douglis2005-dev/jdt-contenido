@@ -3,7 +3,7 @@
 - Origen: oficina de agentes (propuesta 6YMJX9SOWomRRC8AzCbw), aprobada por el dueño en /admin.
 - Tipo de pieza: util · Nota del revisor: 8/10
 - Fuente: jdt:pagas-funciones-que-no-usas · Servicio: Software a medida (pagas solo lo que necesitas)
-- Voz: local (Piper (respaldo)) · Banner: motor html, estilo vidrio-liquido
+- Voz: local (Piper (respaldo)) · Banner: motor html, estilo amarillo-total
 - Banner sobre: El inventario vive en una libreta o en la cabeza de una persona
 
 ## Quién hizo qué
@@ -20,7 +20,7 @@
 Convierte gasto SaaS en inversión con desarrollo a medida
 
 ## Caption del Reel
-Son las nueve y pierdes trescientos al mes en suscripciones que no usas. JDT audita, calcula y define el flujo que necesitas. Hablemos de tu proyecto @technologicsjdt #SoftwareAMedida #AutomatizacionDeProcesos #AhorroPyme #Bogota
+Son las nueve y pierdes trescientos al mes en licencias que no usas. JDT audita, calcula y define el flujo que necesitas. Hablemos de tu proyecto @technologicsjdt #SoftwareAMedida #AutomatizacionDeProcesos #AhorroPyme #Bogota
 
 ## Caption del banner
 ¿Tu inventario sigue en una libreta o en la cabeza de alguien? Con un portal personalizado centralizas stock, pedidos y trazabilidad en tiempo real. Evita pérdidas y reduce tiempos con datos actualizados. Descubre cómo simplificar tu gestión de inventario. @technologicsjdt #SoftwareAMedida #InventarioPyme #SoftwareBogota

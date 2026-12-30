@@ -3,38 +3,38 @@
   "escenas": [
     {
       "escena": "Reloj digital marca las nueve. Leo mira celular preocupado. Fondo marino. Cámara hace zoom al reloj.",
-      "texto": "*Reloj* avanza *Dinero* escapa",
+      "texto": "Reloj avanza Dinero escapa",
       "tipo": "hyperframes",
       "voz": "Son las nueve. Pierdes trescientos al mes en licencias.",
-      "duracion": 3.764
+      "duracion": 3.757
     },
     {
       "escena": "Terminal muestra apps usadas. WhatsApp y Excel con marcas verdes. Correo tachado. Fondo amarillo. Cámara fija.",
-      "texto": "*Paso 1* Audita *uso* real",
+      "texto": "Paso 1 Audita uso real",
       "tipo": "hyperframes",
       "voz": "Paso uno. Audita cada herramienta que usas día a día.",
-      "duracion": 4.333
+      "duracion": 4.405
     },
     {
       "escena": "Marquesina amarilla recorre ancho mostrando gasto por parte. Nico observa porcentajes. Fondo gris.",
-      "texto": "*Paso 2* Calcula *gasto* real",
+      "texto": "Paso 2 Calcula gasto real",
       "tipo": "hyperframes",
       "voz": "Paso dos. Calcula el gasto real de cada aplicación.",
-      "duracion": 3.856
+      "duracion": 3.91
     },
     {
       "escena": "Palabras gigantes caen: Funciones, Pagas, No, Tocas. Se tachan al ritmo. Fondo azul. Cámara estática.",
-      "texto": "*Paso 3* Lista *funciones* muertas",
+      "texto": "Paso 3 Lista funciones muertas",
       "tipo": "hyperframes",
       "voz": "Paso tres. Lista funciones que pagas y nunca usas.",
-      "duracion": 3.744
+      "duracion": 3.799
     },
     {
       "escena": "Nico desliza dedo y dibuja flujo mínimo en verde. Nodos se conectan solos. Fondo marino. Cámara cenital.",
-      "texto": "*Paso 4* Define *flujo* mínimo",
+      "texto": "Paso 4 Define flujo mínimo",
       "tipo": "hyperframes",
       "voz": "Paso cuatro. Define el flujo mínimo que necesitas.",
-      "duracion": 3.63
+      "duracion": 3.779
     },
     {
       "subtexto": "@technologicsjdt",
@@ -207,10 +207,10 @@
   "formato": "tipografía cinética utilitaria",
   "produccion": "Tipografía golpea al ritmo de voz. Contador, terminal, marquesina, palabras, flujo y partida. Fondos marino, amarillo, gris, azul, blanco. Cámara dinámica.",
   "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\"></div><div data-escena=\"2\" data-marco=\"0,-75,1.000\" style=\"transform:translate(0px,-75px) scale(1.000);transform-origin:0 0\"></div><div data-escena=\"3\" data-marco=\"117,-31,0.783\" style=\"transform:translate(117px,-31px) scale(0.783);transform-origin:0 0\"></div><div data-escena=\"4\" data-marco=\"-5,-245,1.000\" style=\"transform:translate(-5px,-245px) scale(1.000);transform-origin:0 0\"></div><div data-escena=\"5\" data-marco=\"-5,-335,1.000\" style=\"transform:translate(-5px,-335px) scale(1.000);transform-origin:0 0\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"corte\":\"barrido\",\"globos\":[],\"personajes\":[{\"acciones\":[\"quieto\",\"agobio\"],\"donde\":\"centro\",\"entra\":\"izquierda\",\"habla\":false,\"quien\":\"leo\"}],\"titulo\":\"*Reloj* avanza *Dinero* escapa\",\"lugar\":\"tienda\",\"plano\":\"medio\"},{\"corte\":\"iris\",\"globos\":[],\"kit\":{\"componente\":\"menu3d\",\"datos\":{\"items\":[[\"WhatsApp\",\"chat\"],[\"Excel\",\"tabla\"],[\"Correo\",\"correo\"]],\"titulo\":\"Audita tus herramientas\"}},\"personajes\":[{\"acciones\":[\"habla\",\"celular_feliz\"],\"donde\":\"derecha\",\"entra\":\"derecha\",\"habla\":false,\"quien\":\"leo\"}],\"titulo\":\"*Paso 1* Audita *uso* real\",\"lugar\":\"oficina\",\"plano\":\"medio\"},{\"corte\":\"persiana\",\"globos\":[],\"kit\":{\"componente\":\"radial\",\"datos\":{\"palabras\":[\"WhatsApp\",\"Excel\",\"Correo\",\"Otros\"]}},\"personajes\":[{\"acciones\":[\"habla\",\"piensa\"],\"donde\":\"centro\",\"entra\":\"izquierda\",\"habla\":false,\"quien\":\"nico\"}],\"titulo\":\"*Paso 2* Calcula *gasto* real\",\"lugar\":\"oficina\",\"plano\":\"medio\"},{\"corte\":\"barrido\",\"globos\":[],\"kit\":{\"componente\":\"heroe\",\"datos\":{\"palabras\":[\"Funciones\",\"Pagas\",\"No\"]}},\"personajes\":[{\"acciones\":[\"quieto\",\"celebra\"],\"donde\":\"centro\",\"entra\":\"derecha\",\"habla\":false,\"quien\":\"nico\"}],\"titulo\":\"*Paso 3* Lista *funciones* muertas\",\"lugar\":\"oficina\",\"plano\":\"medio\"},{\"corte\":\"iris\",\"globos\":[],\"kit\":{\"componente\":\"flujo\",\"datos\":{\"cubo\":\"JDT\",\"nodos\":[[\"Nodo A\",\"engranaje\"],[\"Nodo B\",\"engranaje\"],[\"Nodo C\",\"engranaje\"]]}},\"personajes\":[{\"acciones\":[\"habla\",\"habla\"],\"donde\":\"centro\",\"entra\":\"izquierda\",\"habla\":false,\"quien\":\"nico\"}],\"titulo\":\"*Paso 4* Define *flujo* mínimo\",\"lugar\":\"oficina\",\"plano\":\"medio\"}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.transicion(tl,E[1].inicio,\"iris\");KIT.menu3d(tl,2,E[1].inicio+.25,[[\"WhatsApp\",\"chat\"],[\"Excel\",\"tabla\"],[\"Correo\",\"correo\"]],{\"titulo\":\"Audita tus herramientas\"});KIT.transicion(tl,E[2].inicio,\"persiana\");KIT.radial(tl,3,E[2].inicio+.25,[\"WhatsApp\",\"Excel\",\"Correo\",\"Otros\"]);KIT.transicion(tl,E[3].inicio,\"barrido\");KIT.heroe(tl,4,E[3].inicio+.25,[\"Funciones\",\"Pagas\",\"No\"]);KIT.transicion(tl,E[4].inicio,\"iris\");KIT.flujo(tl,5,E[4].inicio+.25,[[\"Nodo A\",\"engranaje\"],[\"Nodo B\",\"engranaje\"],[\"Nodo C\",\"engranaje\"]],{\"cubo\":\"JDT\"});dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
-  "salida": "videos/2026-12-30-0951-deja-pagar-funciones-inutiles.mp4",
+  "salida": "videos/2026-12-30-1010-deja-pagar-funciones-inutiles.mp4",
   "origen": "oficina de agentes",
   "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
-  "audio": "videos/2026-12-30-0951-deja-pagar-funciones-inutiles.mp3",
+  "audio": "videos/2026-12-30-1010-deja-pagar-funciones-inutiles.mp3",
   "sincronia": "exacta",
   "voz_motor": "local",
   "voz_local_motor": "piper",
@@ -218,62 +218,62 @@
     "motor": "reales",
     "sonidos": [
       {
-        "t": 3.814,
+        "t": 3.807,
         "que": "corte iris",
         "fuente": "earshot"
       },
       {
-        "t": 4.114,
+        "t": 4.107,
         "que": "entra menu3d",
         "fuente": "real-sfx"
       },
       {
-        "t": 8.197,
+        "t": 8.262,
         "que": "corte persiana",
         "fuente": "earshot"
       },
       {
-        "t": 8.497,
+        "t": 8.562,
         "que": "entra radial",
         "fuente": "real-sfx"
       },
       {
-        "t": 12.103,
+        "t": 12.222,
         "que": "corte barrido",
         "fuente": "earshot"
       },
       {
-        "t": 12.403,
+        "t": 12.522,
         "que": "entra heroe",
         "fuente": "real-sfx"
       },
       {
-        "t": 15.897,
+        "t": 16.071,
         "que": "corte iris",
         "fuente": "earshot"
       },
       {
-        "t": 16.197,
+        "t": 16.371,
         "que": "entra flujo",
         "fuente": "real-sfx"
       },
       {
-        "t": 19.577,
+        "t": 19.9,
         "que": "corte",
         "fuente": "earshot"
       },
       {
-        "t": 20.027,
+        "t": 20.35,
         "que": "subida al logo",
         "fuente": "earshot"
       },
       {
-        "t": 20.027,
+        "t": 20.35,
         "que": "logo",
         "fuente": "earshot"
       }
     ]
   },
-  "audio_mezcla": "videos/2026-12-30-0951-deja-pagar-funciones-inutiles-mezcla.mp3",
-  "musica": "piano-inspirador"
+  "audio_mezcla": "videos/2026-12-30-1010-deja-pagar-funciones-inutiles-mezcla.mp3",
+  "musica": "tecno-limpio"
 }
