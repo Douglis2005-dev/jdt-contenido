@@ -1,0 +1,272 @@
+{
+  "concepto": "Automatiza inventario y evita ventas canceladas",
+  "escenas": [
+    {
+      "escena": "Un cajero observa una pantalla con una alerta roja que parpadea",
+      "texto": "*Alerta* *error*",
+      "tipo": "hyperframes",
+      "voz": "¿Pierdes ventas al ver alerta roja en tu negocio.",
+      "duracion": 2.96
+    },
+    {
+      "escena": "El cajero busca entre papeles desordenados en busca de un stock real",
+      "texto": "*Stock* *papeles*",
+      "tipo": "hyperframes",
+      "voz": "Buscas stock entre papeles y no hallas inventario negocio.",
+      "duracion": 3.43
+    },
+    {
+      "escena": "JDT despliega en una pantalla un tablero digital que muestra faltantes al instante",
+      "texto": "*Tablero* *faltantes*",
+      "tipo": "hyperframes",
+      "voz": "JDT muestra tablero con faltantes al instante negocio.",
+      "duracion": 3.798
+    },
+    {
+      "escena": "El cajero escanea productos y el inventario se actualiza en tiempo real en la pantalla",
+      "texto": "*Escaneo* *inventario*",
+      "tipo": "hyperframes",
+      "voz": "Escaneas productos y actualizas inventario al instante negocio.",
+      "duracion": 4.01
+    },
+    {
+      "escena": "El móvil vibra y bloquea la venta con un sistema que evita el fraude",
+      "texto": "*Bloqueo* *venta*",
+      "tipo": "hyperframes",
+      "voz": "Nuestro sistema bloquea fraude y protege tu negocio.",
+      "duracion": 2.92
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "JDT protege tu negocio. Hablemos de tu proyecto.",
+      "duracion": 4.208
+    }
+  ],
+  "estudio": {
+    "escenas": [
+      {
+        "corte": "barrido",
+        "objetos": [
+          {
+            "donde": "derecha",
+            "que": "telefono",
+            "suena": true
+          }
+        ],
+        "personajes": [
+          {
+            "acciones": [
+              "quieto",
+              "agobio",
+              "habla"
+            ],
+            "donde": "centro",
+            "entra": "izquierda",
+            "habla": false,
+            "quien": "nico"
+          }
+        ],
+        "sonido": {
+          "que": "alert beep",
+          "cuando": "inicio"
+        },
+        "titulo": "*Alerta* error",
+        "voz": "¿Pierdes ventas con alerta roja en tu negocio?",
+        "lugar": "tienda",
+        "plano": "medio",
+        "globos": []
+      },
+      {
+        "corte": "iris",
+        "personajes": [
+          {
+            "acciones": [
+              "habla",
+              "habla"
+            ],
+            "donde": "izquierda",
+            "entra": "derecha",
+            "habla": false,
+            "quien": "vale"
+          }
+        ],
+        "sonido": {
+          "que": "paper rustle",
+          "cuando": "inicio"
+        },
+        "titulo": "*Stock* papeles",
+        "voz": "Buscas stock entre papeles y no encuentras inventario.",
+        "lugar": "tienda",
+        "plano": "medio",
+        "globos": []
+      },
+      {
+        "kit": {
+          "componente": "pines",
+          "datos": {
+            "lugares": [
+              [
+                "Sucursal A",
+                ""
+              ],
+              [
+                "Sucursal B",
+                ""
+              ],
+              [
+                "Almacén",
+                ""
+              ]
+            ]
+          }
+        },
+        "sonido": {
+          "que": "notification ping",
+          "cuando": "inicio"
+        },
+        "titulo": "*Tablero* faltantes",
+        "voz": "JDT muestra tablero con faltantes al instante.",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "corte": "persiana",
+        "kit": {
+          "componente": "terminal",
+          "datos": {
+            "pruebas": 0,
+            "comando": "actualizar inventario",
+            "logs": [
+              "Escaneando producto",
+              "Actualizando base",
+              "Inventario actualizado"
+            ]
+          }
+        },
+        "sonido": {
+          "que": "scanner beep",
+          "cuando": "inicio"
+        },
+        "titulo": "*Escaneo* inventario",
+        "voz": "Escaneas productos y actualizas inventario al instante.",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "kit": {
+          "componente": "notificacion",
+          "datos": {
+            "texto": "Transacción sospechosa detenida",
+            "titulo": "Venta bloqueada"
+          }
+        },
+        "sonido": {
+          "que": "phone vibrate",
+          "cuando": "inicio"
+        },
+        "titulo": "*Bloqueo* venta",
+        "voz": "Nuestro sistema bloquea fraude y protege tu negocio.",
+        "personajes": [],
+        "globos": []
+      }
+    ]
+  },
+  "formato": "reel",
+  "produccion": "Fondo gris en escena uno, azul en escena tres, cámara se desplaza en escena dos y zoom rápido en escena cinco",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\"></div><div data-escena=\"2\"></div><div data-escena=\"3\"></div><div data-escena=\"4\"></div><div data-escena=\"5\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"corte\":\"barrido\",\"objetos\":[{\"donde\":\"derecha\",\"que\":\"telefono\",\"suena\":true}],\"personajes\":[{\"acciones\":[\"quieto\",\"agobio\",\"habla\"],\"donde\":\"centro\",\"entra\":\"izquierda\",\"habla\":false,\"quien\":\"nico\"}],\"sonido\":{\"que\":\"alert beep\",\"cuando\":\"inicio\"},\"titulo\":\"*Alerta* error\",\"voz\":\"¿Pierdes ventas con alerta roja en tu negocio?\",\"lugar\":\"tienda\",\"plano\":\"medio\",\"globos\":[]},{\"corte\":\"iris\",\"personajes\":[{\"acciones\":[\"habla\",\"habla\"],\"donde\":\"izquierda\",\"entra\":\"derecha\",\"habla\":false,\"quien\":\"vale\"}],\"sonido\":{\"que\":\"paper rustle\",\"cuando\":\"inicio\"},\"titulo\":\"*Stock* papeles\",\"voz\":\"Buscas stock entre papeles y no encuentras inventario.\",\"lugar\":\"tienda\",\"plano\":\"medio\",\"globos\":[]},{\"kit\":{\"componente\":\"pines\",\"datos\":{\"lugares\":[[\"Sucursal A\",\"\"],[\"Sucursal B\",\"\"],[\"Almacén\",\"\"]]}},\"sonido\":{\"que\":\"notification ping\",\"cuando\":\"inicio\"},\"titulo\":\"*Tablero* faltantes\",\"voz\":\"JDT muestra tablero con faltantes al instante.\",\"personajes\":[],\"globos\":[]},{\"corte\":\"persiana\",\"kit\":{\"componente\":\"terminal\",\"datos\":{\"pruebas\":0,\"comando\":\"actualizar inventario\",\"logs\":[\"Escaneando producto\",\"Actualizando base\",\"Inventario actualizado\"]}},\"sonido\":{\"que\":\"scanner beep\",\"cuando\":\"inicio\"},\"titulo\":\"*Escaneo* inventario\",\"voz\":\"Escaneas productos y actualizas inventario al instante.\",\"personajes\":[],\"globos\":[]},{\"kit\":{\"componente\":\"notificacion\",\"datos\":{\"texto\":\"Transacción sospechosa detenida\",\"titulo\":\"Venta bloqueada\"}},\"sonido\":{\"que\":\"phone vibrate\",\"cuando\":\"inicio\"},\"titulo\":\"*Bloqueo* venta\",\"voz\":\"Nuestro sistema bloquea fraude y protege tu negocio.\",\"personajes\":[],\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});KIT.fondo(tl);tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.transicion(tl,E[1].inicio,\"iris\");KIT.titular(tl,3,\"*Tablero* faltantes\",E[2].inicio,{top:250,tam:110});KIT.pines(tl,3,E[2].inicio+.25,[[\"Sucursal A\",\"\"],[\"Sucursal B\",\"\"],[\"Almacén\",\"\"]]);KIT.transicion(tl,E[3].inicio,\"persiana\");KIT.titular(tl,4,\"*Escaneo* inventario\",E[3].inicio,{top:250,tam:110});KIT.terminal(tl,4,E[3].inicio+.25,\"actualizar inventario\",[\"Escaneando producto\",\"Actualizando base\",\"Inventario actualizado\"],{\"pruebas\":0});KIT.titular(tl,5,\"*Bloqueo* venta\",E[4].inicio,{top:250,tam:110});KIT.notificacion(tl,5,E[4].inicio+.25,{\"texto\":\"Transacción sospechosa detenida\",\"titulo\":\"Venta bloqueada\",\"top\":700});dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
+  "salida": "videos/2026-12-30-1138-control-inventario-pymes.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 5 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-30-1138-control-inventario-pymes.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "efectos": {
+    "motor": "reales",
+    "sonidos": [
+      {
+        "t": 0.0,
+        "que": "teléfono",
+        "fuente": "earshot"
+      },
+      {
+        "t": 1.9,
+        "que": "teléfono",
+        "fuente": "earshot"
+      },
+      {
+        "t": 3.01,
+        "que": "corte iris",
+        "fuente": "earshot"
+      },
+      {
+        "t": 3.36,
+        "que": "pedido: paper rustle",
+        "fuente": "earshot"
+      },
+      {
+        "t": 6.49,
+        "que": "corte",
+        "fuente": "earshot"
+      },
+      {
+        "t": 6.79,
+        "que": "entra pines",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 6.84,
+        "que": "pedido: notification ping",
+        "fuente": "earshot"
+      },
+      {
+        "t": 10.338,
+        "que": "corte persiana",
+        "fuente": "earshot"
+      },
+      {
+        "t": 10.638,
+        "que": "entra terminal",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 14.398,
+        "que": "corte",
+        "fuente": "earshot"
+      },
+      {
+        "t": 14.698,
+        "que": "entra notificacion",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 14.748,
+        "que": "pedido: phone vibrate",
+        "fuente": "earshot"
+      },
+      {
+        "t": 17.368,
+        "que": "corte",
+        "fuente": "earshot"
+      },
+      {
+        "t": 17.818,
+        "que": "subida al logo",
+        "fuente": "earshot"
+      },
+      {
+        "t": 17.818,
+        "que": "logo",
+        "fuente": "earshot"
+      }
+    ],
+    "sin_sonido": [
+      "pedido: alert beep",
+      "pedido: scanner beep"
+    ]
+  },
+  "audio_mezcla": "videos/2026-12-30-1138-control-inventario-pymes-mezcla.mp3",
+  "musica": "marimba-optimista"
+}

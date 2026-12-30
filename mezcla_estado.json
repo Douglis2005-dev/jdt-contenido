@@ -553,5 +553,10 @@
     "id": "2026-12-30-1010-deja-pagar-funciones-inutiles",
     "tipo": "util",
     "fecha": "2026-12-30T16:04:32.115624+00:00"
+  },
+  {
+    "id": "2026-12-30-1138-control-inventario-pymes",
+    "tipo": "util",
+    "fecha": "2026-12-30T17:21:56.114458+00:00"
   }
 ]
