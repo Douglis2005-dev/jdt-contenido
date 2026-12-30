@@ -1,0 +1,56 @@
+{
+  "base": "2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas",
+  "video": "videos/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.mp4",
+  "guion": "videos/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.json",
+  "banner": "banners/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.png",
+  "audio": "videos/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas-mezcla.mp3",
+      "cortes": 5,
+      "efectos": "reales",
+      "estilo": "guitarra-cercana"
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "bento",
+  "duracion_s": 20.54,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 20.24 s, 164 palabras/min, 5 pausas (la mayor 0.52 s), tono variacion 5.12 st, mediana 138 Hz.\n- Se oye el 98% de lo que dice el guion; ademas la voz dice 2 palabras que no estan en el guion («es clive»). Transcripcion: «Piedes ventas cuando el móvil pierde señal, el cliente es Clive y el mensaje queda sin información, una notificación vibra y el equipo la ve en monitor. Leo activa modo offline y guarda pedidos en sistema. El cliente recibe confirmación y muestra una sonrisa de satisfacción. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 2.85 s — Leo mira su móvil con pantalla roja y hace zoom mientras la señal se p; 2) hyperframes/oscuro 3.33 s — Pantalla de chat muestra al cliente enviando mensaje y la respuesta qu; 3) hyperframes/oscuro 3.31 s — Una notificación vibra sobre la mesa y la cámara hace paneo hacia el m; 4) hyperframes/oscuro 3.08 s — Leo activa modo offline y guarda pedidos mientras camina por la calle,; 5) hyperframes/oscuro 4.47 s — En la oficina luminosa el cliente recibe confirmación y sonríe mientra; 6) cierre/oscuro 3.2 s — Cierre con pantalla de contacto y datos de la empresa, @technologicsjd\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.hoja.jpg",
+    "coincide_con_guion": 0.98,
+    "revision": "borradores/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.revision.jpg",
+    "audio": {
+      "duracion_s": 20.24,
+      "palabras_por_min": 164,
+      "pausas": 5,
+      "pausa_mas_larga_s": 0.52,
+      "tono": {
+        "mediana_hz": 138,
+        "variacion_st": 5.12,
+        "rango_st": 13.54
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.caption.txt",
+    "banners/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.json",
+    "banners/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.png",
+    "borradores/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.hoja.jpg",
+    "borradores/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.informe.json",
+    "borradores/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.informe.md",
+    "borradores/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.md",
+    "borradores/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.revision.jpg",
+    "html/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas-hyperframes.html",
+    "videos/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas-mezcla.mp3",
+    "videos/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.caption.txt",
+    "videos/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.json",
+    "videos/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.mp3",
+    "videos/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.mp4"
+  ],
+  "propuesta": "nBhh77ySotcurFlQb8OW"
+}
