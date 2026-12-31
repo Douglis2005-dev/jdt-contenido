@@ -1,0 +1,56 @@
+{
+  "base": "2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos",
+  "video": "videos/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.mp4",
+  "guion": "videos/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.json",
+  "banner": "banners/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.png",
+  "audio": "videos/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos-mezcla.mp3",
+      "cortes": 4,
+      "efectos": "reales",
+      "estilo": "piano-inspirador"
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "editorial",
+  "duracion_s": 17.15,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 16.9 s, 165 palabras/min, 4 pausas (la mayor 0.5 s), tono variacion 5.25 st, mediana 144 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «¿Pierdes minutos con notificaciones sin proceso? Analizamos tu flujo y diseñamos la pantalla que simplifica proceso. Conectamos tu inventario y generamos el reporte que muestra ahorro. Enviamos la actualización y el cliente recibe confirmación en pantalla. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 2.64 s — Teléfono vibra y muestra alerta sin proceso mientras la cámara hace pa; 2) hyperframes/oscuro 3.73 s — Web con flujo de selección que avanza, resaltado en pantalla y cámara ; 3) hyperframes/oscuro 3.5 s — Panel de control muestra gráficos y botón que genera reporte, *Ahorro ; 4) hyperframes/oscuro 3.83 s — Notificación móvil aparece en la pantalla del cliente confirmando entr; 5) cierre/oscuro 3.2 s — Pantalla final con logo de JDT Technologics, JDT TECHNOLOGICS\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.hoja.jpg",
+    "coincide_con_guion": 1.0,
+    "revision": "borradores/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.revision.jpg",
+    "audio": {
+      "duracion_s": 16.9,
+      "palabras_por_min": 165,
+      "pausas": 4,
+      "pausa_mas_larga_s": 0.5,
+      "tono": {
+        "mediana_hz": 144,
+        "variacion_st": 5.25,
+        "rango_st": 14.04
+      }
+    }
+  },
+  "archivos": [
+    "banners/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.caption.txt",
+    "banners/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.json",
+    "banners/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.png",
+    "borradores/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.hoja.jpg",
+    "borradores/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.informe.json",
+    "borradores/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.informe.md",
+    "borradores/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.md",
+    "borradores/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.revision.jpg",
+    "html/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos-hyperframes.html",
+    "videos/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos-mezcla.mp3",
+    "videos/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.caption.txt",
+    "videos/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.json",
+    "videos/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.mp3",
+    "videos/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.mp4"
+  ],
+  "propuesta": "sbqLBTXJoTyho0QsVeTd"
+}

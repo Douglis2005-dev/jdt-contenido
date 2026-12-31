@@ -1,0 +1,189 @@
+{
+  "concepto": "Interfaz en uso: el usuario interactúa con teléfono, web, panel y notificación",
+  "escenas": [
+    {
+      "escena": "Teléfono vibra y muestra alerta sin proceso mientras la cámara hace paneo",
+      "texto": "*Tiempo perdido*",
+      "tipo": "hyperframes",
+      "voz": "¡Pierdes minutos con notificaciones sin proceso?",
+      "duracion": 2.64
+    },
+    {
+      "escena": "Web con flujo de selección que avanza, resaltado en pantalla y cámara hace zoom",
+      "texto": "*Diseño claro*",
+      "tipo": "hyperframes",
+      "voz": "Analizamos tu flujo y diseñamos la pantalla que simplifica proceso",
+      "duracion": 3.73
+    },
+    {
+      "escena": "Panel de control muestra gráficos y botón que genera reporte",
+      "texto": "*Ahorro visible*",
+      "tipo": "hyperframes",
+      "voz": "Conectamos tu inventario y generamos el reporte que muestra ahorro",
+      "duracion": 3.5
+    },
+    {
+      "escena": "Notificación móvil aparece en la pantalla del cliente confirmando entrega",
+      "texto": "*Entrega segura*",
+      "tipo": "hyperframes",
+      "voz": "Enviamos la actualización y el cliente recibe confirmación en pantalla",
+      "duracion": 3.83
+    },
+    {
+      "escena": "Pantalla final con logo de JDT Technologics",
+      "texto": "JDT TECHNOLOGICS",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.2
+    }
+  ],
+  "estudio": {
+    "escenas": [
+      {
+        "corte": "barrido",
+        "kit": {
+          "componente": "telefono",
+          "datos": {
+            "app": "Alertas",
+            "filas": [
+              [
+                "Alerta A",
+                "Sin proceso"
+              ],
+              [
+                "Alerta B",
+                "Sin proceso"
+              ]
+            ],
+            "toca": 0
+          }
+        },
+        "titulo": "*Tiempo perdido*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "corte": "iris",
+        "kit": {
+          "componente": "menu3d",
+          "datos": {
+            "items": [
+              [
+                "Selección",
+                "check"
+              ],
+              [
+                "Confirmar",
+                "check"
+              ],
+              [
+                "Finalizar",
+                "check"
+              ]
+            ],
+            "titulo": "Flujo *claro*"
+          }
+        },
+        "titulo": "*Diseño claro*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "corte": "persiana",
+        "kit": {
+          "componente": "segmentos",
+          "datos": {
+            "pasos": [
+              "Inventario conectado",
+              "Reporte generado",
+              "Ahorro mostrado"
+            ]
+          }
+        },
+        "titulo": "*Ahorro visible*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "kit": {
+          "componente": "confirmado",
+          "datos": {
+            "monto": "",
+            "nombre": "Cliente X",
+            "texto": "Entrega confirmada"
+          }
+        },
+        "titulo": "*Entrega segura*",
+        "personajes": [],
+        "globos": []
+      }
+    ]
+  },
+  "formato": "guion",
+  "produccion": "alternar fondos blanco y azul, cámara en movimiento en escenas de teléfono y web, transiciones fluidas",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\"></div><div data-escena=\"2\"></div><div data-escena=\"3\"></div><div data-escena=\"4\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"corte\":\"barrido\",\"kit\":{\"componente\":\"telefono\",\"datos\":{\"app\":\"Alertas\",\"filas\":[[\"Alerta A\",\"Sin proceso\"],[\"Alerta B\",\"Sin proceso\"]],\"toca\":0}},\"titulo\":\"*Tiempo perdido*\",\"personajes\":[],\"globos\":[]},{\"corte\":\"iris\",\"kit\":{\"componente\":\"menu3d\",\"datos\":{\"items\":[[\"Selección\",\"check\"],[\"Confirmar\",\"check\"],[\"Finalizar\",\"check\"]],\"titulo\":\"Flujo *claro*\"}},\"titulo\":\"*Diseño claro*\",\"personajes\":[],\"globos\":[]},{\"corte\":\"persiana\",\"kit\":{\"componente\":\"segmentos\",\"datos\":{\"pasos\":[\"Inventario conectado\",\"Reporte generado\",\"Ahorro mostrado\"]}},\"titulo\":\"*Ahorro visible*\",\"personajes\":[],\"globos\":[]},{\"kit\":{\"componente\":\"confirmado\",\"datos\":{\"monto\":\"\",\"nombre\":\"Cliente X\",\"texto\":\"Entrega confirmada\"}},\"titulo\":\"*Entrega segura*\",\"personajes\":[],\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});KIT.fondo(tl);tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.titular(tl,1,\"*Tiempo perdido*\",E[0].inicio,{top:250,tam:110});KIT.telefono(tl,1,E[0].inicio+.05,{\"app\":\"Alertas\",\"filas\":[[\"Alerta A\",\"Sin proceso\"],[\"Alerta B\",\"Sin proceso\"]]});KIT.transicion(tl,E[1].inicio,\"iris\");KIT.titular(tl,2,\"*Diseño claro*\",E[1].inicio,{top:250,tam:110});KIT.menu3d(tl,2,E[1].inicio+.25,[[\"Selección\",\"check\"],[\"Confirmar\",\"check\"],[\"Finalizar\",\"check\"]],{\"titulo\":\"Flujo *claro*\"});KIT.transicion(tl,E[2].inicio,\"persiana\");KIT.titular(tl,3,\"*Ahorro visible*\",E[2].inicio,{top:250,tam:110});KIT.segmentos(tl,3,E[2].inicio+.25,[\"Inventario conectado\",\"Reporte generado\",\"Ahorro mostrado\"]);KIT.claro(tl,4,E[3].inicio);KIT.subtitulo(tl,4,E[3].inicio+.1,\"*Entrega segura*\",{top:250});KIT.confirmado(tl,4,E[3].inicio+.25,{\"monto\":\"\",\"nombre\":\"Cliente X\",\"texto\":\"Entrega confirmada\"});dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
+  "salida": "videos/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "efectos": {
+    "motor": "reales",
+    "sonidos": [
+      {
+        "t": 0.3,
+        "que": "entra telefono",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 2.69,
+        "que": "corte iris",
+        "fuente": "earshot"
+      },
+      {
+        "t": 2.99,
+        "que": "entra menu3d",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 6.47,
+        "que": "corte persiana",
+        "fuente": "earshot"
+      },
+      {
+        "t": 6.77,
+        "que": "entra segmentos",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 10.02,
+        "que": "corte",
+        "fuente": "earshot"
+      },
+      {
+        "t": 10.32,
+        "que": "entra confirmado",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 13.9,
+        "que": "corte",
+        "fuente": "earshot"
+      },
+      {
+        "t": 14.35,
+        "que": "subida al logo",
+        "fuente": "earshot"
+      },
+      {
+        "t": 14.35,
+        "que": "logo",
+        "fuente": "earshot"
+      }
+    ]
+  },
+  "audio_mezcla": "videos/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos-mezcla.mp3",
+  "musica": "piano-inspirador"
+}

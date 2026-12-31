@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 16.9 s, 165 palabras/min, 4 pausas (la mayor 0.5 s), tono variacion 5.25 st, mediana 144 Hz.
+- Se oye el 100% de lo que dice el guion. Transcripcion: «¿Pierdes minutos con notificaciones sin proceso? Analizamos tu flujo y diseñamos la pantalla que simplifica proceso. Conectamos tu inventario y generamos el reporte que muestra ahorro. Enviamos la actualización y el cliente recibe confirmación en pantalla. Hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro 2.64 s — Teléfono vibra y muestra alerta sin proceso mientras la cámara hace pa; 2) hyperframes/oscuro 3.73 s — Web con flujo de selección que avanza, resaltado en pantalla y cámara ; 3) hyperframes/oscuro 3.5 s — Panel de control muestra gráficos y botón que genera reporte, *Ahorro ; 4) hyperframes/oscuro 3.83 s — Notificación móvil aparece en la pantalla del cliente confirmando entr; 5) cierre/oscuro 3.2 s — Pantalla final con logo de JDT Technologics, JDT TECHNOLOGICS
+- Sin alertas: las medidas estan dentro de lo comodo.
