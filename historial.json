@@ -1363,5 +1363,15 @@
     "url": "jdt:portal-de-clientes",
     "titulo": "Clientes que llaman diez veces para saber cómo va su pedido",
     "fecha": "2026-12-30T17:21:56.086311+00:00"
+  },
+  {
+    "url": "jdt:app-de-campo-sin-internet",
+    "titulo": "¿Te quedas sin datos en campo y pierdes ventas?",
+    "fecha": "2026-12-31T13:37:16.015402+00:00"
+  },
+  {
+    "url": "jdt:mvp-para-validar",
+    "titulo": "Prueba tu app con un MVP antes de gastar de más",
+    "fecha": "2026-12-31T13:37:16.075510+00:00"
   }
 ]

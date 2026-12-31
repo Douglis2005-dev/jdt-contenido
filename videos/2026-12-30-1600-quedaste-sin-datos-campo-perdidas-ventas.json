@@ -1,0 +1,246 @@
+{
+  "concepto": "Conversación que mantiene ventas sin señal",
+  "escenas": [
+    {
+      "escena": "Leo mira su móvil con pantalla roja y hace zoom mientras la señal se pierde en la calle gris",
+      "texto": "*Señal* caída",
+      "tipo": "hyperframes",
+      "voz": "¿Pierdes ventas cuando el móvil pierde señal?",
+      "duracion": 2.85
+    },
+    {
+      "escena": "Pantalla de chat muestra al cliente enviando mensaje y la respuesta queda en espera en la oficina luminosa",
+      "texto": "*Chat* pendiente",
+      "tipo": "hyperframes",
+      "voz": "El cliente escribe y el mensaje queda sin información.",
+      "duracion": 3.33
+    },
+    {
+      "escena": "Una notificación vibra sobre la mesa y la cámara hace paneo hacia el monitor que parpadea",
+      "texto": "*Notificación* vibra",
+      "tipo": "hyperframes",
+      "voz": "Una notificación vibra y el equipo la ve en monitor.",
+      "duracion": 3.31
+    },
+    {
+      "escena": "Leo activa modo offline y guarda pedidos mientras camina por la calle, la cámara sigue su paso",
+      "texto": "*Modo* offline",
+      "tipo": "hyperframes",
+      "voz": "Leo activa modo offline y guarda pedidos en sistema.",
+      "duracion": 3.08
+    },
+    {
+      "escena": "En la oficina luminosa el cliente recibe confirmación y sonríe mientras la cámara hace dolly hacia su cara",
+      "texto": "*Cliente* satisfecho",
+      "tipo": "hyperframes",
+      "voz": "El cliente recibe confirmación y muestra una sonrisa de satisfacción.",
+      "duracion": 4.468
+    },
+    {
+      "escena": "Cierre con pantalla de contacto y datos de la empresa",
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.2
+    }
+  ],
+  "estudio": {
+    "escenas": [
+      {
+        "camara": "fija",
+        "hora": "tarde",
+        "lugar": "tienda",
+        "personajes": [
+          {
+            "acciones": [
+              "habla",
+              "habla",
+              "habla",
+              "habla"
+            ],
+            "donde": "centro",
+            "entra": "derecha",
+            "habla": false,
+            "quien": "leo"
+          }
+        ],
+        "titulo": "*Señal* caída",
+        "plano": "medio",
+        "globos": []
+      },
+      {
+        "camara": "acerca",
+        "hora": "tarde",
+        "lugar": "tienda",
+        "personajes": [
+          {
+            "acciones": [
+              "habla",
+              "contesta",
+              "contesta_agobio"
+            ],
+            "entra": "izquierda",
+            "habla": true,
+            "quien": "leo"
+          }
+        ],
+        "titulo": "*Chat* pendiente",
+        "pantalla": {
+          "titulo": "Mensajes",
+          "pregunta": "Cliente: Quiero confirmar el pedido",
+          "respuesta": [
+            "Esperando respuesta..."
+          ]
+        },
+        "plano": "medio",
+        "globos": []
+      },
+      {
+        "hora": "tarde",
+        "kit": {
+          "componente": "globo",
+          "datos": {
+            "que": "Notificación",
+            "suena": true
+          }
+        },
+        "lugar": "oficina",
+        "personajes": [
+          {
+            "acciones": [
+              "contesta",
+              "contesta_agobio"
+            ],
+            "donde": "centro",
+            "entra": "izquierda",
+            "habla": true,
+            "quien": "leo"
+          }
+        ],
+        "titulo": "*Notificación* vibra",
+        "plano": "medio",
+        "globos": []
+      },
+      {
+        "hora": "tarde",
+        "kit": {
+          "componente": "descarga",
+          "datos": {
+            "boton": "Continuar",
+            "etiqueta": "Guardando",
+            "listo": "¡Guardado!"
+          }
+        },
+        "lugar": "oficina",
+        "personajes": [
+          {
+            "acciones": [
+              "camina",
+              "habla",
+              "habla"
+            ],
+            "donde": "centro",
+            "entra": "izquierda",
+            "habla": false,
+            "quien": "leo"
+          }
+        ],
+        "titulo": "*Modo* offline",
+        "plano": "medio",
+        "globos": []
+      },
+      {
+        "hora": "tarde",
+        "lugar": "tienda",
+        "personajes": [
+          {
+            "acciones": [
+              "lleva_caja",
+              "quieto"
+            ],
+            "donde": "centro",
+            "entra": "derecha",
+            "habla": false,
+            "quien": "leo"
+          }
+        ],
+        "titulo": "*Cliente* satisfecho",
+        "plano": "medio",
+        "globos": []
+      }
+    ]
+  },
+  "formato": "reel",
+  "produccion": "Calle gris y oficina luminosa con toques amarillos y dorados",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\"></div><div data-escena=\"2\"></div><div data-escena=\"3\" data-marco=\"48,-247,0.911\" style=\"transform:translate(48px,-247px) scale(0.911);transform-origin:0 0\"></div><div data-escena=\"4\" data-marco=\"28,-261,0.947\" style=\"transform:translate(28px,-261px) scale(0.947);transform-origin:0 0\"></div><div data-escena=\"5\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"camara\":\"fija\",\"hora\":\"tarde\",\"lugar\":\"tienda\",\"personajes\":[{\"acciones\":[\"habla\",\"habla\",\"habla\",\"habla\"],\"donde\":\"centro\",\"entra\":\"derecha\",\"habla\":false,\"quien\":\"leo\"}],\"titulo\":\"*Señal* caída\",\"plano\":\"medio\",\"globos\":[]},{\"camara\":\"acerca\",\"hora\":\"tarde\",\"lugar\":\"tienda\",\"personajes\":[{\"acciones\":[\"habla\",\"contesta\",\"contesta_agobio\"],\"entra\":\"izquierda\",\"habla\":true,\"quien\":\"leo\"}],\"titulo\":\"*Chat* pendiente\",\"pantalla\":{\"titulo\":\"Mensajes\",\"pregunta\":\"Cliente: Quiero confirmar el pedido\",\"respuesta\":[\"Esperando respuesta...\"]},\"plano\":\"medio\",\"globos\":[]},{\"hora\":\"tarde\",\"kit\":{\"componente\":\"globo\",\"datos\":{\"que\":\"Notificación\",\"suena\":true}},\"lugar\":\"oficina\",\"personajes\":[{\"acciones\":[\"contesta\",\"contesta_agobio\"],\"donde\":\"centro\",\"entra\":\"izquierda\",\"habla\":true,\"quien\":\"leo\"}],\"titulo\":\"*Notificación* vibra\",\"plano\":\"medio\",\"globos\":[]},{\"hora\":\"tarde\",\"kit\":{\"componente\":\"descarga\",\"datos\":{\"boton\":\"Continuar\",\"etiqueta\":\"Guardando\",\"listo\":\"¡Guardado!\"}},\"lugar\":\"oficina\",\"personajes\":[{\"acciones\":[\"camina\",\"habla\",\"habla\"],\"donde\":\"centro\",\"entra\":\"izquierda\",\"habla\":false,\"quien\":\"leo\"}],\"titulo\":\"*Modo* offline\",\"plano\":\"medio\",\"globos\":[]},{\"hora\":\"tarde\",\"lugar\":\"tienda\",\"personajes\":[{\"acciones\":[\"lleva_caja\",\"quieto\"],\"donde\":\"centro\",\"entra\":\"derecha\",\"habla\":false,\"quien\":\"leo\"}],\"titulo\":\"*Cliente* satisfecho\",\"plano\":\"medio\",\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.globo(tl,3,E[2].inicio+.25,{\"que\":\"Notificación\",\"suena\":true,\"dur\":3});KIT.descarga(tl,4,E[3].inicio+.25,{\"boton\":\"Continuar\",\"etiqueta\":\"Guardando\",\"listo\":\"¡Guardado!\"});dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
+  "salida": "videos/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "efectos": {
+    "motor": "reales",
+    "sonidos": [
+      {
+        "t": 2.9,
+        "que": "corte",
+        "fuente": "earshot"
+      },
+      {
+        "t": 3.35,
+        "que": "pregunta",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 4.35,
+        "que": "respuesta",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 6.28,
+        "que": "corte",
+        "fuente": "earshot"
+      },
+      {
+        "t": 6.58,
+        "que": "entra globo",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 9.64,
+        "que": "corte",
+        "fuente": "earshot"
+      },
+      {
+        "t": 9.94,
+        "que": "entra descarga",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 12.77,
+        "que": "corte",
+        "fuente": "earshot"
+      },
+      {
+        "t": 17.288,
+        "que": "corte",
+        "fuente": "earshot"
+      },
+      {
+        "t": 17.738,
+        "que": "subida al logo",
+        "fuente": "earshot"
+      },
+      {
+        "t": 17.738,
+        "que": "logo",
+        "fuente": "earshot"
+      }
+    ]
+  },
+  "audio_mezcla": "videos/2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas-mezcla.mp3",
+  "musica": "guitarra-cercana"
+}

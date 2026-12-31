@@ -558,5 +558,10 @@
     "id": "2026-12-30-1138-control-inventario-pymes",
     "tipo": "util",
     "fecha": "2026-12-30T17:21:56.114458+00:00"
+  },
+  {
+    "id": "2026-12-30-1600-quedaste-sin-datos-campo-perdidas-ventas",
+    "tipo": "util",
+    "fecha": "2026-12-31T13:37:16.109709+00:00"
   }
 ]
