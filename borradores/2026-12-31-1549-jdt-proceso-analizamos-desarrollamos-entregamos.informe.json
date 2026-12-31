@@ -1,0 +1,104 @@
+{
+  "base": "2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¡Pierdes minutos con notificaciones sin proceso?",
+      "palabras": 6,
+      "textos": [
+        "Teléfono vibra y muestra alerta sin proceso mientras la cámara hace paneo",
+        "*Tiempo perdido*"
+      ],
+      "dur_s": 2.64,
+      "oido": "¿Pierdes minutos con notificaciones sin proceso?"
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Analizamos tu flujo y diseñamos la pantalla que simplifica proceso",
+      "palabras": 10,
+      "textos": [
+        "Web con flujo de selección que avanza, resaltado en pantalla y cámara hace zoom",
+        "*Diseño claro*"
+      ],
+      "dur_s": 3.73,
+      "oido": "Analizamos tu flujo y diseñamos la pantalla que simplifica proceso."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Conectamos tu inventario y generamos el reporte que muestra ahorro",
+      "palabras": 10,
+      "textos": [
+        "Panel de control muestra gráficos y botón que genera reporte",
+        "*Ahorro visible*"
+      ],
+      "dur_s": 3.5,
+      "oido": "Conectamos tu inventario y generamos el reporte que muestra ahorro."
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Enviamos la actualización y el cliente recibe confirmación en pantalla",
+      "palabras": 10,
+      "textos": [
+        "Notificación móvil aparece en la pantalla del cliente confirmando entrega",
+        "*Entrega segura*"
+      ],
+      "dur_s": 3.83,
+      "oido": "Enviamos la actualización y el cliente recibe confirmación en pantalla."
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto",
+      "palabras": 4,
+      "textos": [
+        "Pantalla final con logo de JDT Technologics",
+        "JDT TECHNOLOGICS"
+      ],
+      "dur_s": 3.2,
+      "oido": "Hablemos de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "¿Pierdes minutos con notificaciones sin proceso? Analizamos tu flujo y diseñamos la pantalla que simplifica proceso. Conectamos tu inventario y generamos el reporte que muestra ahorro. Enviamos la actualización y el cliente recibe confirmación en pantalla. Hablemos de tu proyecto.",
+  "coincide_con_guion": 1.0,
+  "sobra_en_la_voz": [],
+  "audio": {
+    "duracion_s": 16.9,
+    "habla_s": 14.58,
+    "inicio_habla_s": 0.18,
+    "pausas": 4,
+    "pausa_mas_larga_s": 0.5,
+    "respiros": 4,
+    "tono": {
+      "mediana_hz": 144,
+      "variacion_st": 5.25,
+      "rango_st": 14.04
+    },
+    "silencio_total": false,
+    "palabras_por_min": 165
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 16.9 s, 165 palabras/min, 4 pausas (la mayor 0.5 s), tono variacion 5.25 st, mediana 144 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «¿Pierdes minutos con notificaciones sin proceso? Analizamos tu flujo y diseñamos la pantalla que simplifica proceso. Conectamos tu inventario y generamos el reporte que muestra ahorro. Enviamos la actualización y el cliente recibe confirmación en pantalla. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 2.64 s — Teléfono vibra y muestra alerta sin proceso mientras la cámara hace pa; 2) hyperframes/oscuro 3.73 s — Web con flujo de selección que avanza, resaltado en pantalla y cámara ; 3) hyperframes/oscuro 3.5 s — Panel de control muestra gráficos y botón que genera reporte, *Ahorro ; 4) hyperframes/oscuro 3.83 s — Notificación móvil aparece en la pantalla del cliente confirmando entr; 5) cierre/oscuro 3.2 s — Pantalla final con logo de JDT Technologics, JDT TECHNOLOGICS\n- Sin alertas: las medidas estan dentro de lo comodo."
+}

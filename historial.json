@@ -1373,5 +1373,15 @@
     "url": "jdt:mvp-para-validar",
     "titulo": "Prueba tu app con un MVP antes de gastar de más",
     "fecha": "2026-12-31T13:37:16.075510+00:00"
+  },
+  {
+    "url": "jdt:proceso-jdt",
+    "titulo": "Cómo trabaja JDT: proceso Analizamos/Desarrollamos/Entregamos",
+    "fecha": "2026-12-31T23:10:17.876273+00:00"
+  },
+  {
+    "url": "jdt:cuando-el-cliente-pide-cambios",
+    "titulo": "Cada cambio pequeño se vuelve una semana de espera",
+    "fecha": "2026-12-31T23:10:17.927505+00:00"
   }
 ]

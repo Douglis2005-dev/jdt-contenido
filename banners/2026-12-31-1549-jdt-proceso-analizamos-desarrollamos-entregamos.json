@@ -1,0 +1,13 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "CONSEJO",
+  "icono": "ciclo",
+  "puntos": [
+    "Define requisitos previos",
+    "Controla versiones y prueba"
+  ],
+  "subtitulo": "Evita la espera de una semana con planificación, versionado y testing",
+  "titulo": "Cambios pequeños, retrasos grandes *JDT*",
+  "salida": "banners/2026-12-31-1549-jdt-proceso-analizamos-desarrollamos-entregamos.png",
+  "estilo": "editorial"
+}
