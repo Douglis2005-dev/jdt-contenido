@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 16.77 s, 158 palabras/min, 4 pausas (la mayor 0.52 s), tono variacion 5.33 st, mediana 130 Hz.
+- Se oye el 100% de lo que dice el guion. Transcripcion: «¿Te bloquea el correo corporativo al cambiar proveedor? El sistema impide actualizar el proveedor manualmente. Con nuestra integración automática, cambiamos el correo y avisamos al usuario. El nuevo proveedor recibe el mensaje sin contratiempos. Hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro 2.67 s — El escritorio se ilumina y una pantalla muestra un mensaje de error en; 2) hyperframes/oscuro 3.2 s — El personaje pulsa un botón y la pantalla se vuelve azul mientras apar; 3) hyperframes/oscuro 4.38 s — Una nube brillante conecta el dominio antiguo con el nuevo y el flujo ; 4) hyperframes/oscuro 3.32 s — El trabajador envía un mensaje y el icono de confirmación verde parpad; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.
