@@ -1,0 +1,204 @@
+{
+  "concepto": "Del papel a los datos",
+  "escenas": [
+    {
+      "escena": "Cámara enfoca una hoja arrugada con notas de pedidos sobre un escritorio negro",
+      "texto": "*¿Aún papel?*",
+      "tipo": "hyperframes",
+      "voz": "¿Sigues anotando pedidos en papel negocio cada día negocio?",
+      "duracion": 3.6
+    },
+    {
+      "escena": "La hoja se escanea y aparece una lista digital azul en pantalla",
+      "texto": "*Datos en vuelo*",
+      "tipo": "hyperframes",
+      "voz": "Escaneamos la hoja y la convertimos en lista digital negocio",
+      "duracion": 3.35
+    },
+    {
+      "escena": "Un tablero muestra gráficos y reportes automáticos sin intervención humana",
+      "texto": "*Reporte automático*",
+      "tipo": "hyperframes",
+      "voz": "El panel actualiza datos en tiempo real negocio",
+      "duracion": 2.97
+    },
+    {
+      "escena": "Leo y Vale trazan la ruta de entregas en un pizarrón gris y comparten con el equipo",
+      "texto": "*Ruta definida*",
+      "tipo": "hyperframes",
+      "voz": "Compartimos la ruta visual con todo el equipo negocio",
+      "duracion": 3.08
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.2
+    }
+  ],
+  "estudio": {
+    "escenas": [
+      {
+        "camara": "tension",
+        "globos": [
+          "¿Anotando pedidos en papel?"
+        ],
+        "hora": "dia",
+        "lugar": "oficina",
+        "objetos": [
+          {
+            "donde": "derecha",
+            "que": "portatil",
+            "suena": false
+          }
+        ],
+        "personajes": [
+          {
+            "acciones": [
+              "agobio",
+              "habla"
+            ],
+            "donde": "centro",
+            "entra": "derecha",
+            "quien": "leo"
+          }
+        ],
+        "plano": "medio",
+        "sonido": {
+          "que": "paper crumpling",
+          "cuando": "inicio"
+        },
+        "titulo": "*¿Aún en papel?*"
+      },
+      {
+        "corte": "iris",
+        "kit": {
+          "componente": "boton",
+          "datos": {
+            "texto": "Digitalizar notas"
+          }
+        },
+        "titulo": "*Datos en vuelo*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "corte": "persiana",
+        "hora": "dia",
+        "lugar": "oficina",
+        "objetos": [
+          {
+            "donde": "derecha",
+            "que": "portatil"
+          }
+        ],
+        "personajes": [
+          {
+            "acciones": [
+              "teclea",
+              "presenta"
+            ],
+            "donde": "centro",
+            "quien": "vale"
+          }
+        ],
+        "plano": "medio",
+        "titulo": "*Reporte automático*",
+        "globos": []
+      },
+      {
+        "corte": "barrido",
+        "hora": "tarde",
+        "lugar": "bodega",
+        "personajes": [
+          {
+            "acciones": [
+              "señala",
+              "habla"
+            ],
+            "donde": "izquierda",
+            "quien": "vale"
+          },
+          {
+            "acciones": [
+              "pulgar",
+              "celebra"
+            ],
+            "donde": "derecha",
+            "quien": "leo"
+          }
+        ],
+        "plano": "entero",
+        "titulo": "*Ruta definida*",
+        "globos": []
+      }
+    ]
+  },
+  "produccion": "Transformación de hoja a datos con fondos gris, azul y amarillo",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\"></div><div data-escena=\"2\"></div><div data-escena=\"3\"></div><div data-escena=\"4\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"camara\":\"tension\",\"globos\":[\"¿Anotando pedidos en papel?\"],\"hora\":\"dia\",\"lugar\":\"oficina\",\"objetos\":[{\"donde\":\"derecha\",\"que\":\"portatil\",\"suena\":false}],\"personajes\":[{\"acciones\":[\"agobio\",\"habla\"],\"donde\":\"centro\",\"entra\":\"derecha\",\"quien\":\"leo\"}],\"plano\":\"medio\",\"sonido\":{\"que\":\"paper crumpling\",\"cuando\":\"inicio\"},\"titulo\":\"*¿Aún en papel?*\"},{\"corte\":\"iris\",\"kit\":{\"componente\":\"boton\",\"datos\":{\"texto\":\"Digitalizar notas\"}},\"titulo\":\"*Datos en vuelo*\",\"personajes\":[],\"globos\":[]},{\"corte\":\"persiana\",\"hora\":\"dia\",\"lugar\":\"oficina\",\"objetos\":[{\"donde\":\"derecha\",\"que\":\"portatil\"}],\"personajes\":[{\"acciones\":[\"teclea\",\"presenta\"],\"donde\":\"centro\",\"quien\":\"vale\"}],\"plano\":\"medio\",\"titulo\":\"*Reporte automático*\",\"globos\":[]},{\"corte\":\"barrido\",\"hora\":\"tarde\",\"lugar\":\"bodega\",\"personajes\":[{\"acciones\":[\"señala\",\"habla\"],\"donde\":\"izquierda\",\"quien\":\"vale\"},{\"acciones\":[\"pulgar\",\"celebra\"],\"donde\":\"derecha\",\"quien\":\"leo\"}],\"plano\":\"entero\",\"titulo\":\"*Ruta definida*\",\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});KIT.fondo(tl);tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.transicion(tl,E[1].inicio,\"iris\");KIT.titular(tl,2,\"*Datos en vuelo*\",E[1].inicio,{top:250,tam:110});KIT.boton(tl,2,E[1].inicio+.25,\"Digitalizar notas\");KIT.transicion(tl,E[2].inicio,\"persiana\");KIT.transicion(tl,E[3].inicio,\"barrido\");dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
+  "salida": "videos/2027-01-01-1559-como-trabajamos-en-jdt.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 7 del revisor + aprobado por el dueño",
+  "audio": "videos/2027-01-01-1559-como-trabajamos-en-jdt.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "efectos": {
+    "motor": "reales",
+    "sonidos": [
+      {
+        "t": 0.25,
+        "que": "globo",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 0.35,
+        "que": "pedido: paper crumpling",
+        "fuente": "earshot"
+      },
+      {
+        "t": 3.65,
+        "que": "corte iris",
+        "fuente": "earshot"
+      },
+      {
+        "t": 3.95,
+        "que": "entra boton",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 7.05,
+        "que": "corte persiana",
+        "fuente": "earshot"
+      },
+      {
+        "t": 7.2,
+        "que": "teclado",
+        "fuente": "earshot"
+      },
+      {
+        "t": 10.07,
+        "que": "corte barrido",
+        "fuente": "earshot"
+      },
+      {
+        "t": 13.2,
+        "que": "corte",
+        "fuente": "earshot"
+      },
+      {
+        "t": 13.65,
+        "que": "subida al logo",
+        "fuente": "earshot"
+      },
+      {
+        "t": 13.65,
+        "que": "logo",
+        "fuente": "earshot"
+      }
+    ]
+  },
+  "audio_mezcla": "videos/2027-01-01-1559-como-trabajamos-en-jdt-mezcla.mp3",
+  "musica": "kalimba-curiosa"
+}

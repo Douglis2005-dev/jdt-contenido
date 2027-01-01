@@ -1,0 +1,104 @@
+{
+  "base": "2027-01-01-1559-como-trabajamos-en-jdt",
+  "escenas": [
+    {
+      "n": 1,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "¿Sigues anotando pedidos en papel negocio cada día negocio?",
+      "palabras": 9,
+      "textos": [
+        "Cámara enfoca una hoja arrugada con notas de pedidos sobre un escritorio negro",
+        "*¿Aún papel?*"
+      ],
+      "dur_s": 3.6,
+      "oido": "Sigue sanotando pedidos en papel negocio cada día negocio,"
+    },
+    {
+      "n": 2,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Escaneamos la hoja y la convertimos en lista digital negocio",
+      "palabras": 10,
+      "textos": [
+        "La hoja se escanea y aparece una lista digital azul en pantalla",
+        "*Datos en vuelo*"
+      ],
+      "dur_s": 3.35,
+      "oido": "escaneamos la hoja y la convertimos en lista digital negocio."
+    },
+    {
+      "n": 3,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "El panel actualiza datos en tiempo real negocio",
+      "palabras": 8,
+      "textos": [
+        "Un tablero muestra gráficos y reportes automáticos sin intervención humana",
+        "*Reporte automático*"
+      ],
+      "dur_s": 2.97,
+      "oido": "El panel actualiza datos en tiempo real negocio."
+    },
+    {
+      "n": 4,
+      "tipo": "hyperframes",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Compartimos la ruta visual con todo el equipo negocio",
+      "palabras": 9,
+      "textos": [
+        "Leo y Vale trazan la ruta de entregas en un pizarrón gris y comparten con el equipo",
+        "*Ruta definida*"
+      ],
+      "dur_s": 3.08,
+      "oido": "Compartimos la ruta visual con todo el equipo negocio."
+    },
+    {
+      "n": 5,
+      "tipo": "cierre",
+      "look": "oscuro",
+      "camara": "",
+      "voz": "Hablemos de tu proyecto",
+      "palabras": 4,
+      "textos": [
+        "@technologicsjdt",
+        "Hablemos de tu proyecto"
+      ],
+      "dur_s": 3.2,
+      "oido": "Hablemos de tu proyecto."
+    }
+  ],
+  "avisos_del_informe": [],
+  "hoja": "borradores/2027-01-01-1559-como-trabajamos-en-jdt.hoja.jpg",
+  "audio_medido": "voz sola",
+  "transcripcion": "Sigue sanotando pedidos en papel negocio cada día negocio, escaneamos la hoja y la convertimos en lista digital negocio. El panel actualiza datos en tiempo real negocio. Compartimos la ruta visual con todo el equipo negocio. Hablemos de tu proyecto.",
+  "coincide_con_guion": 1.0,
+  "sobra_en_la_voz": [],
+  "audio": {
+    "duracion_s": 16.2,
+    "habla_s": 13.9,
+    "inicio_habla_s": 0.16,
+    "pausas": 4,
+    "pausa_mas_larga_s": 0.48,
+    "respiros": 4,
+    "tono": {
+      "mediana_hz": 129,
+      "variacion_st": 5.84,
+      "rango_st": 15.01
+    },
+    "silencio_total": false,
+    "palabras_por_min": 173
+  },
+  "graves": [],
+  "avisos": [],
+  "banner": {
+    "archivo": "banners/2027-01-01-1559-como-trabajamos-en-jdt.png",
+    "ancho": 1080,
+    "alto": 1350
+  },
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 16.2 s, 173 palabras/min, 4 pausas (la mayor 0.48 s), tono variacion 5.84 st, mediana 129 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «Sigue sanotando pedidos en papel negocio cada día negocio, escaneamos la hoja y la convertimos en lista digital negocio. El panel actualiza datos en tiempo real negocio. Compartimos la ruta visual con todo el equipo negocio. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.6 s — Cámara enfoca una hoja arrugada con notas de pedidos sobre un escritor; 2) hyperframes/oscuro 3.35 s — La hoja se escanea y aparece una lista digital azul en pantalla, *Dato; 3) hyperframes/oscuro 2.97 s — Un tablero muestra gráficos y reportes automáticos sin intervención hu; 4) hyperframes/oscuro 3.08 s — Leo y Vale trazan la ruta de entregas en un pizarrón gris y comparten ; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+}
