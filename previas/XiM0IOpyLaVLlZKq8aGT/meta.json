@@ -1,0 +1,56 @@
+{
+  "base": "2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega",
+  "video": "videos/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega.mp4",
+  "guion": "videos/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega.json",
+  "banner": "banners/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega.png",
+  "audio": "videos/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega.mp3",
+  "voz": {
+    "motor": "local",
+    "voz": "Chatterbox",
+    "musica": {
+      "mezcla": "videos/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega-mezcla.mp3",
+      "cortes": 4,
+      "efectos": "reales",
+      "estilo": "cuerdas-con-pulso"
+    }
+  },
+  "motor_banner": "html",
+  "estilo_banner": "estilo_marco_dorado",
+  "duracion_s": 17.08,
+  "informe": {
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 16.68 s, 157 palabras/min, 4 pausas (la mayor 0.52 s), tono variacion 5.03 st, mediana 143 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «Aún buscas el correo del proveedor, analizamos tus procesos y extraemos cada dato del papel. Desarrollamos una aplicación que centraliza información en un tablero. Entregamos automatizaciones que envían alertas y generan reportes al negocio. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 2.4 s — Mano abre libreta y muestra página con espacio en blanco; cámara enfoc; 2) hyperframes/oscuro 3.25 s — Animación de proceso donde íconos de documentos flotan y se agrupan; f; 3) hyperframes/oscuro 3.79 s — Pantalla muestra código y diseño de app conectando módulos; fondo amar; 4) hyperframes/oscuro 4.04 s — Notificaciones aparecen en móvil y PC mientras reporte se genera; fond; 5) cierre/oscuro 3.2 s — Cierre con logo y botón de contacto; fondo gris oscuro, @technologicsj\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "graves": [],
+    "avisos": [],
+    "hoja": "borradores/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega.hoja.jpg",
+    "coincide_con_guion": 1.0,
+    "revision": "borradores/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega.revision.jpg",
+    "audio": {
+      "duracion_s": 16.68,
+      "palabras_por_min": 157,
+      "pausas": 4,
+      "pausa_mas_larga_s": 0.52,
+      "tono": {
+        "mediana_hz": 143,
+        "variacion_st": 5.03,
+        "rango_st": 13.34
+      }
+    }
+  },
+  "archivos": [
+    "banners/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega.caption.txt",
+    "banners/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega.json",
+    "banners/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega.png",
+    "borradores/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega.hoja.jpg",
+    "borradores/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega.informe.json",
+    "borradores/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega.informe.md",
+    "borradores/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega.md",
+    "borradores/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega.revision.jpg",
+    "html/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega-hyperframes.html",
+    "videos/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega-mezcla.mp3",
+    "videos/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega.caption.txt",
+    "videos/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega.json",
+    "videos/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega.mp3",
+    "videos/2027-01-01-1000-proceso-jdt-analisis-desarrollo-entrega.mp4"
+  ],
+  "propuesta": "XiM0IOpyLaVLlZKq8aGT"
+}

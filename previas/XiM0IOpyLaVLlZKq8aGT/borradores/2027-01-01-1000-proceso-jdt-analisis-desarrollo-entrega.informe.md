@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 16.68 s, 157 palabras/min, 4 pausas (la mayor 0.52 s), tono variacion 5.03 st, mediana 143 Hz.
+- Se oye el 100% de lo que dice el guion. Transcripcion: «Aún buscas el correo del proveedor, analizamos tus procesos y extraemos cada dato del papel. Desarrollamos una aplicación que centraliza información en un tablero. Entregamos automatizaciones que envían alertas y generan reportes al negocio. Hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro 2.4 s — Mano abre libreta y muestra página con espacio en blanco; cámara enfoc; 2) hyperframes/oscuro 3.25 s — Animación de proceso donde íconos de documentos flotan y se agrupan; f; 3) hyperframes/oscuro 3.79 s — Pantalla muestra código y diseño de app conectando módulos; fondo amar; 4) hyperframes/oscuro 4.04 s — Notificaciones aparecen en móvil y PC mientras reporte se genera; fond; 5) cierre/oscuro 3.2 s — Cierre con logo y botón de contacto; fondo gris oscuro, @technologicsj
+- Sin alertas: las medidas estan dentro de lo comodo.
