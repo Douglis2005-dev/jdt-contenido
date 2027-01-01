@@ -1,5 +1,5 @@
 INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
 - Voz: 16.2 s, 173 palabras/min, 4 pausas (la mayor 0.48 s), tono variacion 5.84 st, mediana 129 Hz.
-- Se oye el 100% de lo que dice el guion. Transcripcion: «Sigue sanotando pedidos en papel negocio cada día negocio, escaneamos la hoja y la convertimos en lista digital negocio. El panel actualiza datos en tiempo real negocio. Compartimos la ruta visual con todo el equipo negocio. Hablemos de tu proyecto.»
+- Se oye el 100% de lo que dice el guion. Transcripcion: «¿Sigues anotando pedidos en papel negocio cada día negocio? Escaneamos la hoja y la convertimos en lista digital negocio. El panel actualiza datos en tiempo real negocio. Compartimos la ruta visual con todo el equipo negocio. Hablemos de tu proyecto.»
 - Escenas: 1) hyperframes/oscuro 3.6 s — Cámara enfoca una hoja arrugada con notas de pedidos sobre un escritor; 2) hyperframes/oscuro 3.35 s — La hoja se escanea y aparece una lista digital azul en pantalla, *Dato; 3) hyperframes/oscuro 2.97 s — Un tablero muestra gráficos y reportes automáticos sin intervención hu; 4) hyperframes/oscuro 3.08 s — Leo y Vale trazan la ruta de entregas en un pizarrón gris y comparten ; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto
 - Sin alertas: las medidas estan dentro de lo comodo.

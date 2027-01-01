@@ -1,29 +1,29 @@
 {
-  "base": "2027-01-01-1559-como-trabajamos-en-jdt",
-  "video": "videos/2027-01-01-1559-como-trabajamos-en-jdt.mp4",
-  "guion": "videos/2027-01-01-1559-como-trabajamos-en-jdt.json",
-  "banner": "banners/2027-01-01-1559-como-trabajamos-en-jdt.png",
-  "audio": "videos/2027-01-01-1559-como-trabajamos-en-jdt.mp3",
+  "base": "2027-01-01-1612-como-trabajamos-en-jdt",
+  "video": "videos/2027-01-01-1612-como-trabajamos-en-jdt.mp4",
+  "guion": "videos/2027-01-01-1612-como-trabajamos-en-jdt.json",
+  "banner": "banners/2027-01-01-1612-como-trabajamos-en-jdt.png",
+  "audio": "videos/2027-01-01-1612-como-trabajamos-en-jdt.mp3",
   "voz": {
     "motor": "local",
     "voz": "Chatterbox",
     "musica": {
-      "mezcla": "videos/2027-01-01-1559-como-trabajamos-en-jdt-mezcla.mp3",
+      "mezcla": "videos/2027-01-01-1612-como-trabajamos-en-jdt-mezcla.mp3",
       "cortes": 4,
       "efectos": "reales",
       "estilo": "kalimba-curiosa"
     }
   },
   "motor_banner": "html",
-  "estilo_banner": "amarillo-total",
+  "estilo_banner": "estilo_marco_dorado",
   "duracion_s": 16.45,
   "informe": {
-    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 16.2 s, 173 palabras/min, 4 pausas (la mayor 0.48 s), tono variacion 5.84 st, mediana 129 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «Sigue sanotando pedidos en papel negocio cada día negocio, escaneamos la hoja y la convertimos en lista digital negocio. El panel actualiza datos en tiempo real negocio. Compartimos la ruta visual con todo el equipo negocio. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.6 s — Cámara enfoca una hoja arrugada con notas de pedidos sobre un escritor; 2) hyperframes/oscuro 3.35 s — La hoja se escanea y aparece una lista digital azul en pantalla, *Dato; 3) hyperframes/oscuro 2.97 s — Un tablero muestra gráficos y reportes automáticos sin intervención hu; 4) hyperframes/oscuro 3.08 s — Leo y Vale trazan la ruta de entregas en un pizarrón gris y comparten ; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
+    "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 16.2 s, 173 palabras/min, 4 pausas (la mayor 0.48 s), tono variacion 5.84 st, mediana 129 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «¿Sigues anotando pedidos en papel negocio cada día negocio? Escaneamos la hoja y la convertimos en lista digital negocio. El panel actualiza datos en tiempo real negocio. Compartimos la ruta visual con todo el equipo negocio. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.6 s — Cámara enfoca una hoja arrugada con notas de pedidos sobre un escritor; 2) hyperframes/oscuro 3.35 s — La hoja se escanea y aparece una lista digital azul en pantalla, *Dato; 3) hyperframes/oscuro 2.97 s — Un tablero muestra gráficos y reportes automáticos sin intervención hu; 4) hyperframes/oscuro 3.08 s — Leo y Vale trazan la ruta de entregas en un pizarrón gris y comparten ; 5) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo.",
     "graves": [],
     "avisos": [],
-    "hoja": "borradores/2027-01-01-1559-como-trabajamos-en-jdt.hoja.jpg",
+    "hoja": "borradores/2027-01-01-1612-como-trabajamos-en-jdt.hoja.jpg",
     "coincide_con_guion": 1.0,
-    "revision": "borradores/2027-01-01-1559-como-trabajamos-en-jdt.revision.jpg",
+    "revision": "borradores/2027-01-01-1612-como-trabajamos-en-jdt.revision.jpg",
     "audio": {
       "duracion_s": 16.2,
       "palabras_por_min": 173,
@@ -37,20 +37,20 @@
     }
   },
   "archivos": [
-    "banners/2027-01-01-1559-como-trabajamos-en-jdt.caption.txt",
-    "banners/2027-01-01-1559-como-trabajamos-en-jdt.json",
-    "banners/2027-01-01-1559-como-trabajamos-en-jdt.png",
-    "borradores/2027-01-01-1559-como-trabajamos-en-jdt.hoja.jpg",
-    "borradores/2027-01-01-1559-como-trabajamos-en-jdt.informe.json",
-    "borradores/2027-01-01-1559-como-trabajamos-en-jdt.informe.md",
-    "borradores/2027-01-01-1559-como-trabajamos-en-jdt.md",
-    "borradores/2027-01-01-1559-como-trabajamos-en-jdt.revision.jpg",
-    "html/2027-01-01-1559-como-trabajamos-en-jdt-hyperframes.html",
-    "videos/2027-01-01-1559-como-trabajamos-en-jdt-mezcla.mp3",
-    "videos/2027-01-01-1559-como-trabajamos-en-jdt.caption.txt",
-    "videos/2027-01-01-1559-como-trabajamos-en-jdt.json",
-    "videos/2027-01-01-1559-como-trabajamos-en-jdt.mp3",
-    "videos/2027-01-01-1559-como-trabajamos-en-jdt.mp4"
+    "banners/2027-01-01-1612-como-trabajamos-en-jdt.caption.txt",
+    "banners/2027-01-01-1612-como-trabajamos-en-jdt.json",
+    "banners/2027-01-01-1612-como-trabajamos-en-jdt.png",
+    "borradores/2027-01-01-1612-como-trabajamos-en-jdt.hoja.jpg",
+    "borradores/2027-01-01-1612-como-trabajamos-en-jdt.informe.json",
+    "borradores/2027-01-01-1612-como-trabajamos-en-jdt.informe.md",
+    "borradores/2027-01-01-1612-como-trabajamos-en-jdt.md",
+    "borradores/2027-01-01-1612-como-trabajamos-en-jdt.revision.jpg",
+    "html/2027-01-01-1612-como-trabajamos-en-jdt-hyperframes.html",
+    "videos/2027-01-01-1612-como-trabajamos-en-jdt-mezcla.mp3",
+    "videos/2027-01-01-1612-como-trabajamos-en-jdt.caption.txt",
+    "videos/2027-01-01-1612-como-trabajamos-en-jdt.json",
+    "videos/2027-01-01-1612-como-trabajamos-en-jdt.mp3",
+    "videos/2027-01-01-1612-como-trabajamos-en-jdt.mp4"
   ],
   "propuesta": "AWJFHc63gpoJpRf4g1Pf"
 }

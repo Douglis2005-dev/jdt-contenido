@@ -3,7 +3,7 @@
 - Origen: oficina de agentes (propuesta AWJFHc63gpoJpRf4g1Pf), aprobada por el dueño en /admin.
 - Tipo de pieza: detras · Nota del revisor: 7/10
 - Fuente: jdt:como-trabaja-jdt · Servicio: Software a medida y automatización de procesos
-- Voz: local (Chatterbox) · Banner: motor html, estilo amarillo-total
+- Voz: local (Chatterbox) · Banner: motor html, estilo estilo_marco_dorado
 - Banner sobre: El informe para gerencia que alguien arma a mano cada lunes
 
 ## Quién hizo qué
