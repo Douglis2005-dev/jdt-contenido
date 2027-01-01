@@ -3,7 +3,7 @@
 - Origen: oficina de agentes (propuesta XiM0IOpyLaVLlZKq8aGT), aprobada por el dueño en /admin.
 - Tipo de pieza: detras · Nota del revisor: 6/10
 - Fuente: https://news.ycombinator.com/item?id=51145835 · Servicio: Software a medida («se adapta a tu proceso, no al revés»)
-- Voz: local (Chatterbox) · Banner: motor html, estilo cromo-dorado
+- Voz: local (Chatterbox) · Banner: motor html, estilo bento
 - Banner sobre: ¿Una IA que responde por ti sin que nadie revise? Mejor con revisión humana
 
 ## Quién hizo qué
@@ -23,4 +23,4 @@
 ¿Aún buscas el correo del proveedor? Analizamos procesos y extraemos datos del papel. Desarrollamos una app que centraliza información en un tablero. Entregamos automatizaciones con alertas y reportes al negocio. Hablemos de tu proyecto. @technologicsjdt #SoftwareAMedida #AutomatizacionDeProcesos #Bogota
 
 ## Caption del banner
-¿Cansado de perder tiempo con proveedores y correos sin control? En JDT Technologics te ayudamos a organizar y automatizar cada paso, avisando y registrando cada envío y cada mensaje para que lleguen a tiempo. Descubre cómo nuestra solución integral mejora la eficiencia y reduce errores. Hablemos de tu proyecto @technologicsjdt #SoftwareAMedida #AutomatizacionDeProcesos #GestiónDeProveedores #Bogota
+¿Necesitas respuestas IA confiables? En JDT Technologics combinamos la potencia de la IA con revisión humana: avisa, revisa y registra cada respuesta. Configura alertas, revisa manualmente y lleva un registro completo. Hablemos de tu proyecto @technologicsjdt #SoftwareBogota #AutomatizacionDeProcesos #SoftwareAMedida

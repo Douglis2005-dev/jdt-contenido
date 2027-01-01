@@ -1,0 +1,14 @@
+{
+  "cta": "Hablemos de tu proyecto",
+  "etiqueta": "CONSEJO",
+  "icono": "check",
+  "puntos": [
+    "Activa verificación manual antes",
+    "Configura alertas de anomalías",
+    "Registra y revisa cada respuesta"
+  ],
+  "subtitulo": "Mejora la calidad de tus respuestas automatizadas",
+  "titulo": "Responde IA con revisión humana",
+  "salida": "banners/2027-01-01-1030-proceso-jdt-analisis-desarrollo-entrega.png",
+  "estilo": "bento"
+}

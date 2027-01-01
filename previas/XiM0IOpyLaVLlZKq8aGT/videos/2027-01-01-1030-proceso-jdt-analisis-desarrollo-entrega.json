@@ -42,12 +42,12 @@
       {
         "corte": "barrido",
         "kit": {
-          "componente": "notas",
+          "componente": "chat",
           "datos": {
-            "palabras": [
-              "Buscar",
-              "Proveedor",
-              "Correo"
+            "pregunta": "¿Cuál es la mejor opción?",
+            "respuesta": [
+              "Nuestro algoritmo sugiere X.",
+              "Revisa con tu experto."
             ]
           }
         },
@@ -55,7 +55,7 @@
           "que": "paper flip",
           "cuando": "inicio"
         },
-        "titulo": "*Libreta* *Correo*",
+        "titulo": "*IA* *Respuesta*",
         "personajes": [],
         "globos": []
       },
@@ -143,11 +143,11 @@
       }
     ]
   },
-  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\"></div><div data-escena=\"2\"></div><div data-escena=\"3\"></div><div data-escena=\"4\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"corte\":\"barrido\",\"kit\":{\"componente\":\"notas\",\"datos\":{\"palabras\":[\"Buscar\",\"Proveedor\",\"Correo\"]}},\"sonido\":{\"que\":\"paper flip\",\"cuando\":\"inicio\"},\"titulo\":\"*Libreta* *Correo*\",\"personajes\":[],\"globos\":[]},{\"corte\":\"iris\",\"kit\":{\"componente\":\"progreso\",\"datos\":{\"items\":[\"Escaneo\",\"Clasificación\",\"Integración\"],\"titulo\":\"Datos al *máximo*\"}},\"sonido\":{\"que\":\"soft whoosh\",\"cuando\":\"inicio\"},\"titulo\":\"*Análisis* *Datos*\",\"personajes\":[],\"globos\":[]},{\"corte\":\"persiana\",\"kit\":{\"componente\":\"kanban\",\"datos\":{\"cubo\":\"CRM\",\"columnas\":[[\"Ideas\",[[\"Nuevo módulo\",\"\"]]],[\"En progreso\",[[\"Diseño UI\",\"\"]]],[\"Listo\",[[\"Tablero activo\",\"\"]]]]}},\"sonido\":{\"que\":\"click\",\"cuando\":\"inicio\"},\"titulo\":\"*Desarrollo* *Tablero*\",\"personajes\":[],\"globos\":[]},{\"kit\":{\"componente\":\"notificacion\",\"datos\":{\"texto\":\"Reporte generado\",\"titulo\":\"Alerta\"}},\"sonido\":{\"que\":\"notification ping\",\"cuando\":\"inicio\"},\"titulo\":\"*Entrega* *Automatización*\",\"personajes\":[],\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});KIT.fondo(tl);tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.titular(tl,1,\"*Libreta* *Correo*\",E[0].inicio,{top:250,tam:110});KIT.notas(tl,1,[\"Buscar\",\"Proveedor\",\"Correo\"],E[0].inicio+.05,E[0].duracion-.6);KIT.transicion(tl,E[1].inicio,\"iris\");KIT.titular(tl,2,\"*Análisis* *Datos*\",E[1].inicio,{top:250,tam:110});KIT.progreso(tl,2,E[1].inicio+.25,\"Datos al *máximo*\",[\"Escaneo\",\"Clasificación\",\"Integración\"]);KIT.transicion(tl,E[2].inicio,\"persiana\");KIT.claro(tl,3,E[2].inicio);KIT.subtitulo(tl,3,E[2].inicio+.1,\"*Desarrollo* *Tablero*\",{top:250});KIT.kanban(tl,3,E[2].inicio+.25,{\"cubo\":\"CRM\",\"columnas\":[[\"Ideas\",[[\"Nuevo módulo\",\"\"]]],[\"En progreso\",[[\"Diseño UI\",\"\"]]],[\"Listo\",[[\"Tablero activo\",\"\"]]]]});KIT.titular(tl,4,\"*Entrega* *Automatización*\",E[3].inicio,{top:250,tam:110});KIT.notificacion(tl,4,E[3].inicio+.25,{\"texto\":\"Reporte generado\",\"titulo\":\"Alerta\",\"top\":700});dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
-  "salida": "videos/2027-01-01-1017-proceso-jdt-analisis-desarrollo-entrega.mp4",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\"></div><div data-escena=\"2\"></div><div data-escena=\"3\"></div><div data-escena=\"4\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"corte\":\"barrido\",\"kit\":{\"componente\":\"chat\",\"datos\":{\"pregunta\":\"¿Cuál es la mejor opción?\",\"respuesta\":[\"Nuestro algoritmo sugiere X.\",\"Revisa con tu experto.\"]}},\"sonido\":{\"que\":\"paper flip\",\"cuando\":\"inicio\"},\"titulo\":\"*IA* *Respuesta*\",\"personajes\":[],\"globos\":[]},{\"corte\":\"iris\",\"kit\":{\"componente\":\"progreso\",\"datos\":{\"items\":[\"Escaneo\",\"Clasificación\",\"Integración\"],\"titulo\":\"Datos al *máximo*\"}},\"sonido\":{\"que\":\"soft whoosh\",\"cuando\":\"inicio\"},\"titulo\":\"*Análisis* *Datos*\",\"personajes\":[],\"globos\":[]},{\"corte\":\"persiana\",\"kit\":{\"componente\":\"kanban\",\"datos\":{\"cubo\":\"CRM\",\"columnas\":[[\"Ideas\",[[\"Nuevo módulo\",\"\"]]],[\"En progreso\",[[\"Diseño UI\",\"\"]]],[\"Listo\",[[\"Tablero activo\",\"\"]]]]}},\"sonido\":{\"que\":\"click\",\"cuando\":\"inicio\"},\"titulo\":\"*Desarrollo* *Tablero*\",\"personajes\":[],\"globos\":[]},{\"kit\":{\"componente\":\"notificacion\",\"datos\":{\"texto\":\"Reporte generado\",\"titulo\":\"Alerta\"}},\"sonido\":{\"que\":\"notification ping\",\"cuando\":\"inicio\"},\"titulo\":\"*Entrega* *Automatización*\",\"personajes\":[],\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});KIT.fondo(tl);tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.titular(tl,1,\"*IA* *Respuesta*\",E[0].inicio,{top:250,tam:110});KIT.chat(tl,1,E[0].inicio+.05,\"¿Cuál es la mejor opción?\",[\"Nuestro algoritmo sugiere X.\",\"Revisa con tu experto.\"]);KIT.transicion(tl,E[1].inicio,\"iris\");KIT.titular(tl,2,\"*Análisis* *Datos*\",E[1].inicio,{top:250,tam:110});KIT.progreso(tl,2,E[1].inicio+.25,\"Datos al *máximo*\",[\"Escaneo\",\"Clasificación\",\"Integración\"]);KIT.transicion(tl,E[2].inicio,\"persiana\");KIT.claro(tl,3,E[2].inicio);KIT.subtitulo(tl,3,E[2].inicio+.1,\"*Desarrollo* *Tablero*\",{top:250});KIT.kanban(tl,3,E[2].inicio+.25,{\"cubo\":\"CRM\",\"columnas\":[[\"Ideas\",[[\"Nuevo módulo\",\"\"]]],[\"En progreso\",[[\"Diseño UI\",\"\"]]],[\"Listo\",[[\"Tablero activo\",\"\"]]]]});KIT.titular(tl,4,\"*Entrega* *Automatización*\",E[3].inicio,{top:250,tam:110});KIT.notificacion(tl,4,E[3].inicio+.25,{\"texto\":\"Reporte generado\",\"titulo\":\"Alerta\",\"top\":700});dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
+  "salida": "videos/2027-01-01-1030-proceso-jdt-analisis-desarrollo-entrega.mp4",
   "origen": "oficina de agentes",
   "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
-  "audio": "videos/2027-01-01-1017-proceso-jdt-analisis-desarrollo-entrega.mp3",
+  "audio": "videos/2027-01-01-1030-proceso-jdt-analisis-desarrollo-entrega.mp3",
   "sincronia": "exacta",
   "voz_motor": "local",
   "voz_local_motor": "chatterbox",
@@ -156,7 +156,7 @@
     "sonidos": [
       {
         "t": 0.3,
-        "que": "entra notas",
+        "que": "entra chat",
         "fuente": "real-sfx"
       },
       {
@@ -224,6 +224,6 @@
       "pedido: paper flip"
     ]
   },
-  "audio_mezcla": "videos/2027-01-01-1017-proceso-jdt-analisis-desarrollo-entrega-mezcla.mp3",
-  "musica": "cuerdas-con-pulso"
+  "audio_mezcla": "videos/2027-01-01-1030-proceso-jdt-analisis-desarrollo-entrega-mezcla.mp3",
+  "musica": "kalimba-curiosa"
 }

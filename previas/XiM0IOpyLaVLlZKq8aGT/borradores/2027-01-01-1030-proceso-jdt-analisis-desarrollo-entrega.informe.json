@@ -1,5 +1,5 @@
 {
-  "base": "2027-01-01-1017-proceso-jdt-analisis-desarrollo-entrega",
+  "base": "2027-01-01-1030-proceso-jdt-analisis-desarrollo-entrega",
   "escenas": [
     {
       "n": 1,
@@ -74,7 +74,7 @@
     }
   ],
   "avisos_del_informe": [],
-  "hoja": "borradores/2027-01-01-1017-proceso-jdt-analisis-desarrollo-entrega.hoja.jpg",
+  "hoja": "borradores/2027-01-01-1030-proceso-jdt-analisis-desarrollo-entrega.hoja.jpg",
   "audio_medido": "voz sola",
   "transcripcion": "Aún buscas el correo del proveedor, analizamos tus procesos y extraemos cada dato del papel. Desarrollamos una aplicación que centraliza información en un tablero. Entregamos automatizaciones que envían alertas y generan reportes al negocio. Hablemos de tu proyecto.",
   "coincide_con_guion": 1.0,
@@ -97,7 +97,7 @@
   "graves": [],
   "avisos": [],
   "banner": {
-    "archivo": "banners/2027-01-01-1017-proceso-jdt-analisis-desarrollo-entrega.png",
+    "archivo": "banners/2027-01-01-1030-proceso-jdt-analisis-desarrollo-entrega.png",
     "ancho": 1080,
     "alto": 1350
   },
