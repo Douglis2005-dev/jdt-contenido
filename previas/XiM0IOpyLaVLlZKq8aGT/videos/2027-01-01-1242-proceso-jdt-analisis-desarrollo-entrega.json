@@ -1,0 +1,189 @@
+{
+  "concepto": "Cambio de proveedor de correo sin interrupciones",
+  "escenas": [
+    {
+      "escena": "El escritorio se ilumina y una pantalla muestra un mensaje de error en rojo",
+      "texto": "*Bloqueo* *Correo*",
+      "tipo": "hyperframes",
+      "voz": "¿Te bloquea el correo corporativo al cambiar proveedor?",
+      "duracion": 2.67
+    },
+    {
+      "escena": "El personaje pulsa un botón y la pantalla se vuelve azul mientras aparece un subtítulo resaltado: Cambio en proceso sin perder mensajes",
+      "texto": "*Actualización* *Fallida*",
+      "tipo": "hyperframes",
+      "voz": "El sistema impide actualizar el proveedor manualmente.",
+      "duracion": 3.2
+    },
+    {
+      "escena": "Una nube brillante conecta el dominio antiguo con el nuevo y el flujo fluye sin fricción",
+      "texto": "*Automatización* *Sin* *Errores*",
+      "tipo": "hyperframes",
+      "voz": "Con nuestra integración automática cambiamos el correo y avisamos al usuario.",
+      "duracion": 4.38
+    },
+    {
+      "escena": "El trabajador envía un mensaje y el icono de confirmación verde parpadea, la cámara se enfoca en él satisfecho",
+      "texto": "*Éxito* *Entrega*",
+      "tipo": "hyperframes",
+      "voz": "El nuevo proveedor recibe el mensaje sin contratiempos.",
+      "duracion": 3.32
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto.",
+      "duracion": 3.2
+    }
+  ],
+  "estudio": {
+    "escenas": [
+      {
+        "corte": "barrido",
+        "kit": {
+          "componente": "bombilla",
+          "datos": {
+            "texto": "*Bloqueo* *Correo*"
+          }
+        },
+        "titulo": "*Bloqueo* *Correo*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "corte": "iris",
+        "kit": {
+          "componente": "notificacion",
+          "datos": {
+            "texto": "El sistema no permite actualizar manualmente",
+            "titulo": "Error de actualización"
+          }
+        },
+        "titulo": "*Actualización* *Fallida*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "corte": "persiana",
+        "kit": {
+          "componente": "kanban",
+          "datos": {
+            "cubo": "CRM",
+            "columnas": [
+              [
+                "Inicio",
+                [
+                  [
+                    "Migrar dominio",
+                    ""
+                  ]
+                ]
+              ],
+              [
+                "En proceso",
+                [
+                  [
+                    "Sincronizar datos",
+                    ""
+                  ]
+                ]
+              ],
+              [
+                "Listo",
+                [
+                  [
+                    "Correo activo",
+                    ""
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        "titulo": "*Automatización* *Sin* *Errores*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "kit": {
+          "componente": "repartidor",
+          "datos": {
+            "boton": "¡Listo!",
+            "texto": "El nuevo proveedor recibe el mensaje sin contratiempos"
+          }
+        },
+        "titulo": "*Éxito* *Entrega*",
+        "personajes": [],
+        "globos": []
+      }
+    ]
+  },
+  "formato": "reel",
+  "producción": "animación con colores marca, glitch puntual y dos looks distintos",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\"></div><div data-escena=\"2\"></div><div data-escena=\"3\"></div><div data-escena=\"4\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"corte\":\"barrido\",\"kit\":{\"componente\":\"bombilla\",\"datos\":{\"texto\":\"*Bloqueo* *Correo*\"}},\"titulo\":\"*Bloqueo* *Correo*\",\"personajes\":[],\"globos\":[]},{\"corte\":\"iris\",\"kit\":{\"componente\":\"notificacion\",\"datos\":{\"texto\":\"El sistema no permite actualizar manualmente\",\"titulo\":\"Error de actualización\"}},\"titulo\":\"*Actualización* *Fallida*\",\"personajes\":[],\"globos\":[]},{\"corte\":\"persiana\",\"kit\":{\"componente\":\"kanban\",\"datos\":{\"cubo\":\"CRM\",\"columnas\":[[\"Inicio\",[[\"Migrar dominio\",\"\"]]],[\"En proceso\",[[\"Sincronizar datos\",\"\"]]],[\"Listo\",[[\"Correo activo\",\"\"]]]]}},\"titulo\":\"*Automatización* *Sin* *Errores*\",\"personajes\":[],\"globos\":[]},{\"kit\":{\"componente\":\"repartidor\",\"datos\":{\"boton\":\"¡Listo!\",\"texto\":\"El nuevo proveedor recibe el mensaje sin contratiempos\"}},\"titulo\":\"*Éxito* *Entrega*\",\"personajes\":[],\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});KIT.fondo(tl);tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.titular(tl,1,\"*Bloqueo* *Correo*\",E[0].inicio,{top:250,tam:110});KIT.bombilla(tl,1,E[0].inicio+.05,{\"texto\":\"*Bloqueo* *Correo*\"});KIT.transicion(tl,E[1].inicio,\"iris\");KIT.titular(tl,2,\"*Actualización* *Fallida*\",E[1].inicio,{top:250,tam:110});KIT.notificacion(tl,2,E[1].inicio+.25,{\"texto\":\"El sistema no permite actualizar manualmente\",\"titulo\":\"Error de actualización\",\"top\":700});KIT.transicion(tl,E[2].inicio,\"persiana\");KIT.claro(tl,3,E[2].inicio);KIT.subtitulo(tl,3,E[2].inicio+.1,\"*Automatización* *Sin* *Errores*\",{top:250});KIT.kanban(tl,3,E[2].inicio+.25,{\"cubo\":\"CRM\",\"columnas\":[[\"Inicio\",[[\"Migrar dominio\",\"\"]]],[\"En proceso\",[[\"Sincronizar datos\",\"\"]]],[\"Listo\",[[\"Correo activo\",\"\"]]]]});KIT.titular(tl,4,\"*Éxito* *Entrega*\",E[3].inicio,{top:250,tam:110});KIT.repartidor(tl,4,E[3].inicio+.25,{\"boton\":\"¡Listo!\",\"texto\":\"El nuevo proveedor recibe el mensaje sin contratiempos\"});dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
+  "salida": "videos/2027-01-01-1242-proceso-jdt-analisis-desarrollo-entrega.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 6 del revisor + aprobado por el dueño",
+  "audio": "videos/2027-01-01-1242-proceso-jdt-analisis-desarrollo-entrega.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "chatterbox",
+  "efectos": {
+    "motor": "reales",
+    "sonidos": [
+      {
+        "t": 0.3,
+        "que": "entra bombilla",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 2.72,
+        "que": "corte iris",
+        "fuente": "earshot"
+      },
+      {
+        "t": 3.02,
+        "que": "entra notificacion",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 5.97,
+        "que": "corte persiana",
+        "fuente": "earshot"
+      },
+      {
+        "t": 6.27,
+        "que": "entra kanban",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 10.4,
+        "que": "corte",
+        "fuente": "earshot"
+      },
+      {
+        "t": 10.7,
+        "que": "entra repartidor",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 13.77,
+        "que": "corte",
+        "fuente": "earshot"
+      },
+      {
+        "t": 14.22,
+        "que": "subida al logo",
+        "fuente": "earshot"
+      },
+      {
+        "t": 14.22,
+        "que": "logo",
+        "fuente": "earshot"
+      }
+    ]
+  },
+  "audio_mezcla": "videos/2027-01-01-1242-proceso-jdt-analisis-desarrollo-entrega-mezcla.mp3",
+  "musica": "kalimba-curiosa"
+}
