@@ -1,0 +1,5 @@
+INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):
+- Voz: 17.93 s, 155 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.57 st, mediana 188 Hz.
+- Se oye el 100% de lo que dice el guion. Transcripcion: «Son las siete y el informe sigue en blanco. Paso uno, conectas las fuentes de datos. Paso dos y tres. Agentes recorren y resumen. El reporte aparece listo en segundos. El líder ve métricas claras y decide. Hablemos de tu proyecto.»
+- Escenas: 1) hyperframes/oscuro 3.3 s — Reloj marca las siete lunes bandeja llena hoja Excel en blanco cámara ; 2) hyperframes/oscuro 3.04 s — Pantalla muestra lista de fuentes ERP CRM hojas que se ordenan en colu; 3) hyperframes/oscuro 3.12 s — Terminal muestra flujo automático agentes recorren datos resumen métri; 4) hyperframes/oscuro 2.54 s — Contador regresivo cuenta segundos reporte PDF aparece en bandeja entr; 5) hyperframes/oscuro 2.73 s — Dashboard libre muestra métricas claras gerente sonríe toma decisión s; 6) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto
+- Sin alertas: las medidas estan dentro de lo comodo.

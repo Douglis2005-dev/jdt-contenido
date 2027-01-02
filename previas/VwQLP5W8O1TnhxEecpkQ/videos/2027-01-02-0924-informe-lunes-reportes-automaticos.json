@@ -1,0 +1,271 @@
+{
+  "concepto": "El informe del lunes se arma solo en tres pasos",
+  "escenas": [
+    {
+      "escena": "Reloj marca las siete lunes bandeja llena hoja Excel en blanco cámara hace zoom al documento vacío",
+      "texto": "*Informe* *Lunes*",
+      "tipo": "hyperframes",
+      "voz": "Son las siete y el informe sigue en blanco.",
+      "duracion": 3.301
+    },
+    {
+      "escena": "Pantalla muestra lista de fuentes ERP CRM hojas que se ordenan en columna fija paso uno resaltado",
+      "texto": "*Paso 1* *Fuentes*",
+      "tipo": "hyperframes",
+      "voz": "Paso uno. Conectas las fuentes de datos.",
+      "duracion": 3.043
+    },
+    {
+      "escena": "Terminal muestra flujo automático agentes recorren datos resumen métricas fijas paso dos y tres resaltados",
+      "texto": "*Paso 2* *Paso 3*",
+      "tipo": "hyperframes",
+      "voz": "Paso dos y tres. Agentes recorren y resumen.",
+      "duracion": 3.119
+    },
+    {
+      "escena": "Contador regresivo cuenta segundos reporte PDF aparece en bandeja entrada listo para revisar",
+      "texto": "*Segundos* *Listo*",
+      "tipo": "hyperframes",
+      "voz": "El reporte aparece listo en segundos.",
+      "duracion": 2.544
+    },
+    {
+      "escena": "Dashboard libre muestra métricas claras gerente sonríe toma decisión sin abrir Excel",
+      "texto": "*Métricas* *Decide*",
+      "tipo": "hyperframes",
+      "voz": "El líder ve métricas claras y decide.",
+      "duracion": 2.725
+    },
+    {
+      "subtexto": "@technologicsjdt",
+      "texto": "Hablemos de tu proyecto",
+      "tipo": "cierre",
+      "voz": "Hablemos de tu proyecto",
+      "duracion": 3.2
+    }
+  ],
+  "estudio": {
+    "escenas": [
+      {
+        "corte": "barrido",
+        "kit": {
+          "componente": "notas",
+          "datos": {
+            "palabras": [
+              "Informe",
+              "Lunes",
+              "Vacío",
+              "Revisar"
+            ]
+          }
+        },
+        "personajes": [
+          {
+            "acciones": [
+              "agobio",
+              "piensa"
+            ],
+            "donde": "centro",
+            "entra": "izquierda",
+            "habla": false,
+            "quien": "leo"
+          }
+        ],
+        "titulo": "*Informe* *Lunes*",
+        "lugar": "oficina",
+        "plano": "medio",
+        "globos": []
+      },
+      {
+        "corte": "iris",
+        "kit": {
+          "componente": "tareas",
+          "datos": {
+            "items": [
+              "ERP",
+              "CRM",
+              "Hojas"
+            ],
+            "pedido": "Conectar fuentes",
+            "titulo": "Fuentes de *datos*"
+          }
+        },
+        "sonido": {
+          "que": "page turning",
+          "cuando": "inicio"
+        },
+        "titulo": "*Paso 1* *Fuentes*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "corte": "persiana",
+        "kit": {
+          "componente": "terminal",
+          "datos": {
+            "pruebas": 0,
+            "comando": "Ejecutar agentes",
+            "logs": [
+              "Recopilando",
+              "Resumiendo",
+              "Generando métricas"
+            ]
+          }
+        },
+        "sonido": {
+          "que": "keyboard typing",
+          "cuando": "inicio"
+        },
+        "titulo": "*Paso 2* *Paso 3*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "kit": {
+          "componente": "notificacion",
+          "datos": {
+            "texto": "PDF listo",
+            "titulo": "Reporte listo"
+          }
+        },
+        "sonido": {
+          "que": "timer tick",
+          "cuando": "inicio"
+        },
+        "titulo": "*Segundos* *Listo*",
+        "personajes": [],
+        "globos": []
+      },
+      {
+        "kit": {
+          "componente": "progreso",
+          "datos": {
+            "items": [
+              "Ventas ↑",
+              "Costos ↓",
+              "Clientes felices"
+            ],
+            "titulo": "Métricas claras"
+          }
+        },
+        "personajes": [
+          {
+            "acciones": [
+              "habla",
+              "habla"
+            ],
+            "donde": "centro",
+            "entra": "derecha",
+            "habla": false,
+            "quien": "vale"
+          }
+        ],
+        "sonido": {
+          "que": "cash register",
+          "cuando": "inicio"
+        },
+        "titulo": "*Métricas* *Decide*",
+        "lugar": "oficina",
+        "plano": "medio",
+        "globos": []
+      }
+    ]
+  },
+  "formato": "util",
+  "produccion": "fondo azul marino y gris claro con acentos amarillo y dorado",
+  "hyperframes": "<!doctype html><html lang=\"es\"><head><style>body{margin:0;background:#0A0E27}#root{position:relative;width:1080px;height:1920px;font-family:Montserrat}#jdt-pelicula{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body><div id=\"root\" data-composition-id=\"main\"><canvas id=\"jdt-pelicula\" width=\"1080\" height=\"1920\"></canvas><div data-escena=\"1\" data-marco=\"220,139,0.593\" style=\"transform:translate(220px,139px) scale(0.593);transform-origin:0 0\"></div><div data-escena=\"2\"></div><div data-escena=\"3\"></div><div data-escena=\"4\"></div><div data-escena=\"5\" data-marco=\"0,-160,1.000\" style=\"transform:translate(0px,-160px) scale(1.000);transform-origin:0 0\"></div></div><script>const E=JDT.escenas;const dibuja=ESTUDIO.dirige({\"escenas\":[{\"corte\":\"barrido\",\"kit\":{\"componente\":\"notas\",\"datos\":{\"palabras\":[\"Informe\",\"Lunes\",\"Vacío\",\"Revisar\"]}},\"personajes\":[{\"acciones\":[\"agobio\",\"piensa\"],\"donde\":\"centro\",\"entra\":\"izquierda\",\"habla\":false,\"quien\":\"leo\"}],\"titulo\":\"*Informe* *Lunes*\",\"lugar\":\"oficina\",\"plano\":\"medio\",\"globos\":[]},{\"corte\":\"iris\",\"kit\":{\"componente\":\"tareas\",\"datos\":{\"items\":[\"ERP\",\"CRM\",\"Hojas\"],\"pedido\":\"Conectar fuentes\",\"titulo\":\"Fuentes de *datos*\"}},\"sonido\":{\"que\":\"page turning\",\"cuando\":\"inicio\"},\"titulo\":\"*Paso 1* *Fuentes*\",\"personajes\":[],\"globos\":[]},{\"corte\":\"persiana\",\"kit\":{\"componente\":\"terminal\",\"datos\":{\"pruebas\":0,\"comando\":\"Ejecutar agentes\",\"logs\":[\"Recopilando\",\"Resumiendo\",\"Generando métricas\"]}},\"sonido\":{\"que\":\"keyboard typing\",\"cuando\":\"inicio\"},\"titulo\":\"*Paso 2* *Paso 3*\",\"personajes\":[],\"globos\":[]},{\"kit\":{\"componente\":\"notificacion\",\"datos\":{\"texto\":\"PDF listo\",\"titulo\":\"Reporte listo\"}},\"sonido\":{\"que\":\"timer tick\",\"cuando\":\"inicio\"},\"titulo\":\"*Segundos* *Listo*\",\"personajes\":[],\"globos\":[]},{\"kit\":{\"componente\":\"progreso\",\"datos\":{\"items\":[\"Ventas ↑\",\"Costos ↓\",\"Clientes felices\"],\"titulo\":\"Métricas claras\"}},\"personajes\":[{\"acciones\":[\"habla\",\"habla\"],\"donde\":\"centro\",\"entra\":\"derecha\",\"habla\":false,\"quien\":\"vale\"}],\"sonido\":{\"que\":\"cash register\",\"cuando\":\"inicio\"},\"titulo\":\"*Métricas* *Decide*\",\"lugar\":\"oficina\",\"plano\":\"medio\",\"globos\":[]}]},E,JDT.volumen);const reloj={t:0};const tl=gsap.timeline({paused:true});KIT.fondo(tl);tl.to(reloj,{t:JDT.duracion,duration:JDT.duracion,ease:\"none\",onUpdate(){dibuja(reloj.t)}},0);KIT.notas(tl,1,[\"Informe\",\"Lunes\",\"Vacío\",\"Revisar\"],E[0].inicio+.05,E[0].duracion-.6);KIT.transicion(tl,E[1].inicio,\"iris\");KIT.titular(tl,2,\"*Paso 1* *Fuentes*\",E[1].inicio,{top:250,tam:110});KIT.tareas(tl,2,E[1].inicio+.25,\"Conectar fuentes\",\"Fuentes de *datos*\",[\"ERP\",\"CRM\",\"Hojas\"]);KIT.transicion(tl,E[2].inicio,\"persiana\");KIT.titular(tl,3,\"*Paso 2* *Paso 3*\",E[2].inicio,{top:250,tam:110});KIT.terminal(tl,3,E[2].inicio+.25,\"Ejecutar agentes\",[\"Recopilando\",\"Resumiendo\",\"Generando métricas\"],{\"pruebas\":0});KIT.titular(tl,4,\"*Segundos* *Listo*\",E[3].inicio,{top:250,tam:110});KIT.notificacion(tl,4,E[3].inicio+.25,{\"texto\":\"PDF listo\",\"titulo\":\"Reporte listo\",\"top\":700});KIT.progreso(tl,5,E[4].inicio+.25,\"Métricas claras\",[\"Ventas ↑\",\"Costos ↓\",\"Clientes felices\"]);dibuja(0);document.fonts.load(\"900 40px Montserrat\").then(()=>dibuja(reloj.t));window.__timelines[\"main\"]=tl;</script></body></html>",
+  "salida": "videos/2027-01-02-0924-informe-lunes-reportes-automaticos.mp4",
+  "origen": "oficina de agentes",
+  "validacion": "oficina: nota 8 del revisor + aprobado por el dueño",
+  "audio": "videos/2027-01-02-0924-informe-lunes-reportes-automaticos.mp3",
+  "sincronia": "exacta",
+  "voz_motor": "local",
+  "voz_local_motor": "piper",
+  "efectos": {
+    "motor": "reales",
+    "sonidos": [
+      {
+        "t": 0.3,
+        "que": "entra notas",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 3.351,
+        "que": "corte iris",
+        "fuente": "earshot"
+      },
+      {
+        "t": 3.651,
+        "que": "entra tareas",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 3.701,
+        "que": "pedido: page turning",
+        "fuente": "earshot"
+      },
+      {
+        "t": 6.444,
+        "que": "corte persiana",
+        "fuente": "earshot"
+      },
+      {
+        "t": 6.744,
+        "que": "entra terminal",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 6.794,
+        "que": "pedido: keyboard typing",
+        "fuente": "earshot"
+      },
+      {
+        "t": 9.613,
+        "que": "corte",
+        "fuente": "earshot"
+      },
+      {
+        "t": 9.913,
+        "que": "entra notificacion",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 9.963,
+        "que": "pedido: timer tick",
+        "fuente": "earshot"
+      },
+      {
+        "t": 12.213,
+        "que": "corte",
+        "fuente": "earshot"
+      },
+      {
+        "t": 12.513,
+        "que": "entra progreso",
+        "fuente": "real-sfx"
+      },
+      {
+        "t": 12.563,
+        "que": "pedido: cash register",
+        "fuente": "earshot"
+      },
+      {
+        "t": 14.988,
+        "que": "corte",
+        "fuente": "earshot"
+      },
+      {
+        "t": 15.438,
+        "que": "subida al logo",
+        "fuente": "earshot"
+      },
+      {
+        "t": 15.438,
+        "que": "logo",
+        "fuente": "earshot"
+      }
+    ]
+  },
+  "audio_mezcla": "videos/2027-01-02-0924-informe-lunes-reportes-automaticos-mezcla.mp3",
+  "musica": "latino-suave"
+}
