@@ -1,5 +1,5 @@
 {
-  "base": "2027-01-02-0924-informe-lunes-reportes-automaticos",
+  "base": "2027-01-02-0943-informe-lunes-reportes-automaticos",
   "escenas": [
     {
       "n": 1,
@@ -12,7 +12,7 @@
         "Reloj marca las siete lunes bandeja llena hoja Excel en blanco cámara hace zoom al documento vacío",
         "*Informe* *Lunes*"
       ],
-      "dur_s": 3.3,
+      "dur_s": 3.33,
       "oido": "Son las siete y el informe sigue en blanco."
     },
     {
@@ -26,8 +26,8 @@
         "Pantalla muestra lista de fuentes ERP CRM hojas que se ordenan en columna fija paso uno resaltado",
         "*Paso 1* *Fuentes*"
       ],
-      "dur_s": 3.04,
-      "oido": "Paso uno, conectas las fuentes de datos."
+      "dur_s": 2.95,
+      "oido": "Paso uno. Conectas las fuentes de datos."
     },
     {
       "n": 3,
@@ -40,7 +40,7 @@
         "Terminal muestra flujo automático agentes recorren datos resumen métricas fijas paso dos y tres resaltados",
         "*Paso 2* *Paso 3*"
       ],
-      "dur_s": 3.12,
+      "dur_s": 3.3,
       "oido": "Paso dos y tres. Agentes recorren y resumen."
     },
     {
@@ -54,7 +54,7 @@
         "Contador regresivo cuenta segundos reporte PDF aparece en bandeja entrada listo para revisar",
         "*Segundos* *Listo*"
       ],
-      "dur_s": 2.54,
+      "dur_s": 2.6,
       "oido": "El reporte aparece listo en segundos."
     },
     {
@@ -68,7 +68,7 @@
         "Dashboard libre muestra métricas claras gerente sonríe toma decisión sin abrir Excel",
         "*Métricas* *Decide*"
       ],
-      "dur_s": 2.73,
+      "dur_s": 2.76,
       "oido": "El líder ve métricas claras y decide."
     },
     {
@@ -87,32 +87,32 @@
     }
   ],
   "avisos_del_informe": [],
-  "hoja": "borradores/2027-01-02-0924-informe-lunes-reportes-automaticos.hoja.jpg",
+  "hoja": "borradores/2027-01-02-0943-informe-lunes-reportes-automaticos.hoja.jpg",
   "audio_medido": "voz sola",
-  "transcripcion": "Son las siete y el informe sigue en blanco. Paso uno, conectas las fuentes de datos. Paso dos y tres. Agentes recorren y resumen. El reporte aparece listo en segundos. El líder ve métricas claras y decide. Hablemos de tu proyecto.",
+  "transcripcion": "Son las siete y el informe sigue en blanco. Paso uno. Conectas las fuentes de datos. Paso dos y tres. Agentes recorren y resumen. El reporte aparece listo en segundos. El líder ve métricas claras y decide. Hablemos de tu proyecto.",
   "coincide_con_guion": 1.0,
   "sobra_en_la_voz": [],
   "audio": {
-    "duracion_s": 17.93,
-    "habla_s": 15.92,
-    "inicio_habla_s": 0.16,
-    "pausas": 0,
-    "pausa_mas_larga_s": 0.0,
+    "duracion_s": 18.14,
+    "habla_s": 16.16,
+    "inicio_habla_s": 0.14,
+    "pausas": 1,
+    "pausa_mas_larga_s": 0.38,
     "respiros": 5,
     "tono": {
       "mediana_hz": 188,
-      "variacion_st": 2.57,
-      "rango_st": 7.25
+      "variacion_st": 2.62,
+      "rango_st": 6.99
     },
     "silencio_total": false,
-    "palabras_por_min": 155
+    "palabras_por_min": 152
   },
   "graves": [],
   "avisos": [],
   "banner": {
-    "archivo": "banners/2027-01-02-0924-informe-lunes-reportes-automaticos.png",
+    "archivo": "banners/2027-01-02-0943-informe-lunes-reportes-automaticos.png",
     "ancho": 1080,
     "alto": 1350
   },
-  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 17.93 s, 155 palabras/min, 0 pausas (la mayor 0.0 s), tono variacion 2.57 st, mediana 188 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «Son las siete y el informe sigue en blanco. Paso uno, conectas las fuentes de datos. Paso dos y tres. Agentes recorren y resumen. El reporte aparece listo en segundos. El líder ve métricas claras y decide. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.3 s — Reloj marca las siete lunes bandeja llena hoja Excel en blanco cámara ; 2) hyperframes/oscuro 3.04 s — Pantalla muestra lista de fuentes ERP CRM hojas que se ordenan en colu; 3) hyperframes/oscuro 3.12 s — Terminal muestra flujo automático agentes recorren datos resumen métri; 4) hyperframes/oscuro 2.54 s — Contador regresivo cuenta segundos reporte PDF aparece en bandeja entr; 5) hyperframes/oscuro 2.73 s — Dashboard libre muestra métricas claras gerente sonríe toma decisión s; 6) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
+  "resumen": "INFORME DE INSPECCION DE LA PIEZA (medido sobre el video ya renderizado; la voz se mide sola, sin musica):\n- Voz: 18.14 s, 152 palabras/min, 1 pausas (la mayor 0.38 s), tono variacion 2.62 st, mediana 188 Hz.\n- Se oye el 100% de lo que dice el guion. Transcripcion: «Son las siete y el informe sigue en blanco. Paso uno. Conectas las fuentes de datos. Paso dos y tres. Agentes recorren y resumen. El reporte aparece listo en segundos. El líder ve métricas claras y decide. Hablemos de tu proyecto.»\n- Escenas: 1) hyperframes/oscuro 3.33 s — Reloj marca las siete lunes bandeja llena hoja Excel en blanco cámara ; 2) hyperframes/oscuro 2.95 s — Pantalla muestra lista de fuentes ERP CRM hojas que se ordenan en colu; 3) hyperframes/oscuro 3.3 s — Terminal muestra flujo automático agentes recorren datos resumen métri; 4) hyperframes/oscuro 2.6 s — Contador regresivo cuenta segundos reporte PDF aparece en bandeja entr; 5) hyperframes/oscuro 2.76 s — Dashboard libre muestra métricas claras gerente sonríe toma decisión s; 6) cierre/oscuro 3.2 s — @technologicsjdt, Hablemos de tu proyecto\n- Sin alertas: las medidas estan dentro de lo comodo."
 }
